@@ -1,6 +1,6 @@
 {
   "_comment": "Baseline for check-stance-sources.mjs. `rows` is what the gate COMPARES: per check, the set of \"<politician_id>:<topic_id>\" identities known to be offending. The gate fires when a row appears that is NOT in that set. `counts` is per check -> state -> count and is REPORTING ONLY — it is not compared, because the state is derived through occupancy and moves when a politician is seated. BALLOTPEDIA_ONLY is the Workstream A backlog and `rows` should only ever SHRINK — an identity leaves it when the row is actually fixed. ANSWER_WITHOUT_CONTEXT and EMPTY_SOURCES are zero-tolerance and ignore this file.",
-  "_updated": "2026-10-09",
+  "_updated": "2026-12-26",
   "counts": {
     "PRIMARY_SITE_NO_PATH": {
       "va": 63,
@@ -20,7 +20,7 @@
       "ct": 11,
       "hi": 8,
       "il": 12,
-      "wi": 26,
+      "wi": 27,
       "nv": 6,
       "co": 3,
       "al": 14,
@@ -588,6 +588,7 @@
       "e3f5ae9f-a5e7-4eb1-bd6a-3c55b7ae8782:c5ab4eab-702f-49b8-9277-8ea53f3835c6:86d893a1-c1a2-4bbf-b4e5-69ec43221194",
       "e3f5ae9f-a5e7-4eb1-bd6a-3c55b7ae8782:e8dad4a8-eb93-4931-91f5-d8fb5d7dd529:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "e40be594-2239-4c28-a8ac-d4f86c6d4180:e9ebefcd-c496-45e8-b816-a79f8442ba85:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
+      "e609dce3-0d0e-4685-b6f9-9d959000e2de:af2fdfd6-02c4-49df-b09c-cf8536f4773f:7b3a066c-815d-43b2-a6a0-6a3029778075",
       "e65fba41-a46c-407c-86b3-810f1c8ecf38:e8dad4a8-eb93-4931-91f5-d8fb5d7dd529:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "e66de256-31e6-45a3-b3a8-a01ade5b79ec:9d45acaf-1ba4-4cb8-95e1-5ed985223b91:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "e66de256-31e6-45a3-b3a8-a01ade5b79ec:9db07b16-1076-4b7d-ad89-ebe7b51f4336:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",

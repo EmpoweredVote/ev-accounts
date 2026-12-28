@@ -753,6 +753,226 @@
         "fetched_at": "2026-11-11T04:20:54.387Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c428e2a97a15648d51d830b05a95a530d651793778124bf365bf4bf537bf8449",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81928?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1099-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-15, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1099-2025 (introduced 2025-01-15, sponsor list on file): SB 1099 (2025 Arizona Regular Session): Sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1099-2025",
+          "sha256": "cff10a0db81af32e50d6d7cb101454686b019ba9442d0720931851086aed613d"
+        }
+      }
+    },
+    {
+      "id": "cae9c0187ef62bca1bab268abb1b3b16d6b5ac78ae7712ef428d526ee55bcb4b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
+    },
+    {
+      "id": "487f7b7ccf8332217f6aacf01c31bf9de460916b5fdb8cd9e721734a62860762",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCR2001/id/1709412",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (31-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f82c69bff9f6b4b588b369d5862f49da3bd70482f3ccf8484074ba12772434a",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCM2015/id/1506638",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2015-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (32-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ac667914aabfa8b0f02480f562cdb7de14d49afb9591e5641b4ba671ac8ea7e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51fc09bed2c7b1eb88338cb8fc6cae6e22b16a7fee23d87c5cf0cf6c660587a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: nay (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3168c384ca8b51eed5ebab2b244f422dd56d83c91ede0c568b32ed7b276ae82",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a6439e44faa22b9109b4ea17d8e6d3224faf01c6691e67802a9fa8bf14b05861",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220813032310/https://www.azvoterguide.com/candidate/state-house/hendrix-laurin/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state representative in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b74ab8d20add0d752e33c022d3f28d810e9bd606eb618892f9c5fba4f97c288c",
+          "sha256": "b74ab8d20add0d752e33c022d3f28d810e9bd606eb618892f9c5fba4f97c288c"
+        }
+      }
+    },
+    {
+      "id": "30308fe4dd45ab8c5a939e3a7a6eb1de7dcc3fa4a890cc57ec4a5c725fda6797",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2r/bills/hb2821p.htm",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant lawful presence in the United States or asylum",
+      "act": "sponsor",
+      "motion": "Arizona House Bill 2821 (2024), a bill to make it a state crime to enter Arizona \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: sponsor of Arizona House Bill 2821 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -836,6 +1056,75 @@
       "found": 1,
       "at": "2026-11-11T04:20:54.387Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Laurin Hendrix\" Arizona state representative OR senator asylum seekers border immigration: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Laurin Hendrix\" Arizona state representative campaign website issues abortion life reproductive rights; \"Laurin Hendrix\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Laurin Hendrix\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Laurin Hendrix State Representative Arizona 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:47:50.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 3 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

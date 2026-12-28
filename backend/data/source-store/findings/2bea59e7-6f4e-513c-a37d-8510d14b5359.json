@@ -1,0 +1,79 @@
+{
+  "politician_id": "2bea59e7-6f4e-513c-a37d-8510d14b5359",
+  "findings": [
+    {
+      "id": "3e7c163d5e3594d6e799980239f4c68d94da0d38a93726f43f1915798afad2e9",
+      "kind": "own-words",
+      "url": "https://www.jcouncil.org/sites/default/files/documents/School%20Board%20Voter%27s%20Guide.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "It is important to ensure that students have access to many different perspectives and historical events. This can foster understanding, empathy, and critical thinking. Books that address topics such as the Holocaust or racial equality help students to gain a deeper understanding of historical events. By removing such books, the students’ exposure to diverse perspectives becomes limited.",
+      "note": "JCRC / Washington Jewish Week Northern Virginia school board voter's guide, 2023 general election; written answer to the question on books about the Holocaust, LGBTQ narratives, racial equality and other sensitive topics being removed from school libraries, classrooms and curriculum. PDF page 23, first part of the answer. Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:40:29.022Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-A/lou_jcrc.txt",
+          "sha256": "1f54f3a3b6b7d5c20b3d3fe504a5ca4d26f85373fe22f87f59718a53df581228"
+        }
+      }
+    },
+    {
+      "id": "d60ffdd5dd6183f0b040c1910c65f9ff6246fc80b04915526867b813425db36a",
+      "kind": "own-words",
+      "url": "https://www.jcouncil.org/sites/default/files/documents/School%20Board%20Voter%27s%20Guide.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "addition, by removing books related to Holocaust experiences and racial equality, school’s risk to continue or increase ignorance or disregard experiences of marginalized communities. Although it is important to consider the appropriateness of books for different age groups, removing books in their entirety is not beneficial. Age appropriate selections or establishing guidelines for book selection will be more effective. Overall, having an inclusive curriculum and diverse literature, ensures a comprehensive and well-rounded education that fosters cultural competency and promotes social justice.",
+      "note": "JCRC / Washington Jewish Week Northern Virginia school board voter's guide, 2023 general election; written answer to the question on books about the Holocaust, LGBTQ narratives, racial equality and other sensitive topics being removed from school libraries, classrooms and curriculum. PDF page 23, rest of the same answer (the first word \"In\" sits before a page footnote). Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:40:29.022Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-A/lou_jcrc.txt",
+          "sha256": "1f54f3a3b6b7d5c20b3d3fe504a5ca4d26f85373fe22f87f59718a53df581228"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.jcouncil.org/sites/default/files/documents/School%20Board%20Voter%27s%20Guide.pdf",
+        "search: Loudoun school board 2024 2025 vote library book removal appeal",
+        "search: Loudoun school board candidates 2023 questionnaire library books",
+        "search: LoudounNow 2024 2025 book challenge appeal committee",
+        "search: LoudounNow select committee book challenge 2024",
+        "search: Loudoun School Board 2024 committee vote challenged book"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:40:29.070Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

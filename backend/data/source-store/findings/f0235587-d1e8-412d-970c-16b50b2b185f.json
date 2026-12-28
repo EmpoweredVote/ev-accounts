@@ -254,6 +254,432 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "a5e738910e866ee6b63e685c4161b4c75da9eafcd619c9b4cd05a10dbf08535a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-09",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2026-02-09): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "edc5ea9a2a2a811d60857e46c31937050ae84836c67b308489ae26a2e27beecf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-07",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-05-07): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "21061e3956b350ab80e063ab45179e558dd77b608a0339151f492930b655702e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2881",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2881-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-23",
+      "note": "co sponsor of US-HR-2881-2025 (cosponsor 2026-06-23): HR 2881 (119th Congress): COAST Anti-Drilling Act of 2025.",
+      "subjects": [
+        "Permanently bans oil and gas leases and other drilling authorizations in four offshore planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2881-2025.introduced.txt",
+          "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
+        }
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "d24d8b6d59fd1096400b055a4c418456253951cc1fd3e029fc8274d1fbc17a75",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-07",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2026-01-07): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "3a6a7b92a831cacbdc51b5e371f0da887baab7ebde58e3b34f8ca43cc1f0ce45",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-03",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-09-03): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "a8263d00d2dbb31bdef2e63922720b661106033705643567eba2d7a0bc03db52",
+      "kind": "record",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-huffman-pallone-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "Halt any steps toward new offshore oil and gas leasing in the Atlantic, Pacific, off the coast of the Arctic and Bering Sea coasts of Alaska, and the Eastern Gulf",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the President and the Secretary of the Interior on new offshore oil and gas leases",
+      "note": "Signed as a member of Congress, one of more than 100 named in the release. It asks the government to halt steps toward new offshore oil and gas leasing in the Atlantic, the Pacific, the Arctic and Bering Sea coasts of Alaska and the Eastern Gulf.",
+      "subjects": [
+        "no new offshore leases",
+        "keep closed coasts closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb",
+          "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
+        }
+      }
+    },
+    {
+      "id": "8c0d4a268bac5ecf7b0b6391dc4f91ad1b4adcb9847947233d2f53b38155a0b3",
+      "kind": "own-words",
+      "url": "https://assemblydems.substack.com/p/freedom-to-read-act-signed-into-law",
+      "date": "2024-12-09",
+      "date_precision": "day",
+      "passage": "Today, we are taking significant steps to ensure that our school libraries remain a stronghold of knowledge and intellectual diversity, reflecting a commitment to protecting the rights of students to access a broad range of ideas while respecting their developmental needs,",
+      "note": "New Jersey Assembly Democrats release on the signing of the Freedom to Read Act (A3446), as Assemblyman and bill sponsor.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:38.768Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1dafc2da0b911602744fe072a1f1c40a3e251af6924a0df45f88e93f22092e6f",
+      "kind": "own-words",
+      "url": "https://assemblydems.substack.com/p/freedom-to-read-act-signed-into-law",
+      "date": "2024-12-09",
+      "date_precision": "day",
+      "passage": "By implementing a thorough review process, we fortify our educational system against the suppression of certain viewpoints while simultaneously providing safeguards for librarians and educators acting in good faith.",
+      "note": "New Jersey Assembly Democrats release on the signing of the Freedom to Read Act (A3446), as Assemblyman and bill sponsor.",
+      "subjects": [
+        "book review process",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:38.768Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -283,6 +709,105 @@
       "found": 0,
       "at": "2026-10-30T14:58:30.839Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "search 1 '\"Herbert Conaway\" asylum': returned only unrelated pages about psychiatric asylums; nothing on him",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned only general policy pages; nothing on him",
+        "search 3 'Title 42 border': returned only general policy pages and floor records; nothing on him",
+        "search 4 'border bill asylum 2024': returned only 2024 border bill coverage; nothing on him",
+        "search 5 'immigration issues border': returned other members' issue pages and a different person with a similar surname; nothing on him",
+        "search 6 'site:conaway.house.gov asylum border': returned no pages from his site; nothing on him",
+        "the member's official site https://conaway.house.gov/ (home page read via fetch tool summary; no immigration or border issue page, issue pages are economy, education, energy, health, veterans)",
+        "the member's official press release list https://conaway.house.gov/media/press-releases (read raw: December 2026 releases on ICE conduct toward a citizen in Cinnaminson and a Delaney Hall visit statement; none mention asylum, border policy, or who may ask for asylum, so not saved)",
+        "https://conaway.house.gov/media/press-releases/congressman-herb-conaway-jr-md-statement-visiting-delaney-hall-protests (read raw; no asylum wording)",
+        "https://conaway.house.gov/search?q=asylum blocked: 403",
+        "Wikipedia page for Herb Conaway (office confirmed as US House member for NJ-3; nothing on asylum or border; last part of page not read)",
+        "https://ballotpedia.org/Herb_Conaway not reviewed: fetch returned empty",
+        "congress.gov not separately opened; the one sponsorship on file, H.R. 6397 Dignity for Detained Immigrants Act, was checked via the saved bill text (about detention conditions, already on file, not collected again)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.992Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Herbert Conaway \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Herb Conaway congressman January 6 2021 electoral votes statement objection",
+        "search: Herb Conaway \"2020 election\" interview OR debate",
+        "search: Herb Conaway 2020 election Trump stolen OR legitimate OR Biden won statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.238Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Herbert Conaway\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Herbert Conaway\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Herbert Conaway\" voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Herbert Conaway\" New Jersey Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Herbert Conaway\" New Jersey Congress school library books book ban: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://abc7ny.com/amp/post/banned-books-new-jersey-legislation-nj-book-ban/13294898/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

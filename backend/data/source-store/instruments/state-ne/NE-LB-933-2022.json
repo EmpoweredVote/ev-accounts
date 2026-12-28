@@ -1,0 +1,42 @@
+{
+  "id": "NE-LB-933-2022",
+  "scope": "state:ne",
+  "title": "LB 933 (2022): Nebraska Human Life Protection Act, abortion banned from fertilization [text here: two clauses of the bill as introduced]",
+  "urls": [
+    "https://nebraskalegislature.gov/FloorDocs/107/PDF/Intro/LB933.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "(2) Notwithstanding any other provision of law, it shall be unlawful for any person to use or employ any instrument or procedure upon a pregnant woman with the specific intent of causing or abetting the termination of the life of an unborn child. [...] it shall be an affirmative defense that it was necessary in reasonable medical judgment for the physician to perform the medical procedure to prevent the death of the pregnant woman, to prevent a substantial risk of death to the pregnant woman because of a physical condition, or to prevent the serious, permanent impairment of a life- sustaining organ of the pregnant woman",
+  "sponsors": [
+    {
+      "name": "Albrecht",
+      "role": "prime",
+      "version": "introducers printed on the bill"
+    },
+    {
+      "name": "Flood",
+      "role": "prime",
+      "version": "introducers printed on the bill",
+      "politician_id": "527e6a87-9593-4191-bd25-ddfa3159ee52"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+    "fetched_at": "2026-12-27T13:37:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "step34/src/ne-lb933-text.pdf",
+      "sha256": "9b13b5b579fb7a1c500f4bbac37070f70a44dac55f9ec04a5a61147da80522ce"
+    }
+  }
+}

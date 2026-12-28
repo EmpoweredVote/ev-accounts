@@ -45,7 +45,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:26:04.606Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cd99af6562cbce0dd57a04d3aeacdb5392cf0a659dbbd84de64fc5846bb01470",
+          "sha256": "cd99af6562cbce0dd57a04d3aeacdb5392cf0a659dbbd84de64fc5846bb01470"
+        }
       }
     },
     {
@@ -88,7 +92,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:26:04.606Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8b554c563c401f6af393946c5b9625df434a7acb08f02a1a22d3ecafdf864dda",
+          "sha256": "8b554c563c401f6af393946c5b9625df434a7acb08f02a1a22d3ecafdf864dda"
+        }
       }
     },
     {
@@ -130,7 +138,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:26:04.606Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/108b85e9abee8835307cd504d673b705f0ddcc863c829aea103ba228dd08042a",
+          "sha256": "108b85e9abee8835307cd504d673b705f0ddcc863c829aea103ba228dd08042a"
+        }
       }
     },
     {
@@ -152,6 +164,667 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:26:04.606Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "c0a3afaf654d36d4560e17e9d81ca99632c0ade4cd9cae309d671719c5a560d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: nay (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "747d867dd02c18971ed9164849fc97eea45dad4cad5fc30a72794a71fff1e1a9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-443-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-08",
+      "note": "co sponsor of US-SRES-443-2025 (cosponsor 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
+          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
+        }
+      }
+    },
+    {
+      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-29",
+      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
+      "id": "c98c9c0db48fe12f9f707be3453203ca147b96d4156c816c5903ee0b2d38407a",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-votes-no-on-an-additional-70-billion-to-ice/",
+      "date": "2026-06-05",
+      "date_precision": "day",
+      "passage": "Republicans have just handed over an additional $70 billion to ICE without serious reforms.",
+      "note": "Statement in her name after she voted against an additional $70 billion for ICE and Border Patrol. It concerns enforcement funding, not who may ask for asylum; saved because nothing closer exists.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aea76c8b732ee779c3e249816b00f72ba904870e9cd1d55fe483b140690125ba",
+      "kind": "record",
+      "url": "https://jayapal.house.gov/2026/12/01/jayapal-van-hollen-lead-lawmakers-to-oppose-dhs-rule-stripping-refugees-of-status/",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed comment letter opposing DHS interim final rule cutting refugees' time to contest termination of status from 30 to 10 days",
+      "note": "She is listed as a signer of a lawmakers' letter opposing a DHS rule that shortens the time a refugee has to contest losing refugee status. It concerns refugees rather than asylum claims at the border; the page is a House member's release, so her signature is the only part that is hers.",
+      "subjects": [
+        "general support for protection of persecuted people"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c9936e6f326ec60c754cf5a24f3f441e23fd70fd6caa51ea41a452d2c7f4347f",
+      "kind": "own-words",
+      "url": "https://www.angelaalsobrooks.com/priority/climate-change",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Angela expresses her readiness to proudly co-sponsor Senator Van Hollen's Polluters Pay Climate Fund Act, which seeks to ensure that the largest contributors of fossil fuel emissions take responsibility by paying their fair share in mitigating the effects of climate change.",
+      "note": "Campaign issue page for her 2024 Senate run. Says she would co-sponsor a bill making large fossil fuel emitters pay for climate harm. It does not address drilling or mining itself.",
+      "subjects": [
+        "fossil fuel polluters pay",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "32518cb33d2469eb467efd1046f6037aa603aad146f57a85d89a29d34bb5781b",
+      "kind": "own-words",
+      "url": "https://www.angelaalsobrooks.com/priority/climate-change",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "If elected to the Senate, Angela will be a vocal advocate for expanding tax credits for clean energy, ensuring that all U.S. Government purchases, from buildings to vehicles, align with emission goals.",
+      "note": "Campaign issue page. Clean-energy tax credits and emission-aligned federal purchasing; nothing on whether drilling or mining should continue, stop or grow.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d40b7f3473d1b18731876bd7b91c3dd0e1a7ed5c12fbfb5430638c927861123",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/news/in-the-news/southern-maryland-news-leaders-in-cecil-county-tell-sen-alsobrooks-that-the-energy-crisis-is-a-major-concern/",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "Alsobrooks said “some rules and regulations” must be changed “in a reasonable way” to stop the energy crisis.",
+      "note": "Southern Maryland News story, posted on her Senate site, quoting her after a Cecil County roundtable on electricity supply and cost. Local leaders had asked for faster permitting of power facilities. She spoke of rules in general, not of oil, gas or coal drilling. Saved only because nothing closer was found.",
+      "subjects": [
+        "energy permitting",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3134b03266cd581a64c8f43c35f0a1f71c1815868a9238454cc4168741c58fba",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage of the Bill (H.R. 1, as Amended), Senate roll call 372",
+      "note": "Voted nay on Senate passage of the H.R. 1 reconciliation bill, which passed 51 to 50 with the vice president breaking the tie. A third-party public-lands scorecard lists this vote among those it scored; the bill text was not reviewed for drilling or coal provisions.",
+      "subjects": [
+        "lease sales",
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "66b4e90e0c13ce9e510a4e0996c58d848d214ac393891df2da736c0e01bbbb88",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1671671",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No on On the Cloture Motion S.Amdt. 4732 to S.Amdt. 4420 to S. 1383 (No short title on file) RC# (53-47).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f61515fc11393b148beb9907b712fefef90ee799cbe80379fb555c8a4f372fdb",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/?p=11244",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "passage": "You don’t save America by silencing the voices of Americans",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Floor speech against SAVE Act; no proof standard stated.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/759d731f0af69f627ae7b6c3b7279b70c3bf1f961365c2df9f01702cd8498a13",
+          "sha256": "759d731f0af69f627ae7b6c3b7279b70c3bf1f961365c2df9f01702cd8498a13"
+        }
+      }
+    },
+    {
+      "id": "36f1ecf071889b3a2fc9b7edbb3fca7ba5d5760a4eb5591ef3797bff8f4cbbc1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1294",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1294-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-16",
+      "note": "co sponsor of US-S-1294-2025 (cosponsor 2026-06-16): S 1294 (119th Congress): Federal Firearm Licensee Act.",
+      "subjects": [
+        "gun sales through marketplaces must go through a licensed dealer",
+        "gun dealer business rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1294-2025.introduced.txt",
+          "sha256": "2ec8be3e43b76b15461d8ee14ec842f131e02cc169c209b876ea8b18705c094f"
+        }
+      }
+    },
+    {
+      "id": "d0ef4be317849897139ad23fa0189667417fc87e5a29e18eaa1b59e03520c1a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1370",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1370-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-29",
+      "note": "co sponsor of US-S-1370-2025 (cosponsor 2025-10-29): S 1370 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1370-2025.introduced.txt",
+          "sha256": "5aa339a7cba6f5268c74cdad83794433d3138301352f49a4a7d55d418fe1c21b"
+        }
+      }
+    },
+    {
+      "id": "492a3b370531f13616ad6e56e6417a837eb7f49ef712e2ea6a7de3efc64f227f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1531-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-S-1531-2025 (cosponsor 2025-04-30): S 1531 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1531-2025.introduced.txt",
+          "sha256": "acd0691574e0714e2671dee298657bce6961ba4ce893ea28cc222bc56052f3ee"
+        }
+      }
+    },
+    {
+      "id": "76df6716a8107180645da934b5b458286e32d12def19a58d341199096945a959",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2196",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2196-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-09",
+      "note": "co sponsor of US-S-2196-2025 (cosponsor 2025-07-09): S 2196 (119th Congress): Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025.",
+      "subjects": [
+        "gun bar for people convicted of misdemeanor stalking and more dating partners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-2196-2025.introduced.txt",
+          "sha256": "1a2d3d3d405ecb2b7a806ae585f4389f1e6c65278432598e536a985b7c584047"
+        }
+      }
+    },
+    {
+      "id": "4c2eef78b97454354e24ac75fe4556fad33147ada88a1e16916a25e9026fcd3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-19",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2025-11-19): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
+    },
+    {
+      "id": "6f490ed5f39c55013f0fd25febb34c13b9964da0c6c62760f551e4f2186c9548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3458",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3458-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-11",
+      "note": "co sponsor of US-S-3458-2025 (cosponsor 2025-12-11): S 3458 (119th Congress): Background Check Completion Act of 2025.",
+      "subjects": [
+        "no dealer sale until the background check is complete"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3458-2025.introduced.txt",
+          "sha256": "d6a27017e63e90a93a1162e63492f2180d72d1aaf0090c7bad53910a84df4f05"
+        }
+      }
+    },
+    {
+      "id": "873f8c46b45ee92249f2783235d61c773579240a468466e0b0cbfeaa5347b679",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/367",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-367-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-18",
+      "note": "co sponsor of US-S-367-2025 (cosponsor 2025-12-18): S 367 (119th Congress): Stop Arming Cartels Act of 2025.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-367-2025.introduced.txt",
+          "sha256": "7888adfab2ffc155b3f7bf8383b34ec62a1ca47cab7a2ded2097a92d654d0b31"
+        }
+      }
+    },
+    {
+      "id": "91444ece0dab7dcc1147ce9dd3d47d467ad7940e167bda3e4ec8a38aca993e9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5201",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5201-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-30",
+      "note": "co sponsor of US-S-5201-2026 (cosponsor 2026-07-30): S 5201 (119th Congress): Lori Jackson-Nicolette Elias Domestic Violence Survivor Protection Act.",
+      "subjects": [
+        "gun bar for more people with domestic violence or stalking cases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-5201-2026.introduced.txt",
+          "sha256": "b87c84501934ea8ae38a1f944325e39c597d2e2d0d3ede025b4c608a0e8a6200"
+        }
+      }
+    },
+    {
+      "id": "6b7d820c896a86725d774b1ac61a214cd9e83c20b76270ab84110b1f3d46cf37",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/803",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-803-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-19",
+      "note": "co sponsor of US-S-803-2025 (cosponsor 2025-05-19): S 803 (119th Congress): Keep Americans Safe Act.",
+      "subjects": [
+        "ban on large magazines, existing ones kept"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-803-2025.introduced.txt",
+          "sha256": "38de4c28d2c35fad1d41d29e2ec8e37af1223d72c4f95866c2d1cf9ccb02650a"
+        }
+      }
+    },
+    {
+      "id": "cd697522eb0a8e0e8169687741d96481530f835e61384fd190f0739543831127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: nay (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "436828108ace1c3328633b3cddc1c5fa34dc43d0567e41d5891de1490b9a5769",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2150/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2150-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2150-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2150-2025/US-S-2150-2025.introduced.txt",
+          "sha256": "defe3c00af8a5faa02772e93f9ea6f0f72ca957930586a0210bc91fb50265120"
+        }
       }
     }
   ],
@@ -180,6 +853,125 @@
       "found": 6,
       "at": "2026-12-03T00:26:04.606Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border agents and funding",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Angela Alsobrooks\" asylum: returned her Senate and campaign pages, county-era ICE coverage and Ballotpedia; nothing about asylum itself",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing connecting her to the policy",
+        "search 3 Title 42 border: nothing connecting her to Title 42",
+        "search 4 border bill asylum 2024: only the 2024 Senate border bill and a news story about her January 2025 vote on a different immigration bill; she was not yet in the Senate in 2024",
+        "search 5 immigration issues border: returned the campaign immigration page, Senate releases on ICE funding and the Baltimore ICE facility; nothing on asylum terms",
+        "search 6 site: her Senate site asylum border: the search tool returned no pages from her site (other senators' pages and the Congressional Record only)",
+        "campaign site immigration page (https://www.angelaalsobrooks.com/priority/immigration): read; covers immigration reform, pathway to citizenship, county ICE policy; nothing on asylum or the border",
+        "Senate press release of 2026-06-05 on ICE and Border Patrol funding: read",
+        "Senate press release 'Not another penny for ICE' (January 2026): read; no asylum or border mention",
+        "ontheissues.org: two 2024 statements, neither on asylum or border (lead only)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Angela_Alsobrooks (fetch returned empty)",
+        "congress.gov sponsorship list: not reviewed: https://www.congress.gov (no asylum-related sponsorship surfaced in searches; not checked directly)",
+        "news search on name plus asylum seekers: found a December 2026 refugee-status comment letter she signed"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.140Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fossil fuel polluters pay",
+        "moving to clean energy",
+        "energy permitting",
+        "no new drilling permits",
+        "coal leasing",
+        "Arctic refuge leasing",
+        "offshore drilling"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 oil gas drilling: returned a public-lands scorecard, a campaign-season news story, her Senate news pages and an issue-tracker page; no statement of hers on drilling itself",
+        "search 2 offshore drilling or public lands leasing: no statement of hers; only the scorecard and general offshore-plan coverage by others",
+        "search 3 fracking or coal mining: no statement of hers on fracking; a 2021 county-level coal-plant item came up but its page returned no text to me (blocked: https://sierraclub.org/press-releases/2021/03/county-executives-leaders-call-general-assembly-pass-coal-community)",
+        "search 4 energy issues: led to her campaign climate page (read) and a Senate-site news item from Cecil County (read)",
+        "search 5 drilling permits, lease sale, Arctic refuge statements: nothing from her; results were other offices and advocacy groups",
+        "search 6 her official Senate site on drilling, oil, gas, energy: no pages from her site returned; the Senate site pages found by other searches were read and had nothing on drilling",
+        "her Senate site (read: an April 2025 Western Maryland visit release, nothing on the subject; two other pages returned 404)",
+        "campaign site climate page (read)",
+        "senate.gov roll calls for H.R. 1 (vote 372) and H.J.Res. 140 (vote 84) read",
+        "blocked: https://ballotpedia.org/Angela_Alsobrooks",
+        "ontheissues.org page read as a lead only; it repeats 2024 survey answers on climate",
+        "not reviewed: congress.gov sponsorship lists (not fetched within allowance)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:44:09.908Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Angela Alsobrooks \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Angela Alsobrooks January 6 2021 electoral votes statement objection",
+        "search: Angela Alsobrooks \"2020 election\" interview OR debate",
+        "search: Alsobrooks Prince George's County Executive Biden election win statement November 2020",
+        "no page opened; nothing relevant found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Angela Alsobrooks \"voter ID\" OR \"photo ID\"",
+        "search: Angela Alsobrooks \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Angela Alsobrooks voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.alsobrooks.senate.gov/?p=11244",
+        "https://www.alsobrooks.senate.gov/news/in-the-news/afro-sen-angela-alsobrooks-joins-leaders-from-the-black-womens-roundtable-to-champion-voting-rights/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-introduces-bill-to-combat-modern-day-voter-suppression-and-intimidation",
+        "https://naacp.org/sites/default/files/documents/Maryland-Senate-guide-2024.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Angela Alsobrooks\" Maryland U.S. Senate school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

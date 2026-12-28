@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:55:02.269Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b",
+          "sha256": "84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b"
+        }
       }
     },
     {
@@ -74,15 +78,21 @@
       "note": "Campaign issues page, undated; says he will protect gun rights. Date is the year the page was read, not a publication date.",
       "subjects": [
         "Second Amendment general statement",
-        "gun rights"
+        "gun rights",
+        "abortion"
       ],
       "topic_keys": [
-        "gun-policy"
+        "gun-policy",
+        "abortion"
       ],
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:55:02.269Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/06ba0ae44768047942f6ee4f17a56030041c1f862833a1ed37c76eefd40a2034",
+          "sha256": "06ba0ae44768047942f6ee4f17a56030041c1f862833a1ed37c76eefd40a2034"
+        }
       }
     },
     {
@@ -280,6 +290,676 @@
         "fetched_at": "2026-12-02T21:55:02.269Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ca07d2ece9942c575d81a32593c90d09a62e54918107c104d45e5fb18d66d5f9",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-sues-biden-administration-reinstate-migrant-protection-protocols",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "President Biden could immediately remedy the influx of crime pouring across our border by reinstating the Migrant Protection Protocols. Dangerous criminals are taking advantage of the lapse in law enforcement and it’s resulting in human trafficking, smuggling, a plethora of violent crimes, and a massive, unprecedented burden on state and federal programs for which taxpayers must foot the bill,",
+      "note": "Statement issued with a lawsuit by Texas and Missouri asking that the federal government restore the waiting-in-Mexico program.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "637467393220115cfab60a416abc0183f804ef79e64534b535182c6b5767dcc3",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/texas-goes-head-head-feds-public-health-immigration-laws-must-be-enforced-border",
+      "date": "2021-07-14",
+      "date_precision": "day",
+      "passage": "Title 42—when it was faithfully enforced—was extraordinarily successful in expelling illegal aliens, protecting Americans’ public health, and preserving our limited public resources,",
+      "note": "Statement with a Texas court filing demanding the federal government keep using the Title 42 border expulsion rule.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "05bceadda2357e5cb3dae9a7f8645bd133b868a97a35d7260f06f77663e9143b",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-brings-10th-border-crisis-lawsuit-against-biden-administration",
+      "date": "2022-04-22",
+      "date_precision": "day",
+      "passage": "Without Title 42, hundreds of thousands more illegal aliens will flood Texas every month—even more than have been pouring over in the past year.",
+      "note": "Statement with a suit and emergency motion to stop the federal government from ending Title 42 expulsions. Date taken from the Texas Tribune story of the filing; the release page itself showed no date.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db9cc18e5ded0bd2fd36b871d51ff5d2b242072a5a16507cadc20f27a51d88e1",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/paxton-slams-new-biden-rule-exacerbates-crisis-southern-border",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "passage": "The Biden Administration’s unlawful parole policies should be withdrawn, the Proposed Rule’s rebuttable presumption should either be substantially expanded or abandoned, and the Department should focus on zealously enforcing the commands of our nation’s immigration laws, including by fully reinstating recent policies that successfully deterred unlawful border crossings: the Migrant Protection Protocols (MPP), safe-third country agreements and other related tools, and also by increasing their detention capacity to be able to fulfill Congress’s command that aliens awaiting adjudication of their asylum claims must be detained.",
+      "note": "Quote from a multi-state comment letter to federal officials on a proposed rule presuming people who cross illegally or skip other countries ineligible for asylum. It asks that the presumption be widened or dropped, and for waiting in Mexico, safe-third-country deals and detention of applicants.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country",
+        "waiting in Mexico",
+        "detention while asylum case pending",
+        "official appointments app for entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0ee682d8367062f562443fea572ad38ce9a5dbd01bb78819569397cee67d798",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-leads-coalition-attorneys-general-opposing-biden-senate-border-bill",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "This bill prioritizes the interests of foreign nationals, corporate lobbies seeking cheap labor, non-governmental organizations paid to implement the Biden Administration’s policies, and the entire open-borders industrial complex over the interests of our taxpaying American citizens.",
+      "note": "Quote from a letter to Senate leaders, signed with 15 other state attorneys general, opposing the 2024 Senate border bill. The release also quotes the letter asking Congress to eliminate loopholes that let people enter and stay.",
+      "subjects": [
+        "2024 Senate border bill",
+        "asylum loopholes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ca3b36162e72c6a1d3665976579d1eca39fc6e1f4208763b630dc27424b6f039",
+          "sha256": "ca3b36162e72c6a1d3665976579d1eca39fc6e1f4208763b630dc27424b6f039"
+        }
+      }
+    },
+    {
+      "id": "d89f49eaf8c873859fe894da7d966f1b9cb53634eb984857586764c89448ef25",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-defends-president-donald-trumps-authority-protect-america-invasion",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "passage": "The Constitution imposes a clear and irrevocable duty on the federal government to protect the States from invasion, and the unprecedented surge of aliens from around the world represents the worst invasion America has ever experienced,",
+      "note": "Statement with a friend-of-the-court brief backing the President's order to stop entries at the southern border, in a case where groups challenged the halt on asylum claims.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "border shutdown"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "97a5926b57353090f5e6ac1ba1501ab69059f404cbb9d1e4ba42a1d3f7a164c7",
+      "kind": "record",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-sues-biden-administration-reinstate-migrant-protection-protocols",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Texas v. Biden, lawsuit filed by the Texas attorney general to reinstate Migrant Protection Protocols (waiting in Mexico)",
+      "note": "As attorney general, he filed a lawsuit with Missouri to force the federal government to restore the waiting-in-Mexico program.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60fce1489abedfd0a8cd262faa4b32fe92352cabc5f9df14657c88349d826cf7",
+      "kind": "record",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-brings-10th-border-crisis-lawsuit-against-biden-administration",
+      "date": "2022-04-22",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Texas lawsuit and emergency motion against ending Title 42 border expulsions",
+      "note": "As attorney general, he sued to block the federal government from ending Title 42 expulsions at the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7bdf8d12407f32afc32466583859aec896c95d63f8f43af66aee4fc17f5d4b76",
+      "kind": "record",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-leads-coalition-attorneys-general-opposing-biden-senate-border-bill",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to Senate leadership opposing the 2024 Senate border bill, led by the Texas attorney general",
+      "note": "He led a coalition of 16 state attorneys general in a letter opposing the Senate border bill, asking Congress to close loopholes and to let states enforce federal immigration law.",
+      "subjects": [
+        "2024 Senate border bill",
+        "asylum loopholes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.893Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7c5db8d2df93f53758a669763d5310c00bd5dfa69dad5e483508588492647472",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2026/07/23/texas-us-mexico-border-security-immigration-voters-paxton-talarico-senate-2026/",
+      "date": "2026-07-23",
+      "date_precision": "day",
+      "passage": "We need a secure border. We need to protect our country. We need to make sure that we take care of America first.",
+      "note": "Quoted by the Texas Tribune as his summary of his immigration view; says nothing on who may ask for asylum. The story also describes his opponent's plan to hire immigration judges, not his.",
+      "subjects": [
+        "border security in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d8faa4399411af581f48de2588946a165dd772fc4f1b86bc87a0651e62b80a4f",
+          "sha256": "d8faa4399411af581f48de2588946a165dd772fc4f1b86bc87a0651e62b80a4f"
+        }
+      }
+    },
+    {
+      "id": "fa818b4dcf11522d7d79e51a03d59caef525c7f7be7a526071cabc426074623f",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/57dd7882-eabb-4152-936e-057d829225dd",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "passage": "we've got to make sure as you said that we secure the border first and if it gets unsecured then the rest of the deal is off.",
+      "note": "At a business-council forum he said any immigration deal must rest on a certified secure border, and lapse if the border becomes unsecure. Nothing on asylum terms.",
+      "subjects": [
+        "secure border before any immigration deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b",
+          "sha256": "84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b"
+        }
+      }
+    },
+    {
+      "id": "38b6cf5ea56457b7e9875d14f03976b88e28d1d1dd1022bde2014361f429afc5",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/50a2e3a4-0cf8-4c65-8612-7fc9c51385bc",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "passage": "I will support mandatory detention and deportation for dangerous criminal illegal immigrants.",
+      "note": "Speech to law enforcement listing his Senate agenda: funding the President's security agenda, securing the border, mandatory detention and deportation of dangerous criminals. Nothing on asylum.",
+      "subjects": [
+        "detention and deportation",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1f236739f49b9c6b1a58e6e0924054ddcfc492dd513947e334325d6d5072061a",
+          "sha256": "1f236739f49b9c6b1a58e6e0924054ddcfc492dd513947e334325d6d5072061a"
+        }
+      }
+    },
+    {
+      "id": "077105bea0a4777462665ceeb9409785078474a1906a58614ba20f73db714764",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/57dd7882-eabb-4152-936e-057d829225dd",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "passage": "I've been involved in in in lawsuits with the federal government whether it was Biden uh particularly trying to shut down offshore drilling or LNG exports. Those are the types of things that I think we need to codify so that a president cannot cannot stop the pen, which is exactly what, you know, Joe Biden tried to do.",
+      "note": "At a business forum, as Senate candidate, he says a president should not be able to shut down offshore drilling or LNG exports and that this should be written into law.",
+      "subjects": [
+        "keep offshore drilling open",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b",
+          "sha256": "84d9514895aef0d3f5af4afe1b98ddbdb10d09e028caa0cb490e185a3438bd2b"
+        }
+      }
+    },
+    {
+      "id": "92a57aa91c727819425ebebc43ac07950e5608690e643e575e182086964f4625",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/57dd7882-eabb-4152-936e-057d829225dd",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "passage": "I think the key to energy production for us is really keeping government regulations limited. For instance, right now permitting on pipelines and refineries takes sometimes decades to do that. [laughter] We we don't have time for that. So So we need to we need to change the permitting process where there are deadlines where one agency answers and there's not 12 agencies stopping something from going forward",
+      "note": "Calls for fewer regulations and a faster permitting process with deadlines and one answering agency, for pipelines and refineries.",
+      "subjects": [
+        "faster permits",
+        "looser rules",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9d38a408440ed373cbcd5c8da65f43e6d5f76857b8cc07d085cd8a12e51c90fb",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/f5ab204c-ff38-4b53-80cc-f813ca567603",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "passage": "I'll work to unleash American energy so we can bring down the cost of gas and transportation so you pay less for the food at the store and groceries.",
+      "note": "Rally pledge to unleash American energy to lower gas costs; general, not specific to drilling.",
+      "subjects": [
+        "more energy production",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58e52dac0fa300430db22b489f881547af1c431c503cb7fd4599bc053990058a",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-biden-during-administrations-final-hours-stop-unlawful-ban-offshore",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "The law, however, does not permit presidents to unilaterally prevent the economic development of these areas in perpetuity without any limitation whatsoever. President Biden’s actions exceed his statutory authority and will make America less energy secure.",
+      "note": "Press release issued in his name announcing his lawsuit against the extended withdrawal of offshore drilling sites from leasing.",
+      "subjects": [
+        "keep offshore drilling open",
+        "open closed offshore areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8cf1479c079668a0b9ebfb565d4c2a7d00d988bc581b5c5009991046c780bfd6",
+          "sha256": "8cf1479c079668a0b9ebfb565d4c2a7d00d988bc581b5c5009991046c780bfd6"
+        }
+      }
+    },
+    {
+      "id": "08abe7882f2662d72f778749498986ead7aeeb4befb86c7a5a1fc042828690d6",
+      "kind": "record",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-biden-during-administrations-final-hours-stop-unlawful-ban-offshore",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Lawsuit filed in U.S. District Court, Eastern District of Texas, against the January 2025 extension of offshore drilling withdrawals",
+      "note": "As Texas attorney general he sued to block the federal withdrawal of offshore sites from drilling, joined by an offshore oil company.",
+      "subjects": [
+        "open closed offshore areas",
+        "stop restrictions on offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "506ee6c2808de282fac7d5ad1aa3ca32cdad7cf5c7b47e757f66d91cdff144b6",
+      "kind": "own-words",
+      "url": "https://texasattorneygeneral.gov/news/releases/paxton-defeats-biden-administrations-oil-and-gas-leasing-moratorium-public-lands-marking-major-win",
+      "date": "2022-08-29",
+      "date_precision": "day",
+      "passage": "Joe Biden may have declared war on American energy independence, but we’re fighting back and we’re winning in court,” said Attorney General Paxton. “The executive order was a clear example of unconstitutional federal overreach, and I’m pleased to see the court make the right decision in issuing a permanent injunction to prevent it from taking effect.",
+      "note": "Statement welcoming a permanent court order against the federal pause on new oil and gas leases on public land and waters.",
+      "subjects": [
+        "no pause on new leases",
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8ab022ad744837de03234ebbf3c29b1a0dc017765039c6b1a80c445e3ce9bd03",
+          "sha256": "8ab022ad744837de03234ebbf3c29b1a0dc017765039c6b1a80c445e3ce9bd03"
+        }
+      }
+    },
+    {
+      "id": "618a26cb0cf3363067050996cfd4fab374d714a098ab6b7d543bde0deb20ef94",
+      "kind": "own-words",
+      "url": "https://texasattorneygeneral.gov/news/releases/court-issues-nationwide-preliminary-injunction-blocking-biden-administrations-pause-new-oil-and-gas",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "passage": "I am pleased that the court recognized this federal overreach and worked promptly to end the implementation of this ill-advised moratorium that would harm the U.S. economy and cost many their livelihoods,” Attorney General Paxton said.",
+      "note": "Statement on the first court order halting the federal pause on new oil and gas leases, which he and twelve other states had sued over.",
+      "subjects": [
+        "no pause on new leases",
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fe3a9214287ec8f8884904d98b7c038f9d1d18462ffc9a157c2178a46565c525",
+          "sha256": "fe3a9214287ec8f8884904d98b7c038f9d1d18462ffc9a157c2178a46565c525"
+        }
+      }
+    },
+    {
+      "id": "693d9b4237fccedf4d22970de4120693f94569b0f9d33734cc14a46c7a038060",
+      "kind": "record",
+      "url": "https://texasattorneygeneral.gov/news/releases/court-issues-nationwide-preliminary-injunction-blocking-biden-administrations-pause-new-oil-and-gas",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Multistate lawsuit, with Louisiana, against the federal moratorium on new oil and gas leases on public lands and waters",
+      "note": "He joined thirteen states in suing to stop the 2021 pause on new oil and gas lease sales; the court issued a nationwide preliminary injunction.",
+      "subjects": [
+        "no pause on new leases",
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d13dee02be4b28cc26e2449db9622c5756e7bc3ca623e0df636a1ab4597d838f",
+      "kind": "own-words",
+      "url": "https://www.kenpaxton.com/issues",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "After four years of Joe Biden causing skyrocketing inflation and declaring war on American energy, Ken Paxton will help bring down costs and remove harmful regulations designed to hurt our energy companies.",
+      "note": "Campaign issues page text on energy: remove regulations on energy companies. Page undated; date is the fetch date at year precision.",
+      "subjects": [
+        "looser rules",
+        "more energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:11.378Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/06ba0ae44768047942f6ee4f17a56030041c1f862833a1ed37c76eefd40a2034",
+          "sha256": "06ba0ae44768047942f6ee4f17a56030041c1f862833a1ed37c76eefd40a2034"
+        }
+      }
+    },
+    {
+      "id": "14f43fcf84f19f780cbc019e274766d36132f3796848ddfd66163f2fa9210ab5",
+      "kind": "own-words",
+      "url": "https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "Our job is to make sure that the Constitution is followed and that every vote counts,\" he said. \"In this case I am not sure every vote was counted, not in the right way",
+      "note": "Paxton in a Fox News interview on Dec 8, 2020, about his Supreme Court suit against four states. Published by ABC7. Says doubt about the count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a",
+          "sha256": "d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a"
+        }
+      }
+    },
+    {
+      "id": "c23c314784874023b19ca8e88e401331d76172951125577add1768e69a4a5c51",
+      "kind": "record",
+      "url": "https://www.texastribune.org/2020/12/08/texas-ken-paxton-election-georgia",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "Biden won in all four states where Paxton is challenging the results.</p> <p>In a filing to the high court Tuesday, Paxton claims the four battleground states broke the law by instituting pandemic-related changes to election policies, whether “through executive fiat or friendly lawsuits, thereby weakening ballot integrity.”</p> <p>Paxton claimed that these changes allowed for voter fraud to occur — a conclusion experts and election officials have rejected — and said the court should push back a Dec.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Paxton's Supreme Court filing (as quoted by the Texas Tribune) argued four states changed election rules in the pandemic. Records the act of suing to ",
+      "note": "Paxton's Supreme Court filing (as quoted by the Texas Tribune) argued four states changed election rules in the pandemic. Records the act of suing to challenge the 2020 result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "85f47cab4e779a33807cf8c02ceb19bc7f271bffbfe5d514819769ce15220aba",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2022/10/19/ken-paxton-texas-election-denial/",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "passage": "6, 2021, he <a href=\"https://twitter.com/KenPaxtonTX/status/1346799760150294529\">tweeted</a> that “a lot of voters, as well as myself, believe something went wrong in this election.”",
+      "note": "Paxton's own tweet on the morning of Jan 6, 2021, as quoted by the Texas Tribune. The same page reports he later tweeted he was \"sorely disappointed today in the certification of the election.\" The Tribune also writes that he had not said whether he accepts the result; that line is the reporter's, not his own words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8ac21c90a16a74878442e7fd5e86e2ccfd756fefa3b315f6690f5e42fade267d",
+      "kind": "own-words",
+      "url": "https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "In a filing to the high court Tuesday, The Texas Tribune reports Paxton claims the four battleground states broke the law by instituting pandemic-related changes to election policies, whether \"through executive fiat or friendly lawsuits, thereby weakening ballot integrity.\"",
+      "note": "More of the same source: Paxton in a Fox News interview on Dec 8, 2020, about his Supreme Court suit against four states. Published by ABC7. Says doubt about the count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a",
+          "sha256": "d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a"
+        }
+      }
+    },
+    {
+      "id": "558b1d951b377eff020eab02070497a40b54334dc2e8e06e3246d6779515243b",
+      "kind": "own-words",
+      "url": "https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "\"That deadline, however, should not cement a potentially illegitimate election result in the middle of this storm,\" attorneys for Texas wrote.",
+      "note": "More of the same source: Paxton in a Fox News interview on Dec 8, 2020, about his Supreme Court suit against four states. Published by ABC7. Says doubt about the count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a",
+          "sha256": "d7e9591c4cef0f716d3238a8cc4c1d4bde7a19eb4f6a51c3fe90b68d3c0ea80a"
+        }
+      }
+    },
+    {
+      "id": "8d90110db1d63bdf01a4ee25946da55a85b0208c1cef3d6030b391081b4cd767",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/162953/20201207234611533_TX-v-State-Motion-2020-12-07%20FINAL.pdf",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "Voters who cast lawful ballots cannot have their votes diminished by states that administered their 2020 presidential elections in a manner where it is impossible to distinguish a lawful ballot from an unlawful ballot.",
+      "act": "signed",
+      "motion": "Signed: State of Texas, Motion for Leave to File Bill of Complaint; Bill of Complaint; Brief in Support",
+      "note": "Signed paper, dated 2020-12-07; the same text was read once for every signer. It also says: That deadline, however, should not cement a potentially illegitimate election result in the middle of this storm—a storm that is of the Defendant States' own making by virtue of their own unconstitutional actions.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.253Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/151723c9ee3e45affe793d2354f0bb1d4dc237dadd56f0ef36ed7f061b00d3b5",
+          "sha256": "151723c9ee3e45affe793d2354f0bb1d4dc237dadd56f0ef36ed7f061b00d3b5"
+        }
+      }
+    },
+    {
+      "id": "8be5cfc067f0f4317403178ff4114dd1a7624d2d55f359edee7f439e4d57db77",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/es/news/releases/procurador-general-ken-paxton-envia-una-carta-al-senado-de-ee-uu-instando-la-aprobacion-de-la-ley",
+      "date": "2024-07-15",
+      "date_precision": "day",
+      "passage": "que requeriría que los votantes proporcionen prueba de ciudadanía, evitando así la privación efectiva del derecho al voto de los ciudadanos",
+      "note": "As Texas attorney general, urged the U.S. Senate in July 2024 to pass the SAVE Act. The Spanish version of the release says the act would require voters to give proof of citizenship. Their words: \"que requeriría que los votantes proporcionen prueba de ciudadanía, evitando así la privación efectiva del derecho al voto de los ciudadanos\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f5eb9dcc650c063a2a20c3fa5592ff439b2f417af22fa546848dbf44967ff2a3",
+          "sha256": "f5eb9dcc650c063a2a20c3fa5592ff439b2f417af22fa546848dbf44967ff2a3"
+        }
+      }
+    },
+    {
+      "id": "6127532f5b3e5190d870ac632f458933f51401a97b93e509a6bd651403e93572",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2025/08/05/texas-voter-id-mail-in-ballot-ruling",
+      "date": "2025-08-05",
+      "date_precision": "day",
+      "passage": "Voter ID is one of the most crucial tools in the battle against election fraud, and I’m pleased to see the court affirm our fundamental right to defend the integrity of our democratic process,",
+      "note": "As state attorney general, on a ruling on ID numbers for mail ballots.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T08:14:35Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6b59be03a6c34993cfaadeaa2a445f32c9ec533ce56fe0cbb3112534374f07ba",
+          "sha256": "6b59be03a6c34993cfaadeaa2a445f32c9ec533ce56fe0cbb3112534374f07ba"
+        }
+      }
     }
   ],
   "searches": [
@@ -310,6 +990,256 @@
       "found": 13,
       "at": "2026-12-02T21:55:02.269Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stricter asylum rule at the border",
+        "asylum claims and border shutdown",
+        "detention of asylum applicants",
+        "border bill asylum provisions"
+      ],
+      "places": [
+        "On the Record (20 meetings; podcasts, rallies and debates from the 2026 Senate race; border mentioned only in general terms, no asylum sentence found)",
+        "search 1 asylum: returned state attorney general releases on the Biden asylum rule suit and Annunciation House (El Paso shelter) coverage",
+        "search 2 Remain in Mexico / MPP: returned the 2021 MPP lawsuit release, injunction release and news stories on the Supreme Court rulings",
+        "search 3 Title 42 border: returned the 2021 and 2022 Title 42 lawsuit releases and news stories",
+        "search 4 border bill asylum 2024: returned the Feb 2024 letter to Senate leaders opposing the Senate border bill",
+        "search 5 immigration issues border: returned the attorney general site immigration list, border security initiative page and a 2026 campaign-season border-record article (not opened)",
+        "search 6 site search of the attorney general's official site for asylum border: returned releases on the asylum rule suit, 2023 rule comment letter and the 2025 invasion amicus brief",
+        "the attorney general's official site (news releases read: Title 42 2021, MPP suit 2021, MPP injunction release, Title 42 2022 suit, 2023 comment letter, Senate border bill letter 2024, 2025 amicus brief)",
+        "one extra search on the 2026 Senate race: candidate was on the November 2026 general-election ballot and was reported to have lost that election",
+        "blocked: https://ballotpedia.org/Ken_Paxton (returned an empty stub page)",
+        "not reviewed: https://www.dailysignal.com/2026/07/26/paxton-border-security-through-court-battles/ (not opened, allowance used on primary releases)",
+        "congress.gov: not applicable, he has not served in Congress; no federal bill sponsorships to check",
+        "campaign site: not separately fetched; the attorney general's site and On the Record were read instead"
+      ],
+      "found": 9,
+      "at": "2026-12-22T23:30:19.893Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "immigration judges",
+        "secure border before immigration deal"
+      ],
+      "places": [
+        "On the Record (20 meetings, all 2026; none speaks on who may ask for asylum; two saved as closest border statements)",
+        "search 1 asylum: returned only AG-era items (El Paso shelter case, 2021-2024 asylum-rule suit); nothing dated on or after 2025-05-04 in his own words on asylum",
+        "search 2 Remain in Mexico / MPP: only 2021-2022 lawsuits and releases, all before the cutoff",
+        "search 3 Title 42 border: only 2021-2023 suits and statements, all before the cutoff",
+        "search 4 border bill asylum 2024: February 2024 Senate bill coalition letter and release, before the cutoff",
+        "search 5 immigration issues border (campaign): returned 2026 Senate race coverage; Texas Tribune July 2026 story saved; Fox 4 story read, no direct quote on asylum",
+        "search 6 site:texasattorneygeneral.gov asylum border: only 2021-2025-04 releases, all before the cutoff or already on file",
+        "campaign site https://www.kenpaxton.com/issues read: border wall, deportation and secure-border lines, undated and no asylum terms, not saved",
+        "https://www.fox4news.com/election/talarico-vs-paxton-senate-race-border-stance read: reporter summary, no own words on asylum",
+        "congress.gov / Ballotpedia: not applicable as a legislative record (he holds no seat in Congress); no bills",
+        "ontheissues.org: lead only, not used"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:52:30.766Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept open",
+        "federal oil and gas lease sales",
+        "no leasing pause",
+        "faster pipeline and refinery permitting",
+        "pipelines and export terminals",
+        "all of the above energy",
+        "unleash American energy"
+      ],
+      "places": [
+        "Scope: Texas attorney general, the 2026 general-election nominee for U.S. Senate; news coverage reports he lost the Nov 3, 2026 general election (https://cbsaustin.com/news/local/story/paxton-vs-talarico-the-competitive-costly-senate-race-comes-to-a-close); still attorney general until his term ends",
+        "On the Record (20 meetings read; 1 forum with energy remarks, others nothing on the subject or only passing mentions of the opponent)",
+        "Search 1 \"Ken Paxton\" oil gas drilling: returned attorney general press releases on offshore drilling suit and EPA oil and gas rule suits; opened the offshore suit release",
+        "Search 2 offshore drilling OR public lands leasing: returned releases on the federal leasing pause injunctions; opened two",
+        "Search 3 fracking OR coal mining: returned coal rule and coal investor suits; nothing on fracking itself",
+        "Search 4 energy issues: returned a news story on the Senate race energy fight and ontheissues.org (lead only); the news story had no direct drilling quote",
+        "Search 5 drilling permits OR lease sale OR Arctic refuge: returned the same leasing releases; nothing by him on the Arctic refuge",
+        "Search 6 official site drilling oil gas energy: the search engine ignored the site filter; fetched the campaign site pages directly (https://www.kenpaxton.com/)",
+        "attorney general site press releases (https://www.texasattorneygeneral.gov/news/releases): read three",
+        "campaign site issues page read",
+        "blocked: https://ballotpedia.org/Ken_Paxton (403)",
+        "congress.gov: not applicable, he has held no congressional seat"
+      ],
+      "found": 9,
+      "at": "2026-12-22T20:49:11.378Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Ken Paxton\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Ken Paxton\" January 6 2021 electoral votes statement objection",
+        "search: \"Ken Paxton\" \"2020 election\" interview OR debate Senate Biden legitimately",
+        "search: Ken Paxton Senate campaign 2026 Biden 2020 asked whether election stolen",
+        "opened: https://www.texastribune.org/2022/10/19/ken-paxton-texas-election-denial/",
+        "opened: https://www.texastribune.org/2020/12/08/texas-ken-paxton-election-georgia",
+        "opened: https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+        "opened: https://www.democracydocket.com/news-alerts/texas-runoff-election-denier-ken-paxton-wins-gop-nod-for-u-s-senate/ (no Paxton words)",
+        "blocked: https://www.courthousenews.com/texas-ag-lone-holdout-in-condemnation-of-deadly-capitol-riot/ (403)",
+        "blocked: https://api.texastribune.org/2022/02/24/texas-attorney-general-election-integrity/ (redirected away)",
+        "blocked: dallasnews.com 2021-10-21 Paxton article (redirected to a paywall gateway; not used)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Ken Paxton\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Ken Paxton\" January 6 2021 electoral votes statement objection",
+        "search: \"Ken Paxton\" \"2020 election\" interview OR debate Senate Biden legitimately",
+        "search: Ken Paxton Senate campaign 2026 Biden 2020 asked whether election stolen",
+        "opened: https://www.texastribune.org/2022/10/19/ken-paxton-texas-election-denial/",
+        "opened: https://www.texastribune.org/2020/12/08/texas-ken-paxton-election-georgia",
+        "opened: https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+        "opened: https://www.democracydocket.com/news-alerts/texas-runoff-election-denier-ken-paxton-wins-gop-nod-for-u-s-senate/ (no Paxton words)",
+        "blocked: https://www.courthousenews.com/texas-ag-lone-holdout-in-condemnation-of-deadly-capitol-riot/ (403)",
+        "blocked: https://api.texastribune.org/2022/02/24/texas-attorney-general-election-integrity/ (redirected away)",
+        "blocked: dallasnews.com 2021-10-21 Paxton article (redirected to a paywall gateway; not used)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Ken Paxton attorney general statement school library books explicit SB 13 OR SB 412",
+        "web search: texasattorneygeneral.gov news release \"Attorney General Paxton\" school libraries sexually explicit books statement",
+        "web search: \"Paxton\" 2023 OR 2025 statement \"our children\" library books ruling READER Act \"Ken Paxton said\"",
+        "campaign site: https://www.kenpaxton.com/issues/, nothing on the subject",
+        "description only, no full-sentence quotation (his office's 2022 court filing to join a public library book removal case): https://www.texastribune.org/2022/06/09/texas-book-ban-lawsuit-llano-county/",
+        "campaign site: https://www.kenpaxton.com/issues, nothing on library books"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:37:20.268Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.253Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ken Paxton \"voter ID\" OR \"photo ID\"",
+        "search: Ken Paxton \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Ken Paxton voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-successfully-defends-texass-voter-id-requirement-mail-ballots-and-vote",
+        "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-announces-final-victory-texas-voter-id-case",
+        "https://texasattorneygeneral.gov/news/releases/ag-paxton-applauds-5th-circuit-decision-upholding-texas-voter-id-law",
+        "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-applauds-chairman-phil-kings-efforts-preserve-voter-id",
+        "https://texasattorneygeneral.gov/news/releases/ag-paxton-texas-will-appeal-todays-voter-id-ruling",
+        "https://www.texasattorneygeneral.gov/es/news/releases/procurador-general-ken-paxton-envia-una-carta-al-senado-de-ee-uu-instando-la-aprobacion-de-la-ley",
+        "https://texasscorecard.com/federal/paxton-exhorts-us-senate-to-pass-proof-of-citizenship-for-voter-registration-measure/",
+        "https://www.fox4news.com/news/paxton-drop-senate-race-save-america-act-passes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ken Paxton\" Texas U.S. Senate campaign website issues abortion life reproductive rights; \"Ken Paxton\" Texas U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Ken Paxton\" Texas U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 3 opened, 12 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ken Paxton\" Texas U.S. Senate official campaign website issues priorities",
+        "search: \"Ken Paxton\" Texas U.S. Senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ken Paxton\" Texas U.S. Senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://KenPaxton.com",
+        "https://www.foxnews.com/politics/gop-senate-candidate-estranged-wife-confirms-voting-amid-divorce-proceedings",
+        "https://www.localcandidates.org/politicians/ken-paxton/about",
+        "https://www.texastribune.org/2026/07/31/texas-ken-paxton-us-senate-race-economic-agenda-tax-deductions/",
+        "https://www.ksat.com/news/texas/2026/07/31/ken-paxton-unveils-economic-plan-centered-on-tax-breaks-in-us-senate-race/",
+        "https://www.cbsnews.com/texas/news/ken-paxton-texas-senate-tax-plan-allen-rally-polls-debate/",
+        "https://www.pbs.org/newshour/amp/politics/texas-republican-ken-paxton-is-stepping-up-his-senate-bid-against-cornyn",
+        "https://news.bgov.com/bloomberg-government-news/paxton-rolls-out-economic-agenda-as-texas-senate-race-tightens",
+        "https://www.texastribune.org/2026/02/05/texas-us-senate-republicans-2026-primary-q-and-a-voter-guide-cornyn-hunt-paxton/",
+        "https://guides.vote/guide/2026-texas-us-senate-voters-guide/",
+        "https://guides.vote/wp-content/uploads/2026/06/Texas-Senate-Guide-2026.pdf",
+        "https://killeenalumnaedst.org/wp-content/uploads/2026/05/LWVTX-VG-2026-05-ENG.pdf",
+        "https://guides.vote/?p=5269",
+        "https://voterguide.dallasnews.com/2022-primary/candidates/2299",
+        "https://voterguide.dallasnews.com/2018-general/candidates/506",
+        "https://ballotpedia.org/wiki/index.php/Ken_Paxton",
+        "https://www.texastribune.org/2026/03/05/ken-paxton-drop-out-senate-gop-runoff-trump-voter-id-bill/",
+        "https://www.democracydocket.com/?p=64040",
+        "https://katu.com/news/nation-world/ken-paxton-says-he-may-drop-out-of-senate-race-if-save-act-gets-passed-john-cornyn-donald-trump-texas",
+        "https://fox7austin.com/news/paxton-drop-senate-race-save-america-act-passes",
+        "https://www.fox4news.com/news/paxton-drop-senate-race-save-america-act-passes",
+        "https://www.washingtonexaminer.com/?p=4481949",
+        "https://www.aol.com/articles/donald-trump-jr-boosts-paxton-181709985.html",
+        "https://kenpaxton.com/",
+        "https://kenpaxton.com/issues",
+        "https://kenpaxton.com/about"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

@@ -8,6 +8,7 @@
       "date": "2015-08-05",
       "date_precision": "day",
       "passage": "“In light of ongoing voter fraud, it is imperative that Texas has a voter ID law that prevents cheating at the ballot box. Texas will continue to fight for its voter ID requirement to ensure the integrity of elections in the Lone Star State.”",
+      "instrument_id": "TX-SB-14-2011",
       "note": "Governor's statement after a federal appeals court ruling on the state's voter ID law; he says the state will keep defending the ID requirement. The Texas voter ID law in force on that date is SB 14 (2011), linked here so its rung can be read (W3-R8; blind check run 3, 2026-10-31).",
       "subjects": [
         "voter ID at the polls",
@@ -19,9 +20,12 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:17:40.958Z",
-        "method": "webfetch"
-      },
-      "instrument_id": "TX-SB-14-2011"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f2c171d3df04eee9e7fdfb2c2ef4f0d8ca98ab7b5be859c50763f6ce9b89e259",
+          "sha256": "f2c171d3df04eee9e7fdfb2c2ef4f0d8ca98ab7b5be859c50763f6ce9b89e259"
+        }
+      }
     },
     {
       "id": "837358ef8579e92a1a979ef9345edf1cea1bb785dec354e5b5acecc707f54185",
@@ -103,7 +107,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:17:40.958Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/42e5481812814065177c5888902888ef1019f11a0f29c58b09823e1b66c51273",
+          "sha256": "42e5481812814065177c5888902888ef1019f11a0f29c58b09823e1b66c51273"
+        }
       }
     },
     {
@@ -254,7 +262,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:35:10.683Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ddf03c08293b56f69c72355a8449a6ab6b56cc93b558f7afb3b8d81feb1f6137",
+          "sha256": "ddf03c08293b56f69c72355a8449a6ab6b56cc93b558f7afb3b8d81feb1f6137"
+        }
       }
     },
     {
@@ -382,7 +394,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:35:10.683Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5f9e49267f67996f1a02822f88e48128b685b6642aa8dda176fa292d78f20152",
+          "sha256": "5f9e49267f67996f1a02822f88e48128b685b6642aa8dda176fa292d78f20152"
+        }
       }
     },
     {
@@ -404,7 +420,303 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:35:10.683Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1af4cf5fb77b724a1bf8d4b756c4e1d938918cc9c98330cdee8104f2d7c03177",
+          "sha256": "1af4cf5fb77b724a1bf8d4b756c4e1d938918cc9c98330cdee8104f2d7c03177"
+        }
+      }
+    },
+    {
+      "id": "de1c8018145585a08cfe8d397068401f8c84449d81bd1778e33ccd96654f74dc",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2020/11/09/greg-abbott-presidential-election",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "“Democracy depends upon fair and open elections. We all agree that every legal vote counts and that illegal votes do not. There are processes in place in each state to determine if any vote is legal, and we must respect those processes to ensure the integrity of our elections,” Abbott said in a written statement Monday evening.",
+      "note": "Abbott, in a written statement. Abbott's written statement of Nov. 9, 2020 on the vote count, as reported by The Texas Tribune. He does not name Biden or say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2bd6d2200eb46201f9102de4f224c99c9f85f71f114528eee7f49b60dd89ecfb",
+          "sha256": "2bd6d2200eb46201f9102de4f224c99c9f85f71f114528eee7f49b60dd89ecfb"
+        }
+      }
+    },
+    {
+      "id": "44a3bedbe708bece045c5c87b2dce83c9264df5f36f79ea08f1754126e476ee4",
+      "kind": "own-words",
+      "url": "https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "Earlier in the week, Abbott insisted \"that every legal vote counts and that illegal votes do not,\" echoing a still unfounded allegation of voter fraud made by President Trump.",
+      "note": "Abbott, in an ABC13 interview. Abbott in an interview with ABC13's Ted Oberg, held Nov. 12, 2020, asked whether he had seen illegally cast ballots in disputed states (question paraphrased by the article). He also said he had seen 'verified facts' of votes cast for dead people and did not elaborate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d2cede561a7bbe7a9e63dcdd7f9c4e2ee448eb3541c164d123180364adae7f5",
+          "sha256": "8d2cede561a7bbe7a9e63dcdd7f9c4e2ee448eb3541c164d123180364adae7f5"
+        }
+      }
+    },
+    {
+      "id": "f45fa2f896c72ef48c9e4a6f62adba3988e225f52f93ef331e7426e0ce3ac4c6",
+      "kind": "own-words",
+      "url": "https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "\"What we have seen are verified facts that votes have been cast for dead people,\" Abbott responded to a question about whether he has seen illegally cast ballots in six states where vote totals were in dispute. \"Votes have been cast by people who are not authorized to vote. I haven't seen numbers yet adding it up to being a difference-maker in the presidential race, but they're just beginning to uncover some of the votes that were cast illegally.\"",
+      "note": "Abbott, in an ABC13 interview. Abbott in an interview with ABC13's Ted Oberg, held Nov. 12, 2020, asked whether he had seen illegally cast ballots in disputed states (question paraphrased by the article). He also said he had seen 'verified facts' of votes cast for dead people and did not elaborate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d2cede561a7bbe7a9e63dcdd7f9c4e2ee448eb3541c164d123180364adae7f5",
+          "sha256": "8d2cede561a7bbe7a9e63dcdd7f9c4e2ee448eb3541c164d123180364adae7f5"
+        }
+      }
+    },
+    {
+      "id": "9fb970bff075d80bdb228e86a3caf9ed455c978d2a5ba67b20e80b982c4bf24d",
+      "kind": "own-words",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-state-governors-outline-10-point-plan-to-combat-border-crisis",
+      "date": "2021-10-06",
+      "date_precision": "day",
+      "passage": "The governors also outlined a 10-point plan that President Biden can take to end the crisis. The 10-point plan includes: Continue Title 42 public health restrictions Fully reinstate the Migrant Protection Protocols",
+      "note": "Named as one of ten governors who presented the joint plan in person. The full plan is on the Idaho governor's site and says the protocols \"require asylum seekers to return to Mexico to await their court hearing outside of the United States\".",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2528f0fbdff6c3bcd2e193bf54ab2de7aab3503ab3f87472f9b7b964f18e9ec9",
+          "sha256": "2528f0fbdff6c3bcd2e193bf54ab2de7aab3503ab3f87472f9b7b964f18e9ec9"
+        }
+      }
+    },
+    {
+      "id": "c513e79bb8435617840566d55fd6e808d0d94f7904a3e23ad41a9cf932881958",
+      "kind": "own-words",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-statement-on-texas-stopping-president-bidens-attacks-on-permian-basin",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "The Permian Basin is the crown jewel of Texas' mighty oil and gas industry, and the State of Texas will do whatever it takes to protect its production and the hundreds of thousands of good-paying energy jobs in our state,",
+      "note": "Press release statement on a planned EPA redesignation of the Permian Basin and oil and gas production there.",
+      "subjects": [
+        "Permian Basin",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/17fde5be39bfaa768007e934b7b5f2f67d06b83262afe492169cbee999430f26",
+          "sha256": "17fde5be39bfaa768007e934b7b5f2f67d06b83262afe492169cbee999430f26"
+        }
+      }
+    },
+    {
+      "id": "d3c0fd5b509a50a3232015a0f29e39f6f077b28cb98ec440c5f6b737541c7828",
+      "kind": "own-words",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-issues-letter-to-president-biden-on-epa-plan-that-threatens-oil-and-gas-production-in-permian-basin",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "passage": "The EPA’s process could interfere in the production of oil in Texas which could lead to skyrocketing prices at the pump by reducing production, increase the cost of that production, or do both.",
+      "note": "Letter to President Biden about an EPA plan for the Permian Basin and oil production in Texas.",
+      "subjects": [
+        "Permian Basin",
+        "oil production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4af1decf6d74e04e999ed2edeebf00e4238aba12d6f732007dd182c7c3317e4e",
+          "sha256": "4af1decf6d74e04e999ed2edeebf00e4238aba12d6f732007dd182c7c3317e4e"
+        }
+      }
+    },
+    {
+      "id": "cb25686b64d6d1fd672e2e158bab53777abb21ab6ee2b8ff45c5d7b3e17fc593",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Increase the number and quality of onshore and offshore lease sales for all forms of energy production (including petroleum development on the National Petroleum Reserve – Alaska (NPR-A); where such leasing is consistent with all federal and state laws;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "more oil and gas lease sales",
+        "drilling in the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1de48e2ae67b8267087bbf19ed479c1df4e83b882fc7d67f83e139ba53eba23b",
+          "sha256": "1de48e2ae67b8267087bbf19ed479c1df4e83b882fc7d67f83e139ba53eba23b"
+        }
+      }
+    },
+    {
+      "id": "bf8345c3c78a81df23ddd5e8cac7a0d4c47816d67fdafc3ed409dc80d558df2d",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Expedite approval of federal drilling permits, which can take over a year on federal lands as opposed to less than two weeks on private lands;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "faster federal drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1de48e2ae67b8267087bbf19ed479c1df4e83b882fc7d67f83e139ba53eba23b",
+          "sha256": "1de48e2ae67b8267087bbf19ed479c1df4e83b882fc7d67f83e139ba53eba23b"
+        }
+      }
+    },
+    {
+      "id": "0ee6fa192b86ff93dd5672ca01f18575b10b980865af125cf49f13ad8b10528d",
+      "kind": "own-words",
+      "url": "https://gov.idaho.gov/pressrelease/25-governors-stand-up-for-american-energy-independence-in-light-of-russia-ukraine-conflict/",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "By removing his bans on new oil and gas development on federal lands, building the Keystone XL pipeline, and reinstating regulatory reforms to streamline energy permitting, we can protect our national energy security",
+      "note": "Joint statement of 25 governors to the president; named among the signatories.",
+      "subjects": [
+        "oil and gas development on federal land",
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ff2b846678ce2095a1ed43b8d15c62c90c10ce55dd0b716cea54f11ce85b4c4",
+          "sha256": "0ff2b846678ce2095a1ed43b8d15c62c90c10ce55dd0b716cea54f11ce85b4c4"
+        }
+      }
+    },
+    {
+      "id": "c284e087b23752d4f7a5435e81dad6730b5302abe0893f7e7d7f379a08f74ae0",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/sites/default/files/2026-02/OSCGC_DPP_Comment_Letter_2026_0.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "We believe the current and expanded areas in the Draft Proposed Program will lead to a more prosperous and secure future for our citizens.",
+      "note": "Letter of the Outer Continental Shelf Governors Coalition on the federal offshore leasing plan; signed by name.",
+      "subjects": [
+        "offshore oil and gas leasing",
+        "new offshore leasing areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b145407372cf78126db9c469ac979b923e0c4a101853dfef0141c7da50cec071",
+          "sha256": "b145407372cf78126db9c469ac979b923e0c4a101853dfef0141c7da50cec071"
+        }
+      }
+    },
+    {
+      "id": "9a9da9317649e24866a8385e642c89d4e0119d51c43f27463c9e476b3334840c",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=15929",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "passage": "The billions of dollars generated by our robust oil and gas sector deliver opportunities for Texans to succeed. We will always defend this industry and champion the millions of Texans whose hard work fuels our might.",
+      "note": "Statement as Texas Governor on a Texas Oil & Gas Association economic impact report.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T05:07:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6d56d8046318f8cb15773f60bcd38a2d60eec58e3c1bfc1508b5a11155a8c708",
+          "sha256": "6d56d8046318f8cb15773f60bcd38a2d60eec58e3c1bfc1508b5a11155a8c708"
+        }
+      }
+    },
+    {
+      "id": "3788a3d507357223aae51ff3f8cfce5f48f95daf992ef346188e310b7a7e0870",
+      "kind": "record",
+      "url": "http://journals.senate.texas.gov/sjrnl/85r/pdf/85RSJ05-29-F.PDF",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "signed",
+      "motion": "Signed by Governor",
+      "note": "Texas Senate Journal, regular session of 2017, page 4244: \"SIGNED BY GOVERNOR June 1, 2017\", and SB 5 is the first bill of that list. Greg Abbott was governor of Texas on that day. The law: a voter without photo ID may vote after signing a declaration of what kept the voter from getting one and showing another paper, such as a utility bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -463,6 +775,52 @@
       "found": 8,
       "at": "2026-10-30T23:35:10.683Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Abbott \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Abbott asked whether Biden legitimately won 2020 election interview OR debate Beto",
+        "opened: https://www.texastribune.org/2020/11/09/greg-abbott-presidential-election",
+        "opened: https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+        "nothing found: 2022 debate coverage did not show him asked about the 2020 result"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Greg Abbott\" Texas governor oil gas drilling permits statement: finished",
+        "search 2 \"Greg Abbott\" offshore drilling fracking governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Greg Abbott\" Texas governor asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
     }
   ]
 }

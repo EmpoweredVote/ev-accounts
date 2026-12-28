@@ -1,0 +1,74 @@
+{
+  "id": "US-HR-3919-2023",
+  "scope": "federal",
+  "title": "HR 3919 (118th Congress): Asylum Claims Improvement Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/3919",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr3919ih/html/BILLS-118hr3919ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Claims Improvement Act of \n2023''.\nSEC. 2. MENTAL HEALTH CONSIDERATION.\n (a) Asylum.--Section 208(b) of the Immigration and Nationality Act \n(8 U.S.C. 1158(b)) is amended by adding at the end the following:\n ``(4) For purposes of the consideration of a claim of \n asylum by an alien under this subsection, the mental health of \n the alien may not be taken into account.''.\n (b) Withholding of Removal.--Section 241(b)(3) of the Immigration \nand Nationality Act (8 U.S.C. 1231(b)(3)) is amended by adding at the \nend the following:\n ``(D) For purposes of a determination under this \n paragraph, the mental health of the alien may not be \n taken into account.''.",
+  "sponsors": [
+    {
+      "name": "Troy Nehls",
+      "politician_id": "a0bc977b-71c6-4973-9082-3cc009445a02",
+      "role": "prime",
+      "version": "introduced 2023-06-07"
+    },
+    {
+      "name": "Pete Sessions",
+      "politician_id": "e3cfee5b-29ab-427b-adc9-acd97e4b0f9a",
+      "role": "co",
+      "version": "cosponsor 2023-06-07"
+    },
+    {
+      "name": "Thomas P. Tiffany",
+      "politician_id": "a8f96324-50ac-4fa1-b57b-47a998306fe8",
+      "role": "co",
+      "version": "cosponsor 2023-06-07"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2023-06-07"
+    },
+    {
+      "name": "Jefferson Van Drew",
+      "politician_id": "ac328544-b0d7-4714-8487-e2467f9713e8",
+      "role": "co",
+      "version": "cosponsor 2023-06-07"
+    },
+    {
+      "name": "Monica De La Cruz",
+      "politician_id": "c3cb5289-17af-4952-9894-dbddfcd50484",
+      "role": "co",
+      "version": "cosponsor 2023-06-09"
+    },
+    {
+      "name": "Ronny Jackson",
+      "politician_id": "184670b8-6647-4f84-a5fb-f2a9cfae3f5a",
+      "role": "co",
+      "version": "cosponsor 2023-06-09"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:08.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3919ih.txt",
+      "sha256": "18ce78745563d9aec914dd260ee71b1025eacf06148c640b3226a1e590dfea6a"
+    }
+  }
+}

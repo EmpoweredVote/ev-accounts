@@ -44,6 +44,10 @@ live topic.
 
 ### Revise vs. split vs. new topic — decide before authoring
 
+**For a new topic in a coming season, first explore it with
+[season-topic-prep/reference/new-topic.md](../season-topic-prep/reference/new-topic.md)**: count people per rung on real
+records before testing any wording. Come back here for STEP 4b only when the owner says keep.
+
 - **Revise** an existing topic when it's the same issue reworded/reframed (keeps `topic_key`,
   quotes, and seated answers via an identity rung_map). A rename is always a revision.
 - **Split** when one topic secretly measures two independent axes (e.g. Climate → Clean Energy +
@@ -146,7 +150,10 @@ await pool.end();
 
 ### 2a. Research the jurisdiction
 
-Use **WebSearch** to research policy issues in the jurisdiction. Run these searches:
+Look in what we hold first: minutes and packets of a council, county or school board with
+`npm run local-record:documents --prefix backend -- --scopes`, bill texts with `npm run bill-text --prefix backend -- get <bill>`.
+
+Then use **WebSearch** to research policy issues in the jurisdiction. Run these searches:
 
 1. `"[Jurisdiction] city council agenda [current year] issues"` (for local)
 2. `"[Jurisdiction] ballot measures [current year]"`
@@ -154,7 +161,9 @@ Use **WebSearch** to research policy issues in the jurisdiction. Run these searc
 4. `"[Jurisdiction] [state] legislature bills [current year]"` (for state)
 5. `"[Jurisdiction] community concerns policy debate"`
 
-For each promising result, use **WebFetch** to read the page content.
+For each promising result, open and save the page with
+`npm run page --prefix backend -- save --url "<address>" --topic <topic key, or topic-discovery> --nobody` and read the text file it
+prints. `ON FILE` means that we had the page and nothing was opened; add `--again` when the page changes often.
 
 ### 2b. Identify candidate issues
 
@@ -218,6 +227,7 @@ it. Value 1 → 5 runs from one pole to the other:
 Each stance should:
 - Be **one chair on the one axis** — a distinct real position, not an effort-dial notch (re-read the
   DESIGN PRINCIPLES: no dials, no double-barrels, no off-axis limbs, no strawman poles).
+- To read a bill's text, use `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`, never a page fetch.
 - Ideally seat a **real politician/bill** — a research pass (WebSearch) grounds the rungs in reality.
 - Start with a verb; be one sentence (two max).
 - Be broad enough to apply at any government level (no "federal law", "city ordinance").

@@ -11,6 +11,7 @@ Moved from the gun-policy research folder (scan_gun.py, 2026-11); add a topic by
 import json, re, sys, glob, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
+import _door
 TOPICS = {}
 TOPICS["gun-policy"] = (re.compile(r"\b(fire ?arms?|hand ?guns?|guns?|rifles?|shotguns?|pistols?|revolvers?|ammunition|weapons?|"
                  r"concealed carry|license to carry|carry permit|red flag|extreme risk|silencers?|suppressors?|"
@@ -30,6 +31,75 @@ TOPICS["voting-rights"] = (re.compile(r"\b(voter id(entification)?|photo id(enti
     re.compile(r"(primary|presidential|general|special|municipal) election (date|dates|consolidation)|"
                  r"(ballot|voting) (title|question)s? for|ballot propositions? on", re.I),
     r"identification|citizenship|voter id|register")
+# border-security (2026-12-22, "Asylum at the Border"): asylum itself is a federal power, so a state bill almost never
+# meets a rung; most hits are resolutions urging Congress, which can be a member's own words. Border and illegal-entry
+# words are kept because those resolutions are often titled only "border security". Refugee resettlement is another subject.
+TOPICS["border-security"] = (re.compile(r"\b(asylum|asylees?|credible fear|remain in mexico|migrant protection protocols|title 42|"
+                 r"safe third country|expedited removal|ports? of entry|(southern|southwest(ern)?|u\.?s\.?.mexico|mexican|"
+                 r"international) border|border (security|crisis|wall|enforcement|patrol|shutdown|closure)|secure the border|"
+                 r"(illegal|unlawful) (entry|crossings?)|migrants?|catch.and.release)\b", re.I),
+    re.compile(r"(insane|lunatic|orphan) asylum|migrant (education|farm ?workers?|labor camps?|student)|"
+                 r"migrant and seasonal|(state|county|school district) border", re.I),
+    r"asylum seeker|seek(ing)? asylum|remain in mexico|title 42|southern border")
+# education-library-books (2026-12-22): many of these bills never say "library" in the title. They are filed as "harmful to
+# minors", "obscene materials", "sensitive materials" or "parental rights", so those words are kept. "Instructional
+# materials" brings in curriculum bills too: a wide scan costs a longer list, not a seat.
+# Checked on the 77 bills known to match a rung: 76 found. The miss (FL HB 1467, 2022) never names books in its summary.
+TOPICS["education-library-books"] = (re.compile(r"\b(school librar(y|ies)|librar(y|ies|ians?)|book bans?|banned books?|"
+                 r"(ban(ning)?|remov(e|al|ing)|challeng(e[ds]?|ing)|restrict(ing|ions?)?) (of )?(school |library )?books?|"
+                 r"freedom to read|right to read|harmful (materials?|to minors)|materials?,? (that (is|are) )?harmful|obscen(e|ity)|"
+                 r"(sexually )?explicit (sexual )?(materials?|content|books?)|sensitive materials?|pornograph(y|ic)|"
+                 r"age.appropriate|instructional materials?|(reading|educational|school) materials?|media (center|specialist)s?|"
+                 r"parents?.{0,3} (bill of )?rights?|parental (rights|consent|notification)|transparency in education)\b", re.I),
+    re.compile(r"law librar|librar(y|ies) of congress|presidential librar|librar(y|ies) (district )?(bonds?|construction|tax|levy)|"
+                 r"child pornography|parental rights (termination|of incarcerated)|terminat\w+ (of )?parental rights|adoption|custody", re.I),
+    r"school librar|librar\w* (material|book)|harmful to minors|book|freedom to read|sensitive material")
+# 2020-election (2026-12-22): the result of the 2020 presidential election, not election law. Titles are vague ("2020 election;
+# resolution"), so electors, certification and audits are kept and the title triage cuts the rest.
+TOPICS["2020-election"] = (re.compile(r"\b(2020 (general |presidential )?election|(general|presidential) election (of|in|held (on|in)) (november 3,? )?2020|"
+                 r"november 3,? 2020|(de|re)-?certif(y|ied|ies|ying|ication).{0,60}(election|elector|electoral|president\w*)|"
+                 r"(presidential|alternate|2020) electors?|electoral (votes?|college|count)|stolen election|election (was )?(stolen|fraud|integrity audit)|"
+                 r"forensic audit|(reclaim|recall|rescind|withdraw)\w*.{0,40}electors?|joe biden|donald (j\.? )?trump)\b", re.I),
+    re.compile(r"national popular vote|school board election|municipal election|highway|(trump|biden).{0,30}(road|bridge|day)", re.I),
+    r"2020|elector|biden|trump|stolen|certif")
+# fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
+# only "oil and gas" or "minerals". Pipelines, fuel taxes and clean-up are cut by the title triage, not here.
+# The triage must keep taxes, surcharges and fees that producers pay (they place people since revision 5; five were cut by mistake).
+# Extraction taxes (2026-12-26): their titles often name no fuel ("severance tax", "severing gases"), so those words are in the list.
+TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
+                 r"natural gas|gas wells?|oil wells?|oil|coal|frack?ing|hydraulic(ally)? fractur\w*|drilling|well stimulation|"
+                 r"offshore|outer continental shelf|mineral (leas\w+|rights?|estates?|interests?)|mining|mines?|mountaintop|strip min\w+|"
+                 r"severance tax\w*|sever(ing|ed|ance of) (natural )?gas(es)?|gases from the earth|gas (road|severance)|gross production tax\w*|"
+                 r"(oil|gas|coal) ?fields?|stripper wells?)\b", re.I),
+    re.compile(r"land ?mines?|data mining|(crypto\w*|bitcoin|digital asset)[^.]{0,30} mining|essential oils?|cooking oil|used oil|"
+                 r"motor oil|heating oil|offshore wind|water well|dental|undermin\w+", re.I),
+    r"oil (and|or|&) (natural )?gas|fossil|frack?ing|fractur|coal|petroleum|drilling|severance tax")
+# homelessness-response (2026-12-23): housing, shelter and services for homeless people. Many of the bills name only the tool ("supportive
+# housing", "housing support services", "rapid rehousing"), so those words are kept. Camping bans place nobody but are kept: such a bill
+# can also fund shelter. Checked on the 750 bills our own tags gave this topic; the counts are in the pull request.
+TOPICS["homelessness-response"] = (re.compile(r"\b(homeless(ness)?|unhoused|unsheltered|houseless(ness)?|housing.first|(permanent )?supportive housing|"
+                 r"(housing|tenancy) (and tenancy )?(support(ive|s)?|sustaining|navigat(ion|ors?)|stabili[sz]ation) ?(services?|programs?)?|"
+                 r"rapid re.?housing|transitional housing|shelters?|(warming|cooling) centers?|ohana zones?|"
+                 r"navigation centers?|continuums? of care|coordinated (entry|access)|(find|obtain|sustain|retain)(ing)? housing|tiny (homes?|houses?)( villages?)?|safe (parking|sleeping|camping|rest)|"
+                 r"encamp(ments?|ed)|(public|unauthori[sz]ed|unlawful|street|urban) camping|camping (on|in) public|sleeping (on|in) public|"
+                 r"right to (shelter|housing)|recovery (housing|residences?)|sober living|single.room occupancy)\b", re.I),
+    re.compile(r"(animal|pet|dog|cat|wildlife) shelters?|tax shelters?|shelter animals?|(state|public) parks? camping|campgrounds?|bus shelters?|"
+                 r"(storm|tornado|hurricane) shelters?|shelter.in.place|domestic violence shelters?|(military|student|farm ?worker) housing", re.I),
+    r"homeless|unhoused|unsheltered|supportive housing|transitional housing|housing first")
+# abortion (2026-12-23): the ladder asks how late the law allows abortion, so a ban or a limit is what places people. Titles often name only
+# the unborn child, a heartbeat, viability or "reproductive freedom", so those words are kept. Pills, clinics, funding and consent rules place
+# nobody but are kept: a person's explanation names them. Bare "pregnancy", "health care" and "life" bring in too many other bills and are
+# left out. Checked on the bills read in full for this topic; the counts are in the pull request.
+TOPICS["abortion"] = (re.compile(r"\b(abortions?|abortifacients?|abort(ed|ing)?|unborn|pre.?born|born.alive|fetal heartbeats?|heartbeat|cardiac activity|"
+                 r"mifepristone|misoprostol|planned parenthood|viability|"
+                 r"(terminat\w+|interrupt\w+|end(ing)?) (of )?(a |the |her )?(human )?pregnanc(y|ies)|pregnancy (termination|resource|help|(crisis|care) cent)\w*|crisis pregnancy|"
+                 r"(fetal|foetal|fetus|embryonic|prenatal|preborn) (pain|personhood|homicide|remains|tissue|life|protection|rights?|development|anomal(y|ies))|fetus(es)?|dismemberment|"
+                 r"personhood|(human )?life (begins )?at conception|(moment of|from) conception|"
+                 r"reproductive (health ?care|health|freedoms?|rights?|autonomy|choices?|decisions?|liberty|services?|justice|care|privacy)|"
+                 r"right to life|pro.?life|sanctity of (human )?life|partial.birth|roe v|dobbs|hyde amendment)\b", re.I),
+    re.compile(r"(economic|financial|fiscal|commercial|project|long.term) viability|heartbeat (of|detector)|abort(ed|ing)? (a |the )?(launch|landing|takeoff|call)|"
+                 r"(livestock|cattle|bovine|animal|plant|crop)\b.{0,40}(abort|fetal)|fetal alcohol|corporat\w+ personhood|animal personhood", re.I),
+    r"abortion|unborn|reproductive|planned parenthood|mifepristone|heartbeat bill|fetal heartbeat")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)
@@ -40,7 +110,7 @@ if topic not in TOPICS: raise SystemExit(f'no keyword list for {topic}: add one 
 POS, NEG, KEEP = TOPICS[topic]
 hits = []
 for st in states:
-    for d in sorted(glob.glob(os.path.join(root, f"{st}-*"))):
+    for d in sorted(_door.files(root, st)):
         sid = int(d.rsplit('-', 1)[1])
         for f in glob.glob(os.path.join(d, '*', '*', 'bill', '*.json')):
             b = json.load(open(f))['bill']

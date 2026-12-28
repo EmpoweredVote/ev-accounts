@@ -837,6 +837,228 @@
           "sha256": "05d706197300fdbc8c469416f4b980f73ac106d07def4fe5a2bc5fd55e0c8763"
         }
       }
+    },
+    {
+      "id": "9074d3035a62123d561998f2183e3a231c05d790368a4bdad67cda000cb1aad4",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Indiana House Bill 1334 on April 11, 2023. an unmatched number sends the application back, and the notice says no absentee ballot unless it complies; no sworn way is printed. The words against denial cover section 5.1, not the number in section 2(h) The bill says: \"An absentee ballot application must request that the individual include ... The county election board shall implement the procedures prescribed by section 17.6 of this chapter if the county election board cannot match at least one (1) of the numbers ... a statement informing the voter that the voter is not entitled to vote",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67cac37b849d12131b0847162f96fed3ae68c47c1faf09609f79bcbb76048a82",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/bill/HB1329/2017",
+      "date": "2017-01-12",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1329-2017",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Indiana House Bill 1334 on April 11, 2023. an unmatched number sends the application back, and the notice says no absentee ballot unless it complies; no sworn way is printed. The words against denial cover section 5.1, not the number in section 2(h) The bill says: \"An absentee ballot application must request that the individual include ... The county election board shall implement the procedures prescribed by section 17.6 of this chapter if the county election board cannot match at least one (1) of the numbers ... a statement informing the voter that the voter is not entitled to vote",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: yea (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48d5a5e76ee93a4fe81c1b72c9110982068f6b4745b46b62ad630b16d94969c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2022-01-25: yea (tally 73–18); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a695405aaa193c0e5a56060b119e85e0aa92ba2621353e1ce60553e808068439",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2021-02-22: yea (tally 67–29); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f5d05b0601a41faa1d2d385999c36855ef874f9b89f323a1949f74e5b4a2e209",
+      "kind": "own-words",
+      "url": "https://www.voteslager.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Utility rates are a big concern, especially with public utilities phasing out coal fired plants, requiring energy to be purchased from out of state suppliers.",
+      "note": "Campaign site voteslager.com, utilities section, on coal plants being phased out.",
+      "subjects": [
+        "coal plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4a0b5e52277a2a6057e37bdfc3806188823b0e09bcd69a91f563ea947ca0f4b8",
+          "sha256": "4a0b5e52277a2a6057e37bdfc3806188823b0e09bcd69a91f563ea947ca0f4b8"
+        }
+      }
+    },
+    {
+      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "165511a5088dbea23ad6c216372b9f7ace9e5c6b32bc23f72078b14fb9d5a3fc",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -864,6 +1086,65 @@
       "found": 0,
       "at": "2026-10-31T20:33:58.918Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Harold Slager\" Indiana state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Harold Slager Representative Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:35:18.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Harold Slager\" Indiana state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Harold Slager\" Indiana state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/25243/race/4274/election/1203 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25243/race/4274/election/956 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25243/race/4274/election/392 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

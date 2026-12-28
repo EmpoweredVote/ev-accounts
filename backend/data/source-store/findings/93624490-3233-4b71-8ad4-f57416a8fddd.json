@@ -209,7 +209,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T23:58:38.887Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c89a1cefa89122436842a3e736f42c730d4c8285bd0cec516e268b0c4a67af5",
+          "sha256": "4c89a1cefa89122436842a3e736f42c730d4c8285bd0cec516e268b0c4a67af5"
+        }
       }
     },
     {
@@ -267,6 +271,102 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NC-S-280-2025.edition-3.html",
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
+      }
+    },
+    {
+      "id": "abbb280b7ab449628729ab5d923af903433653eeb7d4c2070b56c843b2699365",
+      "kind": "own-words",
+      "url": "https://www.votebobbrinson.com/platform",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We need to continue to roll back abortion.",
+      "note": "Own campaign website as a candidate for the North Carolina Senate, undated (read in December 2026). It asks for a vote on November 5th, the date of the 2024 election.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2dd8ee8067920fc8843657c7c296f180cab76c905b76fcdb0e9df75736cedcfa",
+          "sha256": "2dd8ee8067920fc8843657c7c296f180cab76c905b76fcdb0e9df75736cedcfa"
+        }
+      }
+    },
+    {
+      "id": "7763d25ecb323a931e163b5581ab538186d21ffd03196ceab86e5d10aa20961c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H192v3.pdf",
+      "date": "2025-09-22",
+      "date_precision": "day",
+      "passage": "do not want their tax dollars subsidizing abortions [...] Disenroll Planned Parenthood Federation of America, Inc., and associated entities as Medicaid providers.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 192 in the Senate, 28 to 20",
+      "note": "Voted yes on House Bill 192 in the Senate on 2025-09-22 (28 to 20), which bars Planned Parenthood from the state’s Medicaid program.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be9636b830b0a19bd3432337074809d69b881c69cc7f33527c7b42b607323ab9",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-06-24: yea (tally 27–4); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8eef869f07a44a4031b3448f8b53081dc3334d86267bb6d10c0f1cad6e00e7b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -347,6 +447,78 @@
       "found": 1,
       "at": "2026-11-05T23:58:38.887Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bob Brinson\" North Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bob Brinson\" North Carolina state senator campaign website issues abortion life reproductive rights; \"Bob Brinson\" North Carolina state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Bob Brinson\" North Carolina state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Bob Brinson Senator North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bob Brinson\" North Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bob Brinson\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78324/race/11213/election/1090 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78324/race/11213/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78324/race/30771/election/1457 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

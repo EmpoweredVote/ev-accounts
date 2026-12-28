@@ -1,6 +1,227 @@
 {
   "politician_id": "af474c37-561f-4b61-9e91-f053efca4519",
-  "findings": [],
+  "findings": [
+    {
+      "id": "905cdc8b35eb9974978d2b52dc1dad4144bbaf1225c293d189fb7776f6991fff",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Washington leads on clean energy, but the transition only works if it lowers costs for families and puts union workers to work. Getting there means building fast and building fair.",
+      "note": "Energy section of her campaign priorities page. Speaks only to building clean energy; says nothing about oil, gas or coal drilling or mining. Listed items include building wind, solar, storage and transmission and clearing the clean energy permitting backlog. Date is when fetched; page is undated.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:22.262Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "cb5a1e62eb274e5cc6b7dc1c0d34c104a2573320a1f603e9beee3f6513ba09c7",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defend the gun safety laws we have won against the court challenges and repeal efforts aimed at them, like restrictions on assault weapons and high-capacity magazines, extreme risk protection orders that let families and law enforcement step in when someone is in crisis, and the new permit-to-purchase system",
+      "note": "campaign site priorities; defending assault weapon and magazine limits, extreme risk orders and permit-to-purchase",
+      "subjects": [
+        "weapon bans",
+        "red-flag orders",
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "ae8df65ea0968dd32270130232f9f4c6d39e759660c7ad78af641133944ff7f5",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Pass secure storage requirements for firearms in vehicles and homes, so guns are locked away from children, theft, and people in crisis Support policies that keep firearms out of the sensitive places where children and families gather, like playgrounds, parks, and public buildings",
+      "note": "campaign site priorities; secure storage and gun-free sensitive places",
+      "subjects": [
+        "safe storage",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "2bc04fd1e42fe4fa0112732faf4d9400730367d05e24e45c9f650a361e0b8049",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Hold irresponsible gun dealers accountable, and close the loopholes that let firearms go into the hands of people intent on causing harm Pass an excise tax on firearms and ammunition to fund gun violence prevention Limit bulk purchases of guns and ammunition, a loophole traffickers exploit",
+      "note": "campaign site priorities; dealers, firearm excise tax and bulk purchase limits",
+      "subjects": [
+        "gun sales rules",
+        "gun taxes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "11caa1580640d5d639e9412c2d9b16745e3d0b84d60821fd755f77f094a0d469",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Keep our laws pro-active and ahead of emerging threats like 3D-printed firearms",
+      "note": "campaign site priorities; 3D-printed firearms",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "5769fd88875006c147761dc01bc39cc06f1b89b86c3d4a695bc6817c6a787978",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am proud to stand with the Alliance for Gun Responsibility and the broad coalition of survivors, parents, educators, law enforcement, faith leaders, and responsible gun owners who have made our state a national leader.",
+      "note": "campaign site priorities; general statement on gun safety laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "82c2b914dd79ca4d8961cac062199cb1d7da445e2aac218a8b2f77af76eda012",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect and defend reproductive freedom and abortion access, and keep Washington a refuge for people losing that right in other states",
+      "note": "Own campaign website as a candidate for the Washington House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "edab6c6474f5f183e5baab32298e9ce7943f4f4bfb5993def7ff4248300be066",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Pass legislation that lets any community adopt ranked choice voting (RCV) if it chooses and with clear statewide standards, instead of today's rules that leave it to the few places that can change their charter or where a Voting Rights Act lawsuit is won",
+      "note": "Priorities page of the campaign website, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    },
+    {
+      "id": "871eac8c50d6fae3e7908ad0511fb73e11b3f1bec09b2772370352a5396baeb4",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Support proportional and ranked choice voting reforms that give voters more voice and lead to more choices",
+      "note": "Same page. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +248,164 @@
       "found": 0,
       "at": "2026-11-13T20:43:06.480Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "no new fossil fuel drilling or mining statement found",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "scope: candidate for State Representative, 49th Legislative District; the campaign site's home page says she advanced to the November 3, 2026 general election ballot (https://votekimharless.com)",
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only unrelated lease and well listings for the surname; nothing on the subject",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned general coverage of the coast leasing fight; nothing naming her",
+        "search 3 (name + fracking OR coal mining): returned unrelated pages; nothing on the subject",
+        "search 4 (name + energy issues): returned other officials' energy pages; leads to her BallotReady profile and campaign site found in a follow-up search",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement Washington): returned general state policy pages; nothing naming her",
+        "search 6 (official site drilling oil gas energy): the campaign site name did not come up in search; fetched https://votekimharless.com and https://votekimharless.com/priorities directly; only a clean energy section, no drilling or mining text",
+        "campaign site home page and priorities page read (own pages)",
+        "BallotReady profile read: Environment / Energy stances, clean energy only",
+        "ivoterguide candidate page read: energy questions marked did not answer",
+        "blocked: https://ballotpedia.org/Kim_D._Harless_(Vancouver_City_Council_Position_1,_Washington,_candidate_2025) (empty page)",
+        "blocked: https://www.newsfromthestates.com/article/here-are-contenders-replace-outgoing-lawmakers-was-legislature (403)",
+        "not reviewed: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-49-2026-primary/ (page text did not load without scripts)",
+        "sponsor list: covered by bulk bill data (she holds no legislative seat; city council member)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:58:22.262Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 4 opened and read, 4 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kim Harless\" Washington state representative campaign website issues abortion life reproductive rights; \"Kim Harless\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kim Harless\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 4 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kim Harless\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Kim Harless\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Kim Harless\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://votekimharless.com",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-49-2026-primary/",
+        "https://goodparty.org/candidate/kim-harless/washington-house-of-representatives-district-49-position-1",
+        "https://www.ballotready.org/people/kim-harless-4d8cd9a3-3061-4b3a-871e-025cf82a2f85",
+        "https://votekimharless.com/",
+        "https://votekimharless.com/priorities"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.851Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.187Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kim Harless\" Washington state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93162/race/28869/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93162/race/35027/election/1502 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

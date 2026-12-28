@@ -52,7 +52,781 @@
           "sha256": "553385ff6538d8ab33b460cba8f4ce77a6b27ee7f2d5542d5f6810317128aeb4"
         }
       }
+    },
+    {
+      "id": "3605c646051064a8214d5dacbdcd541bcdc33aa21d754ac30a898ca225487d5e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4604",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4604-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-30",
+      "note": "co sponsor of US-S-4604-2026 (cosponsor 2026-07-30): S 4604 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "Changes the formula for the percentage depletion tax break on marginal wells",
+        "Doubles the oil quantity eligible for the depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4604-2026.introduced.txt",
+          "sha256": "427688c173709da763301c973a44b63ffb51d4fc0c66db5cf375e29d3fc0e550"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "023908fd19462426f0004eda12bbacd137888e0116581db288f50b93da26c4de",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/point-biden-already-has-the-powers-to-fix-the-border-mess-if-he-wanted-to/573198",
+      "date": "2024-02-25",
+      "date_precision": "day",
+      "passage": "The White House must restore the Trump policies that worked. Biden should use every existing authority to finish constructing the border wall, direct Customs and Border Protection to enforce our laws, terminate the ill-conceived smartphone asylum app, stop catch and release, and engage in talks to restore Remain in Mexico.",
+      "note": "Op-ed signed by him as a Senate candidate, published in the Albuquerque Journal. Calls for restoring waiting in Mexico, ending the asylum appointment app, finishing the wall and ending catch and release.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum appointment app",
+        "border wall",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75028deae799de3308bee015b9d25edb55a775f8680b02e6f497baacb68723e2",
+          "sha256": "75028deae799de3308bee015b9d25edb55a775f8680b02e6f497baacb68723e2"
+        }
+      }
+    },
+    {
+      "id": "57860b842c0a45303451aef2592c06eebd351f618fd506d25dd2f69689ec06fc",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/point-biden-already-has-the-powers-to-fix-the-border-mess-if-he-wanted-to/573198",
+      "date": "2024-02-25",
+      "date_precision": "day",
+      "passage": "It would also encourage more migrants to flood the border by empowering unelected bureaucrats to dole out work permits or immediately grant asylum claims with no oversight.",
+      "note": "Same signed op-ed. Objects to the 2024 bipartisan border bill's provisions letting officials grant asylum claims and work permits quickly.",
+      "subjects": [
+        "faster asylum decisions",
+        "2024 bipartisan border bill",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75028deae799de3308bee015b9d25edb55a775f8680b02e6f497baacb68723e2",
+          "sha256": "75028deae799de3308bee015b9d25edb55a775f8680b02e6f497baacb68723e2"
+        }
+      }
+    },
+    {
+      "id": "d9bce40c791dc643de0e6af735fba2ee9b0e23e9e275c76986abc06c4424f86a",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/08/casey-touts-border-bill-as-mccormick-praises-trumps-policies/",
+      "date": "2024-08-01",
+      "date_precision": "month",
+      "passage": "\"He voted for this in an election year after the Democrats didn't do anything on the border,\" McCormick said.",
+      "note": "Quoted in the Williamsport Sun-Gazette, about his opponent's vote for the spring 2024 bipartisan border bill. The same story says he praised Remain in Mexico and described that bill as \"not a border security law, it was a law to expedite asylum\"; that phrase is the reporter's paraphrase of his words, so only the direct quote is saved as his passage.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "waiting in Mexico",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bbf26c0408b6b9789a4d257454b1c7131471d639f8c7fd2944cadbfb25e613f1",
+          "sha256": "bbf26c0408b6b9789a4d257454b1c7131471d639f8c7fd2944cadbfb25e613f1"
+        }
+      }
+    },
+    {
+      "id": "3e3dcdf93042114f24b6adab4117d3790214335120a38cb155d489db9d1d12f6",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/08/casey-touts-border-bill-as-mccormick-praises-trumps-policies/",
+      "date": "2024-08-01",
+      "date_precision": "month",
+      "passage": "\"The system has been so overwhelmed under the policies of Biden, Harris and Casey, we've had this enormous onslaught,\" he said.",
+      "note": "Quoted in the Williamsport Sun-Gazette on the number of people crossing the border; no asylum terms stated. Saved because nothing closer was quoted in that story.",
+      "subjects": [
+        "border crossings",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bbf26c0408b6b9789a4d257454b1c7131471d639f8c7fd2944cadbfb25e613f1",
+          "sha256": "bbf26c0408b6b9789a4d257454b1c7131471d639f8c7fd2944cadbfb25e613f1"
+        }
+      }
+    },
+    {
+      "id": "ea7f9e5fb28f3f63a3ca76714567df0fe6ea2fe42ac0dc444da3c01379ff258e",
+      "kind": "record",
+      "url": "https://www.mccormick.senate.gov/news/press-releases/senator-dave-mccormick-begins-to-deliver-on-stronger-borders",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-5-2025",
+      "act": "yea",
+      "note": "His Senate release says he voted for the Laken Riley Act (S.5), which gives the Department of Homeland Security power to remove dangerous criminals. It concerns detention and removal rather than asylum hearings.",
+      "subjects": [
+        "detention and removal",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b59b143f3d334d9a2baf3fa67bf2105091524826db32a51fbcd7a2cc4e9d0a1e",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/david-mccormick-senate",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "\"And as a consequence of that, most Republicans, a majority, don't believe in the integrity of the election.\"However, McCormick would not say definitively whether Trump lost last year.Watch the video below.",
+      "note": "His words from a January 2022 interview, as reported by Raw Story (a news site). The same piece says he gave no direct answer on whether Trump lost; that is the reporter's description, not his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/94044847d8fa51d912e7819249aa983bf6ad060f409c3b0aeb357ea9d2ba2a46",
+          "sha256": "94044847d8fa51d912e7819249aa983bf6ad060f409c3b0aeb357ea9d2ba2a46"
+        }
+      }
+    },
+    {
+      "id": "10ef377f409b16f8735dd3cd8d9aa2240061d9933d7359a846d7b04798d518ce",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/pennsylvania/dave-mccormick-donald-trump-save-america-act-election-fraud-20260726.html",
+      "date": "2026-07-26",
+      "date_precision": "day",
+      "passage": "“I made it clear to him that I couldn’t do that.",
+      "note": "From his book, as quoted by the Philadelphia Inquirer. He was replying to Trump's warning that he could not win unless he said the election was stolen. The same article says his spokesperson said his position on 2020 'remains unchanged'. That is not his own words, and it is not a statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/86d53986bb3fdbfd45154fb852c5c01f450df00a1c6e94bd88b6b521ef35c804",
+          "sha256": "86d53986bb3fdbfd45154fb852c5c01f450df00a1c6e94bd88b6b521ef35c804"
+        }
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "851fb2e931a4dbade7236ef74393f70f1fcc1c556a9fdd14d7634e9a54861244",
+      "kind": "own-words",
+      "url": "https://davemccormickpa.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Dave is pro-life, is opposed to a national abortion ban, and supports exceptions in the cases of rape, incest, and saving the life of the mother. In Pennsylvania, the current law, supported by both Republicans and Democrats, means abortion is legal through 24 weeks.",
+      "note": "Own campaign site for the U.S. Senate, issues page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "old source pages, read again (abortion step 12)",
+        "fetched_at": "2026-12-24T05:15:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/85ca56c4245e98d94d01530724f65125f22bad4f8f07f09a8029b5544f798d03",
+          "sha256": "85ca56c4245e98d94d01530724f65125f22bad4f8f07f09a8029b5544f798d03"
+        }
+      }
+    },
+    {
+      "id": "968e5e68f2fb4fa8896af9f1e2a854d3dcbbcf5a79a0a9a0cc2200c4c18bdf37",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/aug/15/democratic-senatorial-campaign-committee/pennsylvania-senate-candidate-dave-mccormick-has-n",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "I would not support a ban on abortion,",
+      "note": "Local TV interview during 2024 Senate campaign.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4cd43d834315ba06f7530cb61cccd00f3deefe9dc95ce9235c2ed80af67f659e",
+          "sha256": "4cd43d834315ba06f7530cb61cccd00f3deefe9dc95ce9235c2ed80af67f659e"
+        }
+      }
+    },
+    {
+      "id": "4f9dc499d1fafec057970e50299de207d6d4203bd136043d1d541dcd6528a681",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2024-10-03",
+      "date_precision": "day",
+      "passage": "I support the three exceptions,",
+      "note": "Debate answer on exceptions for rape, incest and the mother's life.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5",
+          "sha256": "b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5"
+        }
+      }
+    },
+    {
+      "id": "c3eea0a8b9841ecce45c51c320e57f0a214f0aecffec35e1805db614232f7050",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "very rare instances there should be exceptions for life of the mother.",
+      "note": "2022 Senate primary debate, on exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5",
+          "sha256": "b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5"
+        }
+      }
+    },
+    {
+      "id": "905f87a7e578dc7ba03b34bebaf5e5f2d4274c11e97417ced795530406f9239a",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/12/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "would be a huge step forward and a huge victory for the protection of life.",
+      "note": "Told Fox News in 2022 about overturning Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5",
+          "sha256": "b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5"
+        }
+      }
+    },
+    {
+      "id": "28989dadeeb30b820cacedb6bdc2e887a79b4599e50d526bad1f010c99708103",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "staunchly pro-life and believes life begins at conception.",
+      "note": "2022 Senate campaign website.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5",
+          "sha256": "b40b0a0d6f3ad29ceda3f108b192e91e2414c68a74de1b6c0afb6e13e607bbb5"
+        }
+      }
+    },
+    {
+      "id": "102f650a03dd0c28ac01f50514eed341f635a97d14a3a3c80983544a4e702f16",
+      "kind": "own-words",
+      "url": "https://davemccormickpa.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The steel Pennsylvanians produced built cities and the coal and oil they extracted powered cars, factories, and people’s homes.",
+      "note": "Their campaign site issues page, as U.S. Senate candidate, on Pennsylvania coal and oil.",
+      "subjects": [
+        "coal",
+        "oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/85ca56c4245e98d94d01530724f65125f22bad4f8f07f09a8029b5544f798d03",
+          "sha256": "85ca56c4245e98d94d01530724f65125f22bad4f8f07f09a8029b5544f798d03"
+        }
+      }
+    },
+    {
+      "id": "42051511709e47e06b7de895ddfdaad55041b9929c4928663e78a23fb01c0afb",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/u-s-senate-candidate-dave-mccormick-tours-natural-gas-pad",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We just can't get access to them, and we can't get them into the hands of consumers around the United States and around the world.",
+      "note": "Quoted in Fox News, on Pennsylvania natural gas reserves, as Senate candidate.",
+      "subjects": [
+        "natural gas",
+        "access to reserves"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/333a3693c21dea7dcde7ad10c92cebbbac2c40f414ab4badc47a6d49c40030e2",
+          "sha256": "333a3693c21dea7dcde7ad10c92cebbbac2c40f414ab4badc47a6d49c40030e2"
+        }
+      }
+    },
+    {
+      "id": "a0f54a86fb59e1a7c869ecac6c16624e326edb854729aab859676b28df72a645",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/u-s-senate-candidate-dave-mccormick-tours-natural-gas-pad",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need pro-energy policies that open up the opportunity here in Pennsylvania.",
+      "note": "Quoted in Fox News, on energy policy and Pennsylvania production, as Senate candidate.",
+      "subjects": [
+        "energy policy",
+        "Pennsylvania production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/333a3693c21dea7dcde7ad10c92cebbbac2c40f414ab4badc47a6d49c40030e2",
+          "sha256": "333a3693c21dea7dcde7ad10c92cebbbac2c40f414ab4badc47a6d49c40030e2"
+        }
+      }
+    },
+    {
+      "id": "ebf2b35a48c54ef2157fe8a186c6e3a0b70054075d47eecbc0be6181fc42d52b",
+      "kind": "own-words",
+      "url": "https://www.mccormick.senate.gov/news/op-eds/the-road-to-energy-dominance-runs-through-pennsylvania",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "passage": "For four years, we had an administration that held back domestic energy production. The costs were clear: inflation reached four-decade highs, and the world became more reliant on our adversaries for oil, gas, and other critical resources. American energy is now back in business.",
+      "note": "Their op-ed in The Washington Times, posted on their Senate site, about domestic energy production, as senator.",
+      "subjects": [
+        "domestic energy production",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b359f434f7e376ca2a429a995d77d8870f7555f062e3e1f9aeb60aca97a899c",
+          "sha256": "0b359f434f7e376ca2a429a995d77d8870f7555f062e3e1f9aeb60aca97a899c"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "hearing before a judge or officer screening",
+        "border wall",
+        "bill detaining or removing people",
+        "bipartisan 2024 border bill asylum rules"
+      ],
+      "places": [
+        "On the Record (0 meetings; extraction returned no appearances)",
+        "search 1 \"Dave McCormick\" asylum: returned bios, a campaign-site border-trip TV item and news tags; nothing on asylum terms",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers that do not mention him; his own words found via other searches",
+        "search 3 Title 42 border: returned other lawmakers' pages; nothing from him on Title 42",
+        "search 4 border bill asylum 2024: returned news on the 2024 Senate border package and his reaction, plus his January 2025 Senate release on S.5",
+        "search 5 immigration issues border: returned his Senate border issue page, news stories, an op-ed and ontheissues.org (lead only)",
+        "search 6 official-site-only search: the filter returned no pages from his Senate site; read his Senate border/fentanyl issue page and a Senate release directly instead",
+        "his Senate site: border and fentanyl issue page and the S.5 release read; nothing on asylum terms beyond the S.5 vote",
+        "the campaign site davemccormickpa.com: page fetched was a near-empty stub, nothing on the subject",
+        "blocked: https://www.pressreader.com/usa/pittsburgh-post-gazette/20240211/281582360538973 (only a short stub returned)",
+        "a Washington Examiner news story (2024) read: only a reporter's paraphrase of his view, not saved as his words",
+        "congress.gov and Ballotpedia not opened within this run; not reviewed"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.314Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dave McCormick \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dave McCormick \"2020 election\" interview OR debate",
+        "search: Dave McCormick January 6 2021 electoral votes statement Biden legitimately won",
+        "opened: https://www.inquirer.com/politics/pennsylvania/dave-mccormick-donald-trump-save-america-act-election-fraud-20260726.html",
+        "opened: https://www.rawstory.com/david-mccormick-senate",
+        "search: Dave McCormick 2020 election Biden won fair debate",
+        "search: McCormick asked whether Biden legitimately won NBC News",
+        "blocked/not found: https://www.aol.com/news/heres-four-penn-gop-senate-134400883.html (HTTP 404)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Dave McCormick\" Pennsylvania Senate abortion position ban weeks exceptions Roe viability: finished; 8 pages listed, 4 opened, 4 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dave McCormick\" Pennsylvania U.S. Senate oil gas coal drilling energy production: finished",
+        "11 pages listed, 11 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dave McCormick\" Pennsylvania U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

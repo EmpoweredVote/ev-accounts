@@ -374,6 +374,1598 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "9006ddf043eddbc123844d91d133b145654830fc54133211942a8824fe1a82cc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-04-28",
+      "note": "prime sponsor of US-SJRES-46-2022 (introduced 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "6e4e717e37e43a69a7ce7a49d4fd291807ddc03727e7b283dfdeb19aa981c3d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1757",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1757-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-08-03",
+      "note": "co sponsor of US-S-1757-2017 (cosponsor 2017-08-03): S 1757 (115th Congress): Building America's Trust Act.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, who are removed without further hearing unless they claim asylum or fear",
+        "Removes children who fail a credible fear interview without a further hearing, subject to a prompt judge review on request",
+        "Bars asylum for people tied to criminal gangs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s1757pcs.xml",
+          "sha256": "d77ea26fa8c01745cc9dbef8c134f4eafc05b1dd99f1fd20265f81f88f5f04e3"
+        }
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-76-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-01-28): S 76 (117th Congress): POWER Act of 2021.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
+          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
+        }
+      }
+    },
+    {
+      "id": "c25fd3a2cc593b9078bf8f90c7500605ee89e16e2528ea963dbb2916c8a57261",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-09): S 319 (118th Congress): POWER Act.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
+          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "036f18ea52c2b873d5a3a279865219ca35d7b9efb40d24c7e1f8bc6982725e2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3752",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-3752-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-03",
+      "note": "co sponsor of US-S-3752-2022 (cosponsor 2022-03-03): S 3752 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3752-2022.introduced.txt",
+          "sha256": "539cba878a66fe36dd9b122a1c8136c6fe76029c4dd9cac726c5a8e0e61b3169"
+        }
+      }
+    },
+    {
+      "id": "f92b594d031d6b6d22ac5428a958005fbee3006d3443e8649dd52423ded4fde5",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6877",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "passage": "The Biden administration is sending a clear message: our borders are open, you will not be kept in custody, and you will not have to see a judge to stay here.",
+      "note": "Quoted in his office's release on the resolution against the rule letting asylum officers, not immigration judges, approve claims after a credible fear screening, without detention in the meantime. He says the changes should come from Congress.",
+      "subjects": [
+        "judge hearing versus officer decision",
+        "detention while asylum case pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bc868b438669e0b7d986fc1f2f0990431b1ef888dfa0f83e07fa13963b722195",
+          "sha256": "bc868b438669e0b7d986fc1f2f0990431b1ef888dfa0f83e07fa13963b722195"
+        }
+      }
+    },
+    {
+      "id": "0f6b5e22e1aababb5dd434d89ea62d179e2d8612481ee0b2cacf66ecaf6322b6",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6877",
+      "date": "2021-10-19",
+      "date_precision": "day",
+      "passage": "The proposed rule represents a blatant violation of the laws passed by Congress. It ignores the mandatory detention requirements of aliens claiming asylum through mass parole, violates the principles of separation of powers, and inappropriately shifts the roles of USCIS and Executive Office of Immigration Review.",
+      "note": "Joint public comment he co-signed with other senators and House members against the asylum officer rule; quoted in the April 2022 release.",
+      "subjects": [
+        "judge hearing versus officer decision",
+        "detention while asylum case pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bc868b438669e0b7d986fc1f2f0990431b1ef888dfa0f83e07fa13963b722195",
+          "sha256": "bc868b438669e0b7d986fc1f2f0990431b1ef888dfa0f83e07fa13963b722195"
+        }
+      }
+    },
+    {
+      "id": "77e4eca9b2cfe7f22c5cb713dedd83eac638989869105a55a8427f88d6c82563",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/amp/politics/wisconsin-senator-proposes-tougher-asylum-requirements",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "passage": "Johnson wants to toughen the initial standard for asylum seekers to \"more than a probable chance\" they'll experience violence or persecution in their home countries.",
+      "note": "News wire story (AP, on PBS) describing his draft legislation and quoting the standard in his words; the same story says he wants asylum cases decided faster and asylum seekers detained while waiting. The sentence is the reporter's paraphrase with his quoted phrase.",
+      "subjects": [
+        "stricter asylum interview",
+        "detention while asylum case pending",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/08ea665644b94150b64a868e9c1379a08ff709b819ec2b2d5a06d2e49f671c2d",
+          "sha256": "08ea665644b94150b64a868e9c1379a08ff709b819ec2b2d5a06d2e49f671c2d"
+        }
+      }
+    },
+    {
+      "id": "e90b3091ce75e89383236d76df8735ba270adf1874b317b200fd1f83064d42da",
+      "kind": "own-words",
+      "url": "https://www.hsgac.senate.gov/media/reps/johnson-statement-on-supreme-court-third-country-asylum-ruling",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "passage": "This ruling allows us to finally start to address one of the many root causes of the crisis at our southern border — the exploitation of our broken asylum system. The incentive to come to this country illegally, knowing you will not face removal for years even if you don't have a valid asylum claim, must end. Until Congress acts, this ruling on the administration's policy has the best chance of reducing the flow of illegal immigration.",
+      "note": "His statement welcoming the Supreme Court order that let the third-country asylum policy take effect.",
+      "subjects": [
+        "asylum bar for third-country transit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/13e05367f1674e6f5a8378fd7aa10d11dbe09cde93ac40967210acd43371d546",
+          "sha256": "13e05367f1674e6f5a8378fd7aa10d11dbe09cde93ac40967210acd43371d546"
+        }
+      }
+    },
+    {
+      "id": "b18578525429f5ec26ecd056767beb7080e218bc3c833b0b6e8bcd9e16890a49",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6479",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "passage": "We were told that when Biden transition officials asked Trump Homeland Security officials how to prevent a border crisis, they were explicitly told to keep the Migrant Protection Protocols (a.k.a. Remain in Mexico) and other agreements with Mexico and Central American countries in place.",
+      "note": "From his op-ed after a Texas border trip; cites keeping the waiting-in-Mexico program as what officials advised.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/439a3490d502e8ab25d88d0d536b662321d59dbe085cd06926ffb160ebcd6a9b",
+          "sha256": "439a3490d502e8ab25d88d0d536b662321d59dbe085cd06926ffb160ebcd6a9b"
+        }
+      }
+    },
+    {
+      "id": "eaec92c5831076025163122e73ba95622581f1d1850511783a281066b482f3b2",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2022/3/sen-johnson-joins-sen-rick-scott-colleagues-in-letter-to-dhs-what-s-your-plan-when-biden-revokes-title-42",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "passage": "This policy served as an effective deterrent to illegal border crossings by removing the prospect of an illegal alien being permitted to remain in and move freely throughout the United States pending the outcome of immigration proceedings.",
+      "note": "From a joint letter to the DHS Secretary that he co-signed, about ending the Title 42 expulsion policy.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/492f2db2b3645abdfd56ab6a6fe6d270f2e658c903d2baa214dd3d6cca7ece70",
+          "sha256": "492f2db2b3645abdfd56ab6a6fe6d270f2e658c903d2baa214dd3d6cca7ece70"
+        }
+      }
+    },
+    {
+      "id": "b8a316b67ba384b668cc056cfd04ec8985eba25edc5acf9d3b1116834893d1eb",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2024/05/22/2024-5-schumer-s-bipartisan-immigration-deal-is-a-joke/",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "It primarily spends the money, not to secure the border, but to more efficiently process and disperse illegal immigrants throughout America — the vast majority of whom do not have valid asylum claims. It doesn't spend a nickel to complete the wall.",
+      "note": "From his joint op-ed with Sen. Tuberville on his site, about the 2024 Senate border bill; mentions asylum claims and the wall.",
+      "subjects": [
+        "border wall",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/105e693cbcbb3df5c2519f80b6c2b0345b9877bf60313668cfe6ac4eaf097469",
+          "sha256": "105e693cbcbb3df5c2519f80b6c2b0345b9877bf60313668cfe6ac4eaf097469"
+        }
+      }
+    },
+    {
+      "id": "f91c2300ca8456516f2760c2548b92f1a8c6df05baccbd0153f6d9eb52f797f4",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=7245",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "The repeated failures in border management under your leadership have led to an unprecedented backlog of 3.5 million asylum cases, posing a substantial burden on our immigration system and increasing the risk of criminal activities by illegal aliens.",
+      "note": "From a joint letter to the DHS Secretary and Attorney General that he co-signed, questioning the dismissal of over 350,000 removal cases and calling the June 2024 border closure order too little, too late.",
+      "subjects": [
+        "asylum case dismissals",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ae77691abb723ad79190c7c870978387da0fe0f727c8e610772dd786aac55f60",
+          "sha256": "ae77691abb723ad79190c7c870978387da0fe0f727c8e610772dd786aac55f60"
+        }
+      }
+    },
+    {
+      "id": "7ecda8f0e29710d45705503c0b62b06036eea9abefa6dbda73ea5aa61368acfb",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6700",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "passage": "We strongly oppose the Biden Administration’s reckless attempt to unconstitutionally rewrite the asylum laws in America. The changes the administration is proposing cannot come from unelected bureaucrats, but rather from Congress.",
+      "note": "His quote in a release about a public comment he led against the proposed rule that would have asylum officers, not immigration courts, first hear asylum claims. He says changes to asylum law must come from Congress.",
+      "subjects": [
+        "asylum screening by officers instead of judges",
+        "asylum rule must come from Congress"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b129ca172d3502a83da17c94f7bf4c538ad1d1ae1cbed69a5846ab343c96e61a",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6780",
+      "date": "2022-02-02",
+      "date_precision": "day",
+      "passage": "Although we do know, and by the way, Senator or Vice President Harris ought to know, because she was on my committee when we had testimony that children have been sold for $84 by the human traffickers to create a family unit to exploit our asylum laws.",
+      "note": "Remarks at a press conference he led, as printed in his release. He says families are assembled with trafficked children to exploit asylum law. In the same remarks he cites votes to build the wall.",
+      "subjects": [
+        "asylum claims by families",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f2c180dd0243910bfb5cb55470c68111bf4e57bc81ddfa279cd049fc050a7713",
+          "sha256": "f2c180dd0243910bfb5cb55470c68111bf4e57bc81ddfa279cd049fc050a7713"
+        }
+      }
+    },
+    {
+      "id": "8c678cdf17684cb16c02f2e258c3298ae087d2e781d708b0cd3b7ae31df424f8",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=6865",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "We write to request that you immediately convene a public hearing to examine the Biden Administration’s termination of the Title 42 border restrictions and other border enforcement policies.",
+      "note": "Letter he led, signed with six other senators, to the committee chair. It asks for a hearing on ending Title 42 expulsions and on a planned asylum-process rule.",
+      "subjects": [
+        "Title 42 expulsions",
+        "asylum rule changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/74ec91d73cb6bf2a6c431122c24b1e3a63377d7598d5d34bae4165b8a1a71343",
+          "sha256": "74ec91d73cb6bf2a6c431122c24b1e3a63377d7598d5d34bae4165b8a1a71343"
+        }
+      }
+    },
+    {
+      "id": "02e951e28eb19b70d4c7cf3e801afd7ffc73a1874f9dff9ded987d9738dc7a3d",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/?p=7146",
+      "date": "2023-09-21",
+      "date_precision": "day",
+      "passage": "Under President Trump… We pretty well eliminated the illegal immigration of unaccompanied children and family units exploiting our asylum laws.",
+      "note": "His remarks at a press conference, as printed in his release. He credits earlier border policies with ending family and child crossings that he says exploit asylum law.",
+      "subjects": [
+        "asylum claims by families",
+        "earlier border policies"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/03fe4c88a9cf951ca502fad64b83c3ac14b7eab542edc5741376ffd7f736adac",
+          "sha256": "03fe4c88a9cf951ca502fad64b83c3ac14b7eab542edc5741376ffd7f736adac"
+        }
+      }
+    },
+    {
+      "id": "2b24033bf3130fec0e5addf319919f85c372bdef7948bce735aa12ec8d85f41f",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2024/02/07/2024-2-icymi-sen-johnson-hammers-more-harm-than-good-border-bill/",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "Republicans want to secure the border. What we don’t want is a bill that will normalize thousands of illegal migrants a day and hamstring a future president.",
+      "note": "His remarks on the February 2024 Senate border bill, from a release. He objects to the bill's limits on a president and says the president already has the authority to secure the border.",
+      "subjects": [
+        "Senate border bill of 2024",
+        "enforcing existing law at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60a310b728085f154caa215198543bf1d5892ee88fdc4b6888565400ac71f08c",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2024/02/07/2024-2-icymi-sen-johnson-hammers-more-harm-than-good-border-bill/",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "But I’m not going to vote for a bill that is going to hamstring a future president by setting limits, thresholds before the president can actually do what the president already has the authority to do.",
+      "note": "He says he opposes the February 2024 bill because it would set thresholds a president must meet before acting at the border.",
+      "subjects": [
+        "Senate border bill of 2024",
+        "limits on a president's border authority"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8767727c06297e338fa4a3eb5f749af9c6a777eb6f245a970ce58de6668787db",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "There is absolutely no doubt the Remain in Mexico program worked, that the President has the authority to do so, to implement this, and implement it again.",
+      "note": "His remarks at the Senate committee hearing titled Remain in Mexico. He says the program worked and the president can restart it.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7bff13f2c2d063e670cbc85762406ef7e3b004d79e62eb6c048b9b7aa79a6d21",
+          "sha256": "7bff13f2c2d063e670cbc85762406ef7e3b004d79e62eb6c048b9b7aa79a6d21"
+        }
+      }
+    },
+    {
+      "id": "6809a1886589f26e01559360c52b7fc2a38a82fc4d4938a6aa8d3889fa1708c1",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/issues/border-security/page/9/",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "passage": "The southern border is finally secure without any new laws. President Trump has enfocred our current laws and is making America safer.",
+      "note": "Text on his border-security issue page, dated April 3, 2025. He says enforcing current law, without new laws, secured the border.",
+      "subjects": [
+        "enforcing existing law at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:51.777Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/63d5a7cae17b132c4d45e234f866272834ba1d25a1545b9aa3a135b46da6b369",
+          "sha256": "63d5a7cae17b132c4d45e234f866272834ba1d25a1545b9aa3a135b46da6b369"
+        }
+      }
+    },
+    {
+      "id": "ff1282664ae17762b549ab2a79e7bfb303f5f77ea3f8f45471a1f4480e7ffa44",
+      "kind": "own-words",
+      "url": "https://www.hsgac.senate.gov/media/reps/chairman-johnson-opening-statement",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "This year, in dozens of court cases, through the certification process in each state, and by the Electoral College vote, the conclusion has collectively been reached that it would not.",
+      "note": "Johnson's opening statement as Senate committee chair, published by the committee. Refers to whether fraud would alter the outcome; same statement says 'The question that follows is whether the level of fraud would alter the outcome of the election.' and notes 'the Electoral College has awarded Joe Biden 306 electoral votes'. Also: 'a large percentage of the American public does not believe the November election results are legitimate.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/63a9fba757bdf0ce20642bad89154d1851d11a85678e474da88c70b540752e76",
+          "sha256": "63a9fba757bdf0ce20642bad89154d1851d11a85678e474da88c70b540752e76"
+        }
+      }
+    },
+    {
+      "id": "424de17ac0f477bae91e9645cf56679eb3260d7d41307e8563ef5fefc02794d9",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2021/01/07/2021-1-statement-from-u-s-senator-ron-johnson-on-electoral-college-proceedings/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Those who have lost confidence are not crazy.",
+      "note": "Johnson's Senate office statement: the speech he was going to give on his concerns about the Arizona election. Reasons given: poll watchers thrown out or obstructed ('Then on election day, they saw poll watchers being thrown out or obstructed from observing.'), and 'The solution lies in the states, not with the federal government.' Names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/711a93828f02cb2021e4c24c7727c88c7d809d7369d0c5099883fd9023f87673",
+          "sha256": "711a93828f02cb2021e4c24c7727c88c7d809d7369d0c5099883fd9023f87673"
+        }
+      }
+    },
+    {
+      "id": "c68feb82b90b1cd7a9c90f1ba0fcabb079796971052c204875456757614df760",
+      "kind": "record",
+      "url": "https://www.wpr.org/politics/sen-ron-johnson-joins-effort-reject-presidential-elector-ballots",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Ted Cruz, R-Texas, the group cites “unprecedented allegations of voter fraud, violations and lax enforcement of election law, and other voting irregularities” as reason to challenge electors while calling for an Electoral Commission to conduct an emergency audit of presidential votes.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Reason given in the joint statement led by Sen. Cruz that Johnson joined to challenge electors in disputed states; as reported by WPR (Rich Kremer). J",
+      "note": "Reason given in the joint statement led by Sen. Cruz that Johnson joined to challenge electors in disputed states; as reported by WPR (Rich Kremer). Johnson's own office did not comment to WPR.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38d3e67c8d316fd3f892e6e01a7742a14cd54015618756be641c4ebdd5c5afa4",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+      "date": "2021-09-01",
+      "date_precision": "day",
+      "passage": "Ron Johnson saying there is “nothing obviously skewed about the results” of the election.",
+      "note": "Johnson at a Wauwatosa event, from a recording, reported by WPR (Laurel White). Also reported: 'The only reason Trump lost Wisconsin is 51,000 party voters didn't vote for him.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8b6315ae7296b83dda962b8a8e5149ca687556409edc5c75b82ec3448c7fdd52",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2021/jan/05/ron-johnson/sen-ron-johnson-changes-tune-objecting-electoral-c/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "4, 2021 talk radio appearance, saying 50 to 70 million Americans “have real legitimate suspicions that this election was stolen” — but offered nothing more than suspicions, which Trump and others helped stoke.",
+      "note": "Johnson on talk radio Jan 4, 2021 (50 to 70 million Americans have such suspicions), as reported by PolitiFact. Earlier, Dec 15, 2020, he said he had no plans to object: 'Something would have to surface that would call into question the legitimacy of the election.' Shows a change over the period.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c5f0a558113c7dc546766b7916e2cf373166cc6537e78535b098c98997a157",
+      "kind": "record",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2cb207279a17ddda91849b6f13fb04db137f2e5521c8f6a006a743c3e8f9e91a",
+          "sha256": "2cb207279a17ddda91849b6f13fb04db137f2e5521c8f6a006a743c3e8f9e91a"
+        }
+      }
+    },
+    {
+      "id": "b8c74b265401e15aafb49fffe87aa4635fd45ddbd6cb3945676e1eadd543f5c6",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+      "date": "2021-09-01",
+      "date_precision": "day",
+      "passage": "A recording surfaced Monday on Twitter of U.S. Sen. Ron Johnson saying there is “nothing obviously skewed about the results” of the election.",
+      "note": "More of the same source: Johnson at a Wauwatosa event, from a recording, reported by WPR (Laurel White). Also reported: 'The only reason Trump lost Wisconsin is 51,000 party voters didn't vote for him.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "84f0abc1c6656798b32b9fc367dd67d9f60eee0ebf21f9d76de183d48b335a6e",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+      "date": "2021-09-01",
+      "date_precision": "day",
+      "passage": "“The only reason Trump lost Wisconsin is 51,000 Republican voters didn’t vote for him,” Johnson said. “If all the Republicans voted for Trump the way they voted for (state) Assembly candidates, he would have won. He didn’t get 51,000 votes other Republicans got — that’s why he lost.”",
+      "note": "More of the same source: Johnson at a Wauwatosa event, from a recording, reported by WPR (Laurel White). Also reported: 'The only reason Trump lost Wisconsin is 51,000 party voters didn't vote for him.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "decf46510b7293859dd8906110945b692a0a88f0a15ffc997bbe4d59ae50096a",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+      "date": "2021-09-01",
+      "date_precision": "day",
+      "passage": "“The last thing I’d really focus on would be the machines, because we have paper ballots,” Johnson said.",
+      "note": "More of the same source: Johnson at a Wauwatosa event, from a recording, reported by WPR (Laurel White). Also reported: 'The only reason Trump lost Wisconsin is 51,000 party voters didn't vote for him.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7c159f9edb25512ffea623c25c72c506c2a563dcb900976e6d025f6faa57cbb7",
+      "kind": "own-words",
+      "url": "https://www.hsgac.senate.gov/media/reps/chairman-johnson-opening-statement",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "Optical scanners, ballot marking machines, and tabulators should not be connected to the internet during voting, but some have the capability of being connected and there are allegations that some were.",
+      "note": "More of the same source: Johnson's opening statement as Senate committee chair, published by the committee. Refers to whether fraud would alter the outcome; same statement says 'The question that follows is whether the level of fraud would alter the outcome of the election.' and notes 'the Electoral College has awarded Joe Biden 306 electoral votes'. Also: 'a large percentage of the American public does not believe the November election results are legitimate.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/63a9fba757bdf0ce20642bad89154d1851d11a85678e474da88c70b540752e76",
+          "sha256": "63a9fba757bdf0ce20642bad89154d1851d11a85678e474da88c70b540752e76"
+        }
+      }
+    },
+    {
+      "id": "06ffdfee480a5588a374b56f46eaecf9473d90434d360532ef3abd23db0cd195",
+      "kind": "own-words",
+      "url": "https://www.hsgac.senate.gov/media/reps/chairman-johnson-opening-statement",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "Today, we will hear testimony on how election laws in some cases were not enforced and how fraudulent voting did occur, as it always does. The question that follows is whether the level of fraud would alter the outcome of the election. This year, in dozens of court cases, through the certification process in each state, and by the Electoral College vote, the conclusion has collectively been reached that it would not. However, lax enforcement, denying effective bipartisan observation of the complete election process, and failing to be fully transparent or conduct reasonable audits has led to heightened suspicion. The most difficult allegations to assess involve vulnerabilities in voting machines and the software used. In order to effectively determine the extent to which voting machines were subject to nefarious intrusion or other vulnerabilities, computer science experts must be given the opportunity to examine these allegations.",
+      "note": "More of the same source: Johnson's opening statement as Senate committee chair, published by the committee. Refers to whether fraud would alter the outcome; same statement says 'The question that follows is whether the level of fraud would alter the outcome of the election.' and notes 'the Electoral College has awarded Joe Biden 306 electoral votes'. Also: 'a large percentage of the American public does not believe the November election results are legitimate.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "512435283b4888e9a13325f97982b96a54ff7b38f557aa4e5ada803f70baa78c",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/pdf/CREC-2021-01-06.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "OBJECTION TO COUNTING THE ELECTORAL VOTES OF THE STATE OF ARIZONA We, a Member of the House of Representatives and a United States Senator, object to the counting of the electoral votes of the State of Arizona on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "signed",
+      "motion": "Signed: Objection to counting the electoral votes of the State of Arizona",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18c0ad170546f34100067c27472c09a7730d3751d3ffaef6f39eac58f9e6e959",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-118s214pcs/html/BILLS-118s214pcs.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-214-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-214-2023 (cosponsor 2023-02-01): S 214 (118th Congress): Constitutional Concealed Carry Reciprocity Act of 2023.",
+      "subjects": [
+        "national concealed-carry reciprocity for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 federal-06-finish fallback read (orchestrating session): the govinfo PCS text lists Mr. Hawley among the cosponsors; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-03T02:36:31.380476Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d9a797d2ebab97c888a8444589017049b8f269d7418322c358b480c387564ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-02-28: nay (tally 46–48); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ad83ac920e54b6e2038c1dfd000093683a7847ae0d45fb2e73eeb3f66d7d0b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2311-2017",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 25",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 25, 2018-01-29: yea (tally 51–46); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "ab2cbd03cdf926659e6fc2c71b0b6311484657ddca4ce67f7004aa8a5a5b0ee3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-S-3275-2019",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 57",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 57, 2020-02-25: yea (tally 53–44); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "0b3680a06ed14db86697e4a4baf05c7470ac87624f7df5ea13ffb6385708c7bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4132/all-info",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-4132-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-05-11: nay (tally 49–51); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4132-2021/US-S-4132-2021.pcs.txt",
+          "sha256": "5cb9b3b68945406d689580cca7f88cb2736bbd69898d52e703e49642e3f63d39"
+        }
+      }
+    },
+    {
+      "id": "aa4e115f0bf43b0fd891d51c00a49e561f8103b5635700c342dde63f57685ea8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: nay (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f64a31b560da1a283cf8ec1bd862ac4b594c10e0f75943d7fc731f2755ef832e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/160/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-160-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-160-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-160-2019/US-S-160-2019.introduced.txt",
+          "sha256": "35168a2938ac5a2bca489105f3c749d721fa890c3880b49f36a38ae0d9dd0599"
+        }
+      }
+    },
+    {
+      "id": "3fb326aee7105b33e5baee5efddefe1488bb2150d5945009a7a5d905fdb64c92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1922/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1922-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1922-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1922-2017/US-S-1922-2017.introduced.txt",
+          "sha256": "63746aca470aaac735b66cbc8cb480d716d9938365f03a8f2717b7156ea84b58"
+        }
+      }
+    },
+    {
+      "id": "ff878e896b79dfad4b69aa9c26e290626f94175cd78d293d684550b5c30dd8ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2311-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2311-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "7dea0446346a21d689e04ad22e23958657fa504af4a38f4497e000cfbff601b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3275-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-3275-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "809d60bee11e895cfcaf1b71f35999a2d20bf8e55d56bf08d344aa423497d133",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/61/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-61-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-61-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-61-2021/US-S-61-2021.introduced.txt",
+          "sha256": "fba0e1eeb37a851be33101b25826eca176ad6d86d25df74cc7f123d8ff3d14fa"
+        }
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc9c5d46b6a762b8a7947ed5dc588ea67ba477fdccedc4292cbef230c36a3999",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-12/html/CREC-2024-02-12-pt1-PgS859-9.htm",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "Unfortunately, President Biden won the Presidency, and he made good on that promise.",
+      "note": "On the Senate floor (Congressional Record). On immigration.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:08.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d6f5f3d9ece2b1ccc43b0545fbfb959743ce4dfbc02a281bfd5e1212e6495bc9",
+          "sha256": "d6f5f3d9ece2b1ccc43b0545fbfb959743ce4dfbc02a281bfd5e1212e6495bc9"
+        }
+      }
+    },
+    {
+      "id": "95f7abb170d7b512e639b51e6b4a5b547091495074403d17aaeffb09b5842b62",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-18/html/CREC-2026-03-18-pt1-PgS1162.htm",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "They took advantage of that situation and literally doubled the number of absentee ballots while--certainly in my State, the State of Wisconsin, there were all kinds of irregularities in terms of ballots being cured by election clerks, which is not lawful, balloting in the park, improper assisting of seniors in nursing homes. There were all kinds of irregularities that in the end were never adjudicated. Like some of the court cases in the 2020 election, they were just thrown out of court, dismissed, because, let's face it, our judicial system really doesn't want to get involved in elections. I don't fault them for that, but it is just the reality of the situation.",
+      "note": "On the Senate floor (Congressional Record). On the SAVE America Act.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/296d74c0ae4028c1012283c98f8879a4a2ad4a438b02e232c6f41eabee4426df",
+          "sha256": "296d74c0ae4028c1012283c98f8879a4a2ad4a438b02e232c6f41eabee4426df"
+        }
+      }
+    },
+    {
+      "id": "0c06a5b8572fddd9a551cd218b9b0b3ef240f3ea69bb19b46ed5c3d3d1e12666",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2022/3/sen-johnson-joins-colleagues-in-bicameral-effort-to-promote-american-energy-dominance-and-offset-russian-imports",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "passage": "Democrats must end their war on fossil fuels. We were energy independent. Now, the Biden Administration has us importing oil from Russia, a country run by a murderous kleptocrat and war criminal, with no respect for democracy. America must reclaim its energy independence, and this bill gets us one step closer to doing just that",
+      "note": "Statement on their Senate site about the American Energy Independence from Russia Act, as senator.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04b2e6fa9bf3bc31d0877a1fd6e7d8ba2a1bc54237a9840c3db0fca09a86db7c",
+          "sha256": "04b2e6fa9bf3bc31d0877a1fd6e7d8ba2a1bc54237a9840c3db0fca09a86db7c"
+        }
+      }
+    },
+    {
+      "id": "44e2d433098cf4c98f486d355aee565a17fba46e253be0beed852a05a6841243",
+      "kind": "own-words",
+      "url": "https://ronjohnson.senate.gov/2022/3/sen-johnson-joins-sen-graham-colleagues-in-push-for-expanded-domestic-energy-production",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "Further, we encourage you to reconsider the Keystone Pipeline and work with energy producers to responsibly increase oil and gas production at home.",
+      "note": "Same letter they signed, on their Senate site, about oil and gas production. Signed paper.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/16f356cde2fc1c723e642660e294ca7ca77d64636d249103eec7fa6991af57b4",
+          "sha256": "16f356cde2fc1c723e642660e294ca7ca77d64636d249103eec7fa6991af57b4"
+        }
+      }
+    },
+    {
+      "id": "c33d516b26314bf86392d32ba5b54e8c65da0587d78d941e32912808c1d0058a",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2021/8/sen-johnson-colleagues-send-letter-urging-biden-to-reverse-call-on-opec-to-increase-oil-production",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "passage": "We urge your Administration to revise its regulatory agenda and legislative priorities as it relates to domestic oil and gas development.",
+      "note": "Letter to the President they signed with colleagues, on their Senate site, about domestic oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c56023ae26d56539ab006d696d2a55b9d228cad0a0fee324919841d60dd2ed02",
+          "sha256": "c56023ae26d56539ab006d696d2a55b9d228cad0a0fee324919841d60dd2ed02"
+        }
+      }
+    },
+    {
+      "id": "7a364bdfb1dff9dabf90e7498c1233b2866fe53cc79aa18855ffb8572670ecde",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2021/8/sen-johnson-colleagues-send-letter-urging-biden-to-reverse-call-on-opec-to-increase-oil-production",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "passage": "The best and most effective way to reduce the cost of gasoline at the pump is to unleash clean, affordable and reliable American energy.",
+      "note": "Same letter they signed, on their Senate site, about gasoline prices and energy. Signed paper.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c56023ae26d56539ab006d696d2a55b9d228cad0a0fee324919841d60dd2ed02",
+          "sha256": "c56023ae26d56539ab006d696d2a55b9d228cad0a0fee324919841d60dd2ed02"
+        }
+      }
     }
   ],
   "searches": [
@@ -406,6 +1998,151 @@
       "found": 6,
       "at": "2026-10-30T15:15:27.008Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum screening standard",
+        "judge hearing versus officer decision",
+        "detention while asylum case pending",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for third-country transit",
+        "asylum case dismissals",
+        "faster asylum decisions",
+        "border wall"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): mostly his Senate site press-release lists plus unrelated people; led to the April 2022 asylum-rule resolution release, which I read",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned his March 2021 op-ed and a January 2025 committee hearing page; I read the op-ed; hearing transcript not reviewed: https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm",
+        "search 3 (Title 42 border): returned his March 2022 joint letter and other Title 42 releases; I read the March 2022 letter",
+        "search 4 (border bill asylum 2024): returned his May 2024 op-ed, floor-speech video release, and Feb 2024 releases; I read the May 2024 op-ed; video not reviewed: https://www.ronjohnson.senate.gov/2024/05/21/2024-5-video-release-sen-johnson-slams-border-bill-charade/",
+        "search 5 (immigration issues border): returned his border-security issue pages and committee interview releases; no asylum-specific sentence beyond what is saved",
+        "search 6 (his official site, asylum border): returned the 2022 resolution release, the June 2024 letter release, the 2019 third-country ruling statement and a 2019 news story; all four read",
+        "official Senate site: read several pages (listed in findings)",
+        "committee majority site: read the 2019 third-country ruling statement",
+        "congress.gov sponsorship pages: not reviewed (bills already on file)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Ron_Johnson_(Wisconsin)",
+        "not reviewed: https://www.ronjohnson.senate.gov/2024/02/07/2024-2-icymi-sen-johnson-hammers-more-harm-than-good-border-bill/ (page text had no asylum passage)"
+      ],
+      "found": 8,
+      "at": "2026-12-22T23:30:18.986Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum rule moving claims from judges to officers",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "Senate border bill of 2024",
+        "asylum claims and family units",
+        "enforcing existing law at the border",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings; no appearances on file)",
+        "search 1 \"Ron Johnson\" asylum: returned his Senate press-release pages and unrelated results about psychiatric asylums; led to the 2022 asylum-rule resolution page already on file",
+        "search 2 \"Ron Johnson\" Remain in Mexico / Migrant Protection Protocols: returned his 2021 op-ed (already on file), the January 2025 Senate committee hearing on Remain in Mexico (read), and his border-security issue pages",
+        "search 3 \"Ron Johnson\" Title 42 border: returned the March 2022 letter (already on file), the April 2022 letter to the committee chair (read), and 2023 releases",
+        "search 4 \"Ron Johnson\" border bill asylum 2024: returned February and May 2024 releases (read), the May 2024 op-ed (already on file), and news stories",
+        "search 5 \"Ron Johnson\" immigration issues border: returned mostly 2019 releases (too old) and the 2023 op-ed release (read)",
+        "search 6 site:ronjohnson.senate.gov asylum border: returned the October 2021 comment release, the February 2022 press conference release, the September 2023 press conference release (all read) and pages already on file",
+        "his official Senate site: read border-security issue page (April 2025 entry), and releases from 2021, 2022, 2023, 2024",
+        "Senate committee hearing record, January 16 2025 (govinfo): read his opening remarks",
+        "news search on 2025-2026 asylum rulings: one story quoted a different person named Johnson (a law professor), not this senator; excluded; nothing from him dated 2025-2026 on asylum rulings found",
+        "not reviewed: https://ballotpedia.org/Ron_Johnson_(Wisconsin) (fetch returned an empty page)",
+        "congress.gov: not opened; sponsorships already on file",
+        "his June 2024 order, January 2025 asylum proclamation and 2025-2026 court rulings: no statement of his on these found"
+      ],
+      "found": 8,
+      "at": "2026-12-23T00:52:51.777Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ron Johnson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ron Johnson statement January 6 2021 will not object electoral votes",
+        "opened: https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+        "opened: https://www.hsgac.senate.gov/media/reps/chairman-johnson-opening-statement",
+        "opened: https://politifact.com/factchecks/2021/jan/05/ron-johnson/sen-ron-johnson-changes-tune-objecting-electoral-c/",
+        "opened: https://www.ronjohnson.senate.gov/2021/01/07/2021-1-statement-from-u-s-senator-ron-johnson-on-electoral-college-proceedings/",
+        "opened: https://www.wpr.org/politics/sen-ron-johnson-joins-effort-reject-presidential-elector-ballots",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ron Johnson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ron Johnson statement January 6 2021 will not object electoral votes",
+        "opened: https://www.wpr.org/politics/it-was-not-rigged-ron-johnson-paul-ryan-push-back-gop-election-fraud-claims",
+        "opened: https://www.hsgac.senate.gov/media/reps/chairman-johnson-opening-statement",
+        "opened: https://politifact.com/factchecks/2021/jan/05/ron-johnson/sen-ron-johnson-changes-tune-objecting-electoral-c/",
+        "opened: https://www.ronjohnson.senate.gov/2021/01/07/2021-1-statement-from-u-s-senator-ron-johnson-on-electoral-college-proceedings/",
+        "opened: https://www.wpr.org/politics/sen-ron-johnson-joins-effort-reject-presidential-elector-ballots",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 11,
+      "at": "2026-12-23T03:26:29.055Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.237Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ron Johnson\" Wisconsin U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/126217/ron-johnson/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ron Johnson\" Wisconsin U.S. Senate school library books book ban: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

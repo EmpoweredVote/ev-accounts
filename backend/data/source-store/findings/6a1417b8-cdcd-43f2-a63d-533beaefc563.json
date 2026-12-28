@@ -107,7 +107,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:08:52.164Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/700924b49ac500951d94902034f0b3e27594db6bfa819a26d4d2f19619a51e47",
+          "sha256": "700924b49ac500951d94902034f0b3e27594db6bfa819a26d4d2f19619a51e47"
+        }
       }
     },
     {
@@ -128,7 +132,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:08:52.164Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d27bb52236d4ec1a0e29d56a3955d962fb18da9be1f5b9bfd2aaa3806feb1bed",
+          "sha256": "d27bb52236d4ec1a0e29d56a3955d962fb18da9be1f5b9bfd2aaa3806feb1bed"
+        }
       }
     },
     {
@@ -149,7 +157,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:08:52.164Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5484e088ed3a36abc891f9481ae99e7dddd28ce625547092aaf7b9869b01dbb2",
+          "sha256": "5484e088ed3a36abc891f9481ae99e7dddd28ce625547092aaf7b9869b01dbb2"
+        }
       }
     },
     {
@@ -170,7 +182,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:08:52.164Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c50a4ba5256c05b0f6ccfc80dd99289ac6d21d19a25266796a60b93ae57cad0",
+          "sha256": "4c50a4ba5256c05b0f6ccfc80dd99289ac6d21d19a25266796a60b93ae57cad0"
+        }
       }
     },
     {
@@ -693,6 +709,418 @@
           "sha256": "426e99608dd3434f4109a75d5b47f866808dbc2cd245680ec46b9ebd10e9fae7"
         }
       }
+    },
+    {
+      "id": "c428e2a97a15648d51d830b05a95a530d651793778124bf365bf4bf537bf8449",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81928?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1099-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-15, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1099-2025 (introduced 2025-01-15, sponsor list on file): SB 1099 (2025 Arizona Regular Session): Sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1099-2025",
+          "sha256": "cff10a0db81af32e50d6d7cb101454686b019ba9442d0720931851086aed613d"
+        }
+      }
+    },
+    {
+      "id": "cae9c0187ef62bca1bab268abb1b3b16d6b5ac78ae7712ef428d526ee55bcb4b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
+    },
+    {
+      "id": "df25fe258ac3a05cc0b5949845c1bc3490c577cc6efc8e90f8b439a46e7c0a1f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-02, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of AZ-SB-1700-2023 (introduced 2023-02-02, sponsor list on file, which does not name a lead sponsor): SB 1700 (2023 Arizona Regular Session): schools; school libraries; books; prohibition.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "89be198da646145c857486a4db3ea7c04ec4e07aa15d46325efbb4c44f92d3e4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81920?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1090-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-16, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1090-2025 (introduced 2025-01-16, sponsor list on file): SB 1090 (2025 Arizona Regular Session): Schools; libraries; explicit materials; classification.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/AZ-SB1090-2025",
+          "sha256": "2469e921fb83da49e4252cc979f92b9b3c0437817d6db8c7dd455f8474b10911"
+        }
+      }
+    },
+    {
+      "id": "e28ce60160eb29478e82c8816818c2926eef15ad74df4638f3cf7dbaa19fb1ad",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/republicans-plan-to-award-trump-with-arizona-electors-blocked-in-committee,478595",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "“A lot of laws were broken with the way that rules were changed in the 11th hour before the election,” she told colleagues on the House Committee on Municipal Oversight and Elections. “So you could say it was illegally administered and there was just maladministration minimally,” Jones said of the 2020 election. “And that was also true of the 2022 election.”",
+      "note": "Spoken in a House committee, on a resolution about presidential electors. The article uses the name Rachel Jones; it is the same person.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "487f7b7ccf8332217f6aacf01c31bf9de460916b5fdb8cd9e721734a62860762",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCR2001/id/1709412",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (31-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f82c69bff9f6b4b588b369d5862f49da3bd70482f3ccf8484074ba12772434a",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCM2015/id/1506638",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2015-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (32-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c47dd97a3a80c0049fbb9f77d17d3fd3aedec198fd86cd5263d21dbbab511014",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "383a50b32190499b612e31dcaf7d5aa4f26a6a845139a8ec6c911c128ecf409b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ac667914aabfa8b0f02480f562cdb7de14d49afb9591e5641b4ba671ac8ea7e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51fc09bed2c7b1eb88338cb8fc6cae6e22b16a7fee23d87c5cf0cf6c660587a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: nay (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3168c384ca8b51eed5ebab2b244f422dd56d83c91ede0c568b32ed7b276ae82",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eedec572e61cea5fcdfa97cbd28fc42d1f0d7a1ddc5d29d8d8f4b2d0359cc407",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2060-2026 (LegiScan sponsor list): Educational facilities; abortion; prohibited activities.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "195e0eb9c26ade6cdaad65b701e29d04cedab07a09e32d0dde33e34085b51547",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2364-2026 (LegiScan sponsor list): Abortion-inducing drugs; violations; classifications.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c057a351526ed3f9159992166f074aa54b26b0c7192bd44528cd10e5ffdee90b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2681-2025 (LegiScan sponsor list): Abortion-inducing drugs; requirements.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "19cd920060a776994b6c45c4e8e4279060c4d7463290e52c8fbc7c9fcfd7cfac",
+      "kind": "own-words",
+      "url": "https://keshelforarizona.com/#:~:text=Arizona%20is%20on%20the%20front%20lines",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Arizona is on the front lines of the border crisis. Every month, tens of thousands of people enter the United States illegally, and they are allowed to remain because leaders like Katie Hobbs and Joe Biden have refused to enforce the law. At this scale, it isn’t a minor problem — it’s an invasion-level surge of illegal crossings that strains public safety, local services, and the rule of law.",
+      "note": "Campaign site Border Security section on illegal crossings and people allowed to remain",
+      "subjects": [
+        "illegal crossings",
+        "border crisis"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4d48c6cd98fa11274948b0106dcc9c526948b1a89f49012a81c66b99bd561a6",
+          "sha256": "f4d48c6cd98fa11274948b0106dcc9c526948b1a89f49012a81c66b99bd561a6"
+        }
+      }
+    },
+    {
+      "id": "b48eccc63ebfeadf49afbeda8d018249c2f167a493d71454b4c5bcdd0f39e918",
+      "kind": "own-words",
+      "url": "https://keshelforarizona.com/#:~:text=I%20agree%20with%20President%20Donald%20Trump",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I agree with President Donald Trump that, “If you don’t have borders, then you don’t have a country.” And as your state representative, I have prioritized continuing to help the federal government to secure the border through stringent enforcement of our laws, support and funding for our indispensable border personnel, and lawful plans to return those who are in our country illegally.",
+      "note": "Campaign site Border Security section on state help to secure the border",
+      "subjects": [
+        "border security",
+        "state border plan"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4d48c6cd98fa11274948b0106dcc9c526948b1a89f49012a81c66b99bd561a6",
+          "sha256": "f4d48c6cd98fa11274948b0106dcc9c526948b1a89f49012a81c66b99bd561a6"
+        }
+      }
     }
   ],
   "searches": [
@@ -763,6 +1191,133 @@
       "found": 1,
       "at": "2026-10-28T23:23:11.510Z",
       "by": "identity-az-2026-10-28b"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://www.yourvalley.net/stories/republicans-plan-to-award-trump-with-arizona-electors-blocked-in-committee,478595"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:05:03.392Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Arizona legislative candidates voter guide Vote411 voter ID questionnaire 2024",
+        "search: Arizona legislature candidates questionnaire voter ID proof of citizenship azcentral voter guide",
+        "search: Alexander Kolodin voter ID proof of citizenship statement",
+        "search: Arizona Democratic legislators SAVE Act statement proof of citizenship oppose",
+        "search: Arizona state senator candidate debate election integrity voter ID early ballot",
+        "search: Arizona legislative district candidates forum voter ID answers KJZZ/Mirror/Capitol Times",
+        "search: Arizona Republican legislators SAVE America Act support letter state lawmakers",
+        "search: Janae Shamp/Justin Olson/Selina Bliss/Matt Gress voter ID early ballot ID bill",
+        "search: Arizona Votebeat legislators proof of citizenship federal-only voters bill quote",
+        "search: Arizona Senate Democrats Sundareshan Ortiz Diaz voter ID bill statement",
+        "search: Arizona candidate campaign website issues election integrity voter ID state representative",
+        "search: Arizona legislators early ballot affidavit ID requirement ballot measure legislators say",
+        "search: Arizona Prop 144 voter ID legislators Gillette/Kolodin/Bliss/Heap/Keshel quoted",
+        "search: Arizona House Democrats De Los Santos Stahl Hamilton voter ID mail ballot SCR 1001 statement",
+        "search: Prop 309 2022 Arizona legislators voter ID Capitol Times Allen Farnsworth Gillette",
+        "search: Arizona Freedom Caucus legislators SAVE America Act Hoffman letter signed",
+        "search: Arizona Capitol Times Republicans bring back Florida-style election measure voter ID Shamp Gillette",
+        "search: Arizona legislator op-ed voter ID mail ballots proof of citizenship 2026",
+        "search: Arizona legislators voter ID mail ballot bill floor debate Kolodin",
+        "search: Arizona proof of citizenship voting bill Senate Democrats said Hobbs veto",
+        "search: Arizona Early Ballot ID SB 1485 HB 2243 legislators quoted voter ID",
+        "search: Arizona legislature SAVE Act resolution Republicans Democrats statement Hildy Angius Janae Shamp",
+        "search: Arizona ballot measure 2026 voter ID Prop referral legislature Republicans mail ballot ID",
+        "search: Arizona House committee hearing voter ID Democrats Analise Ortiz Flavio Bravo Priya Sundareshan",
+        "search: Arizona federal-only voters proof of citizenship legislature bill Gress Olson Heap Carbone",
+        "search: azleg.gov voter identification bill 2025 Senate Elections Committee minutes",
+        "search: Arizona Mirror voter ID bill lawmakers Sylvia Allen Selina Bliss Lisa Fink",
+        "search: Arizona Capitol Times ID early ballot drop off bill Epstein Alston Gabaldon Sundareshan",
+        "search: Arizona Native American voters ID bill tribal ID Peshlakai Tsosie Hatathlie testimony",
+        "search: Arizona SB1011 SB1012 HB2492 proof of citizenship Kolodin Hobbs veto statement",
+        "search: Prop 144 Arizona voter ID legislative council arguments for against legislators",
+        "search: Prop 309 2022 Arizona voter ID legislators Senate vote arguments",
+        "search: Arizona House passes HCR 2001 voter ID amendment floor vote quoted",
+        "search: Arizona married women proof of citizenship birth certificate bill legislators",
+        "search: Arizona Senate SAVE Act committee SAVE checks agencies bill ACLU legislators",
+        "search: Arizona 2026 voter guide candidates legislature voter ID photo ID questionnaire answer",
+        "search: Arizona legislators SAVE Act proof of citizenship statement Kolodin",
+        "search: Arizona Senate Democrats press release voter ID early ballot SB1011 senator quoted",
+        "search: Arizona House Democrats caucus statement SAVE America Act proof of citizenship voters",
+        "search: Arizona Republican legislators letter Congress pass SAVE Act signed",
+        "search: Arizona lawmaker op-ed voter ID early ballot drop-off ID requirement",
+        "search: Arizona legislature federal-only voters proof of citizenship bill Hobbs veto legislator said",
+        "search: Arizona Mirror voter ID bill Senate committee lawmakers testimony 2026",
+        "search: Arizona Capitol Times proof of citizenship ballot measure legislature referral voter ID 2026",
+        "search: Alexander Kolodin voter ID newsletter OR op-ed OR post",
+        "search: Arizona legislators amicus brief lawsuit proof of citizenship Mi Familia Vota RNC",
+        "search: Arizona Democratic legislators Native American voters ID tribal ID polling SAVE Act Peshlakai Hatathlie Tsosie",
+        "search: azleg.gov Arizona voter ID bill 2026 sponsors Shamp Werner Farnsworth Gress Olson",
+        "search: Arizona Navajo Nation voter ID bill legislators Hatathlie Peshlakai Tsosie chaos rural Navajo",
+        "search: Arizona Senate Republicans press release election bill voter ID Shamp OR Werner OR Farnsworth OR Hoffman OR Bolick",
+        "search: Prop 144 HCR 2001 voter ID Arizona legislators arguments for sign names",
+        "search: Arizona House Democrats press release voter suppression ID early ballot Rep. quoted Sandoval OR Contreras OR Gutierrez OR Villegas",
+        "search: Votebeat Arizona voter ID ballot measure Kolodin Democrats lawmakers say",
+        "search: Arizona Republican state lawmakers sign letter Senate SAVE America Act Arizona state legislators",
+        "search: Arizona legislator Facebook OR X post voter ID proof of citizenship Rep. Sen. Arizona 2026 campaign",
+        "search: Arizona legislature HB2806 SAVE program voter registration Hobbs veto House Democrats Senate Democrats statement",
+        "https://www.azleg.gov/legtext/57leg/1R/summary/H.SB1098_031325_FMAE.DOCX.htm",
+        "https://www.azleg.gov/legtext/57leg/1R/summary/H.SB1098_051525_VETOED.DOCX.htm",
+        "https://www.azleg.gov/legtext/57leg/1R/summary/H.SB1098_032725_HOUSE%20ENGROSSED.DOCX.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rachel Keshel\" Arizona state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rachel Keshel\" Arizona state representative campaign website issues abortion life reproductive rights; \"Rachel Keshel\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Rachel Keshel\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 8 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

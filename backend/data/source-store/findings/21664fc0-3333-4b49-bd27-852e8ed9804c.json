@@ -1,0 +1,890 @@
+{
+  "politician_id": "21664fc0-3333-4b49-bd27-852e8ed9804c",
+  "findings": [
+    {
+      "id": "729f1e67059f664e27d6b840352b68df80ed6ea736b41c82aa852cce044d1aa8",
+      "kind": "own-words",
+      "url": "https://drpanforcongress.com/home",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Dr. Pan is committed to keeping our communities safe and has taken on the NRA by fighting for common-sense gun safety laws. In Congress he’ll work to institute universal background checks and a ban on assault weapons.",
+      "note": "the person's own campaign site for the live 2026 race, in the third person",
+      "subjects": [
+        "background checks",
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/943920f0f725854d9730e4e7bc497fc8ee78b0b431280c949568d2f68e11bdf3",
+          "sha256": "943920f0f725854d9730e4e7bc497fc8ee78b0b431280c949568d2f68e11bdf3"
+        }
+      }
+    },
+    {
+      "id": "de9d12207716168522221fe75f0f43bf34ad629395a718742f0f1e49b0bf9327",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB918",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-918-2022",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB918 Portantino",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB918 Portantino, 2022-04-18: yea (tally 28–6); census gate: none.",
+      "subjects": [
+        "concealed-carry license without good-cause test, age 21, 16-hour training",
+        "list of places where licensees may not carry",
+        "firearm bans in airports, state buildings and near schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "552008db08e28a6f06573093b18cd0c6408570a87cf72897c0fb231c57199e06",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB880 Hall",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB880 Hall, 2016-05-19: yea (tally 24–14); census gate: none.",
+      "subjects": [
+        "assault weapon definition tied to fixed vs detachable magazines",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "881de4a75256a363fdaf4844d4b0e053554c298e41f01efbfa128b4e20138631",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB1446 Hancock",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB1446 Hancock, 2016-05-19: yea (tally 22–15); census gate: none.",
+      "subjects": [
+        "possessing a large-capacity magazine is an infraction from July 1, 2017",
+        "owners must remove, sell, destroy or surrender such magazines",
+        "exceptions for retired peace officers, museums, old firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b630d36f166d1a1aa81e0a067ab86a51f54c076a712cd91f75a14eeae5cb72d6",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB61",
+      "date": "2019-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-61-2019",
+      "act": "yea",
+      "motion": "Unfinished Business SB61 Portantino",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB61 Portantino, 2019-09-13: yea (tally 28–11); census gate: none.",
+      "subjects": [
+        "minimum age 21 to buy a semiautomatic centerfire rifle from a dealer",
+        "one handgun or semiautomatic rifle purchase per 30 days"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ac57f75d7bb7393a7cc054e7345193fd5693594db6ca8f652db214cc3af2886c",
+      "kind": "own-words",
+      "url": "https://www.protectabortionca.com/?p=582",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The AAPI Caucus is committed to ensuring the AAPI community has equal access to essential services, including health care like abortion and contraceptives, which is why we are proud to stand strong in our support of Proposition 1,",
+      "note": "Quote as California state senator on the caucus endorsing Proposition 1, the state abortion rights ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d6cec23c087f1cdd174e58876915289ade26d7c9de371b835d74770b8de158f1",
+          "sha256": "d6cec23c087f1cdd174e58876915289ade26d7c9de371b835d74770b8de158f1"
+        }
+      }
+    },
+    {
+      "id": "0b03ef22d17db629451950c506ca615cdc5973203410c198f138cde8678817a4",
+      "kind": "own-words",
+      "url": "https://www.protectabortionca.com/?p=582",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a physician, I know how important it is that medical decisions like abortion stay between a person and their provider, not driven by political agendas.",
+      "note": "Quote as California state senator in support of Proposition 1.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d6cec23c087f1cdd174e58876915289ade26d7c9de371b835d74770b8de158f1",
+          "sha256": "d6cec23c087f1cdd174e58876915289ade26d7c9de371b835d74770b8de158f1"
+        }
+      }
+    },
+    {
+      "id": "ef1c92b3c2b2df2eaa26c272f7452c2388e19fe83ac0a2c9b81f7bdd63012405",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-05-12",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "yea",
+      "motion": "Consent Calendar SB1137",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar SB1137, 2022-05-12: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "b9ad8203438da094b06b094863b832a01a834d036bc43360cd9133aef2c57654",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "yea",
+      "motion": "Unfinished Business SB1137 Gonzalez et al. Concurrence",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB1137 Gonzalez et al. Concurrence, 2022-08-31: yea (tally 25–10); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "8e09b7a21fad065c062d9f6638935ed3a92fb91cd2e2305823f7aa323cf2d128",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AJR29 Limón et al. By Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AJR29 Limón et al. By Jackson, 2018-03-05: yea (tally 27–5); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "30182dbea5ff641537f368a89d2b90ac5e1007520db5e47c86252a40f724d735",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR73",
+      "date": "2018-02-05",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-73-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR73 McGuire et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR73 McGuire et al, 2018-02-05: yea (tally 30–4); census gate: none.",
+      "subjects": [
+        "Urges permanent protection of the Pacific Outer Continental Shelf from new oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-73-2017.enrolled.txt",
+          "sha256": "469836ae81486d86284ee35953b33da894e7d960ae8e919061adac25491d2e17"
+        }
+      }
+    },
+    {
+      "id": "78f9df6157127979976bbd8418fd3e8c92607a0397f765d767ec3fda14d5b726",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2257",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2257-2021",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB2257 Boerner Horvath et a By Limón",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB2257 Boerner Horvath et a By Limón, 2022-08-25: yea (tally 32–6); census gate: none.",
+      "subjects": [
+        "Orders a cost study of voluntarily giving up producing offshore leases, with recommendations to advance the end of offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2257-2021.chaptered.txt",
+          "sha256": "e4860f0d4084ae011fda1b24816afab6f49674f63da48b85e62799ca04872b89"
+        }
+      }
+    },
+    {
+      "id": "7570df7c1baebdaa26bb76e41ece0bc99578a6e64f805a56b29aedd6e8cd8745",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB1314 Limón",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB1314 Limón, 2022-05-25: yea (tally 24–9); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "b37503a2067573119da6dd3dfec45fa5d2b0017e8d001afcef17e00b2eec6f06",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1775 Muratsuchi et al. By Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1775 Muratsuchi et al. By Jackson, 2018-08-28: yea (tally 26–9); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "ce0b83334d612f09461a589b5a753f23dc15a7a3257057426fcbf5dfbc622ba0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB834 Jackson et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB834 Jackson et al, 2018-05-30: yea (tally 24–8); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "5016d47a697b1f5e1bd401809b089c654c513e4cc94caa7177b9ab504096b9f0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "Unfinished Business SB834 Jackson et al. Concurrence",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB834 Jackson et al. Concurrence, 2018-08-29: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "7b4d35f3ef039f6f6a4e774d245a8ab37de02db0f8111d86b269ee21dc30e6a0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-07-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd AB1472",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd AB1472, 2017-07-03: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "d8e351360c708370e5b12afaec746230ebe87074cdcd236a8102398314ef8475",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR35",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-SR-35-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SR-35-2017 (LegiScan sponsor list): Relative to new Outer Continental Shelf oil and gas leasing in federal waters offshore California.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-35-2017.enrolled.txt",
+          "sha256": "10ba5f6893ebedd57848e967da4dfff4c605cc0c6c896492b90e7070de80c0c3"
+        }
+      }
+    },
+    {
+      "id": "23fe7cb0aabee424513eb7b045f64fdae187faad57aa79d7a2b91fe7136bafe2",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR35",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-35-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR35 Jackson et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR35 Jackson et al, 2017-05-04: yea (tally 29–5); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-35-2017.enrolled.txt",
+          "sha256": "10ba5f6893ebedd57848e967da4dfff4c605cc0c6c896492b90e7070de80c0c3"
+        }
+      }
+    },
+    {
+      "id": "4472d6b247b5604710ff46d1379d444e9d97994c532f1ecb598fce28545f3594",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1057",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1057-2019",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1057 Limón et al. By Stern",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1057 Limón et al. By Stern, 2019-09-10: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "Lets the state demand extra financial security from well operators based on risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1057-2019.chaptered.txt",
+          "sha256": "7bc1a55a090d838e82a5b64bb03014ce27e32579c0235f9484bd71353a632e5d"
+        }
+      }
+    },
+    {
+      "id": "20a31356ef728de47fe21eb32a7ce1bda1a8d0c84a30925327cc09209ae6cb8e",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1440",
+      "date": "2019-09-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1440-2019",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1440 Levine By Monning",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1440 Levine By Monning, 2019-09-03: yea (tally 27–11); census gate: none.",
+      "subjects": [
+        "replaces the regulator's duty to encourage oil and gas development with a duty of wise oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1440-2019.enrolled.txt",
+          "sha256": "8032a3799e9d518ba6d7e1bd37f4443f066f16f7403a375867ef38d589c087d5"
+        }
+      }
+    },
+    {
+      "id": "8e748a649fce49d441145a52565a9d1cb8b2d1e99d176a23ad0f82cb6d2a59ed",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-09-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB342 Muratsuchi et al. By Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB342 Muratsuchi et al. By Jackson, 2019-09-04: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "a01047ed4978e19dcfe9dc5904072ad3e201d6bba5265eb14cd8df64cbb824fb",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB188",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-188-2017",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd SB188 Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd SB188 Jackson, 2017-04-06: yea (tally 39–0); census gate: near-unanimous.",
+      "subjects": [
+        "bars new state tideland and submerged land leases that would increase oil or gas production from federal waters",
+        "bars lease renewals, extensions or changes that allow added production from federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-188-2017.amended-assembly.txt",
+          "sha256": "07d3d113d31921b1a5fcd68bda2c51954895047b81064b81659f236002248dce"
+        }
+      }
+    },
+    {
+      "id": "d22954a2d8a4340357d23d07ed1c85d616fc9c2881ac50f905b1e565e8cdfd60",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR51",
+      "date": "2017-07-20",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-51-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR51 McGuire et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR51 McGuire et al, 2017-07-20: yea (tally 26–7); census gate: none.",
+      "subjects": [
+        "Urges permanent protection of the Pacific outer continental shelf from new oil and gas leasing and supports the current ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-51-2017.enrolled.txt",
+          "sha256": "6d31f3a24b81800e20295345a26eab9b0b6a936096991ddf5ab08c33d264c5ae"
+        }
+      }
+    },
+    {
+      "id": "87c680f7a4f0d855b595903fb759a732157969e0470e0f286ad4793a7dd15e20",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201920200SB296",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "California Senate Bill 296 (2019), a bill to let people who have applied for asylum and may work in the country get state college grants",
+      "note": "ACT: voted Yes in the Senate on California Senate Bill 296 (2019), changes agreed 33 to 6. The text (https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201920200SB296): \"also provide eligibility to a noncitizen who has filed a designated application for asylum and has a valid employment authorization document and social security number\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "d47f596ee22f65a45469b25128564d03003fd28161a72d474a6737602aca5624",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1288/id/561009",
+      "date": "2016-08-24",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1288 (2016), California: Senate concurrence",
+      "note": "Passed the Senate 26 to 12. The bill would let cities, counties and school bodies adopt ranked-choice voting with the approval of their voters. The bill says: \"A municipal legislative body may submit to the registered voters an ordinance providing for the election of an officer of the city by ranked choice voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Richard Pan\" California Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 16 pages listed, 10 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richard Pan\" California Congress campaign website issues abortion life reproductive rights; \"Richard Pan\" California Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Richard Pan\" California Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 14 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Richard Pan\" California Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Richard Pan\" California Congress official campaign website issues priorities",
+        "search: \"Richard Pan\" California Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Richard Pan\" California Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.localcandidates.org/politicians/richard-pan/positions",
+        "https://www.localcandidates.org/politicians/richard-pan/about",
+        "https://www.ballotready.org/people/richard-pan-231f1341-8dfe-4ece-9acc-08314699eb66",
+        "https://bluevoterguide.org/district/CA/California_District_6/50765/638",
+        "https://ballotpedia.org/Richard_Pan",
+        "https://www.localcandidates.org/politicians/richard-pan",
+        "https://www.samliccardo.com/richard-pan-ca-06",
+        "https://www.givegreen.com/candidates/richard-pan",
+        "https://thefederalist.com/2026/10/05/the-weirdo-king-of-anti-parent-democrats-is-running-for-congress/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.855Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Richard Pan\" California Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
+    }
+  ]
+}

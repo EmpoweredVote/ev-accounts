@@ -228,6 +228,197 @@
           "sha256": "5fd01d1a09d8ce366cbd5257b50c2937d0029e8495690da7567930f79f4a2203"
         }
       }
+    },
+    {
+      "id": "87abaddc8c394071f014c5a1b1a5aa6ace6c589b7253aafa6217c5c9ab522c36",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H636/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-636-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd07b21f3c4b3df10c580dd4aeaac8a1ce7fc6ec76c9f7a01e424b3bccee878a",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H685/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-685-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87571d3a19ef96b9c435cf200914d959d74e74c39865b7271a529a47f50f4224",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H553/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-553-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -301,6 +492,76 @@
       "found": 0,
       "at": "2026-11-01T01:43:26.023Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Paul McMurtry\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul McMurtry\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Paul McMurtry\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul McMurtry\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 8 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Paul McMurtry Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:30:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul McMurtry\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul McMurtry\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://wtop.com/national/2026/06/massachusetts-house-passes-bill-safeguarding-libraries-from-book-bans/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

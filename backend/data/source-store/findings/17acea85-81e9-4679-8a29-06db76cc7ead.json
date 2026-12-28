@@ -359,6 +359,328 @@
           "sha256": "1f565c25910f93d1ee26080b0a6f9d8946f95b71f8450bdb7701b5e7166896e1"
         }
       }
+    },
+    {
+      "id": "b29177f6c6b5bac89f2b1efa055f48fad9b5239f836b8957cd79b2e26df0af21",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/991/Vote/SenateVote_h00991e1004.PDF",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "FL-H-991-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (27-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f50e5ef64bfff0477c5cb00cad883f4657e61d79e58e707c2064ca8ac36af71",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#29",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#29, 2025-04-23: yea (tally 37–1); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "03cef0d8b1c85a0c34b8890c6452fe969e0ec4fbdb1273cd5053b9bb095ad00c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1300",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-S-1300-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-S-1300-2025 (LegiScan sponsor list): Permits for Drilling, Exploration, and Extraction of Oil and Gas Resources.",
+      "subjects": [
+        "Requires a balancing test of environmental harm before permitting drilling near shores and fresh waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-S-1300-2025.introduced.txt",
+          "sha256": "bd5f8778c5b1702c87fbe72118958688b3608b67995e53674bc8b5196ea4f69c"
+        }
+      }
+    },
+    {
+      "id": "e5314445ecac44e96f1040341ab72a4a0270005992bc452db84afc284973fb08",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "nay",
+      "motion": "SB 300 Third Reading (passed as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, SB 300 Third Reading (passed as amended), 2023-04-03: nay (tally 26–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e1931544f59855a97a0709e2485213e5cd0be3a70cefb38b595053736f026bc1",
+      "kind": "own-words",
+      "url": "https://news.wfsu.org/wfsu-local-news/2022-10-03/loranne-ausley-corey-simon-square-off-before-lively-tiger-bay-crowd",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "She asked him if he thought President Biden had been legitimately elected.“The election is done, President Biden is the president and we are worse for it.” [Fineout: “But do you think he was legitimately elected?”] “The election is done, President Biden is the president and I believe we are the worse for it.”",
+      "note": "Answer at a candidate forum, asked twice whether Biden was legitimately elected. The bracketed line is the moderator's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T07:36:30.592Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c4854748b7bb7009aae2dce9292598e146558f9189fdef21334be1a9a90967cd",
+          "sha256": "c4854748b7bb7009aae2dce9292598e146558f9189fdef21334be1a9a90967cd"
+        }
+      }
+    },
+    {
+      "id": "0eba61240ea71d067a71b0fcbfe4a699e9ea8b388ae528e494d19f12a9bae072",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/560914-abortion-2020-among-differences-spotlighted-in-first-loranne-ausley-corey-simon-debate/",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "“I saw, like a lot of people saw, at the 11th hour where screen started going up at polling places and people didn’t want them to see their ballots being counted and all of these things that happen on Election Night, and then the national media gets out there and you all push this story that the Democratic Party sends you, and then folks are then put in a position to now have to choose, ‘Well, I don’t really believe the media but I guess I should believe them in this instance,'” Simon said. “It’s imperative that you all, as the media, tell the truth and not be so quick to be first but to be right, and that will restore our faith back in our election system, that will restore our faith in the media,” Simon continued. “But as long as you all come from a partisan position and you’re all looking to have your name at the top of the byline, our folks are going to continue to distrust the words that you put out there. And so the onus is on you all to tell the truth.”",
+      "note": "Said to a reporter after the same forum, on why the question was not answered with yes. \"Election Night\" is that of 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T07:36:30.592Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aef87c93921353c58fec8adb2be89ef1a7f21363eb12fc917358ccc3b884bb94",
+          "sha256": "aef87c93921353c58fec8adb2be89ef1a7f21363eb12fc917358ccc3b884bb94"
+        }
+      }
+    },
+    {
+      "id": "09de2b93521c742753ace534bd550c106574a9e3a4bda363bdbbf90645991326",
+      "kind": "own-words",
+      "url": "https://news.wfsu.org/wfsu-local-news/2022-10-03/loranne-ausley-corey-simon-square-off-before-lively-tiger-bay-crowd",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "But they continue to keep this policy open. And why is that? Well, the answer is very simple. The answer is because they need more voters,” he said. “They are looking for more people to come and vote in our elections, and that’s not what this should be about. This should be about the safety and welfare of those families and those children that are coming across, taking dangerous routes and putting themselves at great harm",
+      "note": "As a candidate for state senate, at a forum, asked about migrants flown to another state; on federal immigration policy.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T07:35:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c4854748b7bb7009aae2dce9292598e146558f9189fdef21334be1a9a90967cd",
+          "sha256": "c4854748b7bb7009aae2dce9292598e146558f9189fdef21334be1a9a90967cd"
+        }
+      }
+    },
+    {
+      "id": "677912ebf4d717b433b7423efdb1a72331defe4494594723e103a66b4c87ce16",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/560914-abortion-2020-among-differences-spotlighted-in-first-loranne-ausley-corey-simon-debate",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think the current law that’s been put in place, that 15 weeks, may be somewhere around about right, but I am for those concessions and I’m certainly — as my opponent just tried to paint me as extremist — I’m certainly not for locking moms up for the choices that they make,",
+      "note": "Quoted in debate on Florida's 15-week law and exceptions for rape and incest; page says debate was in the year the 15-week law was signed",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/aef87c93921353c58fec8adb2be89ef1a7f21363eb12fc917358ccc3b884bb94",
+          "sha256": "aef87c93921353c58fec8adb2be89ef1a7f21363eb12fc917358ccc3b884bb94"
+        }
+      }
+    },
+    {
+      "id": "cb65febbf8294e011436c6a3ea62676158e71929927050e06360da4d15225db6",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=236155",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "Banning abortions after 15 weeks of pregnancy “is somewhere about right,” Simon said.",
+      "note": "Debate remark reported in 2024 on a 15-week limit",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5fba572ec344a5a160fd5d9e6437cf4102c23d1532778853995fa9de46522ed6",
+          "sha256": "5fba572ec344a5a160fd5d9e6437cf4102c23d1532778853995fa9de46522ed6"
+        }
+      }
+    },
+    {
+      "id": "818d48dcb90981e90fa15795dee5cd082626c935a8845cb01e49d512f690e71b",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=236155",
+      "date": "2024-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "backed the 2022 15-week law; voted no on the 2023 six-week law (SB 300), per the report",
+      "note": "backed the 2022 15-week law; voted no on the 2023 six-week law (SB 300), per the report The page says: Simon supported a 15-week restriction on abortions passed by lawmakers in 2022 but was one of two Republican senators who voted against a 2023 law that prevents abortions after six weeks of pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fa4b95f7b0fa53310154638225fe819ad737f3f4a632a9576f0abcc056e8aec",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/672277-corey-simon-slams-dep-plan-to-allow-oil-drilling-near-apalachicola-river",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "It is unconscionable that efforts to drill for oil are happening at the same time that we are fighting for the revitalization of the Apalachicola Bay,",
+      "note": "Prepared statement in Florida Politics on a state permit for exploratory oil drilling near the Apalachicola River, as state senator.",
+      "subjects": [
+        "oil drilling permit",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c52fdfb20ba56b1fa6a0ad602eaef10a7c197dab0ff59076fdc8e20e8e4aa86",
+          "sha256": "3c52fdfb20ba56b1fa6a0ad602eaef10a7c197dab0ff59076fdc8e20e8e4aa86"
+        }
+      }
+    },
+    {
+      "id": "e5aa4caa7c136734751472b84bbc4fc76134948f36b631db6bdd761e22c68685",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/672277-corey-simon-slams-dep-plan-to-allow-oil-drilling-near-apalachicola-river",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "We cannot allow the actions of one irresponsible body to impact the limited precious natural resources that belong to the entire region.",
+      "note": "Prepared statement in Florida Politics on the oil drilling permit near the Apalachicola River, as state senator.",
+      "subjects": [
+        "oil drilling permit",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c52fdfb20ba56b1fa6a0ad602eaef10a7c197dab0ff59076fdc8e20e8e4aa86",
+          "sha256": "3c52fdfb20ba56b1fa6a0ad602eaef10a7c197dab0ff59076fdc8e20e8e4aa86"
+        }
+      }
+    },
+    {
+      "id": "a820eb57535c33edb6822125e479488bcbfa8eed0d638048236dc5a7e67e2000",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#3",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#3, 2023-05-03: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -387,6 +709,151 @@
       "found": 0,
       "at": "2026-11-15T02:06:10.084Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Florida Vote411 voter guide candidate voter ID photo identification answer legislature",
+        "search: Florida legislators SAVE Act proof of citizenship statement Florida Representative Senator",
+        "search: Florida proof of citizenship voter registration bill 2026 House Senate sponsor said",
+        "search: Florida vote-by-mail ID number requirement legislators quoted Carlos Guillermo Smith Jason Pizzo",
+        "search: Florida candidate questionnaire voter ID state house candidate 2024 Tampa Bay Times voter guide",
+        "search: Florida Democratic legislators SAVE America Act statement voters married women name change Florida",
+        "search: Florida Senate Ethics and Elections committee citizenship verification voter rolls Ileana Garcia Danny Burgess",
+        "search: Florida House elections bill noncitizen voting proof citizenship Rep. Alex Rizo OR Dean Black OR Jennifer Canady OR Linda Chaney",
+        "search: Florida Amendment noncitizen voting constitution Amendment 1 legislators quoted voter ID",
+        "search: Florida candidate forum debate voter ID mail ballots Florida House District candidates interview",
+        "search: Florida driver license number last four social security mail ballot request law legislators Gayle Harrell Tom Leek Debbie Mayfield",
+        "search: Florida lawmakers petition initiative signature citizenship verification HB 1205 OR HB 1381 OR SB 7050 voter",
+        "search: Florida House debate HB 991 poll tax by paperwork Democrats Rep. quoted student ID",
+        "search: Florida Senate floor vote SB 1334 Grall Driskell Osgood Book Davis debate citizenship voters",
+        "search: clickorlando 2026 voters guide Florida House district voter registration citizen-only voting candidate answer",
+        "search: news4jax voters guide 2026 Florida Senate OR House district candidates election integrity voter ID answer",
+        "search: Florida lawmaker op-ed SAVE America Act proof of citizenship state Rep. Senator Florida",
+        "search: Florida Democratic caucus press release HB 991 signed DeSantis Driskell Daley Tendrich Skidmore voter suppression",
+        "search: Florida Politics Persons-Mulicka Trabulsy Rizo Gossett-Seidman citizenship verification bill committee debate",
+        "search: Florida 2024 election bill HB 1381 election integrity voter ID mail ballots House debate Rep. quoted",
+        "search: Florida HB 1205 2025 elections bill proof of citizenship voter registration legislators said",
+        "search: Florida SB 7050 2023 voter ID mail ballot Senate debate Sen. Ileana Garcia Jason Pizzo",
+        "search: Florida HB 1205 2025 elections bill House floor debate Rep. Dems Republicans citizenship ID",
+        "search: Florida SB 7050 2023 election law voter ID mail ballot request driver's license number lawmakers",
+        "search: Florida legislature proof of citizenship constitutional amendment ballot measure voting citizens only 2026 lawmakers",
+        "search: Florida House bill proof of citizenship register to vote 2026 session Rep. Dean Black Rep. Jennifer Canady Sam Garrison",
+        "search: Florida SAVE Act Florida Democrats Carlos Guillermo Smith Fentrice Driskell proof of citizenship voter registration",
+        "search: Florida Senate Ethics and Elections committee voter citizenship verification bill Sen. Jennifer Bradley Danny Burgess testimony",
+        "search: Florida SB 7050 2023 Rep. Jackie Toledo OR Sen. Danny Burgess vote-by-mail ID bill",
+        "search: Florida voter ID law 2022 SB 524 election bill lawmakers debate photo ID polls",
+        "search: Florida student ID voting bill photo identification polling place Florida House 2025 2026 Rep. quoted",
+        "search: Florida Phoenix elections bill citizenship verification voter rolls House passes Democrats Republicans say",
+        "search: Florida Senate floor HB 991 Grall citizenship Sen. Tracie Davis Rosalind Osgood Lauren Book Shevrin Jones said",
+        "search: poll tax by paperwork Florida House HB 991 Rep. Driskell Dana Trabulsy debate",
+        "search: Florida HB 1381 2025 proof of citizenship Rep. Dean Black Jenna Persons-Mulicka committee Democrats Daryl Campbell Allison Tant",
+        "search: Florida Phoenix 2026 Senate passes citizenship election bill Sen. Grall Carlos Guillermo Smith Gaetz debate",
+        "search: Florida House Select Committee OR State Affairs committee HB 991 citizenship verification hearing representatives asked sponsor married women names",
+        "search: Florida lawmakers bills voter ID mail ballots driver license number last four digits 2021 SB 90 debate senators Ileana Garcia Ana Maria Rodriguez",
+        "search: Florida DeSantis signs HB 991 proof of citizenship statement legislators Persons-Mulicka Grall press release",
+        "search: Florida Democratic Caucus statement HB 991 voter suppression citizenship student ID Rep. Fentrice Driskell Senate Democratic Leader Lauren Book",
+        "search: Florida Senate Republican statement SAVE America Act proof of citizenship voter ID",
+        "search: Florida legislators op-ed voter ID photo ID polls Florida lawmaker column",
+        "search: Florida proof of citizenship voter registration bill 2026 sponsor quoted",
+        "search: Florida Democrats letter SAVE Act Smith Driskell Book voter ID",
+        "search: Florida mail ballot ID number driver license last four digits legislator press release",
+        "search: Florida HB 1205 citizenship verification voter registration House press release",
+        "search: Florida Senate Hooper Brodeur Grall Burgess elections bill citizenship statement",
+        "search: flsenate.gov newsroom elections voter citizenship ID senator",
+        "search: Florida Democratic Caucus statement voter suppression SAVE America Act",
+        "search: Florida lawmakers Daniels Chaney Black Trumbull voter ID citizenship post",
+        "search: Florida legislator newsletter constituents elections integrity citizenship 2026",
+        "search: Florida House elections bill 2026 passed noncitizen voting lawmakers said",
+        "search: Trabulsy voter citizenship bill statement House",
+        "search: Carlos Guillermo Smith HB 991 poll tax Senate floor debate",
+        "search: Florida Senate debate SB 1334 Osgood Davis Book Jones citizenship",
+        "search: Florida House debate HB 991 Driskell Tendrich Tant Campbell student ID",
+        "search: lawsuit Florida HB 991 NVRA plaintiffs legislators declaration amicus",
+        "search: Florida Senate Democrats statement DeSantis signs HB 991 Book",
+        "search: Florida lawmaker voter ID mail ballots 2025 bill Florida Phoenix",
+        "search: David Borrero SAVE Act Florida save our democratic elections"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Corey Simon\" Florida state senator asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://news.wfsu.org/wfsu-local-news/2022-10-03/loranne-ausley-corey-simon-square-off-before-lively-tiger-bay-crowd",
+        "opened by script: https://floridapolitics.com/archives/560914-abortion-2020-among-differences-spotlighted-in-first-loranne-ausley-corey-simon-debate/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:36:30.592Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Corey Simon\" Florida state senator campaign website issues abortion life reproductive rights; \"Corey Simon\" Florida state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Corey Simon\" Florida state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 8 opened, 9 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Corey Simon\" Florida state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Corey Simon\" Florida state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 3 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71001/race/11124/election/991 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71001/race/11124/election/1254 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

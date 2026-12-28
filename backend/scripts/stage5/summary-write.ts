@@ -26,8 +26,12 @@
  * transaction: SELECT each passed person's current reasoning/sources, append them to `old-context.jsonl`, then
  * `UPDATE ... WHERE politician_id, topic_id, season_id`. A person with no context row in the season is refused, except a
  * doesnt-fit person whose outcome the database records for this season and who has no answer for the topic in any
- * season: for them it INSERTs the blank answer (value 0) and the context row with the checked summary, needs
+ * season, or whose newest answer is already a blank (value 0; 2026-12-23): for them it INSERTs the blank answer (value 0) and the context row with the checked summary, needs
  * `--editor-id`, and records each pair first in `created-rows.jsonl` (ruling 2026-12-01). A summary never creates a seat.
+ * A bare site root never replaces the row's own precise link to that site, and a write that would leave a row with
+ * only bare roots is refused (lib/bareSource.ts; CI's PRIMARY_SITE_NO_PATH went red twice for one row). In the same way
+ * a plain Ballotpedia page never replaces the row's link to the survey section, and a seat is never left on plain
+ * Ballotpedia pages alone (CI's BALLOTPEDIA_ONLY, red for 11 hours on 2026-12-27).
  * Check-db (`--check-db`, no `--yes`): the same transaction and checks, then ROLLBACK; it writes no write-log file, but
  * like every run it writes the reports and appends any withheld summary to `one-person-cases.tsv`.
  * Withheld (spec 2026-12-11 section 6.4): when one Claude check passes a summary and the other fails it, and no other
@@ -50,6 +54,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
 import { checkAuto } from '../lib/autoYes.js';
+import { brokenSources, isBareRoot, keepPreciseSources, onlyPlainBallotpedia, wouldBecomeBare } from '../lib/bareSource.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 import { SummaryCheckSchema, agreementRate, missingChecks, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
@@ -339,7 +344,7 @@ export interface WriteResult { written: string[]; created: string[]; refused: { 
  * The write, in one transaction. Season re-checked inside (held FOR SHARE). Old reasoning/sources are selected for every
  * passed person and appended to old-context.jsonl before the first UPDATE. A person with no context row is refused,
  * except a `doesnt-fit` person (ruling 2026-12-01): when the database records that same outcome for this season and
- * the person has no answer for the topic in any season, the write creates their blank answer (value 0) and a context
+ * the person has no answer for the topic in any season (or their newest one is a blank), the write creates their blank answer (value 0) and a context
  * row carrying the checked summary, recorded first in created-rows.jsonl. A person with an older answer belongs to the
  * review queue; a summary never creates a seat. `commit: false` (--check-db) runs the same statements, writes no file
  * and ends in ROLLBACK.
@@ -360,22 +365,39 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
     if (pr.length !== 1) throw new Error(`season ${o.seasonId} pins topic "${o.topicKey}" ${pr.length} times, not once; nothing written`);
     const revisionId = pr[0].topic_revision_id as string;
 
-    const todo: { e: Evaluated; old: { reasoning: string | null; sources: string[] | null } }[] = [];
+    const todo: { e: Evaluated; sources: string[]; old: { reasoning: string | null; sources: string[] | null } }[] = [];
     const toCreate: Evaluated[] = [];
     for (const e of o.rows) {
       const pid = e.summary.politician_id;
       const { rows } = await q(
         'SELECT reasoning, sources FROM inform.politician_context WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
         [pid, topicId, o.seasonId]);
-      if (rows.length > 0) { todo.push({ e, old: rows[0] }); continue; }
       const refuse = (reason: string) => refused.push({ politician_id: pid, reason });
+      // A stored finding can carry a bare site root; never let it overwrite the precise link the row already has.
+      const sources = keepPreciseSources(e.summary.sources, rows[0]?.sources ?? null);
+      const broken = brokenSources(sources);
+      if (broken.length > 0) { refuse(`a source is not one plain address (${broken.join(' ; ')}); correct it in the finding and the summary`); continue; }
+      if (wouldBecomeBare(sources, rows[0]?.sources ?? null)) {
+        refuse(`every source is a bare site address (${sources.filter(isBareRoot).join(', ')}); cite the page or section that carries the words`);
+        continue;
+      }
+      if (e.summary.code_outcome === 'seated' && onlyPlainBallotpedia(sources)) {
+        refuse(`every source is a plain Ballotpedia page (${sources.join(', ')}); if the words are the person's own survey answer (check-survey-passages.ts), link the section: <page>#Campaign_themes. If not, cite the record behind it`);
+        continue;
+      }
+      if (rows.length > 0) { todo.push({ e, sources, old: rows[0] }); continue; }
       if (e.summary.code_outcome !== 'doesnt-fit') { refuse('no context row in the draft season (a summary never creates a seat)'); continue; }
       const { rows: or } = await q(
         'SELECT outcome FROM inform.topic_research_outcomes WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
         [pid, topicId, o.seasonId]);
       if (or[0]?.outcome !== 'doesnt-fit') { refuse(`no context row, and the database outcome for this season is ${or[0]?.outcome ?? 'missing'}, not doesnt-fit; write the code first`); continue; }
-      const { rows: ar } = await q('SELECT 1 AS n FROM inform.politician_answers WHERE politician_id = $1 AND topic_id = $2 LIMIT 1', [pid, topicId]);
-      if (ar.length > 0) { refuse('no context row, but the person has an answer for this topic in some season; that goes through the review queue'); continue; }
+      // @zero-scope: counts-blanks — a 0 is a blank voters already see. Only a rung needs the review queue: the queue
+      // itself writes nothing for a blank over a blank (stancePublishPolicy.decideBlank), which left these people with none.
+      const { rows: ar } = await q(
+        `SELECT a.value::float8 AS value, a.season_id = $3 AS in_draft
+           FROM inform.politician_answers a JOIN inform.seasons s ON s.id = a.season_id
+          WHERE a.politician_id = $1 AND a.topic_id = $2 ORDER BY s.number DESC LIMIT 1`, [pid, topicId, o.seasonId]);
+      if (ar.length > 0 && (ar[0].in_draft || Number(ar[0].value) !== 0)) { refuse('no context row, but the person has an answer for this topic in some season; that goes through the review queue'); continue; }
       if (!o.editorId) { refuse('no context row; creating the blank rows needs --editor-id <uuid>'); continue; }
       toCreate.push(e);
     }
@@ -392,12 +414,12 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
         topic_revision_id: revisionId, created: ['politician_answers', 'politician_context'],
       }) + '\n').join(''));
     }
-    for (const { e } of todo) {
+    for (const { e, sources } of todo) {
       const r = await q(
         `UPDATE inform.politician_context
             SET reasoning = $4, sources = $5::text[], summary_sha256 = $6, updated_at = now()
           WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3`,
-        [e.summary.politician_id, topicId, o.seasonId, e.summary.text, e.summary.sources, e.summary.sha256]);
+        [e.summary.politician_id, topicId, o.seasonId, e.summary.text, sources, e.summary.sha256]);
       if (r.rowCount !== 1) throw new Error(`UPDATE for ${e.summary.politician_id} changed ${r.rowCount ?? 0} rows; nothing written`);
       written.push(e.summary.politician_id);
     }

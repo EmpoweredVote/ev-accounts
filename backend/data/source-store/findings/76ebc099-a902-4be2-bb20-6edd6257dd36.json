@@ -1,0 +1,304 @@
+{
+  "politician_id": "76ebc099-a902-4be2-bb20-6edd6257dd36",
+  "findings": [
+    {
+      "id": "6fa2d2f908716af0dec9d3ccdffa4868b8a1d9bc85853b989f3cd21895d06563",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB5669/id/741849",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5669-2018",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (64-45).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "edaff24decfce54e306b9e04b304137352e047005a82f8ca1449d5ca81546367",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/SB0303/id/1110086",
+      "date": "2021-10-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-303-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (56-51).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f4a3e302b4cff266052842880f8ecf189e20b95625552355c36b1b9ec399a618",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 841",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 841, 2018-12-13: nay (tally 62–47); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de9d5ee27be509092cddc12aa232c6157a1d1db9670f8b06c2be72554854f2ba",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-5179",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5179-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-5179-2019 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act. TIE BAR WITH: SB 0623'19, HB 5180'19, SB 0624'19, HB 5181'19, SB 0625'19, HB 5182'19, SB 0626'19, HB 5183'19, SB 0627'19, HB 5184'19, SB 0628'19, HB 5185'19.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-5179-2019/MI-HB-5179-2019.introduced.txt",
+          "sha256": "0c73eef9b94f5d5db8d18c18193a2fee2b3adaf0f1dea82159a7ed64a304a6ea"
+        }
+      }
+    },
+    {
+      "id": "1b28c3b1380afc2eaa7b93bf555211669d3b08a53023a633bf1460d4174ee192",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-4474",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4474-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-4474-2019 (LegiScan sponsor list): Natural resources; gas and oil; hydraulic fracturing; require notice and an opportunity for a public hearing prior to authorizing. Amends secs. 1301 & 61525 of 1994 PA 451 (MCL 324.1301 & 324.61525)..",
+      "subjects": [
+        "Requires a local public hearing on request before a fracking permit or authorization is issued",
+        "Requires disclosure of whether a proposed well will be used for fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:24:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4474-2019.introduced.txt",
+          "sha256": "43d8014154e4c1e528f45831553f765a04ac06b544f8673092d1094f49c12b7b"
+        }
+      }
+    },
+    {
+      "id": "0b3172c9ad1043c69245bf0d0c4208f10756e806a7bcc94a66ac04b1bb384800",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 723",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 723, 2018-12-06: nay (tally 58–51); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "397455fb529d3c3db3452ee994d71f8f6fb36d65267fbc219cf11b12277e638f",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-21",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 1034",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 1034, 2018-12-21: nay (tally 56–49); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "d17498140d721d4495e976938c548b19457459bcad242ea6fa630d5c50637dca",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-HR-0250",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-250-2021",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 101",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 101, 2022-03-09: nay (tally 62–40); census gate: none.",
+      "subjects": [
+        "calls for policies that increase domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HR-250-2021.enrolled.txt",
+          "sha256": "283b13843c4b5b46c46d7f0ddbab032d4efa8dde4a078192d61553e0081f3ba8"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Wayne County Michigan \"proof of citizenship\" OR \"SAVE Act\" OR \"voter ID\" commission clerk Garrett Evans",
+        "search: Wayne County Commission resolution oppose proof of citizenship \"Michigan SAVE Act\" commissioners vote Kinloch Baydoun"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cara Clemente\" Wayne County Michigan asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cara Clemente\" Wayne County Michigan guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cara A. Clemente Wayne County Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:35:47.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cara Clemente\" Wayne County Michigan oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cara Clemente\" Wayne County Michigan candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48974/race/8537/election/799 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

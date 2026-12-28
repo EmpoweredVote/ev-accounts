@@ -19,6 +19,7 @@
  * NEVER spread into responses. Sensitive internal fields must never appear in any return value.
  */
 
+import { pool } from './db.js';
 import { supabaseAdmin } from './supabase.js';
 import { cache } from './cache.js';
 import { getSelectedTopics } from './compassService.js';
@@ -187,7 +188,8 @@ export async function getCandidateBySlug(slug: string): Promise<CandidateProfile
  * NOT cached — the invertedTopicIds parameter is caller-specific and would
  * require per-caller cache keys, negating the cache benefit.
  *
- * Inversion formula: invertedValue = 6 - value (maps 1<>5, 2<>4, 3=3).
+ * Inversion formula: invertedValue = rungs + 1 - value, from the topic's own number
+ * of rungs (five: 1<>5, 2<>4, 3=3; four: 1<>4, 2<>3).
  * Applied only when the topic_id is in the invertedTopicIds set.
  *
  * Returns null if no candidate with that slug exists (or is soft-deleted).
@@ -225,14 +227,27 @@ export async function getCandidateAnswers(
   if (answersError) throw new Error(answersError.message);
   if (!answersData || answersData.length === 0) return [];
 
+  // Rungs per inverted topic. Most topics have five; 2020-election has four from Season 3.
+  const rungCount = new Map<string, number>();
+  const toInvert = topicIds.filter((id) => invertedTopicIds.has(id));
+  if (toInvert.length > 0) {
+    const { rows } = await pool.query<{ topic_id: string; rungs: number }>(
+      `SELECT topic_id::text, count(*)::int AS rungs
+         FROM inform.compass_stances_current
+        WHERE topic_id = ANY($1::uuid[])
+        GROUP BY topic_id`,
+      [toInvert]
+    );
+    for (const r of rows) rungCount.set(r.topic_id, r.rungs);
+  }
+
   // Build answer objects with inversion applied — explicit whitelist
   return answersData.map((row) => {
     const topicId = row.topic_id as string;
     let value = row.value as number;
 
-    // Apply inversion: 6 - value (1<>5, 2<>4, 3=3)
     if (invertedTopicIds.has(topicId)) {
-      value = 6 - value;
+      value = (rungCount.get(topicId) ?? 5) + 1 - value;
     }
 
     const answer: CandidateAnswer = { topic_id: topicId, value };

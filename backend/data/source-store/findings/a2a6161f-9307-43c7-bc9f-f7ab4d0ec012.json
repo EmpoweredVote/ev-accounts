@@ -1,0 +1,213 @@
+{
+  "politician_id": "a2a6161f-9307-43c7-bc9f-f7ab4d0ec012",
+  "findings": [
+    {
+      "id": "02d726c9ea32eb5b13dea6deec4ceb87bdbef65b981313d3fa1d54d65f5a0cba",
+      "kind": "own-words",
+      "url": "https://www.northcarolinahealthnews.org/?p=57099",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Abortion is an issue that should be discussed in a doctor’s office between a patient and their doctor. There’s no room for the government in that conversation. Abortion is a medical procedure and should have been codified into law nationally long ago.",
+      "note": "Words from his campaign website, quoted by a health news outlet; says abortion should have been made national law",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64a06b6e3f997cfe9e5fbe26ecb2a4542b81f84f8ffa3756efeeb7d2bcfeffdd",
+          "sha256": "64a06b6e3f997cfe9e5fbe26ecb2a4542b81f84f8ffa3756efeeb7d2bcfeffdd"
+        }
+      }
+    },
+    {
+      "id": "ef69c2212464a7a5e818364407aa6bf2958a5af9c3dc0b1822096edc71e254d4",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/458470/episodes/19890825-2026-watauga-county-meet-the-candidates-chuck-hubbard-us-house-nc-5?t=0",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "We gotta make sure we have a secure border.",
+      "note": "Spoken at the 2026 Watauga County \"Meet the Candidates\" event, for the U.S. House race; transcript of the recording. The date is the day the recording was put online.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fbf13e9c3d5140e85e68678e2802441e5a89778f99f5bfff81733b191b9fe9a7",
+          "sha256": "fbf13e9c3d5140e85e68678e2802441e5a89778f99f5bfff81733b191b9fe9a7"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chuck Hubbard\" North Carolina Congress guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Chuck Hubbard\" North Carolina Congress abortion position ban weeks exceptions Roe viability: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 3 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 23 pages listed, 13 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chuck Hubbard\" North Carolina Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Chuck Hubbard\" North Carolina Congress official campaign website issues priorities",
+        "search: \"Chuck Hubbard\" North Carolina Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Chuck Hubbard\" North Carolina Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://hubbardforcongress.com",
+        "https://hubbardforcongress.com/about",
+        "https://www.branch.vote/questionnaire-response/670843ebc1a7d348df5ba03a",
+        "https://www.wsoctv.com/news/political-beat-candidate-guide-congress-district-5/YRUZJ6XYYBE5PEVENUTQ44IGLA/?outputType=amp",
+        "https://www.wsoctv.com/news/local/political-beat-candidate-guide-house-representatives-district-5/UVAAMSJOE5CBVKTXA55FRMRWPE/?outputType=amp",
+        "https://www.localcandidates.org/politicians/chuck-hubbard/positions",
+        "https://ballotpedia.org/Chuck_Hubbard",
+        "https://theappalachianonline.com/meet-the-candidates-2024-u-s-house-of-representatives/",
+        "https://branch.vote/races/2026-north-carolina-general-election-nc-state-us-representative-nc-congressional-5/candidates/chuck-hubbard",
+        "https://branch.vote/races/2024-nc-general-election-nc-state-us-representative-nc-congressional-5/candidates/chuck-hubbard",
+        "https://hubbardforcongress.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.848Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chuck Hubbard\" North Carolina Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    }
+  ]
+}

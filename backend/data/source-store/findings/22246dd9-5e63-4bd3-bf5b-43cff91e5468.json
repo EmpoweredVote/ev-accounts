@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:41:21.650Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75870968e9aef08f1b8606d2ed05a89122419b1c2d851761c169552d4e50d233",
+          "sha256": "75870968e9aef08f1b8606d2ed05a89122419b1c2d851761c169552d4e50d233"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:41:21.650Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75870968e9aef08f1b8606d2ed05a89122419b1c2d851761c169552d4e50d233",
+          "sha256": "75870968e9aef08f1b8606d2ed05a89122419b1c2d851761c169552d4e50d233"
+        }
       }
     },
     {
@@ -955,6 +963,255 @@
           "sha256": "7a13cdaf33d69ed17cc2d7aea4278996bf8aa0bb27f2a1e099ea98092a95b47b"
         }
       }
+    },
+    {
+      "id": "6cce130ff113f5a0f379c1140a55469e32c80cc2edb7bf2062bddfa1e6dc5830",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1700-1799/HB1746PS.pdf",
+      "date": "2020-06-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1746-2020",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2020-06-02: yea (tally 111–0); census gate: near-unanimous.",
+      "subjects": [
+        "Temporarily cuts oil and gas severance tax to 1.3 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:55:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1746-2020.comm-sub.txt",
+          "sha256": "80240a259eab28bea8b5f951e8449a48dbf607a705aa9de0b725a7dc16bb408f"
+        }
+      }
+    },
+    {
+      "id": "cff002441aa5e25c9283a6c928bbc1314df1cfa2514f937c8a1febbd3184f1d9",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HC/HC0039SG.pdf",
+      "date": "2021-03-10",
+      "date_precision": "day",
+      "instrument_id": "MS-HC-39-2021",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2021-03-10: yea (tally 122–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges the president to end the pause on offshore oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HC-39-2021.introduced.txt",
+          "sha256": "b65332e1a5c102bdb5afde6a0d3dfbf5c908482aab91e8336fc936234dc9d0bd"
+        }
+      }
+    },
+    {
+      "id": "555b70be615c843d7a563fad0c054538850a306cc94895f5fa16abbb3b72ab3a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0300-0399/HB0383SG.pdf",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-383-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2023-02-07: yea (tally 118–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled wells to 2028"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-383-2023.introduced.txt",
+          "sha256": "84457d583b86dc992e70830a16cdc0493cb366ba3bf2f80b0a03ec18a4f2490a"
+        }
+      }
+    },
+    {
+      "id": "727ead1e973fea625967f086cf5ad8868534277298e7985e0cc38b2ae579f526",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2024-03-27: yea (tally 120–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Adopt Conference Report, 2024-04-29: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "df5777529698e94cefea1b02c78174be9e5af16f2eef928ba6d937e93c1abea4",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0700-0799/HB0732PS.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-732-2019",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-02-13: nay (tally 81–36); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-HB-732-2019/MS-HB-732-2019.amended.txt",
+          "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
+        }
+      }
+    },
+    {
+      "id": "ce26821631304830c6e6faaf97d67a37e5b0e373d6fd35664d1d59604a43ff62",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-03-11",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-03-11: nay (tally 78–37); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "529deb67a74a06b360cd6b2df3a7cec18d556e0dcf7b4c358e77e630a1eec703",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2020-03-12: nay (tally 79–33); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8928526398ccb01f023e343619c4e1706e8bb9b9a39597dd82866ae82c4a1198",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850021.pdf",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Mississippi Senate Bill 2114 (2026), a bill to make it a felony to enter Mississippi \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: voted No in the House on Mississippi Senate Bill 2114 (2026), adopted 76 to 39. The text (https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2114SG.pdf): \"directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant […] Asylum under 8 USC § 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1053,6 +1310,157 @@
       "found": 0,
       "at": "2026-11-18T03:12:58.815Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Mississippi legislators voter ID mail ballot bill statement",
+        "search: Vote411 Mississippi candidate voter ID",
+        "search: Mississippi House member proof of citizenship voting bill SAVE Act statement",
+        "search: Mississippi Today candidate questionnaire voter ID legislature",
+        "search: Mississippi Free Press voter ID absentee ballot ID bill senator said",
+        "search: Mississippi Senate Elections Committee Chairman Hob Bryan Michael McLendon voter ID citizenship",
+        "search: Mississippi legislature 2025 2026 bill require ID absentee ballot driver's license number Rep.",
+        "search: Mississippi lawmakers react SAVE America Act proof of citizenship",
+        "search: Mississippi legislative candidate campaign website voter ID election integrity",
+        "search: Mississippi Legislative Black Caucus voter ID proof of citizenship statement Cheikh Taylor",
+        "search: Mississippi Clarion Ledger voter guide legislature candidates election ID",
+        "search: Mississippi Rep. Jansen Owen OR Dan Eubanks OR Jill Ford OR Brent Powell elections bill citizenship voter rolls",
+        "search: Mississippi SHIELD Act House debate Rep. Blackwell OR Bell OR Hobgood-Wilkes OR Tullos OR Mansell voter citizenship",
+        "search: Mississippi Senate SHIELD Act debate Senator Simmons Blount Chism voter citizenship poll tax",
+        "search: Mississippi legislators 2026 voter ID bill driver's license only HB 1251 sponsor",
+        "search: Mississippi Democrats lawmakers press conference election laws Experian inactive voters Legislative Black Caucus",
+        "search: Mississippi senators birth certificate access new voter law letter",
+        "search: Mississippi Free Press Mississippi governor signs SHIELD Act voter citizenship checks",
+        "search: Jackson Free Press candidate questionnaire legislature voter ID Mississippi House District",
+        "search: Mississippi voter ID Democrats legislator quoted House Mississippi Today 2025 2026 election bills roundup",
+        "search: Mississippi House Bill 1510 voter ID mail-in ballot legislators debate",
+        "search: Mississippi proof of citizenship voter registration bill Senate Hob Bryan Michael McLendon",
+        "search: Mississippi Initiative 27 voter ID 2011 legislators Bill Minor Haley Barbour photo ID",
+        "search: Mississippi Today voter ID absentee ballot bill House Elections Committee Jim Estrada",
+        "search: Mississippi Legislature 2025 absentee ballot ID number bill Senate Elections Committee Jeff Hulum Jeramey Anderson",
+        "search: Mississippi SAVE Act Michael Guest Trent Kelly Bennie Thompson statement proof of citizenship",
+        "search: Mississippi lawmakers citizenship verification voter rolls bill 2026 Senate passes",
+        "search: Mississippi Free Press voter ID ballot initiative restore legislators quoted",
+        "search: Mississippi Legislative Black Caucus voter ID bill Rep. Cheikh Taylor statement",
+        "search: Mississippi Senate Bill voter ID absentee Chism Simmons Blount election bill",
+        "search: Mississippi Legislature voter ID law 2026 session election bills died",
+        "search: Mississippi absentee ballot photo ID copy requirement bill Tullos Mansell Branning",
+        "search: Brent Powell HB 1510 citizenship voter rolls House debate Mississippi 2022 Democrats",
+        "search: Mississippi SB 2670 2024 Blount radical dangerous shameful election bill voter ID",
+        "search: Mississippi SHIELD Act House floor debate Sanford Summers Taylor poll tax",
+        "search: Mississippi election laws most restrictive lawmakers push for change Votebeat December 2026",
+        "search: Mississippi voter ID law legislators statement photo ID polls",
+        "search: Mississippi SAVE Act proof of citizenship legislators statement",
+        "search: Mississippi proof of citizenship to register bill House Elections Committee",
+        "search: Mississippi absentee ballot ID number requirement bill Senate Elections Committee McLendon England",
+        "search: Mississippi Legislative Black Caucus voter ID SAVE Act statement Cheikh Taylor",
+        "search: Mississippi Today voter ID proof of citizenship legislature 2026 quoted",
+        "search: Mississippi Free Press SAVE America Act voter registration citizenship lawmakers",
+        "search: Mississippi Hob Bryan / Derrick Simmons / David Blount voter ID absentee ballot ID",
+        "search: Mississippi secretary of state Watson proof of citizenship voter rolls legislators op-ed",
+        "search: Mississippi lawmaker newsletter press release voter ID election integrity citizenship verification",
+        "search: Mississippi Republican state senator op-ed noncitizen voting citizenship proof",
+        "search: Mississippi voter ID 2011 Initiative 27 legislators lawsuit",
+        "search: Mississippi senators seek easier birth certificate access under new voter law",
+        "search: Mississippi Democrats condemn passage of SHIELD Act poll tax quoted",
+        "search: Mississippi House SHIELD Act debate amendment voter citizenship floor",
+        "search: Don Hartness Mississippi voter ID or citizenship or elections",
+        "search: Mississippi lawmakers push for change election laws most restrictive Votebeat"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeffery Harness\" Mississippi state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeffery Harness\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Jeffery Harness\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeffery Harness\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 1 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jeffery Harness Representative Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:33:04.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeffery Harness\" Mississippi state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeffery Harness\" Mississippi state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46031/race/8340/election/1069 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

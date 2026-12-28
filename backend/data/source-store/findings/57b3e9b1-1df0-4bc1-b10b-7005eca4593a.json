@@ -59,6 +59,543 @@
           "sha256": "96f3d68e094e7438812650edc88a468959aa2048490e6a8299d390837cb09d12"
         }
       }
+    },
+    {
+      "id": "7092855bd6f23cfbb14f052524e05af8563b29106e901ad34792ea11b8a9a005",
+      "kind": "own-words",
+      "url": "https://dennyheck.com/2020/08/congressman-heck-on-trump-administrations-approval-of-anwr-oil-leasing-plan/",
+      "date": "2020-08-17",
+      "date_precision": "day",
+      "passage": "Last year I cosponsored the Arctic Cultural and Coastal Plain Protection Act, which would prohibit oil and gas leasing, development, production, and transportation in ANWR’s coastal plain. This crucial legislation passed the House in September. Unfortunately, it has not been taken up by the Senate.",
+      "note": "Statement from his campaign site (then a US House member) opposing the approved oil leasing plan for the Arctic refuge coastal plain; says he cosponsored a bill barring oil and gas leasing there, and that we should reduce dependence on fossil fuels.",
+      "subjects": [
+        "no oil and gas leasing in Arctic refuge coastal plain",
+        "keep refuge closed to drilling",
+        "reduce dependence on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9707887f6a9ef989abe4239d89e4ce7f020e8b7f0a45d4931094997553035270",
+      "kind": "own-words",
+      "url": "https://www.merkley.senate.gov/?p=6028",
+      "date": "2014-07-23",
+      "date_precision": "day",
+      "passage": "There is nothing to be gained by leasing the waters off the Pacific Northwest coast for oil and gas leasing; there is only tremendous and unnecessary risk.",
+      "note": "Joint letter to the federal ocean energy bureau, quoted in a Senate press release that lists him as a signer; urges excluding the Oregon and Washington planning area from offshore oil and gas lease sales.",
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no new offshore leases",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bee529eb25f4698951b6df6b0c22bb742c7581341d0351eebf1ed3ee49dff6b7",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/senator-murray-pacific-northwest-lawmakers-to-secretary-zinke-hands-off-our-coast/",
+      "date": "2018-02-01",
+      "date_precision": "day",
+      "passage": "We write to express our strong opposition to inclusion of Pacific Northwest waters in the Trump Administration’s National Outer Continental Shelf Oil and Gas Leasing Program for 2019-2024.",
+      "note": "Joint letter to the Interior Secretary, quoted in a Senate press release that lists him as a signer; calls for removing the Washington/Oregon planning area from the 2019-2024 offshore leasing program.",
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a1c0ec098cf9792099012ab1a023a8140e959d2cf1d15c383a6ee8dd218a3ec",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1326643",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "Transition off fossil fuels and towards more renewable and green energy.",
+      "note": "Answer in a campaign email sent in his name to the question of what needs to be done about climate change; general statement, nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "transition off fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bec32614f0d217a24cdf1b258ba3e80acca2ba8342b1929b2b83ff73d200cec5",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/817615",
+      "date": "2019-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (234-193).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "6e1127684d2dee755a0fed6cbb14db328fd43783827caca17e23ec389cf2782c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: nay (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "b5daf40488e02394535114eaa3c73c1b45c75d4bd4c90a0cc4bd80b766e816ed",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-05",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-03-05): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "0ab29cf79cd5d9050cf92216dc9b4f6f86779b6c2b6e04d31487b75049b7791e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/169",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-169-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-06",
+      "note": "co sponsor of US-HR-169-2017 (cosponsor 2017-01-06): HR 169 (115th Congress): West Coast Ocean Protection Act of 2017.",
+      "subjects": [
+        "Bans new oil and gas leases off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:46:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-169-2017.introduced.txt",
+          "sha256": "83980c1774bd9f3df7a57adcd46d4215468ff4de8036eafe60cb11366ae29d4e"
+        }
+      }
+    },
+    {
+      "id": "0fabfc65faf575ba4a9a4ef3532a01604ac784143e6b8ce5ac336d3b77f3fdf0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/310",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-310-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-21",
+      "note": "co sponsor of US-HR-310-2019 (cosponsor 2019-06-21): HR 310 (116th Congress): West Coast Ocean Protection Act of 2019.",
+      "subjects": [
+        "Permanently bans new oil and gas leases off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:25:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-310-2019.introduced.txt",
+          "sha256": "d85659f6ea06ccb85b213c5964eba653c11603d78740fa067e23ebfd3105fe89"
+        }
+      }
+    },
+    {
+      "id": "a6564d444c712f6f4c76d37c75cb149b1e23318eff7d248b4d48e0f68ca606d0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7876",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7876-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-10-01",
+      "note": "co sponsor of US-HR-7876-2020 (cosponsor 2020-10-01): HR 7876 (116th Congress): Polar Bear Cub Survival Act of 2020.",
+      "subjects": [
+        "Bans oil and gas activity within one mile of polar bear den habitat"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:38:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7876-2020.introduced.txt",
+          "sha256": "5aee3c97859779b85142c0a9f4010ecd441737e9c2628662d41cfdb7ea056485"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2efe7ce9483be108408bdb2ce74c127c343310dc624283ce055f04cb290bb13",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: nay (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2842ccc8f73c1dbbf6fb10855cbd19243e080005606d7ce012a414400bceefd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2975/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2975-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-2975-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-2975-2019/US-HR-2975-2019.introduced.txt",
+          "sha256": "54fd063e168ac98c4fecd049b770d8277ee00716c49c3864be2c95f91ad1fe52"
+        }
+      }
+    },
+    {
+      "id": "5c620604077e795e8a212b8d7c9c8f7e7ee53dc24984b3b20586dd0e901e79a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1322/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1322-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1322-2017 (LegiScan sponsor list): Women's Health Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1322-2017/US-HR-1322-2017.introduced.txt",
+          "sha256": "8569ae08fdac2a79e7b99c3fd573db4449c841817f1da2009c3c38aa156d7f37"
+        }
+      }
+    },
+    {
+      "id": "2861cb7e5b1f127f93b6de55704608719ee26195e9e93523850e3ce9a4da188a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB650/2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-650-2019",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 650 (2019), as a member of the U.S. House. In any state that asks for ID, voters could sign a sworn statement of who they are instead, and vote a regular ballot, in person or by mail. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury\". Also joined a",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d73576b41d1b75ad6d2ec1d0fa8dceb055e2043cdc60fdafcc69fb4ff83954e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB2854/2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2854-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 650 (2019), as a member of the U.S. House. In any state that asks for ID, voters could sign a sworn statement of who they are instead, and vote a regular ballot, in person or by mail. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury\". Also joined a",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -85,6 +622,98 @@
       "found": 0,
       "at": "2026-11-13T20:39:31.703Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no oil and gas leasing in Arctic refuge coastal plain",
+        "moving to clean energy",
+        "reduce dependence on fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Denny Heck\" oil gas drilling: only unrelated well and lease records, nothing on him",
+        "search 2 offshore drilling or oil and gas leasing Washington: found 2014 and 2018 delegation letters opposing Pacific coast leasing; both fetched",
+        "search 3 fracking or coal mining: nothing on him",
+        "search 4 energy issues: old House issues page (fetched, nothing on drilling), vote lead pages, vote-tracking pages and a statement list; the ANWR statement was found from this lead",
+        "search 5 fossil fuels, natural gas, coal mine statement: found a 2024 campaign email on moving off fossil fuels (fetched) and a 2019 letter on a British Columbia copper/gold mine (not fossil fuel, not saved)",
+        "search 6 site:ltgov.wa.gov drilling oil gas energy: nothing from the site; fetched ltgov.wa.gov home page, nothing on the subject",
+        "campaign site https://dennyheck.com: home and issues pages fetched, nothing on the subject; 2020 news release fetched",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/126058/denny-heck/29/energy (bot check)",
+        "Ballotpedia: not reviewed, no separate fetch; vote-tracking page ontheissues.org used as a lead only (Gulf of Mexico offshore study ban amendment, H.R. 5538, 2016, original roll call not fetched)",
+        "sponsor list: covered by bulk bill data (state); congress.gov not fetched, so his House sponsorship of the Arctic Cultural and Coastal Plain Protection Act is taken from his own release"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:59:23.501Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Denny Heck \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Denny Heck Washington 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Denny Heck \"2020 election\" interview OR debate",
+        "search: Lt. Gov. Denny Heck January 6 Capitol attack Trump election statement",
+        "search: Denny Heck lieutenant governor \"election\" Trump Big Lie OR \"stolen\" OR \"Capitol\" said Heck",
+        "blocked: https://votesmart.org/candidate/public-statements/126058/denny-heck/12/elections (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Denny Heck\" Lieutenant Governor \"voter ID\" OR \"photo ID\"",
+        "search: \"Denny Heck\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: \"Denny Heck\" voter ID sworn statement utility bill interview",
+        "https://www.congress.gov/116/bills/hr650/BILLS-116hr650ih.pdf",
+        "https://veasey.house.gov/media-center/press-releases/veasey-larsen-introduce-america-votes-act",
+        "https://ontheissues.org/House/Denny_Heck_Government_Reform.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Denny Heck\" Washington Lieutenant Governor asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Denny Heck\" Washington Lieutenant Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -12,7 +12,9 @@ own roll-call page and checked against it (`src/lib/stateRollCallEvidence.ts`).
 
 ```bash
 W=<work dir>          # a LOCAL folder outside the repo; it holds id_registry.json, name_overrides.json and extracts/
-# 1. The monthly dump: about 11 GB, no sign-in. Ask the runner before a download this size.
+# 0. Look first: the 2026-11 extracts of 32 states and Puerto Rico are in private storage, not on the Mac (list: scripts/legiscan/cache-copies.tsv).
+#    python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>   # then go to step 3
+# 1. Only for a state or month we do not hold. The monthly dump: about 11 GB, no sign-in. Ask the runner before a download this size.
 #    https://data.openstates.org/postgres/monthly/YYYY-MM-public.pgdump
 # 2. One state's rows -> $W/extracts/<YYYY-MM>/<st>/ (needs pg_restore 17: brew install postgresql@17; about 3 minutes)
 python3 -I scripts/stage5/openstates/extract.py <dump> ut $W
@@ -130,8 +132,9 @@ python3 -I scripts/stage5/openstates/coverage.py $W/extracts/2026-11/ut
 ```
 
 In the 2026-11 dump it names gaps in Utah (2025), Maryland (2023), Minnesota (2020 special sessions to 2021-2022),
-North Dakota (the 66th and 67th assemblies) and Nevada (the 80th, 81st and 84th sessions). Puerto Rico's extract is
-empty. It also prints each state's roll-call addresses, which is the page a state reader has to read.
+North Dakota (the 66th and 67th assemblies) and Nevada (the 80th, 81st and 84th sessions). Puerto Rico's
+2026-11 extract holds 23,736 bills (2009 to 2028); the copy stored on 2026-12-27 was empty, because the tool asked for
+`state:pr` and the dump files it under `territory:pr`, and was replaced on 2026-12-28. It has roll calls for 2017 to 2024 but no member votes. It also prints each state's roll-call addresses, which is the page a state reader has to read.
 
 `fetch-legislature-rollcalls.ts` reads the missing roll calls from the legislature's own site, **for the bills you
 name** (the ones the run's bill scan found; the tool knows no topic):

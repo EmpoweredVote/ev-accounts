@@ -239,6 +239,182 @@
           "sha256": "4d604309d947bc1259e5eda2f1c2b7226c4d0be500451b3fd4b33041a72708bd"
         }
       }
+    },
+    {
+      "id": "978cde363d2d94ae01634d505d9d8df999dad6c23ce0d2b3443647f918365b5c",
+      "kind": "record",
+      "url": "https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Since Donald J. Trump lost his reelection as President, GOP leaders, charlatans and alt-right grifters have pushed a false narrative that the presidential election was rigged against them.",
+      "act": "signed",
+      "motion": "Open letter: Omar Fateh and Jen McEwen on the violence at the U.S. Capitol, January 6, 2021",
+      "note": "Open letter of two senators, both named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/53ee1914fab1f564d8be00cd8fce9bb05579495bf947116e2b15d8a52947d60e",
+          "sha256": "53ee1914fab1f564d8be00cd8fce9bb05579495bf947116e2b15d8a52947d60e"
+        }
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f6fa1ab0f65c6f2b4212737c9c792b163a80303cd311438aaf9eb15d6b23808",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "nay",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: nay (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "d55dd5676eeeb011e6fd61528f39660edf6ff3111668132226df69c06e85492c",
+      "kind": "record",
+      "url": "https://www.foodandwaterwatch.org/wp-content/uploads/2021/04/Elected-Officials-Against-Fracking-4.13.21-formatted-letter.pdf",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "Ban the practice of fracking nationwide, effective no later than 2025.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President and Congress on fracking",
+      "note": "Signed as an elected official, named with the office held then. It asks for a national ban on fracking by 2025, no new fracking permits on federal land, and an end to wells within 2,500 feet of homes and schools.",
+      "subjects": [
+        "ban fracking",
+        "no wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda",
+          "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
+        }
+      }
+    },
+    {
+      "id": "ffc00f46296d4ee8955397106cace46438475e986196c9285e983f981b253eef",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62-Omar-Fateh.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that our incredible librarians and teachers have a good sense of what belongs in our public school libraries, and I trust them to do their jobs and adjudicate the texts they bring into our schools and libraries. One idea, is that parents who may take issue with certain texts or selections could bring their concerns to a panel for discussion. The State of Minnesota could require districts to have hearing panels composed of a combination of teachers and parents, evaluating the appropriateness of certain books that certain stakeholders may take issue with, and at what age those are appropriate or not.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 62.",
+      "subjects": [
+        "book challenges",
+        "review panel",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:02.763Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3e577aadd44d28ae39be3840e20006ee35e648bcff452ab3cd15f133f7a37cc",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62-Omar-Fateh.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that when big monied groups seek to apply pressure onto administrations to ban texts, districts, administrators, and school boards should not be allowed to ban books outright unless there is a fair hearing and there is a process.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 62.",
+      "subjects": [
+        "book bans",
+        "review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:02.763Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59201bec82f0846284cce880a25d70a41a77fa60bc418ffd06e423d0d2b89f89",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: yea (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -271,6 +447,142 @@
       "found": 0,
       "at": "2026-12-03T23:59:03.147Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Omar Fateh\" Minnesota state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 5 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Omar Fateh\" Minnesota state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/936747816269090816?topic=8"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Omar Fateh\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56639/race/11392/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56639/race/11392/election/981 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

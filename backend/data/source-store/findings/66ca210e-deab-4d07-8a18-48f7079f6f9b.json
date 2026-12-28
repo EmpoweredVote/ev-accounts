@@ -1271,6 +1271,668 @@
           "sha256": "340c166fe3fc1891d31da368cc2af33848661f748b1c6757143b7546a3ea5d47"
         }
       }
+    },
+    {
+      "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "yea",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: yea (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "d0ab92d4c95adc565a8b7173e42878fe0f4b4058df64e390b18a9480a38c147f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81928?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1099-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-15, sponsor list on file",
+      "note": "prime sponsor of AZ-SB-1099-2025 (introduced 2025-01-15, sponsor list on file): SB 1099 (2025 Arizona Regular Session): Sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1099-2025",
+          "sha256": "cff10a0db81af32e50d6d7cb101454686b019ba9442d0720931851086aed613d"
+        }
+      }
+    },
+    {
+      "id": "28e62a146933a0dcf2cc34ba865d1a6f33fec717f94b958a93ae9edcadf4bc23",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "prime sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
+    },
+    {
+      "id": "f4ab75601de1d0998aee943b5122c3e4f3a570e2955a15947a7b9eed968b69e6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81920?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1090-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-16, sponsor list on file",
+      "note": "prime sponsor of AZ-SB-1090-2025 (introduced 2025-01-16, sponsor list on file): SB 1090 (2025 Arizona Regular Session): Schools; libraries; explicit materials; classification.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/AZ-SB1090-2025",
+          "sha256": "2469e921fb83da49e4252cc979f92b9b3c0437817d6db8c7dd455f8474b10911"
+        }
+      }
+    },
+    {
+      "id": "c58665b5e59fb10ddc1198676087390debe90181cf1a1325d4a3e1aa51f4b308",
+      "kind": "record",
+      "url": "https://www.justsecurity.org/wp-content/uploads/2022/06/january-6-clearinghouse-nara-records-regarding-invalid-alternate-slate-elector-21-0174-FOIA.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "CERTIFICATE OF THE VOTES OF THE 2020 ELECTORS FROM ARIZONA WE, THE UNDERSIGNED, being the duly elected and qualified Electors for President and Vice President of the United States of America from the State of Arizona, do hereby certify the following:",
+      "act": "signed",
+      "motion": "Signed: Certificate of the Votes of the 2020 Electors from Arizona (Trump-Pence electors)",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.220Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6",
+          "sha256": "af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6"
+        }
+      }
+    },
+    {
+      "id": "44d009e208b86e3c9b501517255fa748b38388697d431a51c9df619a25ce231e",
+      "kind": "record",
+      "url": "https://wendyrogers.org/wp-content/uploads/2021/11/MFR-Election-Integrity-Statement-v6.pdf",
+      "date": "2021-11-23",
+      "date_precision": "day",
+      "passage": "If it is shown that either Joe Biden would receive fewer than 270 tallied electoral votes, or Donald Trump would receive more than 270 electoral votes, then we call for the US House of Representatives to convene and vote per the US Constitution by means of one vote per state to decide the rightful winner of the election in accordance with the constitutional process of choosing electors.",
+      "act": "signed",
+      "motion": "Signed: Letter from State Legislators to the American People Reference the 2020 Election",
+      "note": "Signed paper, dated 2021-11-23; the same text was read once for every signer. It also says: then it is clear that certification of many electors was improperly rendered in January 2021 of the November 2020 United States presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.220Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f578ff15c1815500fa9428e275a6ed8e2654d84cfe03945cff39309de09951ba",
+          "sha256": "f578ff15c1815500fa9428e275a6ed8e2654d84cfe03945cff39309de09951ba"
+        }
+      }
+    },
+    {
+      "id": "efa6f05862798fb0b164ff175dcb82845a0b5b8104cbe30cd4297a5f0850f8f5",
+      "kind": "own-words",
+      "url": "https://roselawgroupreporter.com/?p=113581",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Hoffman, in the letter, asked Pence to “seek clarification from the Arizona legislature as to which slate of electors were proper and accurate.”",
+      "note": "Jake Hoffman, in his letter to Pence and in the elector document he signed. Report on Hoffman's Jan 5 2021 letter asking Pence not to count Arizona's electoral votes; may quote the letter",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ff5938c170c778b1fc83793d751260e59cc4aa2fb787f1681c2f3f1676ecfedd",
+          "sha256": "ff5938c170c778b1fc83793d751260e59cc4aa2fb787f1681c2f3f1676ecfedd"
+        }
+      }
+    },
+    {
+      "id": "82c265f54a001ac40f97705eff7af9c4357a37aff889170c68d6742148323780",
+      "kind": "record",
+      "url": "https://roselawgroupreporter.com/?p=113581",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "The day before rioters stormed the U.S. Capitol, an Arizona lawmaker, who had signed a document falsely asserting he was one of the state’s presidential electors, sent a letter to Vice President Mike Pence asking him to not accept the state’s official electoral votes.",
+      "act": "signed",
+      "motion": "On the 2020 presidential result: He signed a document falsely asserting he was one of Arizona's presidential electors, and on Jan. 5, 2021 sent Vice President Pence a letter asking him not to accept the state's official electoral votes.",
+      "note": "What the page reports they did: He signed a document falsely asserting he was one of Arizona's presidential electors, and on Jan. 5, 2021 sent Vice President Pence a letter asking him not to accept the state's official electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ff5938c170c778b1fc83793d751260e59cc4aa2fb787f1681c2f3f1676ecfedd",
+          "sha256": "ff5938c170c778b1fc83793d751260e59cc4aa2fb787f1681c2f3f1676ecfedd"
+        }
+      }
+    },
+    {
+      "id": "4516da992615b6a989706d2c8e370ce9aee2cf32dadeae5f6a8c0f48f6d54f1c",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/arizonas-trump-supporters-refuse-detail-220514931.html",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "\"In unprecedented times, unprecedented actions occur,\" he said.",
+      "note": "Jake Hoffman, in an interview and in the elector document he signed. News story on the alternate elector slate Hoffman signed; may quote his answers",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0",
+          "sha256": "fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0"
+        }
+      }
+    },
+    {
+      "id": "eec6c44b68e7ce8ccd125e2dfbc5d8a7e84b443d8c74c4526cffaa8ec83adb1d",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/arizonas-trump-supporters-refuse-detail-220514931.html",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "\"Which is why we felt it appropriate to provide Congress and the vice president with dueling options,\" Hoffman said.",
+      "note": "Jake Hoffman, in an interview and in the elector document he signed. News story on the alternate elector slate Hoffman signed; may quote his answers",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0",
+          "sha256": "fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0"
+        }
+      }
+    },
+    {
+      "id": "ea0731774822dec81a38bc5bb3ea943a5765ee5ede9685ce37208ea78245fbf6",
+      "kind": "record",
+      "url": "https://news.yahoo.com/arizonas-trump-supporters-refuse-detail-220514931.html",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "On Dec. 14, 2020, a group of prominent Republicans, including the party's chair, Kelli Ward, former lawmaker Anthony Kern and incoming legislator Jake Hoffman signed a document declaring themselves the state's electors, in favor of Trump.",
+      "act": "signed",
+      "motion": "On the 2020 presidential result: He signed a document on Dec. 14, 2020 declaring himself one of Arizona's electors in favor of Trump, saying the election was still being litigated and that it was appropriate to give Congress and the vice president dueling options.",
+      "note": "What the page reports they did: He signed a document on Dec. 14, 2020 declaring himself one of Arizona's electors in favor of Trump, saying the election was still being litigated and that it was appropriate to give Congress and the vice president dueling options.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0",
+          "sha256": "fc42a02f8abbd64f45b9a54f19271a99e69531aff3f1b9811f0283b253b51ff0"
+        }
+      }
+    },
+    {
+      "id": "afb0b76c44a752f839622d170b3735dcd960cac4c64286ba7f06756563df8007",
+      "kind": "record",
+      "url": "https://news.yahoo.com/11-republicans-affirmed-donald-trump-130058456.html",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "On Jan. 5, 2021, Hoffman sent a letter to Vice President Mike Pence asking him not to accept the state's official electoral votes.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He sent Vice President Pence a letter on Jan. 5, 2021 asking him not to accept Arizona's official electoral votes.",
+      "note": "What the page reports they did: He sent Vice President Pence a letter on Jan. 5, 2021 asking him not to accept Arizona's official electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d4e1dbc85a924edb1891208a240e2a892c561c3bce4ee8f1089eddf52ad4bc2d",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/jake-hoffman-fake-elector-freedom-130210977.html?fr=sycsrp_catchall",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Last year, for example, he bashed former House Speaker Rusty Bowers as a \"tyrant\" who didn't believe 2020 election conspiracies weren't backed by \"mountains of evidence\" and whose \"lunacy\" was dividing Republicans.",
+      "note": "Jake Hoffman, quoted in fragments criticizing Rusty Bowers. Profile of Hoffman that may quote his statements on the 2020 result",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d875d31432d007d0d1f5f0691c6dc0e6cde6a090a9a0adcf2d6ec15cc901592",
+      "kind": "record",
+      "url": "https://news.yahoo.com/jake-hoffman-fake-elector-freedom-130210977.html?fr=sycsrp_catchall",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "His high profile and his intense focus on 2020 election issues could also cause some personal trouble for him: He's a likely target of Democratic state Attorney General Kris Mayes' office as one of 11 Republicans who, as \"alternate electors,\" engaged in a coordinated multistate plan to try to flip the 2020 election for then-President Donald Trump,",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He was one of 11 people who acted as \"alternate electors\" in a plan to try to flip the 2020 election for Trump.",
+      "note": "What the page reports they did: He was one of 11 people who acted as \"alternate electors\" in a plan to try to flip the 2020 election for Trump.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eaaa4ad7c59b6f14ff65c008d4975f64bf6ffdfa1365d000b9ee68b7a33e73ee",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-06-12: yea (tally 16–11); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "2d99de8b1014951e0d22c20f5d4a2ca49268a4ae318451a8275f8af802ea870d",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82850",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCR-1018-2025",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2025-03-06: yea (tally 17–9); census gate: none.",
+      "subjects": [
+        "Supports disposal of federal BLM lands, citing limits on mining and energy development",
+        "Opposes the federal 30x30 land conservation goal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:28:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCR-1018-2025.engrossed.txt",
+          "sha256": "ea84022352ae10f0481bfc32d63a4ca73a691b1626cbc93548151c98738a7f75"
+        }
+      }
+    },
+    {
+      "id": "c1851ccd13006e227363a9fa2666656f8219078a289ce7e236ca6ba54744b7a7",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-03-10: yea (tally 16–13); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "3047f04a97fad23dd4bc1bd00d0a0e8efc668c94921535662c10393b09a6a1ed",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-06-12: yea (tally 28–0); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2eb9e019aad45efa7f2afc7c9a2fa7d5166d2ce4cf5ce48b5cc73ab4eb407993",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75305",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2650-2021 (LegiScan sponsor list): Abortion prohibition; licensure repealed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2650-2021/AZ-HB-2650-2021.introduced.txt",
+          "sha256": "5226a104d131467a6bb6d4aa671cbaa2709333b5a07c2ac8643e311796dead21"
+        }
+      }
+    },
+    {
+      "id": "c3662aa7cc3e344993dcd772d1b34a9e013d8a8ba37fca96f47c5bc44d141413",
+      "kind": "own-words",
+      "url": "https://www.azsenaterepublicans.gov/press-releases/katie-hobbs-again-vetoes-legislation-to-keep-arizona-communities-safe-from-criminal-illegal-aliens",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "passage": "Arizonans have long suffered under the callous and inhumane open-border policies promoted and enforced by Joe Biden, Kamala Harris, Alejandro Mayorkas, and Katie Hobbs",
+      "note": "Senate party press release quoting him on governor's veto of SB 1088",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/67b09922db7881cae2b568aed488e93bca79a04aadc90a367cd055c598bc8513",
+          "sha256": "67b09922db7881cae2b568aed488e93bca79a04aadc90a367cd055c598bc8513"
+        }
+      }
+    },
+    {
+      "id": "317538ec95a6673a6bb61bf39c05a1222c6887e9264f07e5327f0487cf1fe7e1",
+      "kind": "own-words",
+      "url": "https://www.azsenaterepublicans.gov/press-releases/katie-hobbs-again-vetoes-legislation-to-keep-arizona-communities-safe-from-criminal-illegal-aliens",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "passage": "but she remains committed to her radical ideology of open borders and appeasement for cartels.",
+      "note": "Same press release, on the governor's stance",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/67b09922db7881cae2b568aed488e93bca79a04aadc90a367cd055c598bc8513",
+          "sha256": "67b09922db7881cae2b568aed488e93bca79a04aadc90a367cd055c598bc8513"
+        }
+      }
+    },
+    {
+      "id": "244ead2dfa86e8a823313f7c28547ff6300c342c4b038177e58d950afc784bd8",
+      "kind": "own-words",
+      "url": "https://coppercourier.com/news/immigration/video/hoffman-ortiz-clash-over-immigration-comments-at-arizona-capitol/",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "we’ve had millions of illegals invade this country,",
+      "note": "Copper Courier video item quoting him in floor exchange on immigration",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3d558f9f96ea3fb2e3d79bc66a937ec8a83480937e5cfb6f93d92a4704f003ed",
+          "sha256": "3d558f9f96ea3fb2e3d79bc66a937ec8a83480937e5cfb6f93d92a4704f003ed"
+        }
+      }
     }
   ],
   "searches": [
@@ -1363,6 +2025,102 @@
       "found": 0,
       "at": "2026-11-11T04:05:13.369Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.220Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Arizona lawmakers candidates whether Joe Biden legitimately won 2020 election",
+        "search: Arizona legislators letter lawsuit resolution 2020 election result electors",
+        "search: Arizona legislative candidates voter guide questionnaire 2020 election",
+        "search: Jake Hoffman Arizona \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Jake Hoffman Arizona \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "search: Jake Hoffman letter Pence January 5 2021 electoral votes Arizona legislators said",
+        "opened by script: https://roselawgroupreporter.com/?p=113581",
+        "opened by script: https://news.yahoo.com/arizonas-trump-supporters-refuse-detail-220514931.html",
+        "opened by script: https://news.yahoo.com/11-republicans-affirmed-donald-trump-130058456.html",
+        "opened by script: https://www.inkl.com/news/arizona-republican-dodges-questions-on-fake-electors-letter-saying-trump-won",
+        "opened by script: https://news.yahoo.com/jake-hoffman-fake-elector-freedom-130210977.html?fr=sycsrp_catchall",
+        "opened by script: https://azpm.org/s/98582-arizona-grand-jury-indicts-11-republicans-who-falsely-declared-trump-won-the-state-in-2020/"
+      ],
+      "found": 8,
+      "at": "2026-12-23T16:16:35.623Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jake Hoffman\" Arizona state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jake Hoffman\" Arizona state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/52592/race/9838/election/980"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jake Hoffman\" Arizona state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 2 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/52592/race/9838/election/904 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52592/race/9838/election/980 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1,6 +1,78 @@
 {
   "politician_id": "fd08206e-2055-41d0-a320-4b2bada8d55b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cac9755c225b868f4e8d6305f4be704b809ab20a33c9cd1ef56f2a593d93c9ce",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2018/06/08/guns-for-self-defense-by-10-year-olds",
+      "date": "2018-05",
+      "date_precision": "month",
+      "passage": "When seconds count, the police are minutes away,",
+      "note": "State Board of Education member at May 9 board meeting, on guns for self-defense in a 4th-grade health standard",
+      "subjects": [
+        "gun rights",
+        "self-defense"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e436e551d63e81aaf74a83eb02818f316ed0be5cca98f3f580bd73aecddc4f66",
+          "sha256": "e436e551d63e81aaf74a83eb02818f316ed0be5cca98f3f580bd73aecddc4f66"
+        }
+      }
+    },
+    {
+      "id": "446c5737b8306b4d2a9e1ea280837b25580321262ee0226f54b138caeeee1811",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2018/06/13/gun-self-defense-in-4th-grade-no-says-colorado-education-board",
+      "date": "2018-06-13",
+      "date_precision": "day",
+      "passage": "This chronic fear of the unknown, if parents understand proper use and instruct children in proper use, the evils are not likely to occur,",
+      "note": "State Board of Education member at June 13 meeting, on gun content in the health curriculum",
+      "subjects": [
+        "gun safety education"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72da36777a383ac1fc2a4c02c5a56f369cbad82308391193593e122a29722e1c",
+          "sha256": "72da36777a383ac1fc2a4c02c5a56f369cbad82308391193593e122a29722e1c"
+        }
+      }
+    },
+    {
+      "id": "90eea3a28783b244ceb162912f4d94ce490653ce2a83abfa1a3023a0b2f3866a",
+      "kind": "record",
+      "url": "https://www.koaa.com/news/2018/06/13/co-board-of-education-rejects-proposal-to-have-students-discuss-gun-benefits/",
+      "date": "2018-06-13",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "State Board of Education vote on health standards lacking the proposed gun self-defense benefits language",
+      "note": "State Board of Education vote on health standards lacking the proposed gun self-defense benefits language The page says: Republicans Joyce Rankin of Carbondale and Steve Durham of Colorado Springs joined Scheffel in voting \"no\" on the gun language.",
+      "subjects": [
+        "gun safety education",
+        "vote"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +98,107 @@
       "found": 0,
       "at": "2026-11-19T03:15:10.499Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Steve Durham Colorado State Board of Education voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://ivoterguide.com/candidate/65874/race/17648/election/950"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Durham\" Colorado State Board of Education Member, District 5 asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 9 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steve Durham\" Colorado State Board of Education Member campaign website issues abortion life reproductive rights; \"Steve Durham\" Colorado State Board of Education Member candidate questionnaire voter guide answers abortion exceptions weeks; \"Steve Durham\" Colorado State Board of Education Member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Steve Durham State Board of Education Member Colorado 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:48:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Steve Durham Colorado State Board of Education Member campaign website issues abortion; Steve Durham Colorado candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education Member Steve Durham of Colorado said about abortion?); 18 pages listed or crawled, 9 opened, 4 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steve Durham\" Colorado State Board of Education Member candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/65874/race/17648/election/950 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65874/race/17648/election/873 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

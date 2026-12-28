@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:21:40.247Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3cf343b9adfedd7423524f95becc5c916657ab34dd74e14678da54d6f551f835",
+          "sha256": "3cf343b9adfedd7423524f95becc5c916657ab34dd74e14678da54d6f551f835"
+        }
       }
     },
     {
@@ -147,7 +151,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:12:17.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/91581381a84c32488a9055b441a15a1ac9e36b02734cd2561b7fa8bc786e8b2f",
+          "sha256": "91581381a84c32488a9055b441a15a1ac9e36b02734cd2561b7fa8bc786e8b2f"
+        }
       }
     },
     {
@@ -235,6 +243,251 @@
         "fetched_at": "2026-11-14T14:12:17.608Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3d4a6f04dfb82de18d2ef234f4f61c205dbbfb692f28427a921e204b2b710565",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-239/425352/20260923131820261_Final%20-%20Mullin%20v.%20Refugee%20and%20Immigrant%20Center%20for%20Education%20Amicus.pdf",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "passage": "Whether Presidential Proclamation No. 10,888, 90 Fed. Reg. 8333 (Jan. 29, 2025), and its implementing guidance—which suspended the entry of certain aliens and precluded their access to statutory provisions that would enable their continued presence in the country, including asylum—are lawful.",
+      "act": "signed",
+      "motion": "Brief of Iowa and 21 other states supporting review, Mullin v. RAICES, U.S. Supreme Court No. 26-239",
+      "note": "Listed by name as an attorney general on the brief. The states support the January 2025 proclamation and object that a person who crosses in defiance of it still gains protections that delay removal. The brief never says asylum claims at official crossings should stop.",
+      "subjects": [
+        "ending asylum for people who cross the southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/09ac1b323a8c1640ad15b2f57f4093717abd3b482a2823516d120656ab9616f5",
+          "sha256": "09ac1b323a8c1640ad15b2f57f4093717abd3b482a2823516d120656ab9616f5"
+        }
+      }
+    },
+    {
+      "id": "88920bcd592e5c5034de636590d556124c37216e243556e15fbd0dc4e4da2584",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250708210042/https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "And ending mistakes like the Jewell Moratorium shows that America is no longer content to squander its coal-driven energy superiority.",
+      "note": "Joint letter to the President, signed by two people only: the Attorneys General of West Virginia (John B. McCuskey) and Kentucky (Coleman). It thanks the President for the coal executive orders of the day before. The address no longer opens; archive.org holds a copy of 2025-07-08.",
+      "subjects": [
+        "coal leasing",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 7 (archived copy, signers read)",
+        "fetched_at": "2026-12-24T21:05:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1",
+          "sha256": "39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1"
+        }
+      }
+    },
+    {
+      "id": "2598876fe0b4cd0ebeeb23667a236b93d3936a8b32e492be6947e3283724d90c",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250708210042/https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Your executive order “reinvigorating America’s beautiful clean coal” promises to reverse course on the past administration’s destructive anti-coal policies.",
+      "note": "Same letter of two Attorneys General (McCuskey and Coleman), on the executive order on coal. The address no longer opens; archive.org holds a copy of 2025-07-08.",
+      "subjects": [
+        "coal production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 7 (archived copy, signers read)",
+        "fetched_at": "2026-12-24T21:05:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1",
+          "sha256": "39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1"
+        }
+      }
+    },
+    {
+      "id": "f6616edf97ef2887d722271960819237c27409d22fe93c014e214763119af629",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/ky-ag-candidates-on-abortion-zorbd3",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I also believe and feel very strongly that these women that are pregnant via rape and incest, these are crime victims.",
+      "note": "Spoken to a TV outlet as read on a public TV program, about rape and incest exceptions to the state ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7ec2f9406b4283dc778275d1a936e68892273a9725f46de0d239cd548e1f6f1b",
+          "sha256": "7ec2f9406b4283dc778275d1a936e68892273a9725f46de0d239cd548e1f6f1b"
+        }
+      }
+    },
+    {
+      "id": "0318c6f5de8bf3090936cf084bf72f230af6eeb8e520c4a1b7f06417a60096fa",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/ky-ag-candidates-on-abortion-zorbd3",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "So while I will enforce the law as passed by the General Assembly, that's the job. I am pro-life, but I support the exceptions for rape and for incest to not retraumatize these women. And I would ask, calling the general Assembly to take a hard look at that issue.",
+      "note": "Spoken to a TV outlet as read on a public TV program, while a candidate for attorney general, on exceptions to the state ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7ec2f9406b4283dc778275d1a936e68892273a9725f46de0d239cd548e1f6f1b",
+          "sha256": "7ec2f9406b4283dc778275d1a936e68892273a9725f46de0d239cd548e1f6f1b"
+        }
+      }
+    },
+    {
+      "id": "84a487d912ab0ea7bd71da7761c1621f018e7875e225022a15b907cbeec7eec6",
+      "kind": "own-words",
+      "url": "https://linknky.com/elections/2023/10/06/gop-attorney-general-candidate-supports-exceptions-to-kentuckys-abortion-ban-for-rape-incest/",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "After listening to prosecutors, crime victims and my family, I made a statement that I believe the law should be amended to include exceptions for rape and incest in addition to the existing exception for life and health of the mother",
+      "note": "A written statement to a newspaper as nominee for attorney general, October 2023. Kentucky law then banned nearly all abortions, with an exception for the life and health of the woman and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/88af1c0ae1f1f702aeed44a74d0f906a1a80e265aa129c510319205711a636ab",
+          "sha256": "88af1c0ae1f1f702aeed44a74d0f906a1a80e265aa129c510319205711a636ab"
+        }
+      }
+    },
+    {
+      "id": "f31a8ae17d69154d3fa4a5a354e999f24c22ae2013085e6a063b2bda34e00c5d",
+      "kind": "own-words",
+      "url": "https://linknky.com/elections/2023/10/06/gop-attorney-general-candidate-supports-exceptions-to-kentuckys-abortion-ban-for-rape-incest/",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "What does it mean to me to be 100% pro-life? I said it for the record for all to hear: limit abortions and protect victims of rape and incest. That’s my definition.",
+      "note": "The same statement, on what being pro-life means to Coleman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/88af1c0ae1f1f702aeed44a74d0f906a1a80e265aa129c510319205711a636ab",
+          "sha256": "88af1c0ae1f1f702aeed44a74d0f906a1a80e265aa129c510319205711a636ab"
+        }
+      }
+    },
+    {
+      "id": "c0e0db844dedae61d111f98e1091708b4b3a5901f1fdc9b07dc0f0b7947c7258",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20250708210042id_/https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "And ending mistakes like the Jewell Moratorium shows that America is no longer content to squander its coal-driven energy superiority.",
+      "act": "signed",
+      "motion": "Letter of two attorneys general thanking the President for the coal orders",
+      "note": "Signed as attorney general, with one other attorney general. It thanks the President for the coal orders of the day before and offers to defend them in court. The first address no longer opens; the link is the archive copy.",
+      "subjects": [
+        "support for the coal executive orders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 30 (head)",
+        "fetched_at": "2026-12-27T06:54:37Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1",
+          "sha256": "39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1"
+        }
+      }
+    },
+    {
+      "id": "6cad89f212fbca46e8d831bf31310d4b787cbf1b4e0da07fab136d385f124e88",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250708210042id_/https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Yet for far too long, wrongheaded policies have waged a war on coal.",
+      "note": "Same letter of two attorneys general to the President, signed as attorney general; on earlier rules for coal.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40, whole page read again",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1",
+          "sha256": "39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1"
+        }
+      }
+    },
+    {
+      "id": "f114daa109bf1f069d4e22ca4c6ac7cefbab0388f396d970e9a04da949a9e98e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250708210042id_/https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "We pledge our full support as you continue to champion American energy independence and restore the regulatory balance that allows our coal industry to thrive.",
+      "note": "Same letter, near its end, signed as attorney general.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40, whole page read again",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1",
+          "sha256": "39d67a564c1ddb7f9681a06ef05d811a6c89c5517e6cf376f1c504e073ba7eb1"
+        }
+      }
     }
   ],
   "searches": [
@@ -303,6 +556,99 @@
       "found": 7,
       "at": "2026-11-14T14:12:17.608Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Russell Coleman Kentucky \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Russell Coleman Kentucky attorney general 2020 presidential election Biden legitimately OR free and fair OR stolen interview",
+        "search: Russell Coleman 2023 candidate forum OR debate Stevenson Biden won",
+        "opened: https://lpm.org/news/2023-11-07/republicans-sweep-kentucky-down-ballot-races-despite-beshear-victory (election-fraud line concerns Adams, not Coleman)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.044Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Russell Coleman\" Kentucky attorney general \"voter ID\" OR \"photo ID\"",
+        "search: \"Russell Coleman\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Russell Coleman\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.clayconews.com/news/24425-attorney-general-coleman-defends-kentuckys-election-integrity-laws",
+        "https://www.pbs.org/video/kentuckys-attorney-general-discusses-election-integrity-jtnmyy",
+        "https://spectrumlocalnews.com/louisville/news/2025/07/01/kentucky-election-inquiries",
+        "https://ag.ky.gov",
+        "https://lpm.org/news/2024-02-20/despite-mass-fraud-claims-data-shows-few-kentuckians-use-student-ids-to-vote"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Russell Coleman\" Kentucky Attorney General oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Russell Coleman\" Kentucky attorney general asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Russell Coleman\" Kentucky attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 4 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Russell Coleman\" Kentucky Attorney General candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -419,7 +419,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:02.068Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2892ce41d684d381264157bb6a6a47d0fbf7e66cf7c5ecd62cc3037e207a1b75",
+          "sha256": "2892ce41d684d381264157bb6a6a47d0fbf7e66cf7c5ecd62cc3037e207a1b75"
+        }
       }
     },
     {
@@ -480,6 +484,357 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-204-2025.enrolled.pdf",
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
+        }
+      }
+    },
+    {
+      "id": "b74c928d7833fc89acdda79f5993e903c73dd73b3bcebe80ca36dcbb372f84c7",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #772",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Passage: House Vote #772, 2022-03-25: yea (tally 97–61); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "dc2c261982496e2416f747dceaeb95befc428d36403ef437c9108488faeffa80",
+      "kind": "record",
+      "url": "https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Multiple news outlets reported significant failures in counties across our state before, during, and after Election Day. These counties were rural, suburban, and metro-area and represented all demographics and areas of our state. This is unacceptable.",
+      "act": "signed",
+      "motion": "Signed: letter of the Georgia House majority leader and more than 100 members and members-elect to the Secretary of State on election rules, December 4, 2020",
+      "note": "From the same signed letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.295Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da",
+          "sha256": "5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da"
+        }
+      }
+    },
+    {
+      "id": "c9d6e1730587729df560dbb85e7f932acc0b833c4c510fe0d5a59dcefb2abc7b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #93",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #93, 2017-02-23: yea (tally 162–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "1f3accae20388b5ce82b84627ca29dbce5c81f2d774be3deeb7238564f25b992",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #355",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #355, 2017-03-28: yea (tally 168–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "20ed303ba81605d20f3bb26e86746e1874feee3a1d810fb8af292465b177b96d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #448",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #448, 2018-01-29: yea (tally 164–2); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "a34e27e31cfd1a6865c80d5d198dac463a032fd0b8bbeef6012ec6c308a700f9",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54340",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-48-2019",
+      "act": "yea",
+      "motion": "House Vote #369",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, House Vote #369, 2019-04-02: yea (tally 125–36); census gate: none.",
+      "subjects": [
+        "states opposition to oil and gas exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-48-2019.introduced.txt",
+          "sha256": "e005bdc3912508ee31af01ac4f4a7398c4c6a75369e5cced71696037abedf828"
+        }
+      }
+    },
+    {
+      "id": "293d45df30a20bb25dd3ca75a57ae790b3e324932ee4c4250edcc1e6ddffb6f8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "yea",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: yea (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
+    },
+    {
+      "id": "0a966b412aa991e754a4722567f13f5cb48ff159f8afc3937dea6f1e538edc4c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-205-2017 (LegiScan sponsor list): Mining and drilling; regulate exploration and extraction of gas and oil; provisions.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "f5ecf660f506b82a7142bd65e4218153213759fcfc47344dda206b6f2deaceba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: yea (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2e262f9935e023339cae16729919e73f9d9f5d46b5d95790a17a5bf955d9ea71",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "yea",
+      "motion": "Passage: House Vote #795",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Passage: House Vote #795, 2014-03-18: yea (tally 105–64); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2730ee341c976fd86f148248bf999e32b9e3975b957f4976a6aa2007ddc7a14e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-456-2021 (LegiScan sponsor list): Health; requirements relating to the use of abortion-inducing drugs; provide.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3752a19fe5b4b456985a9f5abfa5285cc25c192396ec44093b5b89c3816c53a2",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Katie-Dempsey-Questionnaire-2020.pdf",
+      "date": "2020-05-12",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2020 election, filled in and signed by the candidate. Office sought: Georgia House District 13. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/15471e0e8f28ddb7ee0ef19b6dbf0038758235bd8737e9a978ede25e44ee639e",
+          "sha256": "15471e0e8f28ddb7ee0ef19b6dbf0038758235bd8737e9a978ede25e44ee639e"
+        }
+      }
+    },
+    {
+      "id": "e80c343aa5ef90aa25ed93a76e3e5bd091b5a08a4f9b1963bcadd08fb646f585",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Dempsey-2026-GLA-signed.pdf",
+      "date": "2026-10-09",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"Yes\" to question 1, do you believe there should be any exceptions to laws prohibiting abortion in any of the following circumstances? (Initial all with which you agree.) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2026 election, filled in and signed by the candidate. Office sought: Georgia House District 13. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c5c505f19cb720619455381b649ce0028e69dc3dd28d8fc6a3a812bce457a9c6",
+          "sha256": "c5c505f19cb720619455381b649ce0028e69dc3dd28d8fc6a3a812bce457a9c6"
         }
       }
     }
@@ -548,6 +903,68 @@
       "found": 1,
       "at": "2026-11-12T01:42:02.068Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:39:12.295Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Katie Dempsey\" Georgia state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katie Dempsey\" Georgia state representative oil gas drilling energy production: finished",
+        "3 pages listed, 0 opened, 3 would not open",
+        "blocked: https://ivoterguide.com/candidate/46826/race/11793/election/884",
+        "blocked: https://ivoterguide.com/candidate/46826/race/19984/election/1226",
+        "blocked: https://ivoterguide.com/candidate/46826/race/27023/election/1409"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Katie Dempsey\" Georgia state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46826/race/27023/election/1409 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46826/race/19984/election/1226 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46826/race/11793/election/884 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46826/race/11793/election/681 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

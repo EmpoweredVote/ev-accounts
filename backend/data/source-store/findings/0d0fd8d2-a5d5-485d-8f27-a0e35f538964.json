@@ -646,6 +646,401 @@
           "sha256": "fb8a2cc794c7b2dd2206712d7d8f7ff897f723bf89b66cfc248d28ff3f83a6de"
         }
       }
+    },
+    {
+      "id": "994047fb67f0e966723b0fe2db5151bb73ed06053e0331000209bd7e498ba613",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#506",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#506, 2022-02-10: yea (tally 78–40); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "9cae8673f0d9dc64f1e730c33a904813f5cd38b33f7517f748f546b452eb8e1d",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#868",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#868, 2022-03-10: yea (tally 79–41); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "c58ee28f7decffc6f367284065b7eed2cd999ef57c68e9710dac570b6eb71cfd",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/government-politics/2026-03-12/florida-lawmakers-push-voter-citizenship-verification-bill",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "passage": "This is about the integrity of our elections and proving that you are a United States citizen in order to vote in them",
+      "note": "Sponsored the Florida Senate's 2026 bill to check citizenship when people register to vote, and spoke for that rule in March 2026. Their words: \"This is about the integrity of our elections and proving that you are a United States citizen in order to vote in them\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fa7906d318635c9a84ed0e8b5dd1cba9c3b0f1747275698ab38dfa296c067774",
+          "sha256": "fa7906d318635c9a84ed0e8b5dd1cba9c3b0f1747275698ab38dfa296c067774"
+        }
+      }
+    },
+    {
+      "id": "4f50e5ef64bfff0477c5cb00cad883f4657e61d79e58e707c2064ca8ac36af71",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#29",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#29, 2025-04-23: yea (tally 37–1); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "9aa3e9ccbfb189809f678b11a1d246a7af2e63f326f9f5c463c4f5cff6c67cd3",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: yea (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "871921447ab1854c067c471e8bfbaa3d0a0c0795778ce63227c949c36a8614c9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "yea",
+      "motion": "SB 300 Third Reading (passed as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, SB 300 Third Reading (passed as amended), 2023-04-03: yea (tally 26–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b4971ff95b4d3d4a8a660e3e32381caac972e45dbb6e7b5fdb0090013ab7beb5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#177",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#177, 2019-04-17: yea (tally 69–44); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2162cc74e77f12b97b5dd84e2ff8a5b03fcfa5e9e9301245644e2f051a0c3c5",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/1429",
+      "date": "2018-03-01",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1429-2018",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#679",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#679, 2018-03-01: yea (tally 72–42); census gate: none.",
+      "subjects": [
+        "method ban (dismemberment / D&E)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acc11ec056c051407e4b425423ce55aa5b3bb38f0bda40fe8ebc8f7fec7afcdc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#469",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#469, 2020-02-20: yea (tally 75–43); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f927155d949acc6aaf3cfbe8babcfbd8c44518335733299f62dc1eb5bbc0a8a",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1345",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1345-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1345-2019 (LegiScan sponsor list): Termination of Pregnancy.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1345-2019/FL-HB-1345-2019.introduced.txt",
+          "sha256": "2d3d6106f1eb4d94e1b238507bf648defd55d47ca77945bce89e05af90bc2426"
+        }
+      }
+    },
+    {
+      "id": "c9e062b8ee6a1f610e9a0d9719236a698adbcbeee6999ed107f9c34ac087eed7",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-5-2022 (LegiScan sponsor list): CS/HB 5 (2022), \"Reducing Fetal and Infant Mortality\", Ch. 2022-69 (2022 Regular) — 15-week gestational limit; fatal fetal abnormality exception; reporting; fetal/infant mortality review committees; tobacco program; birthing QI; appropriation.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "db37e7f1a3f626124e755267e632d63ff683aab3beeb494056a5cee6deba78eb",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-SB-300-2023 (LegiScan sponsor list): SB 300 (2023), \"Heartbeat Protection Act\" (pregnancy and parenting support), Ch. 2023-21 (2023 Regular) — 6-week gestational limit with rape/incest/trafficking exception; pregnancy and parenting support program; telehealth/in-person abortion pill rules; state-funds travel ban; $30M appropriations.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "38bbf37e9b155c1171b9e47cf740f351f8655dbafca13d84e6a5ae4a84b28936",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1335-2019 (LegiScan sponsor list): Abortion.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eececba77f3922206dfc4f6f81aa104bd2ccd35b5613c36c745b0c341472f30c",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/1429",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1429-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1429-2018 (LegiScan sponsor list): Dismemberment Abortion.",
+      "subjects": [
+        "method ban (dismemberment / D&E)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c0908a6a2c3e20e5f12862f8a4f58f670a78c7d805caa2a8fc8566e4d55adbf",
+      "kind": "own-words",
+      "url": "https://wsvn.com/news/local/miami-dade/gov-desantis-poised-to-sign-bill-requiring-voters-prove-citizenship-to-register-to-vote/",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "Anything that we can do to establish greater trust and integrity in our systems, we should,",
+      "note": "As state senator, on the Florida bill on proof of citizenship.",
+      "subjects": [
+        "proof of citizenship"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T08:13:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5cd43f0b7651430907a6c17c25f077b0bea73da5fb1cb2a0c529123dc663458",
+          "sha256": "a5cd43f0b7651430907a6c17c25f077b0bea73da5fb1cb2a0c529123dc663458"
+        }
+      }
+    },
+    {
+      "id": "1ee3c3e8bd128323b67aa9b8ac321dcaf17e04b0a9f42b815580acb4c704ea42",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/force-trump-florida-supporters-push-153033234.html",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "that's not something I'm pursuing with them at all",
+      "note": "As chair of a Florida House committee, about a request by a citizens' group for a forensic audit of the 2020 election in Florida.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-23T21:12:49.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -673,6 +1068,206 @@
       "found": 0,
       "at": "2026-11-15T02:05:24.677Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Florida Vote411 voter guide candidate voter ID photo identification answer legislature",
+        "search: Florida legislators SAVE Act proof of citizenship statement Florida Representative Senator",
+        "search: Florida proof of citizenship voter registration bill 2026 House Senate sponsor said",
+        "search: Florida vote-by-mail ID number requirement legislators quoted Carlos Guillermo Smith Jason Pizzo",
+        "search: Florida candidate questionnaire voter ID state house candidate 2024 Tampa Bay Times voter guide",
+        "search: Florida Democratic legislators SAVE America Act statement voters married women name change Florida",
+        "search: Florida Senate Ethics and Elections committee citizenship verification voter rolls Ileana Garcia Danny Burgess",
+        "search: Florida House elections bill noncitizen voting proof citizenship Rep. Alex Rizo OR Dean Black OR Jennifer Canady OR Linda Chaney",
+        "search: Florida Amendment noncitizen voting constitution Amendment 1 legislators quoted voter ID",
+        "search: Florida candidate forum debate voter ID mail ballots Florida House District candidates interview",
+        "search: Florida driver license number last four social security mail ballot request law legislators Gayle Harrell Tom Leek Debbie Mayfield",
+        "search: Florida lawmakers petition initiative signature citizenship verification HB 1205 OR HB 1381 OR SB 7050 voter",
+        "search: Florida House debate HB 991 poll tax by paperwork Democrats Rep. quoted student ID",
+        "search: Florida Senate floor vote SB 1334 Grall Driskell Osgood Book Davis debate citizenship voters",
+        "search: clickorlando 2026 voters guide Florida House district voter registration citizen-only voting candidate answer",
+        "search: news4jax voters guide 2026 Florida Senate OR House district candidates election integrity voter ID answer",
+        "search: Florida lawmaker op-ed SAVE America Act proof of citizenship state Rep. Senator Florida",
+        "search: Florida Democratic caucus press release HB 991 signed DeSantis Driskell Daley Tendrich Skidmore voter suppression",
+        "search: Florida Politics Persons-Mulicka Trabulsy Rizo Gossett-Seidman citizenship verification bill committee debate",
+        "search: Florida 2024 election bill HB 1381 election integrity voter ID mail ballots House debate Rep. quoted",
+        "search: Florida HB 1205 2025 elections bill proof of citizenship voter registration legislators said",
+        "search: Florida SB 7050 2023 voter ID mail ballot Senate debate Sen. Ileana Garcia Jason Pizzo",
+        "search: Florida HB 1205 2025 elections bill House floor debate Rep. Dems Republicans citizenship ID",
+        "search: Florida SB 7050 2023 election law voter ID mail ballot request driver's license number lawmakers",
+        "search: Florida legislature proof of citizenship constitutional amendment ballot measure voting citizens only 2026 lawmakers",
+        "search: Florida House bill proof of citizenship register to vote 2026 session Rep. Dean Black Rep. Jennifer Canady Sam Garrison",
+        "search: Florida SAVE Act Florida Democrats Carlos Guillermo Smith Fentrice Driskell proof of citizenship voter registration",
+        "search: Florida Senate Ethics and Elections committee voter citizenship verification bill Sen. Jennifer Bradley Danny Burgess testimony",
+        "search: Florida SB 7050 2023 Rep. Jackie Toledo OR Sen. Danny Burgess vote-by-mail ID bill",
+        "search: Florida voter ID law 2022 SB 524 election bill lawmakers debate photo ID polls",
+        "search: Florida student ID voting bill photo identification polling place Florida House 2025 2026 Rep. quoted",
+        "search: Florida Phoenix elections bill citizenship verification voter rolls House passes Democrats Republicans say",
+        "search: Florida Senate floor HB 991 Grall citizenship Sen. Tracie Davis Rosalind Osgood Lauren Book Shevrin Jones said",
+        "search: poll tax by paperwork Florida House HB 991 Rep. Driskell Dana Trabulsy debate",
+        "search: Florida HB 1381 2025 proof of citizenship Rep. Dean Black Jenna Persons-Mulicka committee Democrats Daryl Campbell Allison Tant",
+        "search: Florida Phoenix 2026 Senate passes citizenship election bill Sen. Grall Carlos Guillermo Smith Gaetz debate",
+        "search: Florida House Select Committee OR State Affairs committee HB 991 citizenship verification hearing representatives asked sponsor married women names",
+        "search: Florida lawmakers bills voter ID mail ballots driver license number last four digits 2021 SB 90 debate senators Ileana Garcia Ana Maria Rodriguez",
+        "search: Florida DeSantis signs HB 991 proof of citizenship statement legislators Persons-Mulicka Grall press release",
+        "search: Florida Democratic Caucus statement HB 991 voter suppression citizenship student ID Rep. Fentrice Driskell Senate Democratic Leader Lauren Book",
+        "search: Florida Senate Republican statement SAVE America Act proof of citizenship voter ID",
+        "search: Florida legislators op-ed voter ID photo ID polls Florida lawmaker column",
+        "search: Florida proof of citizenship voter registration bill 2026 sponsor quoted",
+        "search: Florida Democrats letter SAVE Act Smith Driskell Book voter ID",
+        "search: Florida mail ballot ID number driver license last four digits legislator press release",
+        "search: Florida HB 1205 citizenship verification voter registration House press release",
+        "search: Florida Senate Hooper Brodeur Grall Burgess elections bill citizenship statement",
+        "search: flsenate.gov newsroom elections voter citizenship ID senator",
+        "search: Florida Democratic Caucus statement voter suppression SAVE America Act",
+        "search: Florida lawmakers Daniels Chaney Black Trumbull voter ID citizenship post",
+        "search: Florida legislator newsletter constituents elections integrity citizenship 2026",
+        "search: Florida House elections bill 2026 passed noncitizen voting lawmakers said",
+        "search: Trabulsy voter citizenship bill statement House",
+        "search: Carlos Guillermo Smith HB 991 poll tax Senate floor debate",
+        "search: Florida Senate debate SB 1334 Osgood Davis Book Jones citizenship",
+        "search: Florida House debate HB 991 Driskell Tendrich Tant Campbell student ID",
+        "search: lawsuit Florida HB 991 NVRA plaintiffs legislators declaration amicus",
+        "search: Florida Senate Democrats statement DeSantis signs HB 991 Book",
+        "search: Florida lawmaker voter ID mail ballots 2025 bill Florida Phoenix",
+        "search: David Borrero SAVE Act Florida save our democratic elections",
+        "https://floridaphoenix.com/2026/02/18/election-bill-to-require-stricter-voter-registration-checks-in-florida-nears-final-votes/",
+        "https://www.wlrn.org/government-politics/2026-02-19/election-bills-to-require-stricter-voter-registration-checks-in-florida-near-final-votes",
+        "https://floridaphoenix.com/2026/02/04/bill-requiring-new-fl-voters-to-prove-u-s-citizenship-clears-first-committee/",
+        "https://www.wlrn.org/government-politics/2026-02-05/bill-requiring-new-fl-voters-to-prove-u-s-citizenship-clears-first-committee",
+        "https://www.cbsnews.com/miami/news/florida-senate-bill-proof-of-citizenship-voting",
+        "https://www.cbsnews.com/miami/news/florida-senate-panel-advances-sweeping-elections-package",
+        "https://www.local10.com/news/florida/2026/03/11/floridas-election-integrity-bill-heads-to-3rd-reading-on-the-senate-floor",
+        "https://www.wlrn.org/light/government-politics/2026-03-13/florida-legislature-passes-bill-requiring-proof-of-citizenship-at-the-ballot-box",
+        "https://floridaphoenix.com/2026/03/12/florida-legislature-approves-bill-requiring-voters-to-provide-proof-of-citizenship/",
+        "https://www.wusf.org/politics-issues/2026-03-12/florida-lawmakers-push-voter-citizenship-verification-bill",
+        "https://www.wusf.org/politics-issues/2026-03-13/bill-to-require-voters-prove-citizenship-headed-desantis",
+        "https://www.foxnews.com/politics/florida-republicans-send-save-act-style-proof-of-citizenship-voting-bill-desantis-desk.amp",
+        "https://www.axios.com/local/tampa-bay/2026/03/02/florida-moves-to-pass-its-own-save-america-act",
+        "https://www.npr.org/2026/03/19/nx-s1-5750510/state-save-acts-florida",
+        "https://www.democracydocket.com/?p=64443",
+        "https://votingrightslab.org/2026/03/12/florida-approves-save-act-copycat-as-trump-elections-agenda-advances-in-the-states/",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://floridaphoenix.com/2026/04/01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue/",
+        "https://www.nbcmiami.com/news/local/lawsuits-filed-as-desantis-signs-elections-bill/3789654/",
+        "https://www.nbcmiami.com/news/local/florida-voter-id-bill-requiring-proof-of-citizenship-headed-to-gov-desantis/3780670/",
+        "https://www.wlrn.org/government-politics/2026-01-08/bills-requiring-new-fl-voters-to-show-proof-of-u-s-citizenship-filed-for-session",
+        "https://www.flsenate.gov/Session/Bill/2026/1334",
+        "https://www.flsenate.gov/Session/Bill/2026/991",
+        "https://flsenate.gov/Committees/BillSummaries/2026/html/991",
+        "https://www.wgcu.org/government-politics/2026-02-06/another-batch-of-florida-election-bills-pull-the-fire-alarm-or-declare-victory",
+        "https://wusf.org/text/politics-issues/2026-04-20/florida-save-act-does-a-lot-how-affect-voter-registration",
+        "https://www.aol.com/news/florida-lawmakers-pass-state-level-013520948.html",
+        "https://www.dailysignal.com/?p=131948",
+        "https://www.washingtonexaminer.com/?p=4512535",
+        "https://www.aol.com/articles/florida-legislators-delay-voter-citizenship-204210114.html",
+        "https://www.wlrn.org/government-politics/2026-03-12/florida-lawmakers-push-voter-citizenship-verification-bill",
+        "https://www.fox13news.com/news/trump-backed-election-push-gains-ground-florida-legal-fight-looms",
+        "https://www.foxnews.com/politics/florida-republicans-send-save-act-style-proof-of-citizenship-voting-bill-desantis-desk.print",
+        "https://www.democracydocket.com/news-alerts/florida-lawmakers-give-final-approval-to-state-version-of-anti-voting-save-america-act/",
+        "https://www.wusf.org/politics-issues/2026-03-19/the-save-act-faces-long-odds-in-the-senate-gop-led-states-are-picking-up-the-cause",
+        "https://www.wlrn.org/light/government-politics/2026-02-05/bill-requiring-new-fl-voters-to-prove-u-s-citizenship-clears-first-committee",
+        "https://www.wlrn.org/government-politics/2026-01-08/bills-requiring-new-fl-voters-to-prove-u-s-citizenship-filed-for-session",
+        "https://www.yahoo.com/news/articles/florida-version-save-act-passes-234148836.html",
+        "https://floridatrib.org/2026/03/13/florida-lawmakers-approve-bill-requiring-proof-of-citizenship-to-vote/",
+        "https://patch.com/florida/across-fl/florida-legislature-approves-bill-requiring-voters-provide-proof-citizenship",
+        "https://www.flsenate.gov/Session/Bill/2026/1334/BillText/c2/PDF",
+        "https://flsenate.gov/Committees/DownloadMeetingDocument/8206",
+        "https://www.flsenate.gov/Committees/DownloadMeetingDocument/8171",
+        "https://www.aclufl.org/?p=20672",
+        "https://www.aol.com/news/florida-republicans-pass-bill-require-100416711.html",
+        "https://www.wlrn.org/light/government-politics/2026-01-08/bills-requiring-new-fl-voters-to-show-proof-of-u-s-citizenship-filed-for-session",
+        "https://www.clickorlando.com/news/politics/2026/03/18/what-is-the-save-act-and-how-does-it-compare-to-floridas-new-voter-id-bill/",
+        "https://www.wtxl.com/news/capitol-news/gop-lawmakers-in-florida-push-for-voter-verification-changes-ahead-of-midterms",
+        "https://www.yahoo.com/news/florida-may-require-proof-citizenship-093056395.html",
+        "https://www.wusf.org/politics-issues/2026-04-20/florida-save-act-does-a-lot-how-affect-voter-registration",
+        "https://www.aol.com/news/florida-slams-shut-door-non-201028562.html",
+        "https://www.local10.com/news/politics/2026/04/01/desantis-signs-florida-voter-id-bill-lawsuit-filed-minutes-later/",
+        "https://www.aol.com/news/voting-rights-groups-challenge-florida-citizenship-proof-law-005021126.html",
+        "https://www.flsenate.gov/Session/Bill/2026/991?pref=full",
+        "https://flsenate.gov/Session/Bill/2026/1334/Amendment/638692/HTML",
+        "https://flsenate.gov/Session/Bill/2026/1334/BillText/Filed/PDF"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Erin Grall\" Florida state senator asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 4 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Erin Grall\" Florida state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erin Grall\" Florida state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

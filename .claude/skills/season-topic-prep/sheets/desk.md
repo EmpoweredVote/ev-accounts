@@ -3,6 +3,25 @@
 
 Generated from `rulings/`. A ruling here is applied, not re-argued.
 
+### Whole life, newest first (coding.whole-career)
+- **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
+  blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
+  reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
+  its own rule (codebook V5, 2026-10-01).
+- **Date and source:** 2026-12-24, Chris Andrews, abortion check-in: "our searches should include evidence from their
+  entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
+  most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
+  across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
+- **Scope:** every topic, except a judge's record on a lower court.
 ### Stage 5 runs only as slim sessions (process.stage5-slim-sessions)
 - **Ruling:** every Stage 5 run (Sessions A and B, federal, re-code rounds, finishes) runs as `leg.py` slim sessions;
   a desktop-app session never runs `run_setup.py`, `run_state.py` or `run_recipe.py`. The desk runs in a terminal,
@@ -68,6 +87,19 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
   §2, §5.3; the project 1 design §1).
 - **Scope:** every topic.
+### A "local" topic still places officials at every level (process.local-topics-place-everyone)
+- **Ruling:** No. "Local" says where most evidence is expected, not who is placed. Every topic researches and places
+  officials at every level, with the standing exceptions (judges, school boards, and a question that reads only for
+  "your community").
+- **How:** `compass_topic_roles` holds one setting for all seasons, so do not add a level there before the draft
+  season opens: it would put the open season's question to those voters. When the draft question reads at every
+  level, list the topic in `DRAFT_EXTRA_LEVELS` (`backend/src/lib/topicApplicability.ts`). When the season opens, a
+  migration adds the levels to the table and the entry is removed.
+- **When:** settle a topic's levels at Stage 4, not at the write step. On homelessness-response, 251 finished
+  placements were refused at the last step.
+- **Date and source:** 2026-12-22, Chris Andrews, homelessness-response Stage 5
+  (`.planning/research/s3-prep-homelessness-response/TRAIL.md` T45).
+- **Scope:** every topic.
 ### Shown quotes need no human hold (stage5.shown-quotes-no-hold)
 - **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
   once the AI quote check confirms the passage is on its source page word for word, is the person's own words
@@ -90,8 +122,62 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
   was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
   elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
-  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
-
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`.
+- **Retired for `ranked-choice-voting`** (2026-12-22, Chris Andrews: "go ahead and lift the hold"): blind check run 1
+  agreed on 66 of 67 seats that rest on own words, alone or with an act; the pass mark (64 of 67) was set before the
+  reading. 22 blanks were mixed in and none was given a rung. One fresh Opus reader. The one miss is held until the
+  state's own record shows who requested the bill. The reader was told that a law covering every office and every kind
+  of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
+  or signature still needs the official record of it. Record: the local planning folder
+  `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
+- **Retired for `homelessness-response`** (2026-12-22, under Chris Andrews' standing yes for this topic: "go with your
+  recommendations, don't involve me unless its about a change to the rung wording"): blind check run 1 agreed on 68 of
+  70 own-words seats; the pass mark (67 of 70) was set before the reading. 25 blanks were mixed in and none was given
+  a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
+  repeatability on clear cases. The two misses are held. Record: the local planning folder
+  `s3-prep-homelessness-response/stage5/blind-check/`.
+- **Retired for `border-security`** (2026-12-23, under Chris Andrews' standing yes for this topic: "blanket permission
+  on everything except rung wording changes"): blind check run 3 agreed on 34 of 34 own-words seats; the pass mark (33
+  of 34) was set before the reading. 21 blanks were mixed in and none was given a rung. Three fresh Opus readers, each
+  with part of the list. Runs 1 (30 of 33) and 2 (33 of 35) failed; their misses led to five coder readings in the
+  annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
+  all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
+  local planning folder `s3-prep-border-security/stage5/blind-check/`.
+- **Retired for `education-library-books`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to
+  have blanket permission on everything except when we need to decide on rung wording changes"): blind check run 1
+  agreed on 64 of 65 seats and on 89 of 90 people. The marks (62 of 65, 86 of 90, at most 1 blank given a rung) were
+  set by a rule fixed before the school board members were coded. 25 blanks were mixed in and none was given a rung.
+  Four fresh Opus readers read the bill texts and minutes themselves, with no bill table. The 65 are every school board
+  seat (33, of which 12 rest on a vote alone), the 2 federal seats on spoken words, and 30 drawn from the 142 federal
+  seats that rest on sponsored bills; the other 112 were not read again. The one miss is held. Record: the local
+  planning folder `s3-prep-education-library-books/stage5/blind-check/`.
+- **Retired for `2020-election`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to have
+  blanket permission on everything except when we need to decide on rung wording changes, otherwise try not to involve
+  me"): blind check run 4 agreed on 38 of 38 seats that rest on own words alone (mark 37) and gave a rung to 3 of 75
+  own-words blanks (limit 6); 60 of 60 seats that rest on a paper or measure agreed too (mark 57), and none of 25 such
+  blanks was given a rung. The marks were set before the reading. Runs 1 to 3 met the 95% mark on seats (162 of 165, 163
+  of 165, 34 of 34) but each gave a rung to one blank more than its limit (4 of 35, 8 of 92, 5 of 53), so none of them
+  released anything. Run 4 read other people: everyone coded who was in no earlier run and rests on own words, and a
+  random part of the rest. Its one change of setup, fixed before the people were found, is that the reader also gets the
+  coder's rulings sheet. 16 of the 38 seats came from newsroom lists that asked every candidate about 2020, so they are
+  clearer than average. One fresh Opus reader per packet. One of the 3 misses was read once more and moved to a rung.
+  Record: the local planning folder `s3-prep-2020-presidential-election/stage5/blind-check/`.
+- **Retired for `abortion`** (2026-12-24, under Chris Andrews' standing yes for this topic: "I want you to have blanket
+  permission on everything except when we need to decide on rung wording changes, otherwise try not to involve me"): blind
+  check run 1 agreed on 35 of 35 waiting seats (mark 34), of which 15 rest on own words alone (mark 15 of 15) and 20 are
+  local seats that rest on votes, bills or a signed court brief. 27 blanks with own words on file were mixed in and none
+  was given a rung (limit 1). The marks were set before the reading. Three fresh Opus readers, each with part of the list
+  and the bill texts, but no bill table. 13 of the 15 seats had already been agreed by two readers, so the check shows
+  repeatability on clear cases, and six local seats rest on the same brief. Record: the local planning folder
+  `s3-prep-abortion/stage5/blind-check/`.
+- **Retired for `fossil-fuels`** (2026-12-27, under Chris Andrews' standing yes for this topic: "you have a blanket yes for
+  basically everything except rung wording changes"): blind check run 6 agreed on 65 of 66 seats (mark 63), of which 44 of
+  45 rest on own words (mark 43) and 21 of 21 on signed papers, ordinances or a filed bill (mark 20); 13 of 13 people were in
+  no earlier run (mark 13), and 1 of 30 blanks was given a rung (limit 1). The marks were set before the reading. Two fresh
+  Opus readers, each with part of the list and the bill texts, but no bill table. Runs 1 to 5 failed; their misses led to
+  coder notes and corrected codes, not to a change of rung wording. No own-words seat was new to the checks, so run 6
+  shows repeatability after the corrections; the new people are letter signers. The one seat that missed is held.
+  Record: the local planning folder `s3-prep-fossil-fuel-policy/stage5/blind-check/run6/`.
 ### A vote on the record carries a joint seat (stage5.joint-seat)
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
@@ -147,6 +233,10 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Ruling 2, no direction marker, no compass effect:** no label, badge or half-filled spoke shows a direction; the
   summary's words carry it: "We haven't built a way to show a direction and I don't think we want to right now."
   A person with no rung keeps an empty spoke, and a summary never counts in a voter's match.
+  - **Amended 2026-12-22 (Chris Andrews):** a blank with evidence says "what evidence we have and that it fits no rung
+    or is a direction only or something like that and give a brief explanation and sources". So a `doesnt-fit` summary
+    ends with one plain sentence on why the evidence does not place the person. A blank with no evidence only says we
+    looked. Before this the writer was told not to explain a missing position.
 - **Ruling 3, a second opinion until the runner retires it:** no blind check and no human review ("No time to do a
   blind check"). Instead every summary the Claude check passes is also checked by one GPT and one Gemini model
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
@@ -241,4 +331,19 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   that fix".
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
-
+- **Ruling 10, more than one rewrite, with a good reason:** "we can have more than one rewrite, we just need a good
+  reason for it". A second or later rewrite is allowed when the reason is written down: what was wrong, and what
+  changed. A new try with no change of cause is not a reason. Both checks still run on the new text, and the bar
+  does not move. Before this a person had one rewrite.
+- **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
+  script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
+- **Ruling 11, a placed person's summary names the evidence for another rung:** 2026-12-23, Chris Andrews, approving
+  three governors on the asylum topic: "make sure we indicate the evidence that might push them to another rung (like
+  DeSantis) as part of the summary." So a seated person's summary names the act or statement that could point to
+  another position, on either side, with its citation, and says in the same sentence why it weighed less. No rung is
+  named. It replaces "nothing may point to the other side" (rule 3 of the writer and checker templates). A mention
+  with no reason, or with a reason the findings do not show, still fails; the opening line stays true of the whole
+  record; a seated record is not called mixed. Tested 2026-12-23 on 14 summaries, two checks each: the one good
+  summary passed, and all five bad ones about direction failed (no reason, a false reason, a one-sided opening line,
+  a seated record called mixed, a flipped side). A later opposite vote named in the same sentence was accepted as the
+  reason, which is right.

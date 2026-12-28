@@ -42,7 +42,156 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:50:47.869Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/daa1eaf7793ad224e1879be90b5a14d4b1ec0f740771f36b8dc8a06ea6806bef",
+          "sha256": "daa1eaf7793ad224e1879be90b5a14d4b1ec0f740771f36b8dc8a06ea6806bef"
+        }
+      }
+    },
+    {
+      "id": "943814d4b91dd45d2e3f0634af8e7381fc21c15c104fb7e63b75d02dfeddb9d1",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-congressional-district-eleven-republicans-i-atlanta-press-club-debates-mouwxt/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support the Save act. I think the state of Georgia has come a long way to give faith and confidence in our elections. But, look, we have got to have elections that people can depend on and count on. That means showing your ID, proving that you're a citizen, cleaning up voter rolls, and stop allowing the Democrats to cheat every chance they get. So I think the Save act is a great way to start. I'm proud of what the state of Georgia is doing to try to clean up the voter rolls, and we'll support the president. He's he's the first president in my lifetime who's taking this issue seriously.",
+      "note": "As a candidate for Congress, in a television debate.",
+      "subjects": [
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T05:03:24Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ae9fcda943daef065079b76f006f009b3a72c91b8d33d0dc748ee883b08623e5",
+          "sha256": "ae9fcda943daef065079b76f006f009b3a72c91b8d33d0dc748ee883b08623e5"
+        }
+      }
+    },
+    {
+      "id": "919ef12b0d5d8af979d703376579898fcd6d1cc07fd59d9c9e8fb90ff53eb499",
+      "kind": "own-words",
+      "url": "https://cowanforcongress.com/issues.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Preserve and protect our constitutional rights to free speech, freedom of worship, and the right to bear arms.",
+      "note": "Own campaign site for Congress, issues page.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-10-29T19:31:09Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/daa1eaf7793ad224e1879be90b5a14d4b1ec0f740771f36b8dc8a06ea6806bef",
+          "sha256": "daa1eaf7793ad224e1879be90b5a14d4b1ec0f740771f36b8dc8a06ea6806bef"
+        }
+      }
+    },
+    {
+      "id": "a26baff3c6c7c92d4edcc5d3df45d86322accaa9871673bef196b4ec1aac7db5",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-congressional-district-11-republicans-atlanta-press-club-debate-inucbl/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Look, President Trump is the first president in all of our lifetimes to take a serious approach to the immigration problem. He closed our southern border under Joe Biden. We had a porous border. I've done mission trips on the Tex-Mex border with my church, and I've seen firsthand what happens when we have an open border. We have people arriving there thinking that they can experience the American dream by short circuiting the system. The people in Mexico on the border were begging Donald Trump to build a wall back then, and it is the humane thing to do to close our border. We are a nation of laws. And if you're here illegally, you need to get back in line or go back home.",
+      "note": "Spoken in a candidate debate, about closing the southern border",
+      "subjects": [
+        "closing the border",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/377ff67156d2109ba5dfe3de19a2ab8e859937c3c253f94f30734eda8fe6f88f",
+          "sha256": "377ff67156d2109ba5dfe3de19a2ab8e859937c3c253f94f30734eda8fe6f88f"
+        }
+      }
+    },
+    {
+      "id": "68f4c7238c9cd570b4812af5b1875298e7a4e3d1d607f8b19d90c110b8adaa48",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-congressional-district-eleven-republicans-i-atlanta-press-club-debates-mouwxt/",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "They've opened our borders to illegals, and they are they are what is going to rob us of our future.",
+      "note": "Spoken in a candidate debate, about the opposing party and the border",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ae9fcda943daef065079b76f006f009b3a72c91b8d33d0dc748ee883b08623e5",
+          "sha256": "ae9fcda943daef065079b76f006f009b3a72c91b8d33d0dc748ee883b08623e5"
+        }
+      }
+    },
+    {
+      "id": "50c3fed719d5e8d0031a1f10e25423f4f66911dc4ba12a6655ee5179cff19353",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2026/04/09/georgia-republican-candidate-donated-kinzinger-pac-trump-go-down-political-flames/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "On January 12, 2021, Cowan said the events of January 6, 2021, “should be forever ignominiously known as ‘Trump’s Rebellion’ so future generations will know the who and what occurred immediately.",
+      "note": "Post on Twitter after a campaign for the U.S. House, later deleted, quoted by Breitbart. The words in quotation marks are Cowan's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.847Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae",
+          "sha256": "91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae"
+        }
+      }
+    },
+    {
+      "id": "42fee9f2b8930c1c63ec11c0ff18ad695f6a430bc600f23776dba58e5e372b93",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2026/04/09/georgia-republican-candidate-donated-kinzinger-pac-trump-go-down-political-flames/",
+      "date": "2022-01-15",
+      "date_precision": "day",
+      "passage": "On January 15, 2022, Cowan responded to a video of Trump discussing the 2020 election by writing, “He should’ve taken Hannity’s advice and not mention the election again … sounds like drunk uncle here.",
+      "note": "Post on Twitter, later deleted, quoted by Breitbart. The words in quotation marks are Cowan's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.847Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae",
+          "sha256": "91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae"
+        }
       }
     }
   ],
@@ -68,6 +217,122 @@
       ],
       "found": 2,
       "at": "2026-10-22T21:50:47.869Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"John Cowan\" Georgia Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Cowan\" Georgia Congress campaign website issues abortion life reproductive rights; \"John Cowan\" Georgia Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"John Cowan\" Georgia Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 3 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 6 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Cowan\" Georgia Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/53002/race/31703/election/1465"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (John Cowan Georgia U.S. representative campaign website issues abortion; John Cowan Georgia candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative John Cowan of Georgia said about abortion?); 16 pages listed or crawled, 11 opened, 5 barred by the site's robots file, 0 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://newschannel9.com/news/beyond-the-podium/know-your-candidates/full-interview-with-john-cowan-candidate-in-georgias-14th-congressional-district GA Congressional candidate John Cowan talks election controversies, BLM protests, and more (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.847Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Cowan\" Georgia Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.204Z",
       "by": "source-collector"
     }
   ]

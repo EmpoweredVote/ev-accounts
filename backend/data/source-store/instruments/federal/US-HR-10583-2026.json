@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-10583-2026",
+  "scope": "federal",
+  "title": "HR 10583 (119th Congress): Garrett’s Law",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/10583",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr10583ih/xml/BILLS-119hr10583ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend chapter 44 of title 18, United States Code, to classify lethal air guns as firearms.\n2. Classification of lethal air guns as firearms (a) In general Section 921(a) of title 18, United States Code, is amended— (1) in paragraph (3), by striking or (D) and inserting (D) any lethal air gun; or (E); and (2) by adding at the end the following: (39) The term lethal air gun means any weapon (other than a weapon that exclusively expels a paint-filled pellet) that expels a pellet through the force of air or gas pressure if that projectile can be one of the following calibers and feet per second, or if the weapon is otherwise designated as a lethal air gun by the Attorney General, through rulemaking, as capable of causing death: (A) A .177 caliber pellet expelled at a muzzle velocity of not less than 800 feet per second. (B) A .22 caliber pellet expelled at a muzzle velocity of not less than 500 feet per second. (C) A .25 caliber pellet expelled at a muzzle velocity of not less than 450 feet per second. (D) Any metallic pellet above .25 caliber. . (b) Effective date The amendments made by subsection (a) shall take effect on the date that is 850 days after the date of the enactment of this Act. (c) Guidance Not later than 365 days after the date of enactment, the Attorney General shall publish, including on the website of the Attorney General, guidance to assist manufacturers of lethal air guns in becoming Federal firearms licensees, including assistance with the application process and on compliance with requirements for licensees, including serialization and record keeping requirements.",
+  "sponsors": [
+    {
+      "name": "Kevin Mullin",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "9c880377-7e1f-4994-91b3-82d9cb15bbb4"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-10583-2026.introduced.txt",
+      "sha256": "6df004abbd9438ac57fed795c96c8e7721288b485725b594934568996fc966ab"
+    }
+  }
+}

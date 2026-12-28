@@ -136,6 +136,19 @@ describe('accumulateEvidence', () => {
     warn.mockRestore();
   });
 
+  // DE-256 (2026-12-26): 1,011 draft passages were a page's title and menu, cut there because the name is there.
+  it('skips a snippet that is only a website menu, and names the way to publish the quote', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 'He voted for the bill.', snippet_index: 0, batch_id: 'b' };
+    mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 });
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const n = await accumulateEvidence([r, { ...r, snippet: 'Congressman Dan Newhouse Skip to main content ABOUT About Dan on the Issues Committees and Caucuses CONTACT Email Dan', snippet_index: 1 }]);
+    expect(n).toBe(1);
+    expect(mockQuery.mock.calls.filter((c: any[]) => /INSERT INTO inform\.politician_context_evidence/.test(String(c[0])))).toHaveLength(1);
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/menu.*--hand-quote/));
+    warn.mockRestore();
+  });
+
   it('returns the number of rows actually inserted (sum of rowCount), not the number attempted', async () => {
     const { accumulateEvidence } = await import('./researchEvidenceService.js');
     const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 's', snippet_index: 0, batch_id: 'b' };
@@ -664,7 +677,31 @@ describe('resolveResearchReview — citations written on approval, not at queue 
       ['', '   ', 'not-a-url', 'javascript:alert(1)', '  https://b.example  ']);
     const evidenceCalls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
     expect(evidenceCalls).toHaveLength(1);
-    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Human verified during review]', 'human-review-rev-1']);
+    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Quote checked]', 'quote-checked-rev-1']);
+  });
+  // 2026-12-26: 60 draft placements showed "[Human verified during review]" where the quote belongs.
+  describe('humanQuotes', () => {
+    const handRow = { ...reviewRow, evidence: [{ url: 'https://a.example', snippets: [
+      { snippet_index: 0, snippet: 'queued words', verdict: 'name_not_present' },
+    ] }] };
+    const run = async (quotes: { url: string; snippet: string }[]) => {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      mockQuery.mockResolvedValueOnce({ rows: [handRow] });
+      return resolveResearchReview('rev-1', 'editor-1', ['https://a.example'], undefined, undefined, undefined, { humanQuotes: quotes });
+    };
+    it('stores the words the person saw instead of the note', async () => {
+      await run([{ url: 'https://a.example', snippet: '  We had a free and fair election  ' }]);
+      const calls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
+      expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'quote-checked-rev-1']]);
+    });
+    it.each([
+      ['a party label', { url: 'https://a.example', snippet: 'Republicans continued their attack' }, /party label/],
+      ['no words', { url: 'https://a.example', snippet: '  ' }, /empty/],
+      ['a page nobody checked', { url: 'https://other.example', snippet: 'words' }, /not hand-checked/],
+    ])('refuses %s before writing', async (_n, quote, message) => {
+      await expect(run([quote])).rejects.toMatchObject({ code: 'INCOMPLETE', message: expect.stringMatching(message) });
+      expect(mockConnect).not.toHaveBeenCalled();
+    });
   });
   it.each([7, 2.5])('refuses (INCOMPLETE) a valueOverride of %j that is not an integer 1-5', async (bad) => {
     const { resolveResearchReview } = await import('./researchEvidenceService.js');
@@ -820,6 +857,24 @@ describe('validStoredSpan (I6)', () => {
     const party ='House roll call 102 (2025), H R 22, On Passage: Jack (R-GA) voted Yea.';
     expect(validStoredSpan(party, party, ROLL_URL)).toBeNull();                      // not a canonical line
     expect(validStoredSpan('Jane Doe voted', 'Jane Doe voted', ROLL_URL)).toBeNull();
+  });
+
+  it('accepts an official-record line only with an official URL, as the whole snippet', async () => {
+    // officialRecordEvidence.ts. The first ranked-choice approval (rcv-md-01, 2026-12-22) was refused without this case.
+    const { validStoredSpan } = await import('./researchEvidenceService.js');
+    const url = 'https://mgaleg.maryland.gov/2024RS/bills/sb/sb0493f.pdf';
+    const sponsor = 'Official record MD 2024 Regular Session SB493 (Senate): "Doe" (Jane Doe, District 17) is listed as a sponsor.';
+    const vote = 'Official record MD 2024 Regular Session SB493 (Senate, 2024-03-01): "Doe" (Jane Doe, District 17) voted Yea.';
+    // Governor Little's approval (id-s92, 2026-12-24) was refused: the verifier knew the signature line and this rule did not.
+    const signed = 'Official record MD 2024 Regular Session SB493: Signed by the Governor on 2024-04-25.';
+    for (const line of [sponsor, vote, signed]) {
+      expect(validStoredSpan(line, line, url)).toBe(line);
+      expect(validStoredSpan(line, line)).toBeNull();                                // no URL
+      expect(validStoredSpan(line, line, 'https://a.example/sb0493f.pdf')).toBeNull(); // not an official site
+      expect(validStoredSpan(`Note: ${line}`, line, url)).toBeNull();                // not the whole snippet
+    }
+    const bad = sponsor.replace('is listed as a sponsor', 'supports it');
+    expect(validStoredSpan(bad, bad, url)).toBeNull();                               // not a canonical line
   });
 
   it('accepts a LegiScan line only with a LegiScan bill or roll-call URL, as the whole snippet', async () => {

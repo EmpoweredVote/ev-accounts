@@ -1,0 +1,314 @@
+{
+  "politician_id": "8be37b44-2f8a-48e6-8a3d-47cfacba80ac",
+  "findings": [
+    {
+      "id": "b59dbf866a1eec7b14651955d83dfbbe61e0b0375324c4b6325caf679280a4cd",
+      "kind": "record",
+      "url": "https://legiscan.com/LA/rollcall/SB436/id/1447880",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-436-2024",
+      "act": "yea",
+      "motion": "House final passage",
+      "note": "Voted Yes (68-26), as a Louisiana House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb07d6a21fdabd8324631cbbf1a00549876dcf092082649cace2a8aec6c777c1",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=23RS&b=HB172",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "Reduces the severance tax rate for oil over a certain period of time",
+      "act": "yea",
+      "motion": "Louisiana HB 172 (2023), final passage in the House",
+      "note": "Louisiana House, final passage, 2023-04-24: yea (78 to 21), as state representative. A severance tax is the state tax on oil taken out of the ground. The bill lowers it step by step from 12.5 percent to 8.5 percent. The official vote sheet (legis.la.gov, document 1315187) prints the name among the 78 Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/12-hb172.txt",
+          "sha256": "5849fd398653ca105d56621fc7b69d7956c837546126021b1d21e0f71239f0f1"
+        }
+      }
+    },
+    {
+      "id": "ede9dad1046671dd97566ceb50d81d9a3eeeaa60d7c7ba797eee2c142d078811",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=24RS&b=HB259",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "Reduces the severance tax rate for oil over a certain period of time",
+      "act": "yea",
+      "motion": "Louisiana HB 259 (2024), final passage in the House",
+      "note": "Louisiana House, final passage, 2024-03-25: yea (88 to 12), as state representative. A severance tax is the state tax on oil taken out of the ground. The bill lowers it step by step from 12.5 percent to 8.5 percent. The official vote sheet (legis.la.gov, document 1357730) prints the name among the 88 Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/13-hb259.txt",
+          "sha256": "8a8babdca9b912a47a217b1c0002d0f02bd1acc844326f7e1520a089308fdde3"
+        }
+      }
+    },
+    {
+      "id": "b6a4b35347226df547b3a0de1b489ca8dc4e0a49a120755ef5c31796c247b6be",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1315187",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "HB 172 BY DEVILLIER",
+      "act": "yea",
+      "motion": "Louisiana HB 172 (2023): official vote sheet, final passage in the House",
+      "note": "Official vote sheet of the Louisiana House for the final passage of this bill. It prints Hilferty among the Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/12v-la.txt",
+          "sha256": "b4a781167940c7134570642168f890ec130f72c562ddcee2c24647444954370d"
+        }
+      }
+    },
+    {
+      "id": "a0c736a34bfd97c5790bb3b7f3b77b53ad696968c06764e2146c70aaceb29431",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1357730",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "HB 259 BY BEAULLIEU",
+      "act": "yea",
+      "motion": "Louisiana HB 259 (2024): official vote sheet, final passage in the House",
+      "note": "Official vote sheet of the Louisiana House for the final passage of this bill. It prints Hilferty among the Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/13v-la.txt",
+          "sha256": "81d1a650be9c420d6eafd2d06980cf7d2924cfb9bbcd5687d8cc36d65a599e19"
+        }
+      }
+    },
+    {
+      "id": "8cd9735b005494f807f77066d6dd92ed2df05f48f84126a177e1441dc9b16063",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1375136",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 101 (2024), Louisiana: House final passage",
+      "note": "Passed the House 73 to 23. The act says the method \"shall not be used in determining the election or nomination of any candidate to any local, state, or federal elective office in this state\"; votes of military and overseas voters are exempt.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.191Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephanie Hilferty\" Louisiana Public Service Commissioner, District 1 guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 25 pages listed, 11 opened and read, 14 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephanie Hilferty\" Louisiana Public Service Commissioner campaign website issues abortion life reproductive rights; \"Stephanie Hilferty\" Louisiana Public Service Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephanie Hilferty\" Louisiana Public Service Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 3 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 9 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Hilferty\" Louisiana Public Service Commissioner oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Stephanie_Hilferty"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission official campaign website issues priorities",
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://pelicanpolicy.org/xumv",
+        "https://guides.vote/wp-content/uploads/2026/08/Louisiana-PSC-District-1-Guide-2026.pdf",
+        "https://ballotpedia.org/Stephanie_Hilferty",
+        "https://www.ballotready.org/people/stephanie-hilferty",
+        "https://lailluminator.com/2026/02/09/hilferty-enters-public-service-commission-race/",
+        "https://www.wwno.org/politics/2026-10-23/public-service-commission-candidate-has-received-more-than-100k-from-state-regulated-utilities",
+        "https://www.wwno.org/politics/2026-06-27/louisiana-election-results-hilferty-wins-psc-runoff-cao-edges-schroder-in-bese-republican-race",
+        "https://www.wbrz.com/news/state-representative-stephanie-hilferty-announces-candidacy-for-louisiana-public-service-commission-district-1",
+        "https://www.votervoice.net/iframes/LACAG/Scorecard/Pdf/61323",
+        "https://news.ballotpedia.org/2026/07/14/louisiana-enacts-20-election-bills-during-2026-session-including-new-congressional-maps-and-voter-id-changes/",
+        "https://www.sos.la.gov/OurOffice/PublishedDocuments/06.08.26BillSigning.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Stephanie Hilferty Louisiana Public Service Commissioner campaign website issues abortion; Stephanie Hilferty Louisiana candidate questionnaire forum abortion Roe v. Wade; What has Public Service Commissioner Stephanie Hilferty of Louisiana said about abortion?); 16 pages listed or crawled, 3 opened, 8 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.864Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stephanie Hilferty\" Louisiana Public Service Commissioner candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46398/race/29791/election/1445 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46398/race/35044/election/1503 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
+    }
+  ]
+}

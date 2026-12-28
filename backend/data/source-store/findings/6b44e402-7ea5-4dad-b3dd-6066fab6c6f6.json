@@ -1,6 +1,109 @@
 {
   "politician_id": "6b44e402-7ea5-4dad-b3dd-6066fab6c6f6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8e22a505cc3f7de66de6a03ca71e2ff591034a77942da2e432824992bb5ba821",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As an American citizen, resident or guest, your humanity is sufficient to guarantee that the government and its actors must treat you humanely.",
+      "note": "From the Human Rights entry on her campaign issues page. It does not mention asylum or the border; it says everyone in the country, including guests, is owed humane treatment and access to legal due process. Saved only because nothing closer exists.",
+      "subjects": [
+        "due process for people in the country",
+        "general human rights"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.458Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8",
+          "sha256": "1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8"
+        }
+      }
+    },
+    {
+      "id": "f8a7e8bbb4ceb5e9d98f2a14861a8482fa87e90fa437e751ce5adccad47be86c",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The government must encourage investment in sustainable energy, and encourage ethical management of coal power plants.",
+      "note": "Campaign issues page, energy section headline. Calls for investment in sustainable energy and for managing coal power plants ethically. Says nothing directly about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "coal power plants managed cleanly"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8",
+          "sha256": "1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8"
+        }
+      }
+    },
+    {
+      "id": "e8a179ab7509b4eb3d1102307b7be395b9b2c675511917b83ca00452ab7c94ca",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Coal powered plants are an essential part of America's energy portfolio, but must be managed in the cleanest possible manner with real costs accruing to companies and those managing the plants and production themselves.",
+      "note": "Campaign issues page. Describes coal power plants as an essential part of the energy mix, to be run as cleanly as possible, with the costs falling on the companies running plants and production. Closest the page comes to the subject; it is about plants, not about mining or drilling.",
+      "subjects": [
+        "coal power plants managed cleanly",
+        "keep coal in the energy mix",
+        "polluters pay costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8",
+          "sha256": "1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8"
+        }
+      }
+    },
+    {
+      "id": "42b91d2763da05d2f7de4566d3bd04a1670563aaa96cb2624912231c5eacbb59",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Southern West Virginians are in a decade-long water crisis and our Senators voted to send our coal severance tax funds out of state instead of sending it to Southern WV to fix the water. We will target WV cleanup funds on ready-to-go projects created by our communities. We will hold polluters accountable for harm and damages they have created.",
+      "note": "Campaign issues page. Says coal severance tax funds should go to Southern West Virginia water fixes and cleanup projects, and that polluters should be held accountable.",
+      "subjects": [
+        "severance taxes",
+        "coal severance tax funds and cleanup",
+        "polluter accountability"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8",
+          "sha256": "1add51214669f9867c26e19184e5c99c76d91e5c6ef89c49995f6ddf40d28ce8"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +129,149 @@
       "found": 0,
       "at": "2026-10-30T22:46:44.449Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "due process for people in the country"
+      ],
+      "places": [
+        "scope note: the brief says sitting member of Congress, but every page found shows a candidate for U.S. Senate in West Virginia (won the May 2026 primary, general election 3 Nov 2026; former Morgantown council member); no congress.gov record exists for this person, so no bills or votes to list. I did not find the November result",
+        "On the Record: 0 meetings",
+        "search 1 (name + asylum): nothing about this person; results were about historical mental asylums",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person",
+        "search 5 (name + immigration issues border): nothing about this person",
+        "search 6 (official site only, site: operator): returned no pages from her site; I read her campaign site directly instead: https://www.fettyandersonforsenate.com/issues, /platform and /about have no immigration, asylum or border section",
+        "extra search: name + West Virginia Congress, which confirmed the Senate candidacy",
+        "extra search: name + Senate + immigration, ICE, border: nothing about this person",
+        "https://www.jejunemagazine.com/home/rachel-anderson-us-senate-west-virginia: a magazine profile, not her own words; mentions only her personal history with immigration status",
+        "ontheissues.org page for this person: no immigration text, lead only",
+        "https://wtop.com/news/2026/05/rachel-anderson-wins-democratic-nomination-for-u-s-senate-in-west-virginia/: confirms the primary win",
+        "Ballotpedia: page did not return usable text, not reviewed: https://ballotpedia.org/Fetty_Anderson",
+        "not reviewed: https://www.wvmetronewstv.com/2026-west-virginia-u-s-senate-candidate-interviews-metronews-talkline/videos/rachelfa (video)",
+        "congress.gov: no member page applies; she has not served in Congress"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.458Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "coal power plants managed cleanly",
+        "sustainable energy investment",
+        "polluter accountability",
+        "coal severance tax funds and cleanup",
+        "moving to clean energy"
+      ],
+      "places": [
+        "scope note: she is not a sitting member of Congress; she was the 2026 nominee for U.S. Senate from West Virginia (won the May 2026 primary, on the November ballot), so there is no legislative record to search",
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing about her",
+        "search 2 offshore drilling or public lands leasing: nothing about her",
+        "search 3 fracking or coal mining: nothing about her",
+        "search 4 energy issues: nothing about her in results; her campaign issues page found separately and read at https://www.fettyandersonforsenate.com/issues",
+        "search 5 statement on drilling permits, lease sale, Arctic refuge: nothing about her",
+        "search 6 own-site search: the search tool returned no pages from her site; fetched the campaign site directly instead",
+        "campaign site issues page (read; energy section found, nothing on drilling or mining limits)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Fetty_Anderson (empty response)",
+        "ivoterguide candidate page: energy question marked as not answered",
+        "jejunemagazine profile: nothing on drilling or mining; mentions abandoned mine funds",
+        "congress.gov: not applicable, she holds no federal office",
+        "not reviewed: https://www.wvmetronewstv.com/2026-west-virginia-u-s-senate-candidate-interviews-metronews-talkline/videos/rachelfa (video)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:49:47.336Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rachel Fetty Anderson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rachel Fetty Anderson West Virginia Senate candidate interview election integrity 2020",
+        "search: \"Rachel Fetty Anderson\" Biden OR \"2020 election\" OR \"January 6\" OR \"election\"",
+        "not run: January 6 statement search (she held no federal office)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: \"Rachel Fetty Anderson\" books libraries West Virginia",
+        "campaign site: https://www.rachelfettyanderson.com/, did not load",
+        "blocked: https://www.rachelfettyanderson.com/ (address does not answer; no working campaign address found)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:37:20.268Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Rachel Fetty Anderson\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Rachel Fetty Anderson\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Rachel Fetty Anderson\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 2 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rachel Fetty Anderson\" West Virginia U.S. Senate campaign website issues abortion life reproductive rights; \"Rachel Fetty Anderson\" West Virginia U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Rachel Fetty Anderson\" West Virginia U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

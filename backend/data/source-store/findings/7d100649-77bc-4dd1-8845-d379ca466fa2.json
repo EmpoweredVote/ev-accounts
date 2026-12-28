@@ -78,7 +78,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:18:35.603Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7c08a0874d64ea1ae30343fa4de8cfb6c4b69e5ec1a2764cb880e54fb3f1b0fe",
+          "sha256": "7c08a0874d64ea1ae30343fa4de8cfb6c4b69e5ec1a2764cb880e54fb3f1b0fe"
+        }
       }
     },
     {
@@ -445,7 +449,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:16:25.337Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c",
+          "sha256": "e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c"
+        }
       }
     },
     {
@@ -466,7 +474,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:16:25.337Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c",
+          "sha256": "e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c"
+        }
       }
     },
     {
@@ -486,7 +498,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:16:25.337Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c",
+          "sha256": "e48b1a606c5ba91a767d40166a1391beb19423ba5b44c10b798091901966b74c"
+        }
       }
     },
     {
@@ -507,6 +523,478 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:16:25.337Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "889e4f1b92bcd5c7ffe761fa464c531f51033ec1da435894ffb12d9df425a24b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-03-19: nay (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "8c04169eb61dbb59d6bf974f4384446f9f2fc1bcba525a3ff5937b9716b1c3cc",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "nay",
+      "motion": "adopts conference committee report",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, adopts conference committee report, 2025-05-31: nay (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "65e0c1d3849226efa6fb4cda727b7d75eb51d29212a07506123e7acb37426395",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-23: nay (tally 19–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "210b88baa70ef013ec5c12658f8603bb0e743522bb25b3c999b4081e766929bb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=SB13",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2023",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-04-13: nay (tally 18–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2023",
+          "sha256": "11d36c1f4a16836958b96f4b17d2aeddb81450e586813d0c3d826a4283ea6e8f"
+        }
+      }
+    },
+    {
+      "id": "4c2f5aaa36f3750b218f49b533406726405de281604996c7cc9bed6a28ba16b3",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB67/2021/X2",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-67-S2-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Texas Senate Bill 67 (special session) (2021). A voter could vote with two papers that have no photo, such as a utility bill and a bank statement, without signing a declaration. Photo ID would no longer be required, because other proof is accepted. The bill says: \"two forms of identification listed under Section 63.0101(b), including one form that contains the voter ... a copy of a current utility bill\". Joined as a sponsor of Texas Senate Bill 45 (special session) (2021).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cdc66916e954befc1db1ef319bf72f5963df17557037af3e8690a42354fd631e",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB45/2021/X1",
+      "date": "2021-07-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-45-S1-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Texas Senate Bill 67 (special session) (2021). A voter could vote with two papers that have no photo, such as a utility bill and a bank statement, without signing a declaration. Photo ID would no longer be required, because other proof is accepted. The bill says: \"two forms of identification listed under Section 63.0101(b), including one form that contains the voter ... a copy of a current utility bill\". Joined as a sponsor of Texas Senate Bill 45 (special session) (2021).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "844a1d105050c02e3d2e5555ca8f409d55d984b97e2fb5c2ca9ded0dba888a97",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "nay",
+      "motion": "third reading, final passage (no amendments, no concurrence needed)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, third reading, final passage (no amendments, no concurrence needed), 2021-05-25: nay (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5b734611897037dd97e51aba2772755fe792f7c006b0052a0720e13184e1f374",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1647",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1647-2021",
+      "act": "nay",
+      "motion": "Record vote",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Record vote, 2021-03-29: nay (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-1647-2021/TX-SB-1647-2021.engrossed.txt",
+          "sha256": "a7fd27a41432f9f4b9ff028f8accccfdd6bc68a588e7b0e8f512deca61ea3668"
+        }
+      }
+    },
+    {
+      "id": "0fd4a0c2c17fda18a9668dfa974e71a3872a099122bbc84b2e4e9de5c9ca109c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021-05-13",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "nay",
+      "motion": "concur in House amendments (final vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, concur in House amendments (final vote), 2021-05-13: nay (tally 18–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e801a7f5a03e4463bd95491b03cb0b2a2c9ef44347295dd03b3f829ffeaa439",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB9",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-9-2021",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2021-03-30: nay (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-9-2021/TX-SB-9-2021.engrossed.txt",
+          "sha256": "655b45e3efa7963f26154357abe2835f3acb308f3b1c430016b93b5b7e7caf18"
+        }
+      }
+    },
+    {
+      "id": "a5860e7f0a38f0a4aaf6bbfd6de284d2350e5d2342ffe3b826bb3e68027812fd",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-03: nay (tally 17–8); census gate: none.",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "28f4a675aae25158375563c78e5ba11218d5a3859ebf65b1c3373dc99b05851f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-02: nay (tally 20–11); census gate: none.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e670949308c993e799cc4478aa152a1f0bdd70286da086cff9729f70f8dc806c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-23: yea (tally 29–2); census gate: near-unanimous.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8c802ce919e58285c787f3618cbcf361c7314deff5414309101cbbfda2a59b26",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: nay (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0852be9aa3640d02a8e8ca40de3ec48ccd263cdf8f880e9bdf65b4fa76b0dd92",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-10: yea (tally 26–4); census gate: none.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "05e5345f23bc52a4401e1414b47887cc5bb8041a0ac4c0ef2c2a840c0ed7113e",
+      "kind": "own-words",
+      "url": "https://senatornathanjohnson.com/posts/doj-threatening-to-sue-texas-f5s5t",
+      "date": "2023-07-21",
+      "date_precision": "day",
+      "passage": "There need to be employment regulations, guest worker programs, possibly an E verify. There needs to be a better system for processing asylum and better relationships with other nations. All of these things, I think, when combined, just a much more realistic humane approach is going to get us better results,",
+      "note": "Quoted by CBS Austin, reposted on his site, on Texas border measures and asylum processing",
+      "subjects": [
+        "asylum processing",
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eda8a53329683616e5fe92ee856940f0b6d372fa3e87dc6773287e59bf0d603f",
+          "sha256": "eda8a53329683616e5fe92ee856940f0b6d372fa3e87dc6773287e59bf0d603f"
+        }
+      }
+    },
+    {
+      "id": "f79f6c7953373fe9efee9a5ac65d2c6904692989bed7e90c7e4e942534c05fac",
+      "kind": "own-words",
+      "url": "https://senatornathanjohnson.com/posts/doj-threatening-to-sue-texas-f5s5t",
+      "date": "2023-07-21",
+      "date_precision": "day",
+      "passage": "This is a dumb policy and we're lying to ourselves to think it’s going to control immigration,",
+      "note": "Quoted by CBS Austin on floating buoy barriers in the Rio Grande",
+      "subjects": [
+        "Texas border buoys",
+        "state border action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eda8a53329683616e5fe92ee856940f0b6d372fa3e87dc6773287e59bf0d603f",
+          "sha256": "eda8a53329683616e5fe92ee856940f0b6d372fa3e87dc6773287e59bf0d603f"
+        }
+      }
+    },
+    {
+      "id": "bc50d944838e5fd7b4a83b51c3219963280fa3d7169d071429007fbf854fe22a",
+      "kind": "own-words",
+      "url": "https://senatornathanjohnson.com/energy-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must upgrade and expand the Texas energy infrastructure, ensure safety and stability, incentivize investment and innovation, provide sufficient dispatchable generation and equitable delivery, and continue the trend of lowering carbon pollution.",
+      "note": "Senator's office site, Energy & Environment page, on Texas energy infrastructure and generation.",
+      "subjects": [
+        "energy infrastructure",
+        "dispatchable generation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/547738000668df346a3f8f05c095395fc5e86b5cf8157047511b8a9def4c358b",
+          "sha256": "547738000668df346a3f8f05c095395fc5e86b5cf8157047511b8a9def4c358b"
+        }
       }
     }
   ],
@@ -574,6 +1062,75 @@
       "found": 4,
       "at": "2026-10-30T23:16:25.337Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nathan Johnson\" Texas state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nathan Johnson\" Texas state senator campaign website issues abortion life reproductive rights; \"Nathan Johnson\" Texas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Nathan Johnson\" Texas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 11 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 19 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nathan Johnson\" Texas state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nathan Johnson\" Texas Attorney General candidate questionnaire library book bans: finished",
+        "12 pages listed, 8 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

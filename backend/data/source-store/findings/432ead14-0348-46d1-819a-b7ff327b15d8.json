@@ -1562,7 +1562,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T20:39:03.518Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/11112820067bc2221d612fec612d0a95d116179f12b64732d82f7466caa09363",
+          "sha256": "11112820067bc2221d612fec612d0a95d116179f12b64732d82f7466caa09363"
+        }
       }
     },
     {
@@ -1608,6 +1612,307 @@
         "fetched_at": "2026-11-21T20:39:03.518Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "95ffc58c7fb99336b7d6d3f8b4a7ffab33f24cf1e05cc42b2bc07c5f91d115fd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30ebd0feb61ba2dce1a17d00e4fe4d006232d7c7650d55b0f9794060c31f9f49",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ffc649dd75dbe2802e1cc6c0fb3990e263feb0dca52462891618476972b55fcf",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-24: yea (tally 42–8); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "944e95e915df84b9e8ef84d43defa40845b4fafcd34e5c48538d85a2c99ab5b7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2023 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "bd3f18d65d2bae3814a2a67e9eba6f7196b8f3dc70e1825dbe17ffd8d2cf6988",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2024 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "e5af4a4c476fae0d0d2fc9f604bf033f74c29f6cfbf4230d4a100c432111e5d3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1441&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1441-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1441-2023 (Open States sponsor list): RELATING TO REPRODUCTIVE HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1441-2023.txt",
+          "sha256": "5fa24a54fd8233484fb45f9fd5cef5bc54315c420cb3192426491df83b008340"
+        }
+      }
+    },
+    {
+      "id": "58169ec7f314a465aa175e2027843dd7901692a98d00317a4011869d267042f7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1441&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1441-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1441-2024 (Open States sponsor list): RELATING TO REPRODUCTIVE HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1441-2023.txt",
+          "sha256": "5fa24a54fd8233484fb45f9fd5cef5bc54315c420cb3192426491df83b008340"
+        }
+      }
+    },
+    {
+      "id": "cfeccc6a37c33be99058f75f2a08bf75a862758fde1b8098f941278a295071e3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=728&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-728-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-728-2025 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-728-2025.txt",
+          "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
+        }
+      }
+    },
+    {
+      "id": "2ae0d44cf04ab971f49b0a7d554eb8b1301641a1f0c4c46cee4600c223219341",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=728&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-728-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-728-2026 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-728-2026.txt",
+          "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
+        }
+      }
+    },
+    {
+      "id": "3777c4d35dfb44c680d6bc86ccc68e31a4b2063688f4d6857e5b978f06ebbcdc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-6-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c33ab1bacd186963a10e7ded9e2ff4e9efc538124d9e75153f823df367a47b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-5-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb2449bbba6b8b10c1d4adfd793c5fa040d773c07b583c3b7b425b4556542693",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=411&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-411-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-411-2021 (Open States sponsor list): RELATING TO GEOTHERMAL RESOURCES..",
+      "subjects": [
+        "Permanently bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HB-411-2021.introduced.txt",
+          "sha256": "0e3ac7c3b995d6a667fa953f3b82083d2f35da5d6a66ca4900ce1f11f121c730"
+        }
+      }
     }
   ],
   "searches": [
@@ -1636,6 +1941,135 @@
       "found": 3,
       "at": "2026-11-21T20:39:03.518Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Hawaii voter ID legislators testimony SAVE Act",
+        "search: Vote411 Hawaii candidate questionnaire voter ID",
+        "search: Hawaii Civil Beat candidate survey photo ID polls legislature",
+        "search: Bob McDermott voter ID Hawaii bill",
+        "search: Hawaii Republican legislators SAVE America Act proof of citizenship statement",
+        "search: Hawaii vote by mail signature verification ID number Chris Lee Michael Lee Elefante statement",
+        "search: Brenton Awa voter ID election integrity Hawaii",
+        "search: Hawaii Tribune-Herald candidate questionnaire voter ID 2024",
+        "search: Hawaii Public Radio legislature election bill voter registration proof citizenship Trump executive order",
+        "search: Samantha DeCorte Diamond Garcia Elefante election integrity voter ID Hawaii",
+        "search: Hawaii lawmakers react Trump mail ballots voter ID order Hawaii all-mail elections",
+        "search: Hawaii Office of Elections voter ID legislature hearing measure testimony capitol.hawaii.gov",
+        "search: Jarrett Keohokalole SAVE America Act Ed Case primary voter ID attestation",
+        "search: HB2132 2026 Hawaii proof of citizenship voter registration introducers",
+        "search: Hawaii state senator OR representative voter ID Republican caucus statement mail-in voting 2026 Civil Beat",
+        "search: Civil Beat candidate Q&A state house Republican voter ID Hawaii 2026",
+        "search: Hawaii legislators letter Trump executive order elections citizenship mail ballots lawmakers sign",
+        "search: Hawaii legislature voter ID bill testimony senator representative",
+        "search: Hawaii SAVE Act proof of citizenship Hawaii lawmakers react",
+        "search: Hawaii mail ballot ID bill Bob McDermott voter ID",
+        "search: Hawaii Civil Beat voter ID legislators SAVE America Act mail voting",
+        "search: Brenton Awa voter ID bill Hawaii Senate",
+        "search: Diamond Garcia OR Elijah Pierick OR Kanani Souza voter ID Hawaii House bill",
+        "search: Hawaii Office of Elections Scott Nago voter ID legislature hearing Chris Lee Jarrett Keohokalole",
+        "search: capitol.hawaii.gov measure voter identification polling place photo ID HB SB",
+        "search: Hawaii Tribune-Herald OR Star-Advertiser voter ID Hawaii vote by mail lawmaker says",
+        "search: Hawaii Republican caucus voter ID citizenship proof legislation DeCorte Awa McDermott",
+        "search: Hawaii Public Radio Executive order Trump elections voter ID Hawaii legislators Tarnas Lee",
+        "search: Hawaii legislature proof of citizenship voter registration bill Hawaii noncitizen voting",
+        "search: Hawaii lawmakers say voting by mail is here to stay Elections Commission in-person voting legislators",
+        "search: Keohokalole Case spar over voting security SAVE America Act Garcia",
+        "search: Hawaii Capitol briefing election process Tarnas Nago Star-Advertiser lawmakers USPS ballots",
+        "search: Hawaii SB2239 automatic voter registration citizenship House floor debate Shimizu Hashem Garcia testimony",
+        "search: Hawaii legislators SAVE Act proof of citizenship voting statement",
+        "search: Hawaii voter ID bill legislature testimony photo ID polls",
+        "search: Hawaii Republican caucus voter ID press release",
+        "search: Hawaii Senator Brenton Awa voter ID",
+        "search: Bob McDermott voter ID citizenship elections Hawaii",
+        "search: Hawaii Democrats SAVE America Act vote by mail ID op-ed",
+        "search: Hawaii Civil Beat voter ID mail ballot legislators say",
+        "search: Hawaii Trump executive order elections citizenship proof Hawaii lawmakers react",
+        "search: capitol.hawaii.gov voter identification bill photo ID polling place",
+        "search: Hawaii Senator Chris Lee OR Mike Gabbard OR Samantha DeCorte election integrity ID",
+        "search: Hawaii state legislators letter Congress SAVE Act oppose voters disenfranchise",
+        "search: Hawaii Rep Diamond Garcia OR Elefante OR Kim Coco Iwamoto voter ID election",
+        "search: HB1761 Hawaii House Minority Caucus election reform voter ID 2026",
+        "search: Jarrett Keohokalole SAVE America Act Congress campaign statement",
+        "search: Hawaii lawmakers voting by mail here to stay Elections Commission legislators quoted",
+        "search: Hawaii HB322 SB2239 documentary proof of citizenship voter registration bill sponsor",
+        "search: Hawaii House Republicans Garcia Iwamoto election integrity bills press conference",
+        "search: Hawaii officials defend local election security legislators mail voting July 2026",
+        "search: Hawaii Senate Republican Awa DeCorte resolution voter ID mail-in ballots election",
+        "search: Hawaii state senator candidate questionnaire voter ID photo ID 2026 voter guide",
+        "https://www.civilbeat.org/2025/11/hawai%CA%BBi-lawmakers-say-voting-by-mail-is-here-to-stay/",
+        "https://www.staradvertiser.com/2026/07/09/hawaii-news/hawaii-lawmakers-want-a-plan-b-if-usps-wont-deliver-ballots/",
+        "https://www.civilbeat.org/2026/07/are-hawai%ca%bbis-elections-safe-from-donald-trump/",
+        "https://www.civilbeat.digitaldemocracy.org/hearings/279808",
+        "https://data.capitol.hawaii.gov/sessions/session2026/commreports/SB2239_HD1_HSCR1555-26_.HTM"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Tarnas\" Hawaii state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"David A. Tarnas Representative Hawaii 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:30:49.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Tarnas\" Hawaii state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://data.capitol.hawaii.gov/MemberFiles/House/tarnas/tarnasnews.txt"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Tarnas\" Hawaii state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

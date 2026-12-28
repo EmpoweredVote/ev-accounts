@@ -49,7 +49,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:45:33.611Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ed51a4b1ff0914ba9c1eaad2c6a847b7514992f2e6c9215baec017f1e2750355",
+          "sha256": "ed51a4b1ff0914ba9c1eaad2c6a847b7514992f2e6c9215baec017f1e2750355"
+        }
       }
     },
     {
@@ -70,7 +74,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:45:33.611Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/79908220b10ba4f2ec190f5bdb5ebbca165467ab41068f1028beed6e4440f6ba",
+          "sha256": "79908220b10ba4f2ec190f5bdb5ebbca165467ab41068f1028beed6e4440f6ba"
+        }
       }
     },
     {
@@ -113,7 +121,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:45:33.611Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e6a81874f18f42fac80af0e7c81c3fc2ba98b7ab5799cde22133a082ceaf7a58",
+          "sha256": "e6a81874f18f42fac80af0e7c81c3fc2ba98b7ab5799cde22133a082ceaf7a58"
+        }
       }
     },
     {
@@ -134,7 +146,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:45:33.611Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8538ba971e0d284517948a3031de11373552bdb60269d007163eeaabdbaf2bb2",
+          "sha256": "8538ba971e0d284517948a3031de11373552bdb60269d007163eeaabdbaf2bb2"
+        }
       }
     },
     {
@@ -176,7 +192,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:45:33.611Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af7708883c1ca156b3833ad2d11d64f2c98df6077dfea7a35e435a9c3345097d",
+          "sha256": "af7708883c1ca156b3833ad2d11d64f2c98df6077dfea7a35e435a9c3345097d"
+        }
       }
     },
     {
@@ -218,7 +238,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:40:02.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1d909ee44999312c0080e475cf2040a6ef5b5a5985b973b79ed6ca17d48e65cb",
+          "sha256": "1d909ee44999312c0080e475cf2040a6ef5b5a5985b973b79ed6ca17d48e65cb"
+        }
       }
     },
     {
@@ -239,7 +263,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:40:02.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3e2eefbd2c32da018831c70a0b22e283ad3e28e2b59b3769934bbcaae6c64c38",
+          "sha256": "3e2eefbd2c32da018831c70a0b22e283ad3e28e2b59b3769934bbcaae6c64c38"
+        }
       }
     },
     {
@@ -282,7 +310,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:40:02.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/843127122f3a797b8ceeba77a5cc12062d1d13271ca8554122f280b0a42d6842",
+          "sha256": "843127122f3a797b8ceeba77a5cc12062d1d13271ca8554122f280b0a42d6842"
+        }
       }
     },
     {
@@ -349,6 +381,428 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:40:02.428Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "04800cb7a2283b29d2d6782d8f7234433ef62f29f433e0b99ac23913a54fc05f",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163379/20201210144443769_Texas%20v.%20Pennsylvania%20-%20Motion%20and%20Br.%20of%20Amici%20DC%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "296, 309 (1921), by nullifying millions of lawful votes and voiding the result of a free and fair election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for the District of Columbia and 22 States and Territories as Amici Curiae in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308",
+          "sha256": "cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308"
+        }
+      }
+    },
+    {
+      "id": "0370e516b03e90bbaf0d545ba169d84867fa56a01da93f57156be3d99aeb807e",
+      "kind": "own-words",
+      "url": "https://www.ag.state.mn.us/Office/Communications/2020/12/10_Texas.asp",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "“The people of America — including the people of Minnesota and these four other states — have spoken loud and clear: they have elected Joe Biden president, period,” Attorney General Ellison said. “Unfounded and frivolous challenges to the American people’s will have been thrown out in courts across the country. Now, the attorney general of Texas is making a last-ditch, evidence-free effort to undemocratically throw out the votes in states where he just doesn’t like the result — regardless of the fact that his own state took the same measures he wants the court to invalidate in other states. He shouldn’t get to abuse our legal system in this way. I’ve joined this broad coalition to ask the Supreme Court to throw this unfounded case right out.”",
+      "note": "Keith Ellison, in his office's press release. Ellison, in his office's release on joining the multistate brief against Texas's suit (Minnesota AG's Office, 2020-12-10). Preceded by 'The people of America — including the people of Minnesota and these four other states — have spoken loud and clear:'. Quote is clipped because of the page tool's length limit. / Ellison, same release; reason given for opposing the Texas suit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6d0a79e7b8242991aa25d362e36c870382153aa4569139fdec5a08e169b2baf5",
+      "kind": "record",
+      "url": "https://www.ag.state.mn.us/Office/Communications/2020/12/10_Texas.asp",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Minnesota Attorney General Keith Ellison today joined a coalition of 23 attorneys general urging the Supreme Court to reject Texas Attorney General Ken Paxton’s request that the Court overturn election results in four states critical to President-elect Joe Biden’s victory. In an amicus brief led by District of Columbia Attorney General Karl A. Racine, filed in Texas v. Pennsylvania, the coalition argues that Texas’s unprecedented suit depends on a misreading of the Constitution’s Electors Clause — one that clashes with a century of precedent, denies states’ power to make their own decisions about election administration and oversight, and threatens to upend the basic notions of federalism and states’ rights. Further, the suit depends on specious claims of voter fraud, offering no evidence whatsoever of systemic fraud in the November election.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Ellison joined a coalition of attorneys general in an amicus brief urging the Supreme Court to reject the Texas request to overturn election results in four states, arguing that the suit misread the Constitution's Electors Clause and offered no evidence of systemic fraud.",
+      "note": "What the page reports they did: Ellison joined a coalition of attorneys general in an amicus brief urging the Supreme Court to reject the Texas request to overturn election results in four states, arguing that the suit misread the Constitution's Electors Clause and offered no evidence of systemic fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e5384a3f41d302b86c3afbf3823503c720304d6f8f5c095c6bfb212fae302423",
+      "kind": "own-words",
+      "url": "https://ag.state.mn.us/Office/Communications/2020/11/13_Barr.asp",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "Attorney General Ellison and the coalition, which was co-led by Maryland Attorney General Brian Frosh, voiced their “strong objection” to this policy reversal, which they said “will erode the public’s confidence in the election.” They called on Attorney General Barr to “reverse your decision promptly.”",
+      "note": "Ellison and coalition, letter quoted in his office's press release. Ellison's office release on the 23-AG letter to AG Barr about Barr's election-investigation policy; the page says Ellison said the American people 'have clearly chosen a new president'. Quote is the letter's words, clipped.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "507040967ecca0e3e0e567656cda57ac66ebe673015ff107b1bf244939142a70",
+      "kind": "record",
+      "url": "https://ag.state.mn.us/Office/Communications/2020/11/13_Barr.asp",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "Minnesota Attorney General Keith Ellison co-led a coalition of 23 attorneys general today in a letter to U.S. Attorney General William Barr that calls on him to reverse his abrupt change to a 40-year-old U.S. Department of Justice policy that until this week had kept the department from interfering with election results. Attorney General Ellison and the coalition, which was co-led by Maryland Attorney General Brian Frosh, voiced their “strong objection” to this policy reversal, which they said “will erode the public’s confidence in the election.”",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Ellison co-led a letter from attorneys general asking U.S. Attorney General Barr to reverse his change to a Justice Department policy on pursuing voter fraud claims, saying the change would erode the public's confidence in the election.",
+      "note": "What the page reports they did: Ellison co-led a letter from attorneys general asking U.S. Attorney General Barr to reverse his change to a Justice Department policy on pursuing voter fraud claims, saying the change would erode the public's confidence in the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34c0f2f79c9b08ac978d84f2922450462f14f3e982fd30243ae0b6a43cb2b32c",
+      "kind": "record",
+      "url": "https://www.illinoisattorneygeneral.gov/Page-Attachments/Multistate%20Comment%20Letter.pdf",
+      "date": "2023-03-27",
+      "date_precision": "day",
+      "passage": "The Proposed Rule undermines this right by hinging asylum eligibility on the applicant’s manner of entry or arrival.",
+      "act": "signed",
+      "motion": "Comment letter of twelve attorneys general on the proposed rule \"Circumvention of Lawful Pathways\" (2023)",
+      "note": "Signed by name. The letter asks the agencies to drop the presumption of ineligibility, and objects to raising the first screening standard. It also supports the goal of encouraging lawful pathways.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1a733d5fb37be89dda0108fc361fa3a930e789501169590632017aff1a0a1ca3",
+          "sha256": "1a733d5fb37be89dda0108fc361fa3a930e789501169590632017aff1a0a1ca3"
+        }
+      }
+    },
+    {
+      "id": "8bb4dfb6361585241045e6494e868be11d459701eebfa55d62aa97657af2bb58",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/2007/11/15/ellison/",
+      "date": "2007-11-15",
+      "date_precision": "day",
+      "passage": "While photo IDs seem harmless, they are in fact the modern day poll tax",
+      "note": "Spoke in November 2007 against requiring photo ID to vote, when filing a court brief against Indiana's law. Their words: \"While photo IDs seem harmless, they are in fact the modern day poll tax\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70f4465b5fd26aea4566d101a6d8db7eb3f16409aed2d930a7d53831e901425f",
+          "sha256": "70f4465b5fd26aea4566d101a6d8db7eb3f16409aed2d930a7d53831e901425f"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2efe7ce9483be108408bdb2ce74c127c343310dc624283ce055f04cb290bb13",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: nay (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c620604077e795e8a212b8d7c9c8f7e7ee53dc24984b3b20586dd0e901e79a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1322/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1322-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1322-2017 (LegiScan sponsor list): Women's Health Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1322-2017/US-HR-1322-2017.introduced.txt",
+          "sha256": "8569ae08fdac2a79e7b99c3fd573db4449c841817f1da2009c3c38aa156d7f37"
+        }
+      }
+    },
+    {
+      "id": "6e1127684d2dee755a0fed6cbb14db328fd43783827caca17e23ec389cf2782c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: nay (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "9975cc53e3876acf2fa60d979394fbe16011096e6043be818a2a02ca806d56fd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1784",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1784-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-29",
+      "note": "co sponsor of US-HR-1784-2017 (cosponsor 2017-03-29): HR 1784 (115th Congress): Stop Arctic Ocean Drilling Act of 2017.",
+      "subjects": [
+        "Bans new or renewed oil and gas leases and authorizations in the Arctic Ocean"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-22T19:25:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1784-2017.introduced.txt",
+          "sha256": "e28739c57dacf6e7245190c37ff707b8292b369fde037973742064c26ac3edb1"
+        }
+      }
+    },
+    {
+      "id": "e3ae71afb8547061817c4a2ac93ab6db0feda1734fba585e520f7a5fd54fa705",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2001",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2001-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-06",
+      "note": "co sponsor of US-HR-2001-2017 (cosponsor 2017-04-06): HR 2001 (115th Congress): FRESHER Act of 2017.",
+      "subjects": [
+        "Removes the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-24T15:01:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2001-2017.introduced.txt",
+          "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
+        }
+      }
+    },
+    {
+      "id": "46d237e90f9314b8a5cea1e3deb51947b44b23d6fab54cdd73316dabf3a45b73",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2135-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-19",
+      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-19): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
+          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+        }
+      }
+    },
+    {
+      "id": "95c717f3ec61aa5d94acec68bc56adac20e00e74943b1b956fa726b7f042c259",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4246",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4246-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-03",
+      "note": "co sponsor of US-HR-4246-2017 (cosponsor 2017-11-03): HR 4246 (115th Congress): No Drilling in Our Backyards Act.",
+      "subjects": [
+        "Bars federal drilling permits within 1,500 feet of homes, businesses, schools and other protected buildings"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-22T19:41:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4246-2017.introduced.txt",
+          "sha256": "5dbc11341bdc3a722ed5816b15cc54c4803a2042af09d757e377d1588e0de17f"
+        }
+      }
+    },
+    {
+      "id": "49cf5fa0c0429aca1c264d8749de920197a4b28f53dad09425af1ba8a25afd09",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4426",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4426-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-18",
+      "note": "co sponsor of US-HR-4426-2017 (cosponsor 2017-12-18): HR 4426 (115th Congress): Sustainable Energy Development Reform Act.",
+      "subjects": [
+        "Ends reduced royalties for washed coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 10)",
+        "fetched_at": "2026-12-22T19:36:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4426-2017.introduced.txt",
+          "sha256": "8905adf6b6d82632b889a794546e044dd6b534e9519b9ff96b60c579b4ecf860"
+        }
+      }
+    },
+    {
+      "id": "b16b613a7f4aed777b6d9ca965faa37c99482bcfe8d0d03987406202c186c71f",
+      "kind": "own-words",
+      "url": "https://ag.state.mn.us/Office/Communications/2025/05/09_EnergyEmergency.asp",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "“Once again, President Trump has unlawfully exceeded his authority, this time by fabricating a national emergency to bypass laws he disagrees with,”",
+      "note": "Quoted in Minnesota AG press release on the president's energy emergency declaration, as Attorney General.",
+      "subjects": [
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b132b7784420a0610f8101c571b00f1202e8b273b4198ce583bfb2ed2228c797",
+          "sha256": "b132b7784420a0610f8101c571b00f1202e8b273b4198ce583bfb2ed2228c797"
+        }
       }
     }
   ],
@@ -430,6 +884,140 @@
       "found": 7,
       "at": "2026-12-03T23:40:02.428Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.217Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Keith Ellison \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Keith Ellison Minnesota attorney general 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "opened: https://www.ag.state.mn.us/Office/Communications/2020/12/10_Texas.asp",
+        "opened: https://ag.state.mn.us/Office/Communications/2020/11/13_Barr.asp"
+      ],
+      "found": 4,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Keith Ellison\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Keith Ellison\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Keith Ellison\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.ag.state.mn.us/Office/Communications/2025/03/31_SAVE-Act.asp",
+        "https://www.lrl.mn.gov/archive/minutes/senate/2023/elections/20230117/Elections_20230117_SF26-AG-Ellison-letter.pdf",
+        "https://www.mprnews.org/story/2007/10/31/ellisonvote",
+        "https://www.mprnews.org/story/2011/11/02/ellison-rolls-out-bills-to-take-on-new-state-voter-id-laws",
+        "https://www.startribune.com/ellison-leads-opposition-to-voter-photo-ID-amendment/138824159",
+        "https://www.mprnews.org/2007/11/15/ellison/",
+        "https://theminnesotasun.com/mn-news/keith-ellison-goes-on-rant-against-voter-id-laws-clearly-a-bad-thing/agockowski/2020/01/27/",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Keith Ellison\" Minnesota attorney general asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Keith Ellison\" Minnesota Attorney General oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/38982/keith-ellison/104/oil-and-gas?p=1&s=date",
+        "blocked: https://votesmart.org/candidate/public-statements/38982/keith-ellison/29/energy?p=1&s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Keith Ellison\" Minnesota Attorney General official campaign website issues priorities",
+        "search: \"Keith Ellison\" Minnesota Attorney General candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Keith Ellison\" Minnesota Attorney General \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ag.state.mn.us/",
+        "https://ag.state.mn.us/office/agbio.asp",
+        "https://www.ag.state.mn.us/Election/Report/Default.asp?language=so",
+        "https://www.ag.state.mn.us/Office/Communications/2025/03/31_SAVE-Act.asp",
+        "https://www.mprnews.org/2007/10/31/ellisonvote/",
+        "https://www.mprnews.org/story/2011/11/02/ellison-rolls-out-bills-to-take-on-new-state-voter-id-laws",
+        "https://www.mprnews.org/2012/10/03/politics/critics-voter-id-suppress/",
+        "https://www.ag.state.mn.us/Office/Communications/2026/09/18_Voting-Rights.asp",
+        "https://ag.state.mn.us/Office/Communications/2024/10/03_VotingRights.asp",
+        "https://www.ballotready.org/people/keith-ellison-03f2ca19-538e-4cd5-97ee-f8faf0d7169f",
+        "https://ag.state.mn.us/Election/Voting-Rights/",
+        "https://www.ag.state.mn.us/Office/Communications/2026/10/22_California-Elections.asp",
+        "https://ag.state.mn.us/Office/Communications/2026/06/25_Elections.asp",
+        "https://ag.state.mn.us/Office/Communications/2025/04/03_EO_Elections.asp",
+        "https://www.ag.state.mn.us/Office/Communications/2025/06/16_EO_Elections.asp",
+        "https://www.ag.state.mn.us/Office/Communications/2026/07/23_Disaster-Relief.asp",
+        "https://www.ag.state.mn.us/Office/Communications/2025/05/05_EO_Elections.asp",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Keith Ellison\" Minnesota Attorney General candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2688/race/34306/election/1498 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

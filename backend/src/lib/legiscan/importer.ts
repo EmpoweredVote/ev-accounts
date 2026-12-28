@@ -28,6 +28,7 @@ import {
   type SessionLabel,
 } from './helpers.js';
 import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
+import { getDatasetZip } from './datasetSource.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
 import { applySessionPersonRoutes, loadSessionPersonRoutes, routesForSession, type SessionPersonRoute } from './sessionPersonRoutes.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
@@ -174,6 +175,8 @@ export interface DatasetReader {
   /** Parse ONLY these bills. The caller drops the Map when the slice is written. */
   readBills(ids: number[]): Map<number, Json>;
   readRollCall(rollCallId: number): Json | undefined;
+  /** The dataset's people/*.json records (the getSessionPeople people), or [] when it has none. */
+  readPeople?(): Json[];
 }
 
 /**
@@ -198,6 +201,7 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
   const zip = new AdmZip(zipBuffer);
   const billEntries = new Map<number, string>();
   const rollCallEntries = new Map<number, string>();
+  const peopleEntries: string[] = [];
   const indexStats = { entries: 0, bytesScanned: 0, fullParseFallbacks: 0 };
 
   // ── THE INDEX PASS ───────────────────────────────────────────────────────────────────────
@@ -260,6 +264,8 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
     const path = entry.entryName.toLowerCase();
     const isBill = path.includes('/bill/');
     const isRollCall = path.includes('/vote/') || path.includes('/rollcall/');
+    // People files are small (a few hundred per session); their names are kept, and read only by readPeople().
+    if (path.includes('/people/')) { peopleEntries.push(entry.entryName); continue; }
     if (!isBill && !isRollCall) continue;
 
     indexStats.entries++;
@@ -331,44 +337,32 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
     readRollCall(rollCallId: number): Json | undefined {
       return readOne(rollCallEntries.get(rollCallId), (j) => j.roll_call ?? j);
     },
+    readPeople(): Json[] {
+      return peopleEntries.map((n) => readOne(n, (j) => j.person ?? j)).filter((p) => p?.people_id);
+    },
   };
 }
 
 /**
- * ⚠ The base64 ZIP is read inside this helper ON PURPOSE. For a large state the API response
- * and its `dataset.zip` string are each the size of the archive again, in old space. Scoping
- * them to a function that returns only the Buffer makes them unreachable the moment it does,
- * rather than leaving them live for as long as the caller holds anything.
+ * Open one dataset: our copy first (bucket, then the hold), LegiScan only for a version it never sent us
+ * (datasetSource.ts, CA_0753). A ZIP that came from LegiScan is saved to the bucket here.
  */
-function zipBufferFrom(data: Json, sessionId: number): Buffer {
-  const zipB64: string = data?.dataset?.zip ?? '';
-  if (!zipB64) throw new Error(`Empty ZIP in dataset response for session ${sessionId}`);
-  const buf = Buffer.from(zipB64, 'base64');
-  // ⚠ A BISECT LINE, NOT A PROGRESS LINE. Three stages can exhaust the heap before a single
-  // bill is read — the JSON response, this decode, and the index pass — and on 2026-10-11 the
-  // only evidence left behind was that none of them had finished. Whichever of
-  // "<size>", "zip decoded" and "indexed" is the LAST to appear names the stage that died.
-  log(`session ${sessionId}: zip decoded, ${(buf.length / 1_048_576).toFixed(1)} MiB`);
-  return buf;
-}
-
 export async function openDataset(
   apiKey: string,
   ds: DatasetListEntry,
-  archive?: { state: string; dryRun: boolean; tally?: ArchiveTally },
+  archive: { state: string; dryRun: boolean; tally?: ArchiveTally },
 ): Promise<DatasetReader> {
-  const zip = zipBufferFrom(
-    await legiscanQuery(apiKey, 'getDataset', {
-      id: String(ds.session_id),
-      access_key: ds.access_key,
-    }),
-    ds.session_id,
-  );
+  const { zip, from } = await getDatasetZip(apiKey, archive.state, ds, { caller: 'legiscan-job' });
+  // ⚠ A BISECT LINE, NOT A PROGRESS LINE: on 2026-10-11 the heap ran out before a single bill was read, and the
+  // last of "<size>", "zip read" and "indexed" to appear names the stage that died.
+  log(`session ${ds.session_id}: zip read from ${from}, ${(zip.length / 1_048_576).toFixed(1)} MiB`);
   // Keep a copy so research reads ours instead of downloading it again (archive.ts says why).
   // A refused save never fails the import: the ZIP is held in our database for the next run to save (archive.ts).
-  if (archive) {
+  if (from === 'legiscan') {
     const outcome = await saveOrHold(archive.state, ds, zip, { dryRun: archive.dryRun });
     if (archive.tally) tallyArchive(archive.tally, archive.state, ds.session_id, outcome);
+  } else if (archive.tally) {
+    tallyArchive(archive.tally, archive.state, ds.session_id, from === 'bucket' ? 'already-saved' : 'held');
   }
   const reader = await readDatasetZip(zip);
   const { entries, bytesScanned, fullParseFallbacks } = reader.indexStats;
@@ -459,10 +453,19 @@ export async function loadSeatCandidates(stateCode: string): Promise<SeatCandida
 }
 
 export async function buildLegislatorBridge(
-  apiKey: string, legiscanSessionId: number, stateCode: string, dryRun: boolean,
+  apiKey: string, legiscanSessionId: number, stateCode: string, dryRun: boolean, reader?: DatasetReader,
 ): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
-  const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
-  const people: Json[] = data?.sessionpeople?.people ?? [];
+  // Our copy first: the dataset already holds the session's people (the same records getSessionPeople returns).
+  // LegiScan is asked only when the dataset has none.
+  const fromDataset = reader?.readPeople?.() ?? [];
+  let people: Json[];
+  if (fromDataset.length) {
+    log(`session ${legiscanSessionId}: ${fromDataset.length} people read from the dataset (no LegiScan query)`);
+    people = fromDataset;
+  } else {
+    const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
+    people = data?.sessionpeople?.people ?? [];
+  }
   return bridgeFromPeople(people, legiscanSessionId, stateCode, dryRun);
 }
 
@@ -959,7 +962,7 @@ export async function importState(
     const sessionId = await getOrCreateSession(
       jurisdiction, sessionName(stateName, ds), ds.session_id, label === 'current',
     );
-    const { bridge } = await buildLegislatorBridge(apiKey, ds.session_id, stateCode, dryRun);
+    const { bridge } = await buildLegislatorBridge(apiKey, ds.session_id, stateCode, dryRun, reader);
     result.bridgeRows += bridge.size;
     if (!bridge.size) {
       log(`${stateCode} ${label}: no legislators matched, skipping bills and votes`);

@@ -556,6 +556,520 @@
           "sha256": "9f9f2ee3107e22b6338b6748d78daaee533e95ea03aee9af0a03e6b0f780dfb0"
         }
       }
+    },
+    {
+      "id": "1502286e0ba24dd7ba1003b23083f30d54c1a032383feb6cf8071d9b6bb68cd9",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB904/id/1402904",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-904-2024",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (21-19).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "745e22caf844108c9ca52654440983c99ebe9ffd223e849c68fbb4d429d27b0e",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB26/id/1393769",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-26-2024",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (21-17).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "95653378dc9988e06646db8163424c25e6d01e633cce1ead3c11f942b50064c3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "nay",
+      "motion": "Passed Senate with amendment (21-Y 19-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Passed Senate with amendment (21-Y 19-N 0-A), 2026-02-02: nay (tally 21–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "59a64e8b520f309341ef85dee71ee6eeb59434de5f80794921e441c8d1a726a7",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "nay",
+      "motion": "Read third time and passed Senate (21-Y 17-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (21-Y 17-N 0-A), 2026-01-26: nay (tally 21–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "be11d721dd9cd0ca3fc29af3bb6039e3684b0264fb69805fc3c69f0f97be1afd",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "nay",
+      "motion": "Senate: Passed Senate (21-Y 19-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 19-N), 2024-02-26: nay (tally 21–19); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba46aac87a5b42c6a65683a0e4b322225ddf03422b01be7260f505c583eae9c6",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "nay",
+      "motion": "Read third time and passed Senate (20-Y 19-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (20-Y 19-N 0-A), 2026-01-22: nay (tally 20–19); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e38e15acf471177b57211c412be0d8c09f937e2b798623176e16992c59bcbcc7",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "nay",
+      "motion": "Senate: Passed Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 18-N), 2024-02-06: nay (tally 21–18); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f4b33e7ee08d8855589ef2c2809bebd0cb2da9240ff5ffdd7c53f106f8bc536",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SJ255",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SJR-255-2023",
+      "act": "nay",
+      "motion": "Senate: Read third time and agreed to by Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and agreed to by Senate (21-Y 18-N), 2023-02-07: nay (tally 21–18); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SJR-255-2023/VA-SJR-255-2023.prefiled.txt",
+          "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
+        }
+      }
+    },
+    {
+      "id": "0a34ffe4936f9d85f46eb6c74238b3d535c8d8e9dd297df3235eb108f13d0b5f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1284",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-1284-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-SB-1284-2023 (LegiScan sponsor list): Abortion; prohibited, exceptions, penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-1284-2023/VA-SB-1284-2023.introduced.txt",
+          "sha256": "f345af9dfc238e74b9dabacecc9e012fce5906e605ff9045ec8af2687fcfb8a9"
+        }
+      }
+    },
+    {
+      "id": "cb14cce143c79ea20c07181a5f494a59986baee0d2cddbd75bdbb7c69661d6b6",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB710",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-710-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of VA-SB-710-2022 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act; created, penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-710-2022/VA-SB-710-2022.introduced.txt",
+          "sha256": "35c65caf4d576a70d953468624106915107440e7a0d8fbf193e8b2b5c646d6fd"
+        }
+      }
+    },
+    {
+      "id": "12bb181af8e67bef7e9a22068ea0c8d38d55f1d55e8bb47d2511239a537a25dc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2334",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2334-2023",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (28-Y 12-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (28-Y 12-N), 2023-02-13: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "Extends the sales tax exemption for oil and gas drilling equipment and supplies to 2024"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T22:14:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2334-2023.introduced.txt",
+          "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
+        }
+      }
+    },
+    {
+      "id": "af5d4dbb92181ad6a1e366f5534e8349eee5f8e689222bb86cc9c5a6b57f3187",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB825",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-825-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-SB-825-2026 (LegiScan sponsor list): Coal Surface Mining Reclamation Fund; surface mining pool bond fees.",
+      "subjects": [
+        "raises the fees coal mine operators pay into the state reclamation bond fund",
+        "sets the reclamation tax on coal output by the price of coal, from the present rates up"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 29)",
+        "fetched_at": "2026-12-27T02:14:05Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step29/texts/VA-SB-825-2026.txt",
+          "sha256": "dbc6f944bce05560c13abf466a95e18cd7ef0156f013b5bff2b8421d7d79eead"
+        }
+      }
+    },
+    {
+      "id": "e073a8d8cb5b955597e396546b1d695348d29ed224225eb1f82eaa19f730cd7f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "yea",
+      "motion": "Constitutional reading dispensed Block Vote (on 2nd reading)",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "VA Senate, Constitutional reading dispensed Block Vote (on 2nd reading), 2026-02-20: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29caef03106e2b9c4d5b5cabb33daddc6c0c900e1e048fdd6443652154b99b4e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "nay",
+      "motion": "Passed Senate (20-Y 18-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA Senate, Passed Senate (20-Y 18-N 0-A), 2026-02-23: nay (tally 20–18); census gate: none.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ceffb7b5c88964688f57c163181c2a5b205bc8da1399cd8fb0f1a7f47c9d78d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB571",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-571-2024",
+      "act": "yea",
+      "motion": "Senate: Constitutional reading dispensed (38-Y 0-N)",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "VA Senate, Senate: Constitutional reading dispensed (38-Y 0-N), 2024-02-23: yea (tally 38–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 571 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b444324253812cfe77dc2c1021d728ce89d3fa969e18d33cd436abcf03f42e0c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB571",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-571-2024",
+      "act": "nay",
+      "motion": "Senate: Passed Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 18-N), 2024-02-26: nay (tally 21–18); census gate: none.",
+      "subjects": [
+        "HB 571 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d02c0e283ba00d0da65c95462dceae3b612289fdadcb058361f695eeec8ceb84",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB19",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-19-2026",
+      "act": "yea",
+      "motion": "Constitutional reading dispensed (on 1st reading) (39-Y 0-N",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "VA Senate, Constitutional reading dispensed (on 1st reading) (39-Y 0-N, 2026-01-23: yea (tally 39–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 19 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explicit "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "04584472189cbdc1a828f34783af12b9763495e0a9a3ba36d6d18f5ba4a65e24",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "yea",
+      "motion": "Senate: Constitutional reading dispensed (37-Y 0-N)",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "VA Senate, Senate: Constitutional reading dispensed (37-Y 0-N), 2024-01-26: yea (tally 37–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 235 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afda1d456c461eec09417afa6ba01459f4568e7590134aac328088d9be2d7302",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "nay",
+      "motion": "Senate: Read third time and passed Senate (22-Y 18-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and passed Senate (22-Y 18-N), 2024-01-30: nay (tally 22–18); census gate: none.",
+      "subjects": [
+        "SB 235 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ef805a4263b7e3946358c38d9de7a32600886de91987fe38345de6846a125f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "nay",
+      "motion": "Senate: Passed in enrolled form rejected (22-Y 18-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA Senate, Senate: Passed in enrolled form rejected (22-Y 18-N), 2024-04-17: nay (tally 22–18); census gate: none.",
+      "subjects": [
+        "SB 235 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -609,6 +1123,151 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "offshore drilling",
+        "fracking",
+        "natural gas",
+        "coal and energy commission"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "search 1 (name + oil gas drilling): returned only unrelated people and well-database pages",
+        "search 2 (offshore drilling / oil and gas leasing Virginia): general Virginia offshore drilling coverage, nothing naming him",
+        "search 3 (fracking OR coal mining): nothing naming him",
+        "search 4 (energy issues): other people named Travis; nothing on him",
+        "search 5 (fossil fuels / natural gas / coal mine statement Virginia): leads to three governor's-office releases possibly quoting him on natural gas and abandoned mine land, but all three addresses return 404 when fetched, so no passage could be copied: blocked: https://www.governor.virginia.gov/newsroom/news-releases/2024/september/name-1033135-en.html, blocked: https://www.governor.virginia.gov/newsroom/news-releases/2024/august/name-1032124-en.html, blocked: https://www.governor.virginia.gov/newsroom/news-releases/2025/august/name-1057081-en.html",
+        "search 6 (official site): a site-limited search returned only his Senate member page, ballotpedia and campaign finance pages, nothing on drilling",
+        "Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S112: read; confirms Senate member since 2021 and seat on the Virginia Commission on Coal and Energy; no statement on the subject",
+        "Ballotpedia https://ballotpedia.org/Travis_Hackworth: fetched, nothing on the subject found in the page text",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:34:28.458Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Virginia League of Women Voters candidate questionnaire voter ID House of Delegates 2025",
+        "search: Virginia delegate candidate voter ID photo ID polls says interview 2025 election",
+        "search: Virginia General Assembly Republicans voter ID bill 2026 delegate statement",
+        "search: Virginia legislators SAVE Act proof of citizenship statement Democrats Republicans General Assembly",
+        "search: Virginia Mercury voter ID bill committee Senate Privileges and Elections 2026",
+        "search: Virginia Public Media voter guide candidates House of Delegates election integrity voter ID",
+        "search: Virginia state senate candidate debate voter ID 2023 election integrity",
+        "search: Wren Williams delegate voter ID election integrity",
+        "search: Tara Durant OR Timmy French OR Luther Cifers senator voter ID",
+        "search: Virginia Democrats delegate op-ed voter ID suppression proof of citizenship SAVE America Act",
+        "search: Virginia Beacon OR Cardinal News candidate Q&A voter ID House of Delegates 2025",
+        "search: Virginia Republican Caucus voter ID photo identification Delegate Phillip Scott OR Chris Runion OR Delores Oates",
+        "search: ivoterguide Virginia House of Delegates 2025 candidate photo ID questionnaire",
+        "search: Virginia House Privileges and Elections subcommittee photo ID bill delegate patron 2026 affirmation statement in lieu of identification",
+        "search: Karen Keys-Gamarra candidate questionnaire voter ID",
+        "search: Virginia Senate Republicans SB544 photo ID free voter ID cards senator floor speech 2026 Peake",
+        "search: Virginia redistricting referendum 2026 delegate statement voter ID mail ballot ID number",
+        "search: WHRO 2025 House of Delegates candidate responses voter ID election security Hampton Roads",
+        "search: Delegate Wren Williams OR Tammy Mulchi OR Tim Griffin Republican caucus election integrity voter ID Virginia 2026 session",
+        "search: Virginia delegates newsletter voter ID Richmond roundup 2026",
+        "search: Virginia General Assembly voter ID bill delegates debate 2026 House floor photo ID",
+        "search: Virginia Senate voter ID bill committee vote senators quoted Elections Privileges",
+        "search: Virginia Mercury voter ID bill Republicans Democrats Wren Williams Tara Durant",
+        "search: Virginia proof of citizenship voter registration bill General Assembly delegate said",
+        "search: Virginia SAVE Act Virginia legislators react Democrats Republicans General Assembly",
+        "search: Virginia absentee ballot ID number bill House Privileges and Elections subcommittee testimony",
+        "search: Virginia constitutional amendment voting rights 2026 voter ID Republicans amendment photo ID delegate",
+        "search: Virginia Public Access Project OR Cardinal News voter ID bill killed subcommittee delegates",
+        "search: Virginia voters without ID sign statement affirmation bill Youngkin Spanberger voter ID",
+        "search: lis.virginia.gov voter identification HB 2026 session photo identification polling place",
+        "search: Virginia Republican caucus press release voter ID election integrity bills delegates senators",
+        "search: Virginia Scope OR Richmond Times-Dispatch voter ID bill senators voter ID Virginia 2025 2026",
+        "search: Virginia Senate Privileges and Elections SB 544 photo ID January 2026 senator said",
+        "search: Subcommittee rejects proposed photo ID overhaul after public opposition Virginia Griffin",
+        "search: Virginia delegate statement SAVE America Act citizenship voter registration",
+        "search: Virginia Mercury January 2026 voting access bills Democrats block GOP early voting limits photo ID",
+        "search: Virginia 2026 session HB 1213 SB 526 Social Security last four digits affirmation statement Republican sponsor",
+        "search: Virginia Republican delegates senators voter ID bill statement 2026 General Assembly",
+        "search: Virginia Senate Democrats photo ID voting press release Bennett-Parker OR Rouse OR Pekarsky",
+        "search: Virginia House Republican Caucus voter ID press release Wren Williams OR Durant OR French",
+        "search: SAVE Act proof of citizenship Virginia state legislators letter oppose OR support",
+        "search: Virginia affidavit instead of photo ID voters bill 2026 delegate quoted",
+        "search: Virginia Mercury voter ID bill Democrats Republicans delegate said photo ID",
+        "search: Virginia legislator op-ed voter ID election integrity citizenship verification",
+        "search: Virginia mail ballot ID number driver's license last four social security bill delegate",
+        "search: Virginia Senate Republican Caucus voter ID Diggs OR Craig OR Cifers OR Downey",
+        "search: Virginia Democrats voting rights act photo ID delegate newsletter Hernandez OR Srinivasan OR Jones",
+        "search: Virginia redistricting referendum voter ID Republicans statement Walker OR Runion OR Oates",
+        "search: Virginia Senate vote voter ID repeal 2025 2026 subcommittee quoted senator",
+        "search: House GOP pushes strict proof of citizenship requirement Virginia 2026 delegate",
+        "search: Virginia lawmakers assert state elections are safe and secure July 2026",
+        "search: Virginia voter ID constitutional amendment OR bill 2027 session prefile",
+        "search: Virginia Spanberger veto OR sign election bills voter ID Republicans react",
+        "search: Delegate Wren Williams voter ID OR citizenship voting bill",
+        "search: Virginia Freedom Caucus proof of citizenship voter registration 2026 Hackworth OR Durant OR Cifers",
+        "search: Virginia Senate Privileges and Elections 2026 photo ID bill Republican senator quoted",
+        "search: Durant OR Hackworth OR Cifers Virginia senator voter ID proof of citizenship 2026",
+        "search: Virginia House Privileges and Elections January 2026 photo ID bill delegate said committee vote",
+        "search: Virginia delegate newsletter election integrity voter ID Anderson OR Ballard OR Cherry OR Wachsmann OR Zehr",
+        "search: Virginia Republican caucus statement SAVE America Act state legislators letter"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"T. Travis Hackworth\" Virginia state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"T. Travis Hackworth Senator Virginia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:46:39.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"T. Travis Hackworth\" Virginia state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57353/race/18892/election/1054 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57353/race/12670/election/825 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

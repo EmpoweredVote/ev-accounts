@@ -1,6 +1,121 @@
 {
   "politician_id": "5c5760c3-7d1c-4a4a-9cf0-918a88d7d711",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ba7092cd048e437575f1c81244a41d1602e73cfa736c114cb76e6db02499e9f7",
+      "kind": "own-words",
+      "url": "https://www.dailywire.com/news/commerce-secretary-lutnick-trump-might-meet-canada-mexico-in-the-middle",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "passage": "We talked to Canada and Mexico and said, ‘Look, you gotta close the border and you gotta end this illegal immigration. Enough is enough. If you respect us as your best trading partner, end it. And you’ve gotta end fentanyl.’",
+      "note": "Quoted by a news outlet from his Fox Business interview. He says he told Canada and Mexico to close their borders and stop illegal immigration, tied to trade and tariffs. It does not mention asylum, hearings or screening; it is the closest border statement found.",
+      "subjects": [
+        "border closure",
+        "border security by neighbouring countries",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:20:45.558Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dc70f4dc34ba0b4b04d19dfa6369a1170ac28b881476a163874e48c31ffa8d97",
+          "sha256": "dc70f4dc34ba0b4b04d19dfa6369a1170ac28b881476a163874e48c31ffa8d97"
+        }
+      }
+    },
+    {
+      "id": "f8c4760926917e6561ab04db16e9dc79df986b9510bcf83e75ea741be345c84f",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "I can commit to that. I do not understand. I will study, of course, the work of NOAA, but the speed restrictions seem illogical to our fishermen and to our businesses, so they need to be studied.",
+      "note": "Asked at his confirmation hearing to commit that NOAA would not hamper energy production in the Gulf through vessel speed rules, he committed to that and called the speed restrictions illogical but in need of study. In the preceding answer he said he would work hard to see NOAA meets its May deadline for the new biological opinion on Gulf offshore work, which the questioner said could otherwise shut down Gulf oil and gas operations.",
+      "subjects": [
+        "keep Gulf offshore oil and gas operating",
+        "looser rules on offshore energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "721254768142e3ebd86625b1b08db2cf0bb0f05df1e69202775dd7160d1b308a",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "Fortunately we have the greatest land in the world, and under our seas is the rest of whatever we do not have on land. We need to harvest it, we need to understand it, and we need to take care of America.",
+      "note": "Answering a senator who asked how Commerce and NOAA could expand undersea mining and resource extraction (the question named minerals, oil and gas), he said resources under the seas should be harvested.",
+      "subjects": [
+        "undersea resource extraction",
+        "more offshore extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "95a1f76844d237e4cef74b061156da2d09071bea8d474bae5ac14085b44904a8",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "I expect that President Trump’s trade policies, and his commitments to deregulation and American energy independence will help Mississippi’s power plants, processing plants, and natural gas exporters expand their sales and production.",
+      "note": "Written answer to a senator's question on tariffs and natural gas exports; he expects deregulation and energy independence to help gas exporters expand sales and production. Closest available line, mainly about exports.",
+      "subjects": [
+        "natural gas exports",
+        "deregulation",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d62e9e4855e4c386a6846bf7fa43c91825e42fa19cad71d763466b7592fbf042",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/html/CHRG-119shrg61929.htm",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Yes. Upon confirmation, I will ensure the Department reviews this policy and takes appropriate action.",
+      "note": "Written answer as Commerce Secretary nominee to Sen. Schmitt on reviewing the BIS 'Revision of Firearms License Requirements' export rule",
+      "subjects": [
+        "firearm export rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9cf4c8666885175496b7ff2d52a9e5193e2b3aa44c0b67768d05ca5d250f5772",
+          "sha256": "9cf4c8666885175496b7ff2d52a9e5193e2b3aa44c0b67768d05ca5d250f5772"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +142,156 @@
       "found": 0,
       "at": "2026-10-30T22:32:58.969Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 border pause",
+        "asylum bar for illegal crossing",
+        "border closure",
+        "border security by neighbouring countries"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Howard Lutnick\" asylum': nothing on asylum; results were biographies, ethics and Epstein-related news, and a visa 'Gold Card' item",
+        "search 2 '\"Howard Lutnick\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': nothing; none of the results named him",
+        "search 3 '\"Howard Lutnick\" \"Title 42\" border': nothing; none of the results named him",
+        "search 4 '\"Howard Lutnick\" border bill asylum 2024': nothing; results were about the 2024 Senate border bill and did not name him",
+        "search 5 '\"Howard Lutnick\" immigration issues border': news about the Gold Card visa, tariffs tied to border and fentanyl, and student visas; one interview with border remarks saved",
+        "search 6 'site:commerce.gov asylum border Lutnick': no page on asylum; trade and Gold Card pages only",
+        "blocked: https://www.commerce.gov/about/leadership/howard-lutnick (403 / bot challenge)",
+        "blocked: https://ballotpedia.org/Howard_Lutnick (returned empty)",
+        "congress.gov: he is not a legislator, so no sponsorships or votes; a Senate confirmation hearing (CHRG-119shrg61929) appeared in results but was not opened for asylum remarks",
+        "a news story quoting a Fox Business interview (dailywire.com) read and one passage saved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:20:45.558Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore oil and gas in the Gulf",
+        "undersea resource extraction",
+        "deregulation and energy production",
+        "natural gas exports",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "public land leasing",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record (0 appearances, no unlinked-name matches)",
+        "search 1 (name + oil gas drilling): returned an industry group's statement on his confirmation and general energy news; no words of his on drilling",
+        "search 2 (offshore drilling or public lands leasing): returned Interior Department leasing-program pages and advocacy statements; none quote him",
+        "search 3 (fracking or coal mining): returned nomination statements and coverage of the administration's coal and fracking agenda; nothing by him on either",
+        "search 4 (energy issues): returned the January 2025 confirmation hearing record, an industry statement and a profile of his climate role; the hearing record was fetched and used",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned Arctic refuge lease sale press items from others; none from or quoting him",
+        "search 6 (commerce.gov drilling oil gas energy): surfaced an April 2026 Senate testimony PDF and the department's news lists",
+        "blocked: https://www.commerce.gov/sites/default/files/2026-04/4.22.2026%20Howard%20Lutnick%20Testimony.pdf",
+        "blocked: https://www.commerce.gov/about/leadership/howard-lutnick",
+        "blocked: https://ballotpedia.org/Howard_Lutnick",
+        "Senate Commerce Committee confirmation hearing record of 29 January 2025 with written answers (confirms he was the nominee for Secretary of Commerce); read in full for the subject words",
+        "not a legislator and not a candidate: no bill sponsorships to check; the office touches the subject through NOAA and offshore energy"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:38:56.925Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Howard Lutnick\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Howard Lutnick\" January 6 2021 electoral votes statement",
+        "search: \"Howard Lutnick\" \"2020 election\" interview OR debate",
+        "search: Howard Lutnick asked who won 2020 election Trump cabinet",
+        "search: Howard Lutnick Trump won OR stolen election OR Biden won (extended)",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/html/CHRG-119shrg61929.htm (first 100000 characters only; no statement on 2020 found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Howard Lutnick \"voter ID\" OR \"photo ID\"",
+        "search: Howard Lutnick \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Howard Lutnick voter ID would support sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 3 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Howard Lutnick\" Secretary of Commerce campaign website issues abortion life reproductive rights; \"Howard Lutnick\" Secretary of Commerce candidate questionnaire voter guide answers abortion exceptions weeks; \"Howard Lutnick\" Secretary of Commerce abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 7 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Howard Lutnick Secretary of Commerce campaign website issues abortion; Howard Lutnick candidate questionnaire forum abortion Roe v. Wade; What has Secretary of Commerce Howard Lutnick said about abortion?); 22 pages listed or crawled, 6 opened, 8 barred by the site's robots file, 8 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Howard Lutnick\" Secretary of Commerce school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

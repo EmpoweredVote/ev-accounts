@@ -122,6 +122,78 @@
           "sha256": "3243a76da2b60edc66d013a33ec42ec3a90429c95317177eacd70e4d0463e69a"
         }
       }
+    },
+    {
+      "id": "57676dfa29d39766b840251e2b4ee28e7a9da4f1493aae2b26b1ce0fcb024f8c",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/HB1585/2025",
+      "date": "2025-01-24",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1585-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Washington House Bill 1585 (2025). Every new applicant must have proof of citizenship, through an enhanced licence on record or papers such as a passport or birth certificate, before the registration is complete. Voters already registered must prove citizenship too or be cancelled. The bill says: \"If the applicant has not proven citizenship, the county auditor shall send a notice to the voter stating that the voter registration is incomplete\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5778b224bb87e1abb5f8b403f2cbe15fdd88fbdf4fb5a28827acdef469f82e95",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0335c38cfe1dcb951ffa12382f9d2e2208a2291acfdfa55668ca4593c7319310",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -151,6 +223,96 @@
       "found": 0,
       "at": "2026-11-13T20:42:19.128Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy production",
+        "utility costs and clean energy law"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name, oil gas drilling): returned only other people and companies with similar names; nothing on this person",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): returned general offshore-leasing news and letters from other officials; no mention of this person",
+        "search 3 (fracking or coal mining): nothing on this person",
+        "search 4 (energy issues): returned only a different Penner (British Columbia) and unrelated pages; nothing on this person",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Washington): nothing naming this person",
+        "search 6 (official site only): search engine ignored the site filter; read the campaign site home page and its issue pages directly: they cover child welfare, disability care, executive overreach and Sound Transit, nothing on drilling or mining",
+        "campaign site https://votepenner.com/ read; page https://votepenner.com/issues/failing-backwards-how-olympia-s-gotcha-game-drives-up-your-utility-bills read: it is about state audits of local utilities and mentions the Clean Energy Transformation Act only in passing, nothing on drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "member page https://leg.wa.gov/legislators/member/35416 seen in search results; committees listed are Appropriations and Finance, none on energy",
+        "blocked: https://ballotpedia.org/Josh_Penner (empty page)",
+        "ballot status: a candidate-listing page shows a sitting House member for the 31st district who filed for the 2026 race; general-election result not confirmed"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:02:18.075Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joshua Penner\" Washington state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joshua Penner\" Washington state representative campaign website issues abortion life reproductive rights; \"Joshua Penner\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Joshua Penner\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 11 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Joshua Penner State Representative (Position 2) Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result",
+        "unread page settled 2026-12-26: http://onyourballot.vote411.org/m/candidate-detail.do?id=68462864 : 404, and no archive copy (step 59)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:52:26.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joshua Penner\" Washington state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54461/race/4037/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54461/race/28834/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54461/race/9889/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54461/race/4037/election/1118 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54461/race/34992/election/1502 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

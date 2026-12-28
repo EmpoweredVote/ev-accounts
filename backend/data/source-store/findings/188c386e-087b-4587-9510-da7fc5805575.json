@@ -326,7 +326,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:06:45.733Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b",
+          "sha256": "31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b"
+        }
       }
     },
     {
@@ -1031,6 +1035,752 @@
           "sha256": "ee3d7340e8027c711c74ad32db9562eb61527b5b7ead19af01ba77467ced4c4f"
         }
       }
+    },
+    {
+      "id": "635636f9315fcd5f608488e0fabe4065ffac6fdfa4d61672d695774c0e882873",
+      "kind": "record",
+      "url": "https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are extensive and well-founded accusations of electoral administration mismanagement and deliberate and admitted violations of explicit election laws enacted by state legislatures in Arizona, Georgia, Michigan, Pennsylvania, and Wisconsin,” the state legislators continued, adding: Therefore, we write to ask you to comply with our reasonable request to afford our nation more time to properly review the 2020 election by postponing the January 6th opening and counting of the electoral votes for at least 10 days, affording our respective bodies to meet, investigate, and as a body vote on certification or decertification of the election.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators from five states to Vice President Pence asking for a ten-day delay of the electoral vote count, January 5, 2021",
+      "note": "Signed letter; the page prints this part of its text and its full list of signers by name, state and title. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:31:12.599Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5bca38da1248b06d8c48ca743dfe040fdc8a49c335d5500e9bde5177c27dae8",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-03: yea (tally 20–10); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "8e3f96257d989eec3f584b2471a6f38c4ecd8cd62fad7966b489118edc5b9b46",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2018-04-19: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "da8423a5c9187d543477e888a14850a5174d2ef95a8d526dd5dafc8317e12c08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-02-28: yea (tally 31–28); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "50b425c4539991e6d64384f53e2fadc2e225eb93617876b6f8e33f62f126fd25",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ House, House - Third Reading, 2026-06-12: yea (tally 51–3); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "cfb9ed34cbde9792046824c1bf98e4d2fe5a80d6e71344abc6befd5c1057cdc3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SCM-1001-2015 (LegiScan sponsor list): National monument designation; opposition.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "0043fddff6ecf87b9b3944a686023aacda95931de3b03a3256f8374dea954eda",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HCM-2005-2019 (LegiScan sponsor list): National monument designation; opposition.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "58a47e9efc419f139b9845e5cdf2d10fb671f983b60ad22f5186d2097a588f43",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HCM-2006-2024 (LegiScan sponsor list): Federal lands; natural resources; permission.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c47dd97a3a80c0049fbb9f77d17d3fd3aedec198fd86cd5263d21dbbab511014",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "383a50b32190499b612e31dcaf7d5aa4f26a6a845139a8ec6c911c128ecf409b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51fc09bed2c7b1eb88338cb8fc6cae6e22b16a7fee23d87c5cf0cf6c660587a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: nay (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a63b484087400f34e1ae5dbc23b78f0c2b344ba7360a6489845d8363d894134",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-25: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb6af494af8756a2d48cdfebe7f0341d2b9fe898c3928683e5636f5ee9b03570",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2016-02-25: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8211462c7deefeb2e951f34c0de635c296d9ba14b51f65f6b4d32ada18ebf5ad",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2017-03-29: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "75e93435f94ff3f642bf0553f5e6cd3ce9a664e506ffefe701051c979d02e026",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2681-2025 (LegiScan sponsor list): Abortion-inducing drugs; requirements.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3eca74e35071d39cfeffa794be7b302934689e9ce4c01dc6406bb67170de9c13",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1318-2015 (LegiScan sponsor list): Abortion; health care exchange; licensure.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b1e2b403cde3bdbd0133f2c97e79c4365893b5cbe4c30486a94f7a05de3aa72",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1324-2016 (LegiScan sponsor list): Abortion clinics; medication abortions.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4482016a11e905777195a53352c662ac1200cd0e3face0f162ed83eb1a282a70",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1367-2017 (LegiScan sponsor list): Abortion; live delivery; report; definition.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cadcdadc7290422201d07bc8bc5c7378f815c82ead2ac1cdf5f4e3a66adcd74c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/2r/laws/0205.htm",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Arizona House Bill 2439 (2022), School library; review; policy: House, final passage (31 to 26); also a sponsor",
+      "note": "As a state representative. The law, read from our copy: school districts must let parents see the list of library books and what their own child borrowed, and must put new library books up for public review. It does not say when a book must be kept or removed.",
+      "subjects": [
+        "parents may see library lists"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2022-12-25T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c3c8c061bf9ec79903b2c16fe2a87437c9884caeb9d46880a2675c1fef02da1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20200712200604/https://www.azvoterguide.com/candidate/arizona-house-of-representatives/gail-griffin/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state representative in 2020 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3d850a1e10935cd269383807fda335348ee1574097ec9d40f12a4f36cb15bc0c",
+          "sha256": "3d850a1e10935cd269383807fda335348ee1574097ec9d40f12a4f36cb15bc0c"
+        }
+      }
+    },
+    {
+      "id": "c22bad1228d3d9bb4eac98146a92273df1170a6a5100a4f360c5019cae18fe6f",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220819151615/https://www.azvoterguide.com/candidate/state-house/griffin-gail/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state representative in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3",
+          "sha256": "1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3"
+        }
+      }
+    },
+    {
+      "id": "ee37fbdde121b53c3539aae9c97df1e52f91be2e907825c9d0c02ac6fda622e2",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/griffin-gail/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "3. Expanding state-level enforcement efforts to deter illegal border crossings. S",
+      "note": "Her answer (supports) on a voter guide questionnaire about state enforcement against illegal crossings",
+      "subjects": [
+        "state border action",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b",
+          "sha256": "31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b"
+        }
+      }
+    },
+    {
+      "id": "3cf93fc553f2252e591f40d0a7ab1405bc60fd43d95bab0f2c0b7a672cad284f",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220819151615/https://www.azvoterguide.com/candidate/state-house/griffin-gail/",
+      "date": "2022-08",
+      "date_precision": "month",
+      "passage": "I believe we have a duty and responsibility to SECURE OUR BORDERS and enforce our laws to protect the citizens of Arizona.",
+      "note": "Her candidate biography on a voter guide, 2022 archived copy",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3",
+          "sha256": "1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3"
+        }
+      }
+    },
+    {
+      "id": "76bb1f4fe6dc498c66bc9b3799cc3b1e706f97fa90e08e8d761b0465c5bb32e4",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220819151615/https://www.azvoterguide.com/candidate/state-house/griffin-gail/",
+      "date": "2022-08",
+      "date_precision": "month",
+      "passage": "We must secure our borders and have safe communities.",
+      "note": "Her candidate statement on a voter guide, 2022 archived copy",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3",
+          "sha256": "1cf3511504510005a2a8b18ccbfd74ffd586c9f18a51b6b3b955294f4130f6a3"
+        }
+      }
+    },
+    {
+      "id": "07560454f0fa2a3b9df83417e313f95b19e0a21f1ec9e74e45718354e28fdef2",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/griffin-gail/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I continue to champion issues on water… energy… election integrity… border security…",
+      "note": "Her candidate statement on a voter guide listing issues",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b",
+          "sha256": "31c3cbf4ea3b6974ad6e50e82afbb0e0907c98aaa602efcbf42e219a41d41b6b"
+        }
+      }
+    },
+    {
+      "id": "0a06d9ee305077296518dfd918e8b21b4b3a75068d747fa4c2099f80902efa98",
+      "kind": "own-words",
+      "url": "https://naturalresources.house.gov/UploadedFiles/GriffinTestimony06-04-12.pdf",
+      "date": "2012-06-04",
+      "date_precision": "day",
+      "passage": "Please look at the maps in your package and here displayed. Arizona has less than 13% of our lands in private property. Look at the map where oil and gas potential is. Most of the natural resources are buried in federal regulations.",
+      "note": "Written testimony to a U.S. House Natural Resources hearing, as state senator, on federal limits on land and oil and gas.",
+      "subjects": [
+        "federal limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6ad0e829d0858ca082902d2b8dd3845a01095c70694e82d9cdeb3db63151539",
+          "sha256": "c6ad0e829d0858ca082902d2b8dd3845a01095c70694e82d9cdeb3db63151539"
+        }
+      }
     }
   ],
   "searches": [
@@ -1116,6 +1866,78 @@
       "found": 0,
       "at": "2026-11-11T04:07:19.386Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:31:12.599Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Gail Griffin\" Arizona state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 9 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gail Griffin\" Arizona state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/2218/race/9814/election/904"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Gail Griffin\" Arizona state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2218/race/1200/election/210 (closed to us)",
+        "blocked: https://apps.azlibrary.gov/officials/Legislators/Person/561 (NOT OPENED not readable)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

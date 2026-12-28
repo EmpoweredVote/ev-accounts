@@ -339,7 +339,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:07:10.937Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6eac50ff7d4dcc1ab3d38302793c55b213211c78ce85bb1e78e26405dadfd4db",
+          "sha256": "6eac50ff7d4dcc1ab3d38302793c55b213211c78ce85bb1e78e26405dadfd4db"
+        }
       }
     },
     {
@@ -361,7 +365,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:07:10.937Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6eac50ff7d4dcc1ab3d38302793c55b213211c78ce85bb1e78e26405dadfd4db",
+          "sha256": "6eac50ff7d4dcc1ab3d38302793c55b213211c78ce85bb1e78e26405dadfd4db"
+        }
       }
     },
     {
@@ -406,6 +414,265 @@
         "fetched_at": "2026-11-21T17:07:10.937Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "964a5c0a81683a80ee4918f1d0cb053ddeae85a27d2f266bad276f4fead42e23",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/sites/default/files/letters/multistate-letter-to-congress-on-save-america-act-letters-2026.pdf",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "We urge the Senate to reject the SAVE America Act and stand up against the nationalization of elections",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Letter opposes the bill; these signatures fall outside the text shown The letter's signature page lists this person as a state attorney general.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/efe4d53856b5b633b9c080b78c21bdf9241c7470fb3c13a09368e3fa4c6bc1eb",
+          "sha256": "efe4d53856b5b633b9c080b78c21bdf9241c7470fb3c13a09368e3fa4c6bc1eb"
+        }
+      }
+    },
+    {
+      "id": "85b04fe0eb4600f1b22968d5f9ebe18a218f330359f5b97fe779440b637cc24b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2711",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2711-2017",
+      "act": "yea",
+      "motion": "Third reading. Carried by Helm. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Helm. Passed., 2017-04-25: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "Pauses fracking for oil and gas statewide until the end of 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2711-2017.engrossed.txt",
+          "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
+        }
+      }
+    },
+    {
+      "id": "fddc1b29292fba3f14d6082ebda144e2cbbd9e46d3aa4e449ab81d2bb0b2b7be",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Fahey. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Fahey. Passed., 2019-03-18: yea (tally 42–12); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "73a2014a9aab9905ce0d8468c5a4b22d2d7dbc33f81735ba0081bdc5622b4617",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Gomberg, Smith DB. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Gomberg, Smith DB. Passed., 2019-03-19: yea (tally 47–8); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "7da3823eb4a30c2d3e21f76a98ef162dfc863d205eae7facfd306966ee66b61c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Reardon. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Reardon. Passed., 2020-08-10: yea (tally 34–23); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "0de524d149e7f1c1e92eb87d5956bebf9f3f4702cc7c54c0c2810cd518166d9f",
+      "kind": "own-words",
+      "url": "https://fairvote.org/our-reforms/ranked-choice-voting/endorsers/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It’s no secret that this is my wheelhouse issue. I have been supportive of Ranked Choice Voting since I was 19 years old.",
+      "note": "As attorney general, on the site of a group that supports ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T19:35:44Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/afe3ece69bc22b8269aef5e2404a253b68ed2faccff4e11db4a439fbf97f1d4c",
+          "sha256": "afe3ece69bc22b8269aef5e2404a253b68ed2faccff4e11db4a439fbf97f1d4c"
+        }
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9efeed6e6718a484970be548194221cf14e521223781b3ae406cf016053c1e39",
+      "kind": "own-words",
+      "url": "https://www.doj.state.or.us/media-home/news-media-releases/trumps-energy-emergency-leaves-oregon-communities-in-dark-about-risks-to-their-health-homes-and-environment/",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "This order deliberately cuts out clean energy projects and puts our communities in Oregon in the dark about the risks to their health, their homes, and their environment",
+      "note": "Quoted in Oregon Department of Justice news release on a lawsuit over the federal energy emergency order, as Attorney General.",
+      "subjects": [
+        "federal energy emergency order"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/269ed8c57dc5879a0bee49e56f091b4aa940ee21d5f90e322d4363d5fb93492c",
+          "sha256": "269ed8c57dc5879a0bee49e56f091b4aa940ee21d5f90e322d4363d5fb93492c"
+        }
+      }
+    },
+    {
+      "id": "785fb437b62e64231670ebcc9b3904113280dfa0b40acfc4deeba1c019418c72",
+      "kind": "record",
+      "url": "https://oag.maryland.gov/News/Documents/pdfs/061625_Comments.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "we urge you to exclude all portions of the Atlantic and Pacific OCS Planning Areas from the forthcoming Draft Proposed Program.",
+      "act": "signed",
+      "motion": "Letter of ten attorneys general on the 11th National Outer Continental Shelf Oil and Gas Leasing Program (90 Fed. Reg. 17972)",
+      "note": "Signed as attorney general, one of ten named signers. It answers the federal ocean energy bureau's request for information.",
+      "subjects": [
+        "keeping the Atlantic and Pacific coasts out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6",
+          "sha256": "c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6"
+        }
+      }
+    },
+    {
+      "id": "1fea1c614733bc1916c9448848e6899f4501c86bed176d247e2cc421070c26a4",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1532",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Oregon Senate Bill 1532 (2024), a bill to create a statewide education plan for students who are asylum seekers, refugees or other immigrants",
+      "note": "ACT: voted Yes in the House on Oregon Senate Bill 1532 (2024), passed 46 to 11. The text (https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1532/Enrolled): \"Is an asylum seeker, a refugee or any other immigrant, regardless of status […] shall develop and implement a statewide education plan for plan students\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -434,6 +701,98 @@
       "found": 6,
       "at": "2026-11-21T17:07:10.937Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Dan Rayfield\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Dan Rayfield\" Oregon 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Dan Rayfield\" \"2020 election\" interview OR debate",
+        "opened: https://opb.org/article/2024/10/22/will-lathrop-dan-rayfield-attorney-general/ (OPB Think Out Loud debate transcript, 2024-10-22; nothing on the 2020 election)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.051Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Dan Rayfield \"voter ID\" OR \"photo ID\"",
+        "search: Dan Rayfield \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Dan Rayfield voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.doj.state.or.us/media-home/news-media-releases/attorney-general-rayfield-and-coalition-oppose-federal-legislation-that-would-create-substantial-barriers-to-voting/",
+        "https://www.yahoo.com/news/attorney-general-rayfield-urges-house-000308447.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dan Rayfield\" Oregon governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Rayfield\" Oregon Attorney General oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dan Rayfield\" Oregon Attorney General candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/85318/race/20256/election/1210 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

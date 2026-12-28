@@ -1,0 +1,50 @@
+{
+  "politician_id": "1ed08ace-25c2-471a-b702-082dd49f9f73",
+  "findings": [
+    {
+      "id": "963436c2bf846c519a891fb39f7b3ce806aff331621b753ddbeefe2740772657",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/michele-lippens-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Mass 2025 municipal questionnaire. The text is the group's question; the candidate's answer is the final word YES. Source type: questionnaire.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:39.808Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-michele-lippens.txt",
+          "sha256": "99cf833409937729a45b6b6f27af3cee6379c784536854fc3ae85543b89d1beb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.progressivemass.com/michele-lippens-2025-questionnaire",
+        "search: \"Somerville School Committee\" book bans OR freedom to read",
+        "search: Somerville school committee candidates 2023 2025 questionnaire book bans libraries"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -19,7 +19,7 @@ import type { Finding } from '../lib/sourceStore.js';
 import { fillTemplate } from '../lib/stage5Template.js';
 import { usableCoderDraft, type CoderSummary } from '../lib/stage5CoderSummary.js';
 import { Stage5CodeSchema, type Stage5Code } from '../lib/stage5Code.js';
-import type { SummaryCheck } from '../lib/stage5Summary.js';
+import { gatesOf, type SummaryCheck } from '../lib/stage5Summary.js';
 import { REPO, STORE, coderSummariesDir, coderSummariesOn, displayName, instrumentIndex, instrumentTexts, parseArgs, readPersonFindings, readRosters } from './coder-io.js';
 
 const TEMPLATES = join(REPO, '.claude/skills/season-topic-prep/templates');
@@ -104,7 +104,7 @@ export function selectPeople(o: SelectOpts): { selected: Selected[]; skipped: { 
 }
 
 const GATE_MEANING: Record<string, string> = {
-  'multi-subject': 'the bill covers several subjects, so this vote shows no position on guns',
+  'multi-subject': 'the bill covers several subjects, so this vote shows no position on the topic',
   'near-unanimous': 'nearly everyone voted the same way, so this vote shows no position',
 };
 
@@ -131,10 +131,13 @@ function findingLine(f: Finding, titles: Map<string, string>, citedByCoder: bool
 }
 
 /** The seat line: the outcome and side only, never the rung's words. */
-export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'>, sides: string | null): string {
-  if (code.outcome !== 'seated') return 'seat: none (doesnt-fit); nothing in the findings fits one position';
+export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'> & Partial<Pick<Stage5Code, 'open_note' | 'blank_class' | 'tags'>>, sides: string | null): string {
+  if (code.outcome !== 'seated') {
+    const kind = [code.blank_class, ...(code.tags ?? [])].filter(Boolean).join(', ');
+    return `seat: none (doesnt-fit); nothing in the findings fits one position\nwhy it fits none (for the last sentence)${kind ? ` [${kind}]` : ''}: ${code.open_note?.trim() || 'not recorded; say only what the findings show'}`;
+  }
   const side = sideOf(code.value, sides);
-  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}, so nothing may point to the other side` : ''}`;
+  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}; name evidence that could point to another position only with the reason it weighed less` : ''}`;
 }
 
 /** The side of "1,2,3/4,5" a value is on, as the group text ("1,2,3"); null with no sides or no match. */
@@ -226,6 +229,8 @@ export interface SummaryForCheck {
   cites: string[][];
   /** Each rendered sentence, from buildSummary. Required once a summary has an opening line with no marker. */
   sentences?: string[];
+  /** Index of the closing "why no position" sentence of a doesnt-fit summary. */
+  why_index?: number;
 }
 
 /** Sentences of a rendered summary: each ends in `[n, m]` then closing punctuation (the writer writes no brackets). */
@@ -243,7 +248,6 @@ export interface MarkerFacts { ref: number; findings: Finding[]; line: string; g
 
 const SPONSOR_ACTS = new Set(['sponsor', 'author']);
 const VOTE_ACTS = new Set(['yea', 'nay', 'abstain']);
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
 
 /**
  * The cited findings of one sentence, grouped by marker number, with the facts a script can read exactly: whether each
@@ -312,7 +316,7 @@ export function checkerPrompt(
     f.passage ? `  passage: ${JSON.stringify(f.passage)}` : '',
   ].filter(Boolean).join('\n');
   const numberOfId = (id: string) => { const u = byId.get(id)?.url ?? ''; const k = urlKeyOf(u); return summary.sources.findIndex((x) => urlKeyOf(x) === k) + 1; };
-  const citeLine = (s: string, ids: string[]) => (/\[\d[\d, ]*\]/.test(s)
+  const citeLine = (s: string, ids: string[], i: number) => (i === summary.why_index ? 'closing "why" line, no marker: judge it by rule 12' : /\[\d[\d, ]*\]/.test(s)
     ? `cites findings: ${ids.map((id) => `[${numberOfId(id)}] ${id}`).join(', ')}`
     : 'opening line, no marker: judge it against every finding the summary cites');
   // A sentence with no marker is the opening line: it rests on every finding, so it gets no facts and no evidence of its own.
@@ -320,6 +324,7 @@ export function checkerPrompt(
   const markers = summary.cites.map((ids, i) => (hasMarker(sentences[i]) ? markersOf(ids.map((id) => byId.get(id)!), numberOfId) : []));
   // The evidence under the sentence it supports: the checker no longer matches three lists by a 64-character id.
   const evidence = sentences.map((sn, i) => {
+    if (i === summary.why_index) return `### Sentence ${i}\n\n> ${sn}\n\nThe closing "why" line: judge it by rule 12, against every finding under the other sentences.`;
     if (!markers[i].length) return `### Sentence ${i}\n\n> ${sn}\n\nThe opening line: judge it against every finding under the other sentences.`;
     const printed = new Set<string>();
     const blocks = markers[i].flatMap((m) => m.findings.map((f) => {
@@ -330,7 +335,7 @@ export function checkerPrompt(
     }));
     return `### Sentence ${i}\n\n> ${sn}\n\n${blocks.join('\n\n')}`;
   }).join('\n\n');
-  const shown = `${summary.text}\n\nBy sentence (index from 0):\n${sentences.map((s, i) => `${i}. ${s}\n   ${citeLine(s, summary.cites[i])}`).join('\n')}`;
+  const shown = `${summary.text}\n\nBy sentence (index from 0):\n${sentences.map((s, i) => `${i}. ${s}\n   ${citeLine(s, summary.cites[i], i)}`).join('\n')}`;
   const outcomeText = outcome.outcome === 'seated'
     ? `seated, value ${outcome.value}${sideOf(outcome.value, sides) ? `; the person's side is ${sideOf(outcome.value, sides)}` : ''}`
     : 'doesnt-fit: on-topic evidence that fits no single position; no seat';
@@ -357,6 +362,18 @@ function flag(flags: Map<string, string[]>, k: string): string | undefined {
   return flags.get(k)?.[flags.get(k)!.length - 1];
 }
 
+/**
+ * The ids after --people. Not given: undefined, so everyone. Given but empty (a missing ids file in `$(cat …)`): refused,
+ * because read as "everyone" it wrote 476 writer prompts and cost 2.2 million tokens (2026-12-23). parseArgs turns a
+ * --people with nothing after it into 'true'.
+ */
+export function peopleOption(v: string | undefined): string[] | undefined {
+  if (v === undefined) return undefined;
+  const ids = v.split(',').map((s) => s.trim()).filter((s) => s && s !== 'true');
+  if (ids.length === 0) throw new Error('--people is empty: give at least one id, or leave --people out to mean everyone');
+  return ids;
+}
+
 export function main(argv: string[]): void {
   const { flags } = parseArgs(argv);
   const profilePath = flag(flags, 'profile');
@@ -367,7 +384,7 @@ export function main(argv: string[]): void {
   const max = Number(flag(flags, 'max-findings') ?? 25);
   const perFile = Number(flag(flags, 'per-file') ?? 10);
   const store = flag(flags, 'store') ?? STORE;
-  const people = flag(flags, 'people')?.split(',').map((s) => s.trim()).filter(Boolean);
+  const people = peopleOption(flag(flags, 'people'));
   const { selected, skipped } = selectPeople({ stage5: profile.stage5, store, topicKey: profile.topic_key, state: flag(flags, 'state'), people });
   if (selected.length === 0) { console.error('no one to write for; skipped:', JSON.stringify(skipped.slice(0, 5))); process.exit(1); }
 

@@ -251,7 +251,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.935Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5958385d1733dcb3bdc0919e429be9fe04a431bb1226e064662fe14d6be1adff",
+          "sha256": "5958385d1733dcb3bdc0919e429be9fe04a431bb1226e064662fe14d6be1adff"
+        }
       }
     },
     {
@@ -274,6 +278,275 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.935Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "2740e2bc719cb9d05f7256a927f9ab5dc0caf1b6ceefd85ddd3f952f65750bf5",
+      "kind": "own-words",
+      "url": "https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "“The time now is for people to accept the results and move forward,” Kehoe told The Star minutes after he took the oath of office in Jefferson City on Jan. 11. “And whether you like who the president is or not, he is the leader of our free world and we need to get behind that person and make sure that we as a country continue to survive.”",
+      "note": "Mike Kehoe, then lieutenant governor, to The Kansas City Star. Kehoe's words to the Kansas City Star on Jan. 11, 2021 after taking the oath in Jefferson City, as quoted on a political party's page (not the original article; verify against the Star). No reason given in the quote. The same page and a DGA page say that in 2024 his campaign would not tell the Star whether he believes Biden won; that is others' description, not saved as evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a3ab1069f462c7505c22263eb146673b6b2e947df93d6c718e646c69aeb6e2a6",
+      "kind": "own-words",
+      "url": "https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Kehoe’s campaign told CNN this summer that Biden has “no business being president.” In a statement, the campaign said Biden “is illegitimate in the eyes of the voters, of his party, and of the world. He should have never stepped foot in the Oval Office, and in November, we are going to right that wrong by overwhelmingly reelecting Donald Trump'.”",
+      "note": "Mike Kehoe, then lieutenant governor, to The Kansas City Star. Kehoe's words to the Kansas City Star on Jan. 11, 2021 after taking the oath in Jefferson City, as quoted on a political party's page (not the original article; verify against the Star). No reason given in the quote. The same page and a DGA page say that in 2024 his campaign would not tell the Star whether he believes Biden won; that is others' description, not saved as evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9458bd512359f1972b1d9daf012909741dbfa696b583efd47e7ad71bc3e26ada",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2016-05-09: yea (tally 30–1); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bda5e37068600ec3ab1bf1fc5310153f8637d5fbe95326404479c02dda204101",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB6&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-6-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "abortion clinic licensing and inspection standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32406c934a127fa95a94b842ca7e2f47e8a69887f836104b53c44dc94555797",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB7&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-7-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "fetal tissue pathology reporting and tracking"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf45dac62eaad7ac4688ce213e1c8ce113c7a931d9858690b5595d2287962325",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/16info/Journals/VDay0109141-30.pdf",
+      "date": "2016-09-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-656-2016",
+      "act": "yea",
+      "motion": "floor vote, MO Senate: that SB 656 be passed, the objections of the Governor notwithstanding",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, veto override, 2016-09-14: yea (tally 24–6). The Senate journal lists Kehoe among the 24 Yes votes on the motion to pass CCS for HCS for SB 656, the objections of the Governor thereto notwithstanding.",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 37 (2026-12-24): official Senate journal",
+        "fetched_at": "2026-12-24T11:00:08.312Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s98/pages/mo-vday.pdf",
+          "sha256": "0aa74bf72a6d0a463a9b107cc575fc1c78330b7756b1ab964829f4d74dc35a09"
+        }
+      }
+    },
+    {
+      "id": "cececf484b0f9ad5498ec3cf61d226bed291d7ad606eb5d4804af853a2e11868",
+      "kind": "record",
+      "url": "https://www.kcur.org/politics-elections-and-government/2026-07-13/missouri-governor-abortion-born-alive-birth-control-pills",
+      "date": "2026-07",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed the Born Alive Abortion Survivors Protection Act in 2026; bill number not printed.",
+      "note": "signed the Born Alive Abortion Survivors Protection Act in 2026; bill number not printed. The page says: Additionally, Kehoe signed a bill that provides rights to \"a child born alive during or after an abortion or attempted abortion.\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3efb6dd3263085c3eb65106963c41d0781d01b339ed5906e8971a215fb274131",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/11info/pdf-jrnl/DAY48.pdf",
+      "date": "2011-04-07",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-65-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, final passage, 2011-04-07: yea (tally 27–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8c526bd4b718e554b435872e37914226199bf0e8e1fcf543134ef8f90b05c7da",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/sites/default/files/doc/press/Budget-Reconciliation-Package-Letter.pdf",
+      "date": "2026-07-29",
+      "date_precision": "day",
+      "passage": "the urgent need to pass the commonsense election integrity measures included in the SAVE America Act",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Letter of 18 governors to the President, dated July 29, 2026. Signed by name: \"Governor Mike Kehoe, State of Missouri\". The letter asks for a budget resolution in the Senate as the first step to pass election measures of the SAVE America Act; it also speaks of defense money and aid to farmers.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a",
+          "sha256": "7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a"
+        }
+      }
+    },
+    {
+      "id": "d9910a8f31d6f390914f70ea920a0e2f9f2fd283a7dd9f52c0be2060d1340b13",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/sites/default/files/doc/press/Budget-Reconciliation-Package-Letter.pdf",
+      "date": "2026-07-29",
+      "date_precision": "day",
+      "passage": "The SAVE America Act includes commonsense measures that are critical for restoring Americans' trust in our electoral process.",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Same letter.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a",
+          "sha256": "7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a"
+        }
       }
     }
   ],
@@ -361,6 +634,82 @@
       "found": 5,
       "at": "2026-11-12T21:23:45.935Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Kehoe \"2020 election\" Biden won OR stolen OR fraud Missouri",
+        "search: Mike Kehoe Missouri governor debate Biden won 2020 election asked answer Crystal Quade (nothing)",
+        "search: Kehoe \"accept the results and move forward\" Kansas City Star Missouri Senate 2021 Biden",
+        "opened: https://democraticgovernors.org/updates/mike-kehoe-continues-to-deny-election-results/ (group commentary; no Kehoe words on 2020)",
+        "opened: https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain (a party page; used only to find the Kansas City Star quote; original Star article not found/opened)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor oil gas drilling permits statement: finished",
+        "search 2 \"Mike Kehoe\" public lands drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 3 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri Governor candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/906/race/6845/election/1245 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/906/race/3216/election/243 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/906/race/6845/election/1110 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

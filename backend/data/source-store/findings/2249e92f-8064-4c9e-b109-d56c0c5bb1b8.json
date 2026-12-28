@@ -52,7 +52,723 @@
           "sha256": "553385ff6538d8ab33b460cba8f4ce77a6b27ee7f2d5542d5f6810317128aeb4"
         }
       }
+    },
+    {
+      "id": "9dacc689c83ed31825c2c2d26156d860ec03d4c9535fbfb260a48d200d697d81",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-112-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-21",
+      "note": "co sponsor of US-S-112-2025 (cosponsor 2025-01-21): S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people arriving by land to the neighboring country while their cases are pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+          "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "23a7a148192507973c92521b18dbdc04c93f3ea106f05723bea39adea9d16fcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4604",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4604-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-16",
+      "note": "co sponsor of US-S-4604-2026 (cosponsor 2026-06-16): S 4604 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "Changes the formula for the percentage depletion tax break on marginal wells",
+        "Doubles the oil quantity eligible for the depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4604-2026.introduced.txt",
+          "sha256": "427688c173709da763301c973a44b63ffb51d4fc0c66db5cf375e29d3fc0e550"
+        }
+      }
+    },
+    {
+      "id": "037686bbd5a76b3b46df0343b18c87e88dd63d6093c13f1a6716ccc7b43fe4b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/200",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-200-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-23",
+      "note": "prime sponsor of US-S-200-2025 (introduced 2025-01-23): S 200 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at a port of entry",
+        "Shuts out people caught after entering without inspection or overstaying"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s200is.xml",
+          "sha256": "ff165061cfaa60b0eb1cb12bb6f22d503b9ddb7f42bc13d8b18c366a1bbc72b3"
+        }
+      }
+    },
+    {
+      "id": "322e328fedd95fd07990706f9c186d443c27885d86e8fa0972c6589adf8b70b7",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Was it anywhere near enough to change the result, no",
+      "note": "Moreno's Nov 2020 tweet, later deleted, as quoted in this news article (reprinted in the Anchorage Daily News). Only this fragment of the tweet was copied, so it is the less complete of his two statements from that time. He is saying that whatever problems there were were not enough to change the result. An earlier view that he later changed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9",
+          "sha256": "f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9"
+        }
+      }
+    },
+    {
+      "id": "c4465b4f1e718b32aacafb524ed21c22c8be5a67f43ae0fc44fd36d8f6bbcf07",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Just generally, the election was stolen,” Moreno said in an interview with The Washington Post.",
+      "note": "Moreno's words in an interview with The Washington Post, quoted in this news article. The interview date is not given. The article is dated Jan 5-6 2022. This is his later view, after the Nov 2020 tweet.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9",
+          "sha256": "f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9"
+        }
+      }
+    },
+    {
+      "id": "e6841943ec091b71db9007ee4103af12e7d2ed776dbf0352c6ac18e2bf9fe43c",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "That doesn’t mean that the results are overturned,” Moreno said.",
+      "note": "Same Washington Post interview, quoted in the same article. He says the stolen-election view does not mean the results should be overturned.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9",
+          "sha256": "f8a8b0fa6ff619f0ef731181968cd5ec807686eff91ceecaf88682ad4544f9f9"
+        }
+      }
+    },
+    {
+      "id": "45ec0aa56818e2503d4e2aed07410ffe85b2020e3d8f2814431968d9efcae94c",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "President Trump says the election was stolen, and he's right.\"The primary pitted Moreno against more establishment Republican candidates such as Matt Dolan.",
+      "note": "Line from Moreno's January 2024 digital campaign ad, quoted in this CNN article on Yahoo.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ee20f0fb9086bd1ac5e1133b42fc8ae247585b84c94a3e44c24020d76bae1b3",
+          "sha256": "0ee20f0fb9086bd1ac5e1133b42fc8ae247585b84c94a3e44c24020d76bae1b3"
+        }
+      }
+    },
+    {
+      "id": "b5f61ef8c9c0920a5dc32f29ae744365e6842281617b6fcedccbe9c1998a69a0",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+      "date": "2024-03-24",
+      "date_precision": "day",
+      "passage": "The people in Ohio, what they care about is when they go to McDonald's, they can't afford French fries.\"Pressed to say yes or no if it was stolen, he didn't answer directly, and entered the office of Senate Republican Leader Mitch McConnell.AdvertisementAdvertisement AdvertisementAdvertisement \"This is not the topic I think people think about,\" he said.In January, Moreno's campaign released a digital ad in which Moreno looked directly into the camera and said, \"President Trump says the election was stolen, and he's right.\"The primary pitted Moreno against more establishment Republican candidates such as Matt Dolan.",
+      "note": "REFUSAL to answer. Moreno's reply to a CNN reporter pressing him on whether the election was stolen, in the week before Mar 24 2024. He did not say who won. Reported by CNN on Yahoo.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ee20f0fb9086bd1ac5e1133b42fc8ae247585b84c94a3e44c24020d76bae1b3",
+          "sha256": "0ee20f0fb9086bd1ac5e1133b42fc8ae247585b84c94a3e44c24020d76bae1b3"
+        }
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62548a34c81d8f71ca722fef3537b6f44c61c3d3e4f9785239ea61331fe76f35",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/224",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-224-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-13",
+      "note": "co sponsor of US-S-224-2025 (cosponsor 2025-03-13): S 224 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-224-2025.introduced.txt",
+          "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
+        }
+      }
+    },
+    {
+      "id": "8db305ec52ff973b88a68556d7207a7c2e153a58a921996ad695e9497b7fab5a",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "Absolute pro-life, no exceptions,",
+      "note": "Radio interview on 55WKRC when asked for his position on abortion, while a Republican primary candidate",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876",
+          "sha256": "746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876"
+        }
+      }
+    },
+    {
+      "id": "89b096d391cbbf8bbcb7a77033e02d987813d90b4e8126e2dda0ef3809340b5f",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "I have never said the word ‘ban,’ I don’t look at that at all that way,",
+      "note": "Told Statehouse News Bureau when asked about a 15-week proposal",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876",
+          "sha256": "746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876"
+        }
+      }
+    },
+    {
+      "id": "b7c4824f4603ad88a652d63fd95eb8f2d94bed8c3a34fbbb7704d0ca23e99112",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2024-03-10",
+      "date_precision": "day",
+      "passage": "voted against the heartbeat bill. Right. So this is a guy who’s not on our side.",
+      "note": "Speaking to Dayton Republicans about an opponent's 2019 vote on Ohio's heartbeat bill (SB 23)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876",
+          "sha256": "746d235b1ab41c3afaac30d0e327f1b71aebdbd0203453309d758c89941df876"
+        }
+      }
+    },
+    {
+      "id": "c100380633e15c86d2896a19ec136f48493efea6326f077ae6adf57211429ff8",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/sep/19/sherrod-brown/sherrod-brown-claim-about-bernie-moreno-and-aborti",
+      "date": "2021-12",
+      "date_precision": "month",
+      "passage": "I’m 100 percent pro-life with no exceptions",
+      "note": "Told a news site in December 2021, as a candidate for the U.S. Senate in the primary of 2022; quoted in a fact check.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217",
+          "sha256": "8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217"
+        }
+      }
+    },
+    {
+      "id": "ec3c1681b69ef1fd19804a9624d27c57ec9b2c1aacfb4f24b5874a43f636c500",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/sep/19/sherrod-brown/sherrod-brown-claim-about-bernie-moreno-and-aborti",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "“That’s what can be passed in the House,” Moreno said of a 15-week federal ban with exceptions for rape, incest and the pregnant woman’s life. “That’s what’s going to be passed to the Senate, I believe. It’s what gets signed by the president when we (win) the office back in 2025.”",
+      "note": "To a newspaper, October 2023, as a candidate for the U.S. Senate, on a federal ban at 15 weeks with exceptions for rape, incest and the woman's life; quoted in a fact check.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217",
+          "sha256": "8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217"
+        }
+      }
+    },
+    {
+      "id": "ce6566e4dafa320ef2cf940c70b9f387984750d51e769f58b37bcc554152b842",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/sep/19/sherrod-brown/sherrod-brown-claim-about-bernie-moreno-and-aborti",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "getting to a point where we can have a 15-week floor, where there’s common-sense restrictions after 15 weeks.",
+      "note": "In a primary debate, January 2024, as a candidate for the U.S. Senate, on what to do at the federal level; quoted in a fact check.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217",
+          "sha256": "8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217"
+        }
+      }
+    },
+    {
+      "id": "9970c82c84f37899e24ef17897e54300093adf264def61cb3ad3aee73d4a7053",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/sep/19/sherrod-brown/sherrod-brown-claim-about-bernie-moreno-and-aborti",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Throughout this race, Bernie has made it clear that he supports commonsense exceptions for rape, incest, and the life of the Mother",
+      "note": "Written statement of the campaign to a fact-checking site, September 2024, sent by the campaign spokesperson while Moreno was the nominee for the U.S. Senate.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217",
+          "sha256": "8e902432d8a02c7fd0627cd6421b75090bb49314c8bdbd519faff2018aa4d217"
+        }
+      }
+    },
+    {
+      "id": "cecb2566114bb835a8e2b259e2be767decbe3bc805abeac629d0912e57da6070",
+      "kind": "own-words",
+      "url": "https://climatepower.us/?p=7679",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Moreno wanted the U.S. to “produce energy here at such a high level” that it “become the prominent energy exporter around the world.”",
+      "note": "Climate Power backgrounder sentence containing their quoted words on U.S. energy production, as Senate candidate.",
+      "subjects": [
+        "energy production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c0c632b0e13b22e7a61414b49f93d346fbd59d6584e9be08fefdd94040679058",
+          "sha256": "c0c632b0e13b22e7a61414b49f93d346fbd59d6584e9be08fefdd94040679058"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bernie Moreno \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Moreno \"the election was stolen\" OR \"unchanged\" Senate candidate Ohio 2020 election Biden statement",
+        "search: Bernie Moreno Washington Post \"the election was stolen\" \"no question about that\" 2020 tweet",
+        "blocked: https://krdo.com/news/2024/03/24/moreno-wont-say-if-trump-lost-the-2020-election-or-if-it-was-stolen/ (403)",
+        "blocked: https://www.aol.com/news/moreno-won-t-trump-lost-123029687.html (404)",
+        "opened: https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+        "opened: https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.252Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bernie Moreno\" Ohio U.S. Senate campaign website issues abortion life reproductive rights; \"Bernie Moreno\" Ohio U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Bernie Moreno\" Ohio U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 5 opened, 10 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bernie Moreno\" Ohio U.S. Senate oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bernie Moreno\" Ohio U.S. Senate school library books book ban: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

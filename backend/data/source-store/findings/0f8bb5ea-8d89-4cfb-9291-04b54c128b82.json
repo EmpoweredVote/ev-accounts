@@ -1,6 +1,189 @@
 {
   "politician_id": "0f8bb5ea-8d89-4cfb-9291-04b54c128b82",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c617feb91ae14103391272b94d6eff93209f518a58c245e95a13da88848fdb0",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026-10-18",
+      "date_precision": "day",
+      "passage": "Now what we need to do is secure the border, that's common sense that's what President Trump has done, and I helped secure the border as United States attorney, by prosecuting criminal illegal aliens and also by going after drug trafficking gangs all the way up to the cartels and tearing them out by the roots,",
+      "note": "Quoted by NBC Montana in a candidate policy roundup. He speaks of securing the border and of prosecuting criminal illegal aliens and drug gangs; nothing about asylum terms.",
+      "subjects": [
+        "border security",
+        "removal of criminal illegal aliens"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3f9bd476278db61fe866e7cb2c9a3a755ded64c693fc65ca1df246d170608372",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana",
+      "date": "2026-11-15",
+      "date_precision": "day",
+      "passage": "The president did an fantastic job of securing the border, if the Democrats try to open the border again, I will absolutely work against that.",
+      "note": "Quoted by NBC Montana in a post-election interview. He says he would oppose any effort to open the border again; no mention of asylum.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ee26e515d08eb3ee06f8549f784216cc06a4aff2be7e66d08ede887a6a62e91",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana",
+      "date": "2026-11-15",
+      "date_precision": "day",
+      "passage": "We need to be sure that we focus on finding violent and other criminal illegal aliens and get them back out of our country to make our country safe. So that needs to be our top priority,",
+      "note": "Quoted by NBC Montana, answering whether the current immigration policy might have been too tough. He names removal of violent and other criminal illegal aliens as the top priority; no mention of asylum.",
+      "subjects": [
+        "removal of criminal illegal aliens",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "693673c1c10b239a83f8b2a83fc725aaf69cc4828fc8df0550cdf06b7368f5af",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "And then to protect Montana communities, I'll get on committees that'll protect our Second Amendment rights, protect our public lands, and protect our veterans, our agriculture community, and our Native American nations.",
+      "note": "Spoken in Montana Broadcasters' U.S. Senate candidate debate (titled 2026), on committee goals",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b459b9d06f109b1ce074e7cb9039e80487b725a071fd0aa32793f9b4cfdc2161",
+          "sha256": "b459b9d06f109b1ce074e7cb9039e80487b725a071fd0aa32793f9b4cfdc2161"
+        }
+      }
+    },
+    {
+      "id": "5ad57abb8fb6aa4e5f9881ac888d6fa955cd24cbede385cc08c88b8d4f0c863c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kurt_Alme#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "These values will guide me as I fight for commonsense policies: taking care of our veterans, defending the 2nd Amendment, keeping boys out of girls’ sports, supporting our farmers and ranchers, protecting public lands, and securing our elections.",
+      "note": "Own answer in Ballotpedia candidate survey, U.S. Senate campaign",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7b4fe999903ba5c70a21b4b2caa16bcf991c9c25f2176327f2096e564f6715ce",
+          "sha256": "7b4fe999903ba5c70a21b4b2caa16bcf991c9c25f2176327f2096e564f6715ce"
+        }
+      }
+    },
+    {
+      "id": "f1ac1bb6d20002d4e2471e37f0210e715949944c230731ee477aad81d51c4ddb",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have an endorsement from the NRA and an A rating. My two liberal opponents have F ratings.",
+      "note": "Closing statement in the same U.S. Senate debate",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a326dafa46af13847d6ddf8bbd4e6477f05ebc3369f2127b12d7ac6c03e13348",
+          "sha256": "a326dafa46af13847d6ddf8bbd4e6477f05ebc3369f2127b12d7ac6c03e13348"
+        }
+      }
+    },
+    {
+      "id": "6b601443ef6079c260c05a1798275e67bcaabc68f3b0e611c7b3aeed58eddac3",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/",
+      "date": "2026-10-11",
+      "date_precision": "day",
+      "passage": "We need voter ID and we need proof of citizenship.",
+      "note": "Said in a debate, as a candidate for the U.S. Senate, when asked about the Save America Act: \"I support the SAVE Act. [...] We need voter ID and we need proof of citizenship. [...] We all do picture IDs in order to rent a car\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a326dafa46af13847d6ddf8bbd4e6477f05ebc3369f2127b12d7ac6c03e13348",
+          "sha256": "a326dafa46af13847d6ddf8bbd4e6477f05ebc3369f2127b12d7ac6c03e13348"
+        }
+      }
+    },
+    {
+      "id": "54ba0bd1be06c0c01d94cacad17b20f83ca94018e03259ecf57578a11c8b3fc7",
+      "kind": "own-words",
+      "url": "https://www.ktvq.com/news/kurt-alme-draws-on-montana-roots-in-u-s-senate-campaign",
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "passage": "limits on late-term abortion for when babies feel pain, of course, with exceptions for rape and incest in the life of the mother.",
+      "note": "Own answer as a candidate for the U.S. Senate in 2026 to a TV station. The question: \"What role, if any, should the federal government play in regulating abortion?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d9838bd0bfed34acf5b8fe6efdaf5273d3930e2eeccd5c542b21d2fca5616fe1",
+          "sha256": "d9838bd0bfed34acf5b8fe6efdaf5273d3930e2eeccd5c542b21d2fca5616fe1"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +210,164 @@
       "found": 0,
       "at": "2026-12-02T21:53:50.147Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security",
+        "removal of criminal illegal aliens"
+      ],
+      "places": [
+        "status: elected to the Montana U.S. Senate seat in Nov 2026 (Senator-elect, not yet seated), confirmed by a Nov 2026 local TV news story",
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Kurt Alme\" asylum': returned only unrelated Norwegian asylum pages; nothing on the subject",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general policy pages; none mention him",
+        "search 3 'Title 42 border': returned general Title 42 pages; none mention him",
+        "search 4 'border bill asylum 2024': returned pages on the 2024 Senate border bill; none mention him",
+        "search 5 'immigration issues border': returned an issue-tracker page (lead only, one April 2026 radio quote about immigration charges, not fetched at source) plus other members' pages",
+        "search 6 official site: blocked: https://almeforsenate.com/ (403, JavaScript challenge; /issues and /border-security also 403)",
+        "blocked: https://www.alme.senate.gov (403)",
+        "blocked: https://www.congress.gov (403); no sponsored or co-sponsored bills found since he has not held legislative office",
+        "Ballotpedia https://ballotpedia.org/Kurt_Alme: fetch returned an empty body, not reviewed",
+        "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate: read, one border quote saved",
+        "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana: read, two quotes saved",
+        "https://www.ktvh.com/news/montana-politics/primary-2026-three-candidates-in-republican-u-s-senate-primary-to-succeed-daines: read, only a reporter's paraphrase on border security, not saved",
+        "no own-words sentence on asylum, hearings, waiting in Mexico or claim limits found"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.054Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "faster drilling permits",
+        "public land lease sales",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "domestic energy production",
+        "all of the above energy"
+      ],
+      "places": [
+        "scope: a Montana news story and the state's election guide show he won the November 2026 U.S. Senate race and is Senator-elect, not yet sworn in, so there is no Senate member page, no sponsorships and no votes yet; the brief calls him a sitting member of Congress, which is not yet the case",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only oil-well operator records for an unrelated Alme family in Toole County, nothing on him",
+        "search 2 (offshore drilling OR public lands leasing): returned only Interior offshore-leasing news, none naming him",
+        "search 3 (fracking OR coal mining): returned only general fracking and coal pages, none naming him",
+        "search 4 (energy issues): returned Alaska energy pages and hearing records, none naming him",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): returned Arctic refuge lease-sale coverage, none naming him",
+        "search 6 (official site only): his campaign site almeforsenate.com refused me with a 403 and the search by site found nothing; no Senate site exists yet; blocked: https://www.almeforsenate.com/issues",
+        "campaign site: blocked: https://www.almeforsenate.com",
+        "Ballotpedia: blocked: https://ballotpedia.org/Kurt_Alme (page returned no readable text)",
+        "Montana Free Press 2026 candidate questionnaire (https://projects.montanafreepress.org/election-guide-2026/candidates/kurt-alme/): read; his answers cover war powers, rural health care, public safety, housing and cost of living, nothing on drilling, mining or energy",
+        "Daily Montanan profile of 2026-10-22 (https://dailymontanan.com/2026/10/22/republican-kurt-alme-leans-into-homegrown-experience-in-case-for-senate-seat/): read; nothing on the subject",
+        "NBC Montana Senator-elect priorities story: read; only a public-lands line (no sale of federal land), nothing on drilling or mining",
+        "KXLF (MTN) story on the finalized ballot: a reporter's paraphrase says he wants to focus on increasing domestic energy production to address gas prices; no direct quote, so not saved as his own words",
+        "ivoterguide (https://ivoterguide.com/candidate/91411/race/33278/election/1479): he left the energy question blank",
+        "ontheissues.org: no energy stance recorded for him; lead only",
+        "congress.gov: not applicable, he has not taken office and has no bills or votes"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:45:38.930Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kurt Alme \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kurt Alme Montana Senate candidate 2020 election Biden legitimate interview OR debate",
+        "opened: https://projects.montanafreepress.org/election-guide-2026/candidates/kurt-alme/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: \"Alani Bankhead\" OR \"Kurt Alme\" \"book bans\" school library books Montana Senate",
+        "web search: \"Kurt Alme\" interview OR questionnaire schools parents \"books\" \"Alme said\"",
+        "blocked: https://almeforsenate.com/ (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:28:40.517Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kurt Alme\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Kurt Alme\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Kurt Alme\" voter ID would support instead sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 5 opened and read, 11 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kurt Alme\" Montana U.S. Senate campaign website issues abortion life reproductive rights; \"Kurt Alme\" Montana U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Kurt Alme\" Montana U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 3 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kurt Alme Montana Candidate for U.S. Senate campaign website issues abortion; Kurt Alme Montana candidate questionnaire forum abortion Roe v. Wade; What has Candidate for U.S. Senate Kurt Alme of Montana said about abortion?); 14 pages listed or crawled, 10 opened, 4 barred by the site's robots file, 0 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

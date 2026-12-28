@@ -101,7 +101,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:38:05.991Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d",
+          "sha256": "05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d"
+        }
       }
     },
     {
@@ -122,7 +126,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:38:05.991Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d",
+          "sha256": "05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d"
+        }
       }
     },
     {
@@ -144,7 +152,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:38:05.991Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d",
+          "sha256": "05c60f477a2eee88f10c598e4c097e19b0ccafbe7855823abeab4c5ad394884d"
+        }
       }
     },
     {
@@ -914,6 +926,1378 @@
         "fetched_at": "2026-12-03T00:47:14.344Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "03e2f9307e4f856f14f9a5ab04ae38895292998be5f1d8fb82d97a8d96c724e6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-25): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6e1127684d2dee755a0fed6cbb14db328fd43783827caca17e23ec389cf2782c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: nay (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-01",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "0c2742e112fb7a0f292adea05ad1b14e3993e7009258db19401dcfd1699488f7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/341",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-341-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-341-2019 (cosponsor 2019-01-08): HR 341 (116th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations in the Atlantic, Straits of Florida and Eastern Gulf planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-341-2019.introduced.txt",
+          "sha256": "daafbeefe69c376461de483e59b761c16ab1184c12770358c47e9fc80ba81d6d"
+        }
+      }
+    },
+    {
+      "id": "aa4a727b367d68723453c7521d2624ecc687b0471d118d91124348945369915a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1149",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1149-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-11",
+      "note": "co sponsor of US-HR-1149-2019 (cosponsor 2019-02-11): HR 1149 (116th Congress): Atlantic Coastal Economies Protection Act.",
+      "subjects": [
+        "Blocks and voids five named companies' offshore geophysical exploration permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1149-2019.introduced.txt",
+          "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
+        }
+      }
+    },
+    {
+      "id": "93493cbd14ef007a31c7670eea1a47fae2b766215fd7760123a79a432616fd7b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2158",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2158-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-06-13",
+      "note": "co sponsor of US-HR-2158-2017 (cosponsor 2017-06-13): HR 2158 (115th Congress): Atlantic Seismic Airgun Protection Act.",
+      "subjects": [
+        "Bans oil, gas and methane hydrate seismic and other geological or geophysical exploration activities off the Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2158-2017.introduced.txt",
+          "sha256": "6b31cafc4cacdb1ee17472e9cbee299e9bf006c4dc41bc97d7be5a908ff42a4e"
+        }
+      }
+    },
+    {
+      "id": "1ddf8015f837887abccb73931cb2bf7fc8af6626dd1756e9d54384e07625bfea",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3116",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3116-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-11",
+      "note": "co sponsor of US-HR-3116-2021 (cosponsor 2021-05-11): HR 3116 (117th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3116-2021.introduced.txt",
+          "sha256": "f251b6ac1aa7aed4166d19ae87b0b254c5c7bae17b840e7145f29705a6b765db"
+        }
+      }
+    },
+    {
+      "id": "03c4d1e8d5233df38b418705cc4b95739aa66a8b448a06626a4de99f3669b2e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1606",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1606-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-07",
+      "note": "co sponsor of US-HR-1606-2019 (cosponsor 2019-03-07): HR 1606 (116th Congress): Atlantic Seismic Airgun Protection Act.",
+      "subjects": [
+        "Bans oil, gas and methane hydrate seismic and other geological or geophysical exploration activities off the Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1606-2019.introduced.txt",
+          "sha256": "7c78287602c5d2caa80afa50feba1ba48fdddf09f9fc5b2b6c9e81b939c43ab3"
+        }
+      }
+    },
+    {
+      "id": "d67d10f0c8293c1e281e7a5a76861a078c93a30b22c30cfe14e651df7bfe93bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/728",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-728-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HR-728-2017 (cosponsor 2017-01-30): HR 728 (115th Congress): To prohibit the Secretary of the Interior from issuing oil and gas leases on portions of the Outer Continental Shelf located off the coast of New Jersey.",
+      "subjects": [
+        "Bans oil and gas leases, permits and licenses within 125 miles of New Jersey's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-728-2017.introduced.txt",
+          "sha256": "ed0262d669f2c0e78a3c336da68e423095ac74a7234d0ba2314963a2618020fd"
+        }
+      }
+    },
+    {
+      "id": "470e5d80ec83d64493ddefef3601db19d33b9daad6183e4cdf910ad1559bb974",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/956",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-956-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-09",
+      "note": "prime sponsor of US-HR-956-2023 (introduced 2023-02-09): HR 956 (118th Congress): No Drilling in the North Atlantic Act of 2023.",
+      "subjects": [
+        "bans new oil and gas leases in the North Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-956-2023.introduced.txt",
+          "sha256": "fcc30185992b27705caf98b6e01c03cb7aa88599686fce12b3c2326a4a06fff1"
+        }
+      }
+    },
+    {
+      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "07fb284c7efcc2e249f7252612616819cde216be844d8cc6a2c04725ce9483dc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-30",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-30): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "da62c2ec1125a63791d931c6375e2290ca8b43945a5bf4734e58c4f2d2000750",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-21",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-21): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "601c9f7071fe034f4e45e7fe527ec38753b56f2c5f20c4b3bbd94fd43df212f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-14",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-14): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "5bbe5773ecbd1e6f7c70f3edd68a1d3e1d8f60c0315fba80ecc28982995b0537",
+      "kind": "own-words",
+      "url": "https://smith4nj.com/smith-pushes-to-block-bidens-outrageous-decision-to-cancel-title-42-immigration-policy-implemented-by-trump/",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "Instead of working to secure our border, President Biden has inexplicably decided to cancel Title 42, which has proven to be an effective policy to help law enforcement officials vet and process the record number of illegal border crossings effectively and efficiently,” said Smith.",
+      "note": "Campaign-site release quoting him against ending Title 42, which let officials expel people who crossed the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78ce9911f5ad6d8f55d90081e3f505a41d6061d4cd796897feadec589886b3cc",
+      "kind": "own-words",
+      "url": "https://smith4nj.com/smith-pushes-to-block-bidens-outrageous-decision-to-cancel-title-42-immigration-policy-implemented-by-trump/",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "Smith also recently joined 77 House colleagues in sending a letter to Secretary of Homeland Security, Alejandro Mayorkas, urging for the continuation of Title 42 to help mitigate the serious risks posed by the unprecedented surge in illegal border crossings.",
+      "note": "Release states he signed a House letter asking DHS to keep Title 42 in place. The same release says he cosponsored H.R. 7359 to extend Title 42 over fentanyl, and that he has voted nearly 90 times for border barriers.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8f702a2e2f88ce69149aeb21d71d0dfc548e82e268a1b99f182201ba17f31508",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act (H.R. 2)",
+      "note": "Voted yes on House passage of H.R. 2, which, per news coverage, limits asylum to ports of entry, requires waiting in Mexico, and funds a border wall. Bill text not read by me.",
+      "subjects": [
+        "asylum bar for crossing between crossings",
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38acd08e9871e0f7ab0a1f3b65a8da2b70af6fd35dafcd31f83d41ce0eafe65e",
+      "kind": "own-words",
+      "url": "https://patch.com/new-jersey/middletown-nj/chris-smith-fights-trump-atlantic-ocean-oil-drilling",
+      "date": "2018-12-26",
+      "date_precision": "day",
+      "passage": "“I am unalterably opposed to oil and gas drilling and exploration off New Jersey’s coastline, the first step of which is seismic airgun blasting,” Smith has said.",
+      "note": "Quoted by Patch (published 2018-12-26; the quote itself is undated). He says he is opposed to oil and gas drilling and exploration off the New Jersey coast.",
+      "subjects": [
+        "no offshore drilling off New Jersey",
+        "coast kept closed to drilling",
+        "seismic airgun testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/73c7c9da40f4c2e5ce68c56bafbe7c5dc09004e20f599fab085a0759973ed445",
+          "sha256": "73c7c9da40f4c2e5ce68c56bafbe7c5dc09004e20f599fab085a0759973ed445"
+        }
+      }
+    },
+    {
+      "id": "73225b9789ac09881420b26cb57842f0015624c9e12e62b6f569654212e8e360",
+      "kind": "own-words",
+      "url": "https://patch.com/new-jersey/middletown-nj/chris-smith-fights-trump-atlantic-ocean-oil-drilling",
+      "date": "2018-12-26",
+      "date_precision": "day",
+      "passage": "“But I remain concerned about — and opposed to — opening any waters off the East Coast for exploration, including seismic airgun blasting. Not here, not ever.”",
+      "note": "Quoted by Patch (published 2018-12-26; the quote itself is undated). He says he opposes opening any East Coast waters to oil and gas exploration.",
+      "subjects": [
+        "no offshore drilling off the East Coast",
+        "coast kept closed to drilling",
+        "seismic airgun testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/73c7c9da40f4c2e5ce68c56bafbe7c5dc09004e20f599fab085a0759973ed445",
+          "sha256": "73c7c9da40f4c2e5ce68c56bafbe7c5dc09004e20f599fab085a0759973ed445"
+        }
+      }
+    },
+    {
+      "id": "4ae4024dbd9ad356203e3876fa118401c871c6b04f9ee8e72d08fb973f626bf8",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/philly/health/environment/could-n-j-offshore-drill-plan-be-dead-local-congressmen-are-optimistic-20180228.html",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "passage": "\"The Secretary heard our concerns,\" Rep. Chris Smith, also a Republican representing Shore communities, said on social media. \"The meeting was encouraging.  If the proposal for New Jersey is not already off the table, it will soon be.\"",
+      "note": "Quoted by the Philadelphia Inquirer after a meeting with the Interior Secretary. He says the plan for drilling off New Jersey should be dropped from the offshore leasing plan.",
+      "subjects": [
+        "no offshore drilling off New Jersey",
+        "coast kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3122ba797ec9455617ebe1b78b3be68d0b1611efdbc564308dd60d237efccb4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: yea (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fcc8db46bb6de5a85f1e112422c8a6bce76ae935c68e37abd6b8cdd192870db",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "51daa96c0b9e0151e7968b39b29b4a71f086fc196de5b7d752c8e74a6ddb0296",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/175/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-175-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-175-2023 (LegiScan sponsor list): Heartbeat Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-175-2023/US-HR-175-2023.introduced.txt",
+          "sha256": "86df1e805d31266380e4988dca52ced39d1e4fc151631889607fe005d1669dc1"
+        }
+      }
+    },
+    {
+      "id": "f6790dd1d6a197bc8423bc2048b7d7ce881a72e94d32fecf6cc353e84c540115",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-36-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-36-2017 (LegiScan sponsor list): H.R. 36 (Pain-Capable Unborn Child Protection Act) (115th Congress, 2017) — Federal criminal ban on abortion at 20 weeks post-fertilization or later, with exceptions for the mother's life (physical only), rape, and incest against a minor.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61f8a6c7b8591d9e3315542a92c6c9585d440119187ec6a0043a993479be9dfb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/682/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-682-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-682-2025 (LegiScan sponsor list): Heartbeat Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-682-2025/US-HR-682-2025.introduced.txt",
+          "sha256": "25db92dcd9011cbee41dc6796edc015462435469a22aeecda35d198326ebb36f"
+        }
+      }
+    },
+    {
+      "id": "3f15cb1b8e0335e30565b598b1f7566cff21ae2025cbdd4ae140c2d596ec913e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/784/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-784-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of US-HR-784-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-784-2019/US-HR-784-2019.introduced.txt",
+          "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
+        }
+      }
+    },
+    {
+      "id": "71b0686b467dcdcd10bd12de7e2dfb148643de20daaced740e6b3a67a918a292",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8814/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8814-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of US-HR-8814-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8814-2021/US-HR-8814-2021.introduced.txt",
+          "sha256": "3573bc48aa4fd830c79c62791970ff7d6921f3b7dd4f4f80c5ae794e0fcce1d2"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "68d3cf439772c197baec685eab44d347e0fd3ac82ddc9b9103d2169de330cf6a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of US-HR-7-2014 (LegiScan sponsor list): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2014.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f3a9e326667a25f766b800357e17b45f0c43f21dec1b2f4ea60aa95f07a3b27a",
+      "kind": "record",
+      "url": "https://nj1015.com/van-drew-explains-opposition-to-biden-certification-post-riot/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The only other Republican representing New Jersey in Congress, Chris Smith, voted to certify Biden's victory in the November election.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: A news report: as U.S. representative, Smith voted to certify the result. No reason is given.",
+      "note": "A news report: as U.S. representative, Smith voted to certify the result. No reason is given.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-22T21:35:05.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53bbcb058e8a82d41f512c55b80aeb2ca05d421524a756bd9029ab6817f87536",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgE13-2.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "after rigorous analysis and much reflection, I will not oppose the counting of certified electoral votes from any state. I share some of the concerns about election irregularities. Today's proceedings give Congress the opportunity to raise concerns about alleged election wrongdoing in several states which I hope will ultimately lead to bipartisan state investigations and reform to ensure fair and free elections.",
+      "note": "Statement printed in the Congressional Record (Extensions of Remarks). The last sentence quotes the Attorney General of the time.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:25:45.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d19a85d92ebcd4e0d27412d5fdc281804df89053d2280841cbb994ad9f93eb9b",
+          "sha256": "d19a85d92ebcd4e0d27412d5fdc281804df89053d2280841cbb994ad9f93eb9b"
+        }
+      }
+    },
+    {
+      "id": "f382909b9692bcb8b5997c298d2ede7be9049ddf05eebe3677f135e480bf1e4c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgE13-2.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Nullifying the electors of any state requires proof that electors were not ``lawfully certified'' according to state laws. In early December, Attorney General William Barr told the Associated Press that ``U.S. attorneys and FBI agents have been working to follow up specific complaints and information they've received, but ``to date, we have not seen fraud on a scale that could have effected a different outcome in the election.",
+      "note": "Statement printed in the Congressional Record (Extensions of Remarks). The last sentence quotes the Attorney General of the time.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:25:45.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d19a85d92ebcd4e0d27412d5fdc281804df89053d2280841cbb994ad9f93eb9b",
+          "sha256": "d19a85d92ebcd4e0d27412d5fdc281804df89053d2280841cbb994ad9f93eb9b"
+        }
+      }
+    },
+    {
+      "id": "dec34283dc724b8e335d2b520f7fef60543fe30d4c889b28c973207c97f669a5",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-13/html/CREC-2021-01-13-pt1-PgH165.htm",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Our Nation is in desperate need of unity and civility as it prepares for the inauguration of President-elect Biden.",
+      "note": "On the House floor (Congressional Record). On the impeachment of Donald Trump.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:25:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d07bd58fbbd58baf31df825b423c0539d370e34058bfdcb038574b468b7bb9bd",
+          "sha256": "d07bd58fbbd58baf31df825b423c0539d370e34058bfdcb038574b468b7bb9bd"
+        }
+      }
     }
   ],
   "searches": [
@@ -968,6 +2352,99 @@
       "found": 2,
       "at": "2026-12-03T00:47:14.344Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "asylum limited to ports of entry",
+        "border wall",
+        "stopping claims at the border",
+        "fentanyl at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (\"Christopher H. Smith\" asylum): only general asylum-law pages and a 1990s House debate excerpt; nothing from this person on current asylum policy",
+        "search 2 (Remain in Mexico / MPP): general policy pages and hearings; none tied to him by name; his H.R. 8382 cosponsorship is already on file",
+        "search 3 (Title 42 border): found his campaign-site release of 2022-04-25 on ending Title 42, fetched and saved",
+        "search 4 (border bill asylum 2024): House floor text and analyses; nothing of his own on asylum in 2024",
+        "search 5 (immigration issues border): a news column co-signed by another member named Smith (not this person, not used), a Vote Smart page blocked by a bot check, and a News12 story with a short quote from him on migrant buses",
+        "search 6 (site: his official site, asylum border): the site operator returned only other members' sites; a follow-up search surfaced his official news archive",
+        "blocked: https://justfacts.votesmart.org/public-statement/486098/issue-position-border-security",
+        "his official site https://chrissmith.house.gov: news RSS feed read (recent items on trafficking, religious freedom, other topics; nothing on asylum); site search page returned nothing readable; older press-release pages not individually opened",
+        "campaign site https://smith4nj.com: Title 42 release read",
+        "House Clerk roll-call record for the 2023-05-11 Secure the Border Act vote: read",
+        "congress.gov: not fetched; sponsorships on file already",
+        "Ballotpedia: not reviewed (allowance used on primary sources)",
+        "not reviewed: https://newjersey.news12.com/njs-federal-lawmakers-call-for-more-to-be-done-to-handle-migrant-crisis-as-buses-arrive-in-state (quote is about the migrant buses, not asylum terms)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:38:26.247Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off New Jersey",
+        "seismic airgun testing for oil and gas",
+        "no drilling or exploration off the East Coast",
+        "public lands oil and gas leasing",
+        "coal leasing",
+        "fracking",
+        "offshore wind (related, not drilling)"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 'Christopher H. Smith oil gas drilling': returned only other people named Smith (energy officials, editors); nothing on this member",
+        "search 2 offshore drilling OR public lands leasing: returned his office's news list pages, a vote-tracking scorecard, a vote-tracking statements list, and 2018 coverage of his opposition to drilling off New Jersey",
+        "search 3 fracking OR coal mining: nothing on fracking in his words; a scorecard lists his coal and mining votes (already on file as roll calls)",
+        "search 4 energy issues: his office's releases on offshore wind and a 2018 offshore-drilling item; no issue page text on drilling found",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing in his own words; only scorecard listings of votes already on file",
+        "search 6 official site only: the site: operator returned no pages from his site; fetched https://chrissmith.house.gov/issues and one news list page (https://chrissmith.house.gov/news/documentquery.aspx?Page=209) but the fetched text showed no drilling items",
+        "blocked: https://ballotpedia.org/Chris_Smith_(New_Jersey) (returned empty content)",
+        "not reviewed: https://votesmart.org/candidate/public-statements/26952/chris-smith/104/oil-and-gas (statement list page, too noisy to read; titles seen only in search results)",
+        "not reviewed: https://newjersey.news12.com/rep-smith-nj-most-likely-to-be-excluded-from-offshore-drilling-plan-37608547 (page text not readable)",
+        "Scope: sitting member of the House for New Jersey; confirmed by news pages naming him in that office"
+      ],
+      "found": 3,
+      "at": "2026-12-22T21:33:32.537Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Christopher H. Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Smith New Jersey congressman January 6 2021 electoral votes statement objection",
+        "search: Christopher H. Smith \"2020 election\" interview OR debate",
+        "opened: https://patch.com/new-jersey/middletown-nj/parting-van-drew-rep-smith-votes-confirm-biden-win (opened twice)",
+        "opened: https://chrissmith.house.gov/news/documentquery.aspx?Page=119 (wrong dates, nothing)",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (no Smith statement in the part read; only NJ objection signer is Van Drew)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Christopher Smith\" New Jersey Congress school library books book ban: finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.aol.com/democrat-house-hearing-banned-books-194123096.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

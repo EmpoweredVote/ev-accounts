@@ -770,7 +770,1466 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "32f3c6f79ab196784cec24cfc1aa5694e8cf06d1eb94cd20dc2e70f433dfaaaa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-22",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-22): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "78fc6cca52df3950bf041d398563fa392d952411abb39275d1b83fee2ad2cfba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-171-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-27",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-06-27): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "5448dba06c656afd37c144a606de3140e7162fdd4de51bb3ab387d522100b3e5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-02",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-02): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "f9e5570faaf5cbbfa8ab6bd4759b76e0b208b42262bd68f164286932439c3d5f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6235",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6235-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6235-2021 (cosponsor 2021-12-09): HR 6235 (117th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6235-2021.introduced.txt",
+          "sha256": "987bd2115dbea5a3b1a86d2f6f21d53e8ee8f02fb76e85ee4dc9715662eff9fa"
+        }
+      }
+    },
+    {
+      "id": "5c403cb2f00a8fa685218259518c327640afe4d0a258ca33778c0043312ca6bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-27",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-27): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "3a59942c965dda8ac927fecfa7cd18e4a6bd225f5e46d1b7431e97d78d8d0496",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-01-28): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "eb4d59f8cd026cde5b917d3728fc8199a8438b8a70e3208619da9141b42d7c00",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/923",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-923-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-HR-923-2023 (cosponsor 2023-02-09): HR 923 (118th Congress): POWER Act of 2023.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-923-2023.introduced.txt",
+          "sha256": "5d92e3bad62ca6ee5b04d03e929e19d626f0165b4d23b4a5d02b1364416ea621"
+        }
+      }
+    },
+    {
+      "id": "91d50b11ee5ce46979f6424da7d8572fc763e584b97bc1240712c841a559552f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7298",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7298-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-05",
+      "note": "co sponsor of US-HR-7298-2022 (cosponsor 2022-04-05): HR 7298 (117th Congress): Promoting Energy Independence and Transparency Act.",
+      "subjects": [
+        "Requires all qualifying pending drilling permits to be issued within 30 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7298-2022.introduced.txt",
+          "sha256": "77c08778f6116383bef14556c5ef2133974fb8e4bedec1ee28ac4a0817db2a0f"
+        }
+      }
+    },
+    {
+      "id": "4e60d6787657af7432937c1339c1a03d5128cf9ade0107deacc28d2493e405e3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3049",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3049-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-02",
+      "note": "co sponsor of US-HR-3049-2023 (cosponsor 2023-05-02): HR 3049 (118th Congress): Utah School and Institutional Trust Lands Administration Exchange Act of 2023.",
+      "subjects": [
+        "Permanently withdraws land the United States acquires from Utah from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3049-2023.introduced.txt",
+          "sha256": "ad57d02e047c65f44222fdb9deccdeeebe2e39db29f08522f00bfd2bc22d6134"
+        }
+      }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "47589a366bbdcba2ed1d3d9c6703460806e952886e912f65a87441f9c4e578bb",
+      "kind": "own-words",
+      "url": "https://owens.house.gov/posts/owens-advocates-for-title-42",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "passage": "“Terminating Title 42 will extend the crisis at our southern border – not stop it,” said Rep. Owens. “The Biden Administration’s open border policies are responsible for creating the historic national security, humanitarian, and health crisis at our southern border, fueling illegal immigration and enriching criminals like human traffickers and drug smugglers. Now is the time to work together to secure our border, support law enforcement, and ensure the safety of American communities.”",
+      "note": "Statement in his name from his official site, issued when he co-signed a letter to the DHS Secretary asking how the border would be secured once Title 42 expulsions ended. He says ending Title 42 would prolong the border crisis.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/081341aab217ff459319522e2561b4f72e476a30541a54874ba30e7726fcdd01",
+          "sha256": "081341aab217ff459319522e2561b4f72e476a30541a54874ba30e7726fcdd01"
+        }
+      }
+    },
+    {
+      "id": "e8c80870c0e82ec154419e80868bab8111e4d3394086286178c0df6f0fa75361",
+      "kind": "own-words",
+      "url": "https://owens.house.gov/posts/owens-votes-yes-on-the-secure-the-border-act-of-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“When Title 42 ends tonight, our southern border goes from crisis to catastrophe. 24 months ago, President Biden inherited a secure border. On this administration’s watch, we lost operational control, enriched the cartels, and had over 5 million people cross into our country illegally.",
+      "note": "His statement on the day the House passed H.R. 2, made as Title 42 ended. He says the end of Title 42 turns the border situation into a catastrophe.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "12ae6e16d0aff85b0b6dae079893f99da1f13150748ff6b32efc163e5daa0624",
+      "kind": "own-words",
+      "url": "https://owens.house.gov/posts/owens-votes-yes-on-the-secure-the-border-act-of-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act – the strongest border security package in history – finishes the wall, ends catch and release, increases the number of Border Patrol agents, halts the flow of deadly fentanyl, protects innocent children from human traffickers, and puts the safety of the American people first.”",
+      "note": "He describes what he sees in H.R. 2: finishing the wall, ending release of people while cases proceed, more Border Patrol agents.",
+      "subjects": [
+        "border wall, agents",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01dcdbed7fc99fe4a75b2127345535b06d66db5117330b38eca726563fe75878",
+      "kind": "record",
+      "url": "https://owens.house.gov/posts/owens-votes-yes-on-the-secure-the-border-act-of-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His own release says he voted yes on House passage. The bill text (engrossed version) raises the first asylum screening standard to \"more likely than not\", sets an application fee of at least $50, withholds work permits from people who entered other than through an official crossing, and widens the firm-resettlement bar for people who lived in or hold citizenship of another country. It also resumes wall construction.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64a7de327418cc9332b64b290b16fdb6eb97326293b820c75f3c0bee61ba3497",
+      "kind": "own-words",
+      "url": "https://owens.house.gov/posts/owens-u-s-border-in-total-chaos",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Biden didn’t inherit the crisis at our border. He created it by rolling back successful Trump policies and refusing to enforce U.S. immigration laws. In his first 100 days, Biden took 94 executive actions on immigration, including halting border wall construction, ending the successful Remain in Mexico policy, dismantling border security, and more, resulting in 6.4 million illegal crossings since January 2021.",
+      "note": "Op-ed first run in Deseret News, posted on his official site on this date (the page's text gives the op-ed date as January 11). He calls Remain in Mexico successful and names its end as a cause of the border crisis; also names the halt of wall construction.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ddb73da1bfda62bc88bb65ed98419b709f8613c95e569db29e20ceb8e87af9c7",
+          "sha256": "ddb73da1bfda62bc88bb65ed98419b709f8613c95e569db29e20ceb8e87af9c7"
+        }
+      }
+    },
+    {
+      "id": "1f718922c21f9d987705e9cb321a78047556ff0c143ddd9aef2e030075984954",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/2024/1/6/24024074/burgess-owens-said-border-security-migrant-crisis-included-in-government-spending/",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "“Anyone who decides, when seeing what’s happening at the border, ‘We do not want to close the border down,’ ... then they care more about their political party than they care about our country,” Owens said.",
+      "note": "Quote from a Deseret News interview with him. He says anyone who does not want to close the border down cares more about their political party than the country. The story does not say whether official crossings would stay open.",
+      "subjects": [
+        "closing the border",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa704e4eda5e35e78427d9fe19a6d41690d3f6b830929e4b9d5a93a485925f6c",
+          "sha256": "aa704e4eda5e35e78427d9fe19a6d41690d3f6b830929e4b9d5a93a485925f6c"
+        }
+      }
+    },
+    {
+      "id": "d5c301f10e78e811b1bbea2964d81c48c6927c11ddf3787ba5a09727f3514c3c",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/2024/1/6/24024074/burgess-owens-said-border-security-migrant-crisis-included-in-government-spending/",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "“The administration wants money just to process more people. That’s the difference. We want money to control the border, stop the flow, to protect the American people,” Owens said.",
+      "note": "Quote from the same Deseret News interview, on budget talks. He contrasts funding to process more arrivals with funding to control the border and stop the flow.",
+      "subjects": [
+        "border wall, agents",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:48.770Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa704e4eda5e35e78427d9fe19a6d41690d3f6b830929e4b9d5a93a485925f6c",
+          "sha256": "aa704e4eda5e35e78427d9fe19a6d41690d3f6b830929e4b9d5a93a485925f6c"
+        }
+      }
+    },
+    {
+      "id": "861e6ee6fc5344e9c8d70fb63f8e352f611b4e048f1fca7ce55ca8c172de513a",
+      "kind": "own-words",
+      "url": "https://www.fox13now.com/news/election-2020/burgess-owens-to-challenge-electoral-college-votes",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "ThursdayWhen asked if he believes Trump actually won the election in which no voter fraud has been found, Owens answered “Absolutely. Yes, I do. There’s no question in my mind that I think he won.”Although courts have thrown out voter fraud cases across the country since Biden's overwhelming Election Day victory, Owens maintains widespread fraud was prevalent.",
+      "note": "His answer, as quoted by FOX13 (from the Salt Lake Tribune), to whether he believes Trump won. Date is that of the linked Tribune piece; the FOX13 page shows no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/be4813459405ac8bed18b934e16e6e2237ffc6cb1ef566ebd7f7ab432cce1b4a",
+          "sha256": "be4813459405ac8bed18b934e16e6e2237ffc6cb1ef566ebd7f7ab432cce1b4a"
+        }
+      }
+    },
+    {
+      "id": "20bf6767cb211141e19849dcd2e2caec17585b354f9f179e8189a3f627ac9331",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2020/12/31/burgess-owens-explains",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "My goal basically is just to make sure that I’m doing everything I can to take this to every legal end we have.",
+      "note": "Salt Lake Tribune interview about why he would challenge the electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4e78eaa6f9b7663afb658a5bdf35e146acfa34c500f640601f39151d708e107d",
+          "sha256": "4e78eaa6f9b7663afb658a5bdf35e146acfa34c500f640601f39151d708e107d"
+        }
+      }
+    },
+    {
+      "id": "00e7c08cd3ea95c6ee2df218cd4543606612221c4598d841ab1e3ec250ba376e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania objection): Owens voted Yea. On roll call 10 (Arizona, 2021-01-06) he voted Nay.",
+      "note": "House Clerk roll call 11 (Pennsylvania objection): Owens voted Yea. On roll call 10 (Arizona, 2021-01-06) he voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c20fc8b83a94a81e633dc68dcb127afa881c9a70bdcb641b780921b6dd94a8f",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "I wanted that day to be one in which people had never seen, and heard these issues get talked about and a chance to tune in and listen and hear it so we can be better next time, the next election,\" Owens said, so that Americans \"don't feel like something wrong happened.\"\"So yes, now I have accepted the president,\" Owens said.",
+      "note": "KSL report of his remarks to a Utah caucus; he also said 'I know Pennsylvania. I know the laws of Pennsylvania.' and that voting should be handled by the legislature, 'not by the county clerk, not by the Supreme Court, and not by a governor.' This is a later statement after his earlier belief that Trump won; both are saved with dates. Quote is a fragment as printed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231",
+          "sha256": "aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231"
+        }
+      }
+    },
+    {
+      "id": "5ef85d427eb6b594bf7c94930c871600a5906da0b859c44e792fd91f4a724b16",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "He said at the time that he thought challenging the election was the right thing to do.“There’s no question in my mind that I think he won,” Owens said.But on Thursday, Owens said that he accepted Biden as the president from “the very beginning.”",
+      "note": "Owens, quoted by The Salt Lake Tribune (article of Jan. 28, 2021) from a December 2020 interview; 'he' refers to Donald Trump. Earlier view, before the later article's acceptance of Biden as president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1",
+          "sha256": "6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1"
+        }
+      }
+    },
+    {
+      "id": "7687b11c506f16d519d0c96439653d2978b939c4089d31508ef0fe65df8e3d37",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "There’s no way it was going to happen that we were going to upturn the election.”",
+      "note": "Owens, quoted by The Salt Lake Tribune, on the electoral count outcome. Does not say in the quoted words whether the election was fair or had fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1",
+          "sha256": "6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1"
+        }
+      }
+    },
+    {
+      "id": "63f1c1a59b3f401f082750d0601da6e693370e9df6c203f867fdc0365429a3e7",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "“President Biden won by 71 points, Pennsylvania was 20, Arizona was 11,” he said. ”You guys see the math? There’s no way it was going to happen that we were going to upturn the election.”",
+      "note": "More of the same source: Owens, quoted by The Salt Lake Tribune, on the electoral count outcome. Does not say in the quoted words whether the election was fair or had fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1",
+          "sha256": "6850746e3bad55248244642b4b1b4111172e7a69d9bd5e1d19136a14182fd4d1"
+        }
+      }
+    },
+    {
+      "id": "e5bf880f5c460821d4660be70e677a43fffd73cf2c9df3f460d2f8611496a2c4",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "\"I know Pennsylvania. I know the laws of Pennsylvania. I know how it works when, at the end of the day, voting should be taken care of by the legislature ... not by the county clerk, not by the Supreme Court, and not by a governor. Imagine how you would feel if that right, that power was taken away from you.\"Noting that Biden won by 71 points, Owens said he knew contesting the tally of electoral votes from Pennsylvania and Arizona wouldn't be enough to \"upturn the election.\"",
+      "note": "More of the same source: KSL report of his remarks to a Utah caucus; he also said 'I know Pennsylvania. I know the laws of Pennsylvania.' and that voting should be handled by the legislature, 'not by the county clerk, not by the Supreme Court, and not by a governor.' This is a later statement after his earlier belief that Trump won; both are saved with dates. Quote is a fragment as printed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231",
+          "sha256": "aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231"
+        }
+      }
+    },
+    {
+      "id": "eb678c3e3caf70e0938092a1d8899c543f08cf4af062c447bea158b3818c201c",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "\"We deserve a nation of people that are engaged and educated. I wanted that day to be one in which people had never seen, and heard these issues get talked about and a chance to tune in and listen and hear it so we can be better next time, the next election,\" Owens said, so that Americans \"don't feel like something wrong happened.\"\"So yes, now I have accepted the president,\" Owens said.",
+      "note": "More of the same source: KSL report of his remarks to a Utah caucus; he also said 'I know Pennsylvania. I know the laws of Pennsylvania.' and that voting should be handled by the legislature, 'not by the county clerk, not by the Supreme Court, and not by a governor.' This is a later statement after his earlier belief that Trump won; both are saved with dates. Quote is a fragment as printed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231",
+          "sha256": "aa752b413e313241d9cc5c5e1d372b0e31475b4a8052d0cc7aefde188a4a1231"
+        }
+      }
+    },
+    {
+      "id": "ccbf682c408567a6229b1fda8e102849cb07f32f371d5ac63d87be013eb6e11f",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55904/html/CHRG-118hhrg55904.htm",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "I am very proud of the engagement of parents who now recognize that rot and filth is being pushed on innocence of vulnerable children. There is a reason why the two words, too young, are never spoken by those who have no respect for parents, their children, or the family unit defined by God to raise and protect them. Last year, Utah passed H.B. 374, a bill that prohibits child access to pornography in our school systems, because in Utah we get it right. We care more about our kids than our ideology. Bills have been passed to protect children from internet pornography at schools, but students need the same protection from books. Our Republican majority this year passed H.R. 5, the Parents Bill of Rights, that protects students, and ensures parents of their rights to know what books are in school libraries.",
+      "note": "His own remarks at the House Education and the Workforce subcommittee hearing on explicit content in school libraries (official transcript).",
+      "subjects": [
+        "pornographic or explicit books in school libraries",
+        "parents' right to know what books are in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/073b04b8c8d97fdac6fddfb47196626a0b2618bf339fe9dbde9d370b08fa8f0c",
+          "sha256": "073b04b8c8d97fdac6fddfb47196626a0b2618bf339fe9dbde9d370b08fa8f0c"
+        }
+      }
+    },
+    {
+      "id": "bd518ec76174946a6089ed2023c9926ee94aafce67342b224b7ff21ce41d46cc",
+      "kind": "record",
+      "url": "https://webster.house.gov/2021/1/electoral-college-session-statement",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "That usurpation of the legislatures' sole authority, delegated by the Constitution, was a primary reason why the election of 2020 became riddled with an unprecedented number of serious allegations of fraud and irregularities. National polls indicate a large percentage of Americans now have serious doubts about not just the outcome of the current presidential contest, but also the future reliability of our election system itself.",
+      "act": "signed",
+      "motion": "Signed: 37 Members Release Statement Ahead of Electoral College Vote",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer. It also says: Since we are convinced the election laws in certain states were changed in an unconstitutional manner, the slates of electors produced under those modified laws are thus unconstitutional, not \"regularly given\" or \"lawfully certified\" as required by the Electoral Count Act of 1887 (codified as 3 U.S.C.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.227Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab96ef7c594e2f9965f35c1cd2cc57e7b513b08140f124c7900ce33c7788f0b5",
+          "sha256": "ab96ef7c594e2f9965f35c1cd2cc57e7b513b08140f124c7900ce33c7788f0b5"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e530b3bfe2538d9c2e266f75f79c2ca06df5a7c6998ad4082e48bf19a0a7f9d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-02",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-07-02): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "2d2b0a31aeaa2124c44b5ddc7ad3b340336529b30cf3b75a57120f5beefbb72f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-17",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-09-17): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bf9663e10f277231dd035506779d66336828ade6e0e3f502f8c5d72943e4415",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93dd150ee485e6e64dfe1a561c32ff7e999e9b15c7450a954e64128e87810c21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/431/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-431-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-431-2023 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-431-2023/US-HR-431-2023.introduced.txt",
+          "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
+        }
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping or pausing asylum claims at the border",
+        "border expulsions under Title 42",
+        "border wall, agents",
+        "closing the border"
+      ],
+      "places": [
+        "On the Record (0 appearances found for this person)",
+        "search 1 (name + asylum): returned only pages about psychiatric hospitals, nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned general policy documents and hearings, none naming this person; his own words on the policy found through his site and a news interview instead",
+        "search 3 (name + Title 42 border): returned several of his own press releases (Title 42 letter, H.R. 2 statement, border visit op-ed) and news items; opened and saved",
+        "search 4 (name + border bill asylum 2024): returned his releases on the Laken Riley Act, a flights-ID bill and a shelter-funds bill, plus Congressional Record pages; none is an asylum-specific bill of his; nothing further saved",
+        "search 5 (name + immigration issues border): returned his issue page, border visit coverage and a Deseret News interview; opened the issue page and the interview",
+        "search 6 (official site only, asylum border): returned the same few official-site pages plus other members' pages; no asylum-specific page by him",
+        "his official House site: issue page, Title 42 release, H.R. 2 release, border op-ed release read; the issue page is undated and only says the prior administration ended Remain in Mexico, so not saved as a finding; site shows he delivered final House floor remarks 2026-12-17 ahead of retirement, still a sitting member",
+        "congress.gov bill pages for H.R. 2 and H.R. 3602: blocked (no content returned); H.R. 2 text read from the saved copy via the bill-text tool",
+        "House Clerk roll call page for the April 2024 H.R. 3602 vote: not located, so no vote saved for it",
+        "Ballotpedia: not reviewed (allowance used on his own pages and the news interview)"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:40:48.770Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Burgess Owens January 6 2021 electoral votes statement objection",
+        "search: Burgess Owens 2022 OR 2023 OR 2024 \"2020 election\" Biden won legitimately interview",
+        "opened: https://www.ksl.com/article/50076170/utahs-burgess-owens-says-presidential-election-results-dont-make-sense-plans-challenge",
+        "opened: https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+        "opened: https://www.fox13now.com/news/election-2020/burgess-owens-to-challenge-electoral-college-votes",
+        "opened: https://www.sltrib.com/news/politics/2020/12/31/burgess-owens-explains",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: later-year (2022-2026) page search beyond the one above",
+        "search: Burgess Owens Biden legitimately won 2020 election interview",
+        "opened: https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Burgess Owens January 6 2021 electoral votes statement objection",
+        "search: Burgess Owens 2022 OR 2023 OR 2024 \"2020 election\" Biden won legitimately interview",
+        "opened: https://www.ksl.com/article/50076170/utahs-burgess-owens-says-presidential-election-results-dont-make-sense-plans-challenge",
+        "opened: https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+        "opened: https://www.fox13now.com/news/election-2020/burgess-owens-to-challenge-electoral-college-votes",
+        "opened: https://www.sltrib.com/news/politics/2020/12/31/burgess-owens-explains",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: later-year (2022-2026) page search beyond the one above",
+        "search: Burgess Owens Biden legitimately won 2020 election interview",
+        "opened: https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he"
+      ],
+      "found": 9,
+      "at": "2026-12-23T03:26:29.068Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Burgess Owens book ban school libraries \"Owens said\" explicit books",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-118hhrg55904/html/CHRG-118hhrg55904.htm",
+        "official site: https://owens.house.gov/?s=library, nothing on school library books",
+        "blocked: https://owens.house.gov/search?q=school+library",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:37:20.266Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.227Z",
+      "by": "signed-papers"
+    }
+  ]
 }

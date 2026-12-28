@@ -853,6 +853,161 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a358b0c4adde6cf1265f9c82a50d108a5aeb3a3b936bba3bc9eddbcb815840a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H31",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-31-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-31-2021 (LegiScan sponsor list): Detected Heartbeat/Prohibit Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-31-2021/NC-H-31-2021.amended.txt",
+          "sha256": "54c00d4200a225c3cd61d3e4282d50ad4b3751c7e4db17cc051531cbe69588fb"
+        }
+      }
+    },
+    {
+      "id": "9a90427773aad5bdb0276cfd4f985974a0f60aaedc38e523c54aa8819146d269",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: yea (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -903,6 +1058,68 @@
       "found": 1,
       "at": "2026-10-27T18:44:00.113Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Diane Wheatley\" North Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Diane Wheatley\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Diane Wheatley Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:48:34.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Diane Wheatley\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/11242/election/946 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/11242/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/11242/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/24600/election/1371 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/11242/election/869 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4889/race/11242/election/718 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

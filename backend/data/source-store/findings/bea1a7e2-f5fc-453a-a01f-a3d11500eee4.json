@@ -1,0 +1,76 @@
+{
+  "politician_id": "bea1a7e2-f5fc-453a-a01f-a3d11500eee4",
+  "findings": [
+    {
+      "id": "2117b90ce5fcce8c1b9b3cbb1c7412866906ac370a7bd75eb297a1b8a9e51ade",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=96517",
+      "date": "2021-05-20",
+      "date_precision": "day",
+      "passage": "I’m not saying this is in perpetuity, for the rest of time, we remove these books, but I feel like right now I can’t in good faith feel like this content is going to be taught responsibly without providing extra support.",
+      "note": "Board member, at first reading of the instructional materials policy. The passage is part of a direct quotation on the page. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:37.320Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/burbank-96517.txt",
+          "sha256": "a0a2a2e3a256d79e15ad7824805294cfd62be0b8973c752d7b8742bf3157ab7a"
+        }
+      }
+    },
+    {
+      "id": "a31514a1e5f18e2da9fc1db9dbf4973ae46ddd73ea5622c615302997851e4f9a",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=97049",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "passage": "“I would ask you to think a little bit again about all of our community members of color who, again and again, are asked to retraumatize themselves and try to validate the inclusion of their perspective and their story in the books that we read and the history that we teach.",
+      "note": "Board member, at the second reading, on the books and history taught. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:38.886Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/burbank-97049.txt",
+          "sha256": "fab1624897be5af78d0ceb100b160eb20639e0e3a3ebbd7413349a9143b2f4cc"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://myburbank.com/?p=96517",
+        "https://myburbank.com/?p=97049",
+        "search: candidate questionnaire 2024 school board Los Angeles County \"book bans\" candidates answer Glendale Burbank Pasadena Torrance",
+        "search: Burbank Unified board book challenge To Kill a Mockingbird Of Mice and Men decision",
+        "search: Burbank Unified board core novel list vote / candidates book banning / N-word policy vote / Of Mice and Men (six queries)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:22:10.000Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

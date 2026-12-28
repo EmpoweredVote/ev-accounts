@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:20:46.785Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/369c46f53e93eeb40d9a81cb966f912a73b22df15ef3f34d1ca5b88a4401f74b",
+          "sha256": "369c46f53e93eeb40d9a81cb966f912a73b22df15ef3f34d1ca5b88a4401f74b"
+        }
       }
     },
     {
@@ -367,7 +371,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:03:38.859Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e5d7ef3317fe54bf09a13197523f3deaa97abff6fdfe97b03c2a2aef39e24384",
+          "sha256": "e5d7ef3317fe54bf09a13197523f3deaa97abff6fdfe97b03c2a2aef39e24384"
+        }
       }
     },
     {
@@ -388,7 +396,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:03:38.859Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e5d7ef3317fe54bf09a13197523f3deaa97abff6fdfe97b03c2a2aef39e24384",
+          "sha256": "e5d7ef3317fe54bf09a13197523f3deaa97abff6fdfe97b03c2a2aef39e24384"
+        }
       }
     },
     {
@@ -410,7 +422,108 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:03:38.859Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ada9b3d91ca772c8cc7b3c7f2135a0031692ed39ea34b093a1e2e1848b97ffef",
+          "sha256": "ada9b3d91ca772c8cc7b3c7f2135a0031692ed39ea34b093a1e2e1848b97ffef"
+        }
+      }
+    },
+    {
+      "id": "1e8436bdc0c29df1fc815bfa6b653c96c0e473e079d9e648844b13aa3e32bab5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3487",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3487, 2025-03-12: yea (tally 30–7); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "ce5a56a8c10e173986d55de6d08b35644604c48bb26bf280d8177e037c36f790",
+      "kind": "own-words",
+      "url": "https://www.reedforky.com/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Aaron Reed will be a tireless defender of the unborn. He is committed to fighting against the abortion industry [...] he will fight to prevent the growing prominence of unsafe chemical abortion pills.",
+      "note": "Own campaign website as a candidate for the Kentucky Senate, undated (read in December 2026). The footer says 2021 to 2024.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/df4775316868038664e6be72a2ec74f5676f5138e16b0f3aaffb6c4a75d0355a",
+          "sha256": "df4775316868038664e6be72a2ec74f5676f5138e16b0f3aaffb6c4a75d0355a"
+        }
+      }
+    },
+    {
+      "id": "18add190b123840ab96e83747fd6a8b6586a2df5406ffc01c7f9c044db42fa3f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0121.pdf",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] The cabinet shall establish licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 90 over the governor's veto in the Senate, 31 to 7",
+      "note": "Voted yes on House Bill 90 in the Senate on 2025-03-27 (31 to 7 over the governor's veto), which sets license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e3b517f6dd1980250eb66af8c82f8738134a8daa512773db6893acac436613f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/sb106/orig_bill.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "No person may knowingly: 1. Administer to, prescribe for, procure for, mail, send by common carrier, intentionally place into the stream of commerce, or sell to any pregnant woman any medicine, drug, abortifacient, or other substance with the specific intent of causing or abetting the termination of the life of an unborn human being",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of Senate Bill 106 of 2025",
+      "note": "Sponsor or co-sponsor of Senate Bill 106 of 2025, which would forbid mailing abortion drugs to a pregnant woman.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -481,6 +594,146 @@
       "found": 3,
       "at": "2026-11-14T14:03:38.859Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Kentucky voter guide candidate questionnaire voter ID General Assembly candidates",
+        "search: Vote411 Kentucky state representative candidate photo ID polls answer",
+        "search: Kentucky HB 44 voter ID 2023 House floor debate representatives quoted",
+        "search: Kentucky Lantern voter ID bill senator says photo ID Reed/Webb/Chambers Armstrong",
+        "search: Kentucky SAVE Act proof of citizenship state legislators statement 2025 2026",
+        "search: Kentucky House Bill 2026 voter ID mail ballots proof of citizenship Berg/Herron/Kulkarni",
+        "search: Kentucky candidate forum interview voter ID state representative election integrity",
+        "search: Kentucky voter ID law HB 574 House debate Dotson/Nemes/Marzian/Aull",
+        "search: Kentucky Senate voter ID Neal/Thomas/Nunn/Rawlings/Bledsoe election bill",
+        "search: Kentucky legislators letter pledge newsletter voter ID photo ID election integrity",
+        "search: Kentucky Herald-Leader Courier Journal candidate questionnaire voter ID 2024 legislative candidates",
+        "search: Kentucky 2026 session election bill photo ID absentee ID number Adams",
+        "search: Sweeping elections bill draws bipartisan opposition but clears Kentucky House HB 139",
+        "search: Kentucky Republicans voter ID Beshear veto override HB 139 Democrats Marzian/Willner/Herron/Burke/Hampton",
+        "search: Ballotpedia Candidate Connection Kentucky House 2024 election integrity voter ID",
+        "search: Kentucky House passes HB 534 citizenship verification noncitizen voting lawmakers said",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators said",
+        "search: Kentucky Senate Bill 216 voter ID 2023 senators debate Thayer",
+        "search: Kentucky House Bill 1 2025 voter ID proof of citizenship Kentucky House vote debate",
+        "search: Kentucky HB 44 2026 voter ID bill House floor Democrats Republicans quoted",
+        "search: Kentucky Lantern voter ID bill committee testimony lawmakers",
+        "search: Kentucky SAVE Act proof of citizenship state legislature bill citizenship verification voter rolls Rep.",
+        "search: Kentucky mail-in absentee ballot ID requirement bill lawmakers 2026",
+        "search: Kentucky House State Government Committee voter ID bill Rep. named",
+        "search: Kentucky Senate State and Local Government voter ID Sen. Neal/Thomas/Chambers Armstrong/Berg",
+        "search: Kentucky voter ID law 2023 HB 574 photo ID polls lawmakers",
+        "search: Kentucky Legislature Research Commission voter ID bill 2026 session news",
+        "search: Kentucky legislators voter ID Rep. Sen. statement Camuel/Bojanowski/Burke/Kulkarni",
+        "search: Kentucky House Bill 534 Senate vote citizenship verification Democrats county clerks",
+        "search: Kentucky House Bill 139 2026 proof of citizenship voter registration documentation sponsor",
+        "search: Kentucky Amendment 1 2024 citizenship voting SB 143 lawmakers debate",
+        "search: Kentucky House Elections Committee voter ID 2020 SB 2 House debate",
+        "search: Kentucky student ID voter bill 2024 House vote HB 374 SB 80",
+        "search: Kentucky veto override 2026 election bills Beshear voter ID",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators statement photo ID",
+        "search: Kentucky legislator op-ed voter ID photo ID polls",
+        "search: Kentucky SAVE Act proof of citizenship legislators Kentucky General Assembly resolution",
+        "search: Kentucky Senate Republican caucus press release voter ID Southworth Mills Adams",
+        "search: Kentucky House Democratic caucus voter ID mail ballots ID number Marzian Neal statement",
+        "search: Kentucky 2026 election bill voter ID mail-in ballot proof of citizenship",
+        "search: Kentucky Lantern voter ID bill lawmakers said",
+        "search: Kentucky lawmaker newsletter constituents voter ID election integrity",
+        "search: Kentucky Cassie Chambers Armstrong voter ID",
+        "search: Kentucky Rep. Decker/Holloway/Calloway voter ID election bill",
+        "search: Kentucky Senator Webb/Thomas/Berg/Herron voter ID suppression",
+        "search: Kentucky Rep. Dotson/Lockett/Bauman/Rabourn/Imes election integrity voter ID",
+        "search: Kentucky HB 534 2026 T.J. Roberts paper ballots Democrats quoted",
+        "search: Kentucky HB 139 2026 veto override voter ID statements",
+        "search: Kentucky House Bill 923 voter registration citizenship 2026",
+        "search: Kentucky Senate bill restrict more forms voter ID Tichenor 2026",
+        "search: Kentucky state representative Facebook post SAVE America Act",
+        "search: Kentucky voter ID veto override 2020 House Democrats quoted",
+        "https://apps.legislature.ky.gov/record/26rs/sb7/vote_history.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Aaron Reed\" Kentucky state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aaron Reed\" Kentucky state senator campaign website issues abortion life reproductive rights; \"Aaron Reed\" Kentucky state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Aaron Reed\" Kentucky state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Aaron Reed Senator Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 0 opened, 6 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:54:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aaron Reed\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/60388/race/11476/election/1211"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Reed\" Kentucky state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60388/race/11476/election/1211 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60388/race/11476/election/1085 (closed to us)",
+        "blocked: https://lpm.org/news/2023-02-24/book-banning-bill-passes-kentucky-senate (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

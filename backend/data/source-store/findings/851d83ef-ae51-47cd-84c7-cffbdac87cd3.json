@@ -1,6 +1,31 @@
 {
   "politician_id": "851d83ef-ae51-47cd-84c7-cffbdac87cd3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0518d2caf8c1088a76b44b2478462b33b2dd9f9df1eed9db15e2769ae7d4bd6b",
+      "kind": "own-words",
+      "url": "https://www.thedigitalfreepress.com/post/ohio-10th-district-voter-guide-turner-knickerbocker-mcmasters-costs-immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe in balancing border security with humanitarian policies",
+      "note": "Own written answer in the 2026 voter guide of the League of Women Voters of the Greater Dayton Area, as quoted in a news site's voter guide.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d4327bba312cf2e1ff0be6209428b408b42b5cea7eafe1e7b7883f72f682c1a3",
+          "sha256": "d4327bba312cf2e1ff0be6209428b408b42b5cea7eafe1e7b7883f72f682c1a3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +52,164 @@
       ],
       "found": 0,
       "at": "2026-10-30T23:32:20.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 7 opened and read, 8 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kristina Knickerbocker\" Ohio Congress campaign website issues abortion life reproductive rights; \"Kristina Knickerbocker\" Ohio Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Kristina Knickerbocker\" Ohio Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kristina Knickerbocker\" Ohio Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/93272/race/30024/election/1452"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kristina Knickerbocker\" Ohio Congress official campaign website issues priorities",
+        "search: \"Kristina Knickerbocker\" Ohio Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Kristina Knickerbocker\" Ohio Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ysnews.com/news/2026/04/villager-runs-for-congress",
+        "https://emilyslist.org/candidate/kristina-knickerbocker/",
+        "https://www.givegreen.com/candidates/kristina-knickerbocker",
+        "https://votevets.org/candidates/kristina-knickerbocker",
+        "https://www.localcandidates.org/politicians/kristina-knickerbocker",
+        "https://leaderswedeserve.com/candidate/kristina-knickerbocker/",
+        "https://bluevoterguide.org/es/OH/candidate_Kristina_Knickerbocker/723093",
+        "https://ballotpedia.org/Kristina_Knickerbocker",
+        "https://bluevoterguide.org/OH/candidate_Kristina_Knickerbocker/723093",
+        "https://bluevoterguide.org/district/OH/Ohio_District_10/32067/533",
+        "https://www.ballotready.org/people/kristina-knickerbocker",
+        "https://emilyslist.org/?p=11076"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kristina Knickerbocker Ohio U.S. representative campaign website issues abortion; Kristina Knickerbocker Ohio candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Kristina Knickerbocker of Ohio said about abortion?); 11 pages listed or crawled, 5 opened, 4 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kristina Knickerbocker\" Ohio Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.202Z",
       "by": "source-collector"
     }
   ]

@@ -1,0 +1,61 @@
+{
+  "id": "US-HR-373-2025",
+  "scope": "federal",
+  "title": "HR 373 (119th Congress): SAGA Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/373",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr373ih/xml/BILLS-119hr373ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend title 18, United States Code, to limit the authority of States and localities to regulate conduct, or impose penalties or taxes, in relation to rifles or shotguns.\n2. Limitation on authority of States and localities to regulate conduct in relation to rifles or shotguns Section 927 of title 18, United States Code, is amended—(1) by striking No and inserting (a) Except as provided in subsection (b), no; and(2) by adding after and below the end the following:(b) (1) A State or a political subdivision of a State may not impose any regulation, prohibition, or registration or licensing requirement with respect to the design, manufacture, importation, sale, transfer, possession, or marking of a rifle or shotgun that has moved in, or any such conduct that affects, interstate or foreign commerce, that is more restrictive, or impose any penalty, tax, fee, or charge with respect to such a rifle or shotgun or such conduct, in an amount greater, than is provided under Federal law. To the extent that a law of a State or political subdivision of a State, whether enacted before, on, or after the date of the enactment of this subsection, violates the preceding sentence, the law shall have no force or effect. For purposes of this subsection, the term rifle or shotgun includes any part of a rifle or shotgun, any detachable magazine or ammunition feeding device, and any type of pistol grip or stock design.(2) In an action brought for damages or relief from a violation of paragraph (1), the court shall award the prevailing plaintiff a reasonable attorney’s fee in addition to any other damages or relief awarded..",
+  "sponsors": [
+    {
+      "name": "Claudia Tenney",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "e1d8c7bb-cde0-4ec5-8863-0b8ce838cb57"
+    },
+    {
+      "name": "Doug LaMalfa",
+      "role": "co",
+      "version": "cosponsor 2025-01-13"
+    },
+    {
+      "name": "Nicholas A. Langworthy",
+      "role": "co",
+      "version": "cosponsor 2025-01-13",
+      "politician_id": "556dded4-bd76-4e22-863f-60fa5e1d4d56"
+    },
+    {
+      "name": "Jeff Crank",
+      "role": "co",
+      "version": "cosponsor 2025-03-21",
+      "politician_id": "3558abe8-0f43-45bb-9414-b91433d2b5f3"
+    },
+    {
+      "name": "Abraham J. Hamadeh",
+      "role": "co",
+      "version": "cosponsor 2025-05-19",
+      "politician_id": "ed20dd3f-a463-43c0-b08c-23cbf2a5e387"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-373-2025.introduced.txt",
+      "sha256": "eac703c96f01ed9fce8a612b17f392c6f9dc164917943833b2a08e936e0fe8f2"
+    }
+  }
+}

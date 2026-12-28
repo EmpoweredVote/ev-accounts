@@ -19,7 +19,297 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:53:19.602Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d0539eebf4168e044a8ce2814644f31a0235141a55b723cfc51f4b2d90121dfd",
+          "sha256": "d0539eebf4168e044a8ce2814644f31a0235141a55b723cfc51f4b2d90121dfd"
+        }
+      }
+    },
+    {
+      "id": "a35dde4f5669d1f8906f04bf70cb728bfc39c6aaeeb6196478f6632333710c03",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 809",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 809, 2017-04-24: nay (tally 77–54); census gate: none.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6630a0d388589004d2f440a07035723f83370a27f5a3dd1383b01891c893d1af",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 812",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 812, 2017-04-24: nay (tally 79–53); census gate: none.",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d94f9fbc06b2190d1f777fd554a513e7c63cb68301ff74f95e1326f2ace393ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: nay (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1895964fec7b79a3b31841416437ccec355d0571a6e7d2a21f2f6ecedbc5f0c0",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Peggy believes that refugees and asylum seekers fleeing violence, persecution, and war deserve the chance to seek safety through a fair and lawful process. We cannot turn our backs on people seeking refuge or send families back into dangerous and life-threatening situations",
+      "note": "Priorities page of the own campaign site.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "07a36842fa14cadf262b6c926df7e009ca5e759bd7db37d199ca0bae9b5aa4aa",
+      "kind": "own-words",
+      "url": "https://fairvotemn.org/testimonials/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ranked Choice Voting gives communities and ideas that are normally ignored a fighting chance. Our democracies are healthier when all communities are at the table, and that’s why I support RCV.",
+      "note": "As lieutenant governor, on the site of a group that supports ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T17:08:45Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4ced0e3c4105d81484bbcc08dc4539733f52d06e971b20028ca1f1f4381da47d",
+          "sha256": "4ced0e3c4105d81484bbcc08dc4539733f52d06e971b20028ca1f1f4381da47d"
+        }
+      }
+    },
+    {
+      "id": "845c4c5bc0de538b42a0cec51bae0d8e2827383c8a1b36ae1670f99f0ed9426c",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The patchwork of gun laws across our nation has created a system filled with legal gaps and loopholes. Peggy wants to ban assault weapons, high-capacity magazines, and ghost guns .",
+      "note": "Own campaign site for the U.S. Senate.",
+      "subjects": [
+        "assault weapons",
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "36b5503bbc3872d69bd3c1af93313adf2774562605d7f89c4728129b53363e2c",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Peggy supports passing the Women’s Health Protection Act to restore the protections of Roe v. Wade , and expand access to abortion for women in every state.",
+      "note": "Own campaign site, on a federal bill and Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "1c4a844c3780be4e5b398687a8af16d49379866a45b480ff7a559ea290dc07b3",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Peggy will work tirelessly to reestablish nationwide access to reproductive healthcare, including abortion, contraception, and pre- and post-natal care . Peggy will fight to keep politicians out of doctors’ offices so that healthcare decisions are between patients and their providers.",
+      "note": "Own campaign site, on abortion access and who decides.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "0f2ecdbbaf1145e164f224d684dea6ee08003c546f0cfc5a522abfd9bc01daec",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She believes women, with their doctors, have the right to make their own healthcare decisions.",
+      "note": "Own campaign site, reproductive healthcare section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "c761699440dfa8e2cb8d9785089b98962b9932f90af9e322f57a425d91ee8f2a",
+      "kind": "own-words",
+      "url": "https://www.peggyflanagan.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Peggy helped pass the Minnesota Protect Reproductive Options Act which ensures access to contraception, sterilization, preconception care, maternity care, abortion care, family planning, fertility services, and counseling regarding reproductive healthcare. She will fight for this legislation at the federal level.",
+      "note": "Own campaign site, on work as lieutenant governor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:01:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c",
+          "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
+        }
+      }
+    },
+    {
+      "id": "c5a514e96294a1546b1371527a0e0eb18c0248e8628b8325622d1920673dbb35",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2024/03/21/ban-on-book-bans-introduced-in-minnesota-legislature",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "It is a powerful, powerful tool, so the fact that folks are trying to take that away from our students, I just don’t get it. When my kid is excited about a book, it is a win. Right?",
+      "note": "MPR News report on a Como Park Senior High School event backing a bill against book bans in public and school libraries, as Lieutenant Governor.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:21.647Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8929fcd8a08dce9418a7676aa28274169e62429dc6ecd0650bbd2b49d25dc81",
+      "kind": "own-words",
+      "url": "https://lptv.org/?p=298108",
+      "date": "2024-03-23",
+      "date_precision": "day",
+      "passage": "As books disappear from our shelves, so do the stories of those who have fought the hardest to get there. The select removal of voices is not serving our children. This legislation will protect the access to information and knowledge that our kids deserve.",
+      "note": "Lakeland News report on a St. Paul school event on a bill to prohibit book bans in public and school libraries, as Lieutenant Governor.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:21.017Z",
+        "method": "curl"
       }
     }
   ],
@@ -50,6 +340,86 @@
       "found": 1,
       "at": "2026-12-02T21:53:19.602Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Peggy Flanagan \"2020 election\" Biden won OR stolen OR fraud (nothing relevant)",
+        "search: Peggy Flanagan Minnesota 2020 presidential election results \"January 6\" statement Trump lost (nothing about her)",
+        "search: \"Peggy Flanagan\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Peggy Flanagan\" Minnesota 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Peggy Flanagan\" \"2020 election\" interview OR debate",
+        "search: Lt. Gov. Peggy Flanagan statement Capitol insurrection January 6 2021 Trump election lies",
+        "search: Peggy Flanagan Walz Trump election 2020 Biden Minnesota Lieutenant Governor tweet insurrection",
+        "search: Flanagan Senate candidate asked whether Trump won 2020 election Biden legitimately won Minnesota",
+        "no page opened: no result carried her own words on the 2020 result; her 2026 Senate debate/interview pages found were not about it, and I did not open them. Social-media posts from 2020-21 not reachable by this search"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Peggy Flanagan \"voter ID\" OR \"photo ID\"",
+        "search: Peggy Flanagan \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Peggy Flanagan voter ID would support sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Peggy Flanagan\" Minnesota Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Peggy Flanagan\" Minnesota Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peggy Flanagan\" Minnesota U.S. Senate school library books book ban: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

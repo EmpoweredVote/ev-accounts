@@ -1,0 +1,252 @@
+{
+  "politician_id": "4431d14b-4cd4-4b8e-99a2-749cfd017892",
+  "findings": [
+    {
+      "id": "419d1b7f073027ea20d357150512b28ecd3575c2427bcbbff0d1e54177c9cdbf",
+      "kind": "own-words",
+      "url": "https://kirosforco.com/priorities-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "REPRODUCTIVE JUSTICE",
+      "note": "Listed as an issue heading on her campaign site; no further text in the passage.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1dafaed887024627a9c93fb8e519063b552e7cef9677e1b9796e5cce74adcec",
+      "kind": "own-words",
+      "url": "https://www.kirosforco.com/priorities-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The agency is operating as a terror apparatus targeting immigrant families, asylum seekers, and long-rooted community members. We need to replace it with a humane, accountable immigration system focused on genuine public safety — not political theater.",
+      "note": "Campaign priorities page, on replacing ICE with a different immigration system; mentions asylum seekers.",
+      "subjects": [
+        "asylum seekers",
+        "ICE"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/391f6017821c6cfcb25d09b97de589fbbdaa7d2867f201f7054591c0aa7cb20a",
+          "sha256": "391f6017821c6cfcb25d09b97de589fbbdaa7d2867f201f7054591c0aa7cb20a"
+        }
+      }
+    },
+    {
+      "id": "adf74a59c6e52e66822d74f3c4eb67d2de731e0a6a9a72fb6b41167d83387173",
+      "kind": "own-words",
+      "url": "https://www.kirosforco.com/fact-sheets.pdf",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "Abolish ICE Replace it with legal pathways, asylum judges, and community safety",
+      "note": "Campaign fact sheet, list of what she will fight for; names asylum judges.",
+      "subjects": [
+        "asylum judges",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/600299687d481d414189872cc1680a772ad09488306c9d4dce26a3fa23822c7b",
+          "sha256": "600299687d481d414189872cc1680a772ad09488306c9d4dce26a3fa23822c7b"
+        }
+      }
+    },
+    {
+      "id": "6d283936fe455f5967b7538af75d43d5620eca0415bc4674231e650eaf2dea36",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/melat-kiros-k7wnmx/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "Ranked choice voting in all elections. Yes.",
+      "note": "Television interview (Firing Line) as a candidate for the U.S. House, from the transcript. The interviewer reads out points of a platform and asks for yes or no: the first sentence is the interviewer's, \"Yes\" is the answer.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.212Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0909b4a1d51093a1bfcbf31e799195cd1ff6c7d90411a261a934cd3e9a02beb1",
+          "sha256": "0909b4a1d51093a1bfcbf31e799195cd1ff6c7d90411a261a934cd3e9a02beb1"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Melat Kiros\" Colorado Congress guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 26 pages listed, 15 opened and read, 11 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Melat Kiros\" Colorado Congress campaign website issues abortion life reproductive rights; \"Melat Kiros\" Colorado Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Melat Kiros\" Colorado Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 12 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 32 pages listed, 21 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Melat Kiros\" Colorado Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Melat Kiros\" Colorado Congress official campaign website issues priorities",
+        "search: \"Melat Kiros\" Colorado Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Melat Kiros\" Colorado Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.kirosforco.com/priorities",
+        "https://www.kirosforco.com/issues",
+        "https://www.kirosforco.com/issues-pdf.pdf",
+        "https://kirosforco.com/priorities-2",
+        "https://denverite.com/2026/09/25/vg-2026-melat-kiros-1st-congressional-district-voter-guide",
+        "https://denverite.com/2026/07/08/melat-kiros-interview/",
+        "https://www.coloradopolitics.com/2026/07/09/qa-from-grassroots-underdog-to-national-spotlight-colorado-democratic-socialist-melat-kiros-on-her-path-to-congress/",
+        "https://www.axios.com/local/denver/2026/11/10/milat-kiros-colorado-democratic-party-democratic-socialist",
+        "https://ballotpedia.org/Melat_Kiros",
+        "https://www.ballotready.org/people/melat-kiros",
+        "https://www.cpr.org/show-segment/after-her-primary-upset-melat-kiros-shares-how-shed-legislate/",
+        "https://www.coloradopolitics.com/2026/10/02/kiros-blau-peterson-congressional-district-1/",
+        "https://www.coloradopols.com/?p=211632",
+        "https://www.kirosforco.com/",
+        "https://www.kirosforco.com/vote",
+        "https://www.kirosforco.com/priorities-2",
+        "https://kirosforco.com/vote"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://denverite.com/2026/09/25/vg-2026-melat-kiros-1st-congressional-district-voter-guide vg 2026 melat kiros 1st congressional district voter guide (the site asks our tools to stay out)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.852Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melat Kiros\" Colorado Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
+    }
+  ]
+}

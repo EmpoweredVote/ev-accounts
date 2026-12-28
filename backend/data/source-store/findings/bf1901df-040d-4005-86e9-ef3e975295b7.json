@@ -1,0 +1,166 @@
+{
+  "politician_id": "bf1901df-040d-4005-86e9-ef3e975295b7",
+  "findings": [
+    {
+      "id": "3c9f544b296aad32a05fd0043d09067d708851d68ffaa60cd65297da9d5f3a1c",
+      "kind": "own-words",
+      "url": "https://www.mirandaforward6.com/about/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Explore strategies to increase Tucson’s use of renewable energy and divest from fossil fuels.",
+      "note": "A line in the list of priorities on the campaign site, as candidate for the Tucson City Council.",
+      "subjects": [
+        "fossil fuel divestment",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step27/pages/site-https___www_mirandaforward6_com_about_priorities.txt",
+          "sha256": "2afb2f8fc64dba4f4664e3475362cf88a1f77361d96bd554b16f79059988a64a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Arizona mayors council members county officials sheriffs Biden legitimately won 2020",
+        "search: Arizona cities counties local officials letter lawsuit resolution canvass vote 2020 election result",
+        "search: Arizona local candidates voter guide questionnaire 2020 election legitimate Biden",
+        "search: Miranda Schubert Tucson \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Miranda Schubert Tucson \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:47:37.015Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Tucson Arizona city council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" Mayor Romero",
+        "search: Mayor Regina Romero SAVE Act voter ID statement"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Miranda Schubert\" Tucson Arizona asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Miranda Schubert\" Tucson Arizona guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Miranda Schubert\" Tucson Council Member Arizona campaign website issues abortion life reproductive rights; \"Miranda Schubert\" Tucson Council Member Arizona candidate questionnaire voter guide answers abortion exceptions weeks; \"Miranda Schubert\" Tucson Council Member Arizona abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 6 pages listed, 3 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 6 pages listed, 3 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 6 pages listed, 3 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Miranda Schubert\" Tucson Arizona candidate questionnaire library book bans: finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

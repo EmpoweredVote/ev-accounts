@@ -269,7 +269,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:43:06.990Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ed0e74fcf3732b76b3d7ac30751aa1502ef06c862d505f7491d76253d82f00df",
+          "sha256": "ed0e74fcf3732b76b3d7ac30751aa1502ef06c862d505f7491d76253d82f00df"
+        }
       }
     },
     {
@@ -313,7 +317,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:43:06.990Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
       }
     },
     {
@@ -337,6 +345,32 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:43:06.990Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "c71d8be959ab25a06a74666f10bfd73720b48a6e43754f14bc75e68cc1beeae2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5084/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5084-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MN-HF-5084-2025 (LegiScan sponsor list): Preborn child given recognized right to life, and constitutional amendment proposed..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-5084-2025/MN-HF-5084-2025.introduced.txt",
+          "sha256": "e20678762c68251814cee4afa9e303b69a4d637e42f1b76db4a1da751c984615"
+        }
       }
     }
   ],
@@ -368,6 +402,77 @@
       "found": 5,
       "at": "2026-12-03T23:43:06.990Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Drew Roach\" Minnesota state representative asylum seekers border immigration: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Drew Roach\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Drew Roach\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Drew Roach\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Drew Roach Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:25:15.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Drew Roach\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Drew Roach\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82308/race/34498/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82308/race/12219/election/1249 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

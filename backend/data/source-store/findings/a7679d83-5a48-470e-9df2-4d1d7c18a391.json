@@ -385,6 +385,147 @@
         "fetched_at": "2026-11-21T02:57:49.870Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "66b59c06e6109f868dce13d13a992819ea79bf8522a774e4140d21ed7c44dd43",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12595/Overview",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-416-2025",
+      "act": "nay",
+      "motion": "(1st Reprint)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NV Senate, (1st Reprint), 2025-06-02: nay (tally 13–8); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/NV-AB416-2025",
+          "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
+        }
+      }
+    },
+    {
+      "id": "f514cf126973d977e78559a6f0cbee179c45a6a4926de7dc96e3a08c85d19107",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "Asked whether she believed that massive amounts of voter fraud caused former President Donald Trump to lose Nevada in the 2020 presidential election — something the president's campaign has claimed but that has been denied by Republican Secretary of State Barbara Cegavske and in courts around the state — Buck demurred. \"I don't know, I don't know that,\" she said. \"I mean, I just don't know. I wasn't presented with any evidence. I didn't see for myself any nefarious happenings. So I haven't been briefed on that.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.391Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54e4cfc77c5529e58878cdb228146b99f75cfa3c616a6715f437a892b4f113b0",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "She said she was uneasy about the close vote margin and issues with ballots in the Clark County Commission race between Ross Miller and Stavros Anthony, but didn't outright say that fraud had or had not occurred in any races on the 2020 ballot. \"That's a really tough question because I don't know,\" she said. \"I do think that there were different things that were happening, but I don't have proof of anything, so I'm not going to be one that's going to be shouting that because I'm not an attorney with proof.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.391Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "94976a4a360db974ad7a41a66667e54fde82865de3fc10dfdab6a68c2a528d32",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/82nd2023/Bills/SB/SB230.pdf",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-230-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Nevada Senate Bill 230 (2023). A person voting in person must show photo ID. Without it they get a provisional ballot, which is not counted unless they bring the ID by the Friday after election day. The bill says: \"Shows the name, signature and a recognizable photograph of the person to whom the document or identity card is issued ... proof of identity must be provided to the county or city clerk not later than 5 p.m. on the Friday following election day and that failure to do so will result in the provisional ballot not being counted\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ea581b164fde8fc205a4baa681620d712facc02b26d00c67f2924a4a7d86800",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "nay",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: nay (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bf15402f0b6be401138a56f79294758216d7fd1888ec01a3b9007fe6d30a1b80",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/carrie-buck-is-the-gops-dream-congressional-candidate-can-she-make-democrats-like-her",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our fuel prices are going up, and some of this may be because of the [Iran] war, but it's been going up anyway, because California has, basically, an attack on fossil fuels.",
+      "note": "The Nevada Independent profile, as congressional candidate, on fuel prices.",
+      "subjects": [
+        "fossil fuels",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1f9888090ec4d356dc5e635a4fcaaac0624ca3c9eedb27c88785a61b644131b1",
+          "sha256": "1f9888090ec4d356dc5e635a4fcaaac0624ca3c9eedb27c88785a61b644131b1"
+        }
+      }
     }
   ],
   "searches": [
@@ -414,6 +555,75 @@
       "found": 1,
       "at": "2026-11-21T02:57:49.870Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:05:03.391Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carrie Ann Buck\" Nevada state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carrie Ann Buck\" Nevada state senator campaign website issues abortion life reproductive rights; \"Carrie Ann Buck\" Nevada state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Carrie Ann Buck\" Nevada state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carrie Ann Buck\" Nevada state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carrie Ann Buck\" Nevada state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79195/race/20478/election/1109 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

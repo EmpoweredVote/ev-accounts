@@ -1,6 +1,33 @@
 {
   "politician_id": "5f76110b-eb6c-59b4-8c6a-c97e8722cc05",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b17d2fc48dc350f51df9c387ccf2aa5cc03edb0068b21032c525aeebf3929f06",
+      "kind": "own-words",
+      "url": "https://www.kvcrnews.org/news/2023-11-16/chino-valley-school-board-approves-policy-to-remove-books-from-libraries",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "“I wouldn't put myself in charge of banning a book. First of all, I would put myself in charge of revising a policy to get sexually explicit material out of the hands of children,\" said Shaw.",
+      "note": "Sonja Shaw, board president, on the newly approved policy. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:03.607Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/chino_kvcr.txt",
+          "sha256": "54758260e551608bd29d6129dbea7926bd49631bffc1b2d2708b55093bb59516"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +55,30 @@
       "found": 0,
       "at": "2026-11-13T01:27:26.475Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.kvcrnews.org/news/2023-11-16/chino-valley-school-board-approves-policy-to-remove-books-from-libraries",
+        "https://laist.com/news/education/chino-school-board-considers-removing-sexually-obscene-content-from-schools",
+        "search: Chino Valley school board library books vote Sonja Shaw said 2025 2026 books removed",
+        "search: \"Chino Valley\" school board 2025 2026 library books vote Cervantes OR Cruz OR Na",
+        "search: Chino Valley Unified book hearing 2024 OR 2025 board votes to remove book",
+        "search: Chino Valley school board candidates 2024 OR 2026 questionnaire library books",
+        "search: Chino Valley 2025 Shaw OR Cruz OR Na library books court ruling",
+        "search: Chino Valley 2026 complaint book removals",
+        "search: Sonja Shaw superintendent 2026 books libraries quote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:24:20.029Z",
+      "by": "source-collector (school boards)"
     }
   ]
 }

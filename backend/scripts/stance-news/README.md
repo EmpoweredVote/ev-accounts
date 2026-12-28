@@ -277,6 +277,11 @@ just promises.
 Roz Randorf is the elected representative of District 3 on the Duluth City Council.
 ```
 
+🟢 **Questionnaires and interviews no longer need this** (`backend/src/lib/headingAttribution.ts`, 2026-12-22). When the
+name is too far from the quote, the verifier now accepts the page's own heading, speaker label or PDF name field, if it
+names the person and nothing that looks like another person sits between it and the quote. Signed op-eds are **not**
+covered: a headline that opens with a name does not say who wrote the page.
+
 ▶ **Check a failed source before assuming the snippet is wrong.** Re-running the verifier is the
 first test: a transient block clears, and this did not. Reading the live HTML is the second — it
 showed the text present and contiguous, which ruled out every explanation except the rule itself.

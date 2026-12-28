@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T19:00:42.298Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a6512ad483e99a748407061853dbfd20ec40782acb6e75078f1bb7bb22f74c3d",
+          "sha256": "a6512ad483e99a748407061853dbfd20ec40782acb6e75078f1bb7bb22f74c3d"
+        }
       }
     },
     {
@@ -435,7 +439,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:03:21.016Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a6512ad483e99a748407061853dbfd20ec40782acb6e75078f1bb7bb22f74c3d",
+          "sha256": "a6512ad483e99a748407061853dbfd20ec40782acb6e75078f1bb7bb22f74c3d"
+        }
       }
     },
     {
@@ -457,6 +465,293 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:03:21.016Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e42f1baf7a54610261cae8df99773178e9a68899b9673856578b1968ed2b8dd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS# 275",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY House, Third Reading RCS# 275, 2023-03-15: yea (tally 80–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "a422e75258187a67eb97db655bc166d6fe77bca07a4e59f8146d35a59e4013ea",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb207.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-207-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-10, sponsor list on file",
+      "note": "co sponsor of KY-HB-207-2025 (introduced 2025-01-10, sponsor list on file): HB 207 (2025 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB207-2025",
+          "sha256": "29f591860ccf04d045a6f1ec59cb8f48487d28224839170454047755f4875c53"
+        }
+      }
+    },
+    {
+      "id": "b8d5c84bbbf4a67642657c2dc6bea024e113eb159fdf5106bbda0b85fe758957",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb191.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-191-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of KY-HB-191-2024 (introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor): HB 191 (2024 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB191-2024",
+          "sha256": "88751ce73efca085facddd47cc8e6f732e15506f5ce0b42e965409ab6b6b6d44"
+        }
+      }
+    },
+    {
+      "id": "5624f28ab73de062ab19d7d18d6601b2d93bd7b0d922bd987c18dd225bd97e9c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 44",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 44, 2025-02-20: yea (tally 76–16); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "6661812d8c9e2ec151566cb3c5964fdf8832c39a30e2e365e238d5050db414c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb85.html",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-85-2024",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 260",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 260, 2024-03-11: yea (tally 75–18); census gate: none.",
+      "subjects": [
+        "lets coal mine shifts with ten or fewer workers have one emergency technician instead of two"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-85-2024.introduced.txt",
+          "sha256": "01fc5fba7ef50608d1f9aca62c37bcae0d507b94b8dc139e82a229ffbcb15a31"
+        }
+      }
+    },
+    {
+      "id": "736759401956c3513a572d063c22b982b4bdaf991eb04157610802fc1ccc0840",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 223",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Third Reading RCS# 223, 2023-03-13: yea (tally 78–20); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "3eb1663f68c86d64d30b9c8b353590c67f34bcd1ae9f7eb10b7e365a13648a8e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "House: Veto Override RCS# 345",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Veto Override RCS# 345, 2023-03-29: yea (tally 79–18); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "4c78ebfdbfc0953d2ce4e1f03e969ade7b41a1774f41bccaed958275bae923c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hr63/orig_bill.pdf",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "urging President Joe Biden to repel the invasion at the United States' southern border",
+      "act": "sponsor",
+      "motion": "Kentucky House Resolution 63 (2024), which urged the President \"to repel the invasion at the United States' southern border\"",
+      "note": "ACT: sponsor of Kentucky House Resolution 63 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/hr63.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ecff7d87bb81dea1a9907b911ce8326ee948f7c82606e44f24c9c20337609c13",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0121.pdf",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] The cabinet shall establish licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 90 over the governor's veto in the House, 77 to 20",
+      "note": "Voted yes on House Bill 90 in the House on 2025-03-27 (77 to 20 over the governor's veto), which sets license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f902e9642bcbab76627d54725137c4ae0d273691a0fdcacc003103bed0ed319",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hb199/orig_bill.pdf",
+      "date": "2024-03-26",
+      "date_precision": "day",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] establishing licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 199 in the House, 69 to 25",
+      "note": "Voted yes on House Bill 199 in the House on 2024-03-26 (69 to 25), which would set license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "13eed8311e9684d46df73ef6fa0440745d12874c92354a0b967bec5b92cb18aa",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb646/orig_bill.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The cabinet shall place a substance in Schedule IV if: [...] The substance is an abortion-inducing drug as defined in KRS 311.7731 [...] knowingly and unlawfully prescribes, distributes, supplies, sells, or traffics in any quantity of an abortion-inducing drug",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of House Bill 646 of 2026",
+      "note": "Sponsor or co-sponsor of House Bill 646 of 2026, which would list abortion drugs as Schedule IV drugs and punish unlawful sales.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -562,6 +857,120 @@
       "found": 2,
       "at": "2026-11-14T14:03:21.016Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Candy Massaroni\" Kentucky state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Candy Massaroni\" Kentucky state representative campaign website issues abortion life reproductive rights; \"Candy Massaroni\" Kentucky state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Candy Massaroni\" Kentucky state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Candy Massaroni Representative Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:54:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Candy Massaroni\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Candy Massaroni\" Kentucky house of representatives official campaign website issues priorities",
+        "search: \"Candy Massaroni\" Kentucky house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Candy Massaroni\" Kentucky house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://apps.legislature.ky.gov/Legislators/subs/House-050.html",
+        "https://ballotpedia.org/Kentucky_House_of_Representatives_District_50",
+        "https://commonwealthpolicycenter.org/wp-content/uploads/2024/05/2024-H50.pdf",
+        "https://www.ballotready.org/people/candy-d-massaroni",
+        "https://web.sos.ky.gov/CandidateFilings/Default.aspx?cand=11214",
+        "https://wevoteproject.com/officials/candy-d-massaroni?page=6",
+        "https://form.jotform.com/220893976160161",
+        "https://www.change.org/decision-makers/candy-massaroni-kentucky-house-of-representatives-district-50",
+        "https://apps.legislature.ky.gov/record/24RS/hb374.html",
+        "https://apps.legislature.ky.gov/RECORD/25rs/HB180.html",
+        "https://www.yahoo.com/news/articles/bill-changing-ky-election-law-100000571.html"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Candy Massaroni\" Kentucky state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60829/race/11175/election/885 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60829/race/11175/election/955 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60829/race/11175/election/1085 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

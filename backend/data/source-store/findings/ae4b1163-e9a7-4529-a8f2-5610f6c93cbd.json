@@ -604,6 +604,397 @@
         "fetched_at": "2026-11-21T17:09:47.056Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5240a1dfb3a4fce9a64680528b41405429bf800b954a629c15f5b55835214061",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-02-05, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of OR-SB-1583-2024 (introduced 2024-02-05, sponsor list on file, which does not name a lead sponsor): SB 1583 (2024 Oregon Regular Session): Relating to access to materials; declaring an emergency.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/OR-SB1583-2024",
+          "sha256": "e73c71c5715f5bdb8c5cc3a18fb3f2558cbc78cbe7696b5f9751f6749cfd969d"
+        }
+      }
+    },
+    {
+      "id": "c43d22ca5bc703723db1e7c37a79387519d6d9adde67b6e6787bedbca0cc0f72",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2107",
+      "date": "2023-06-24",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2107-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (17-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56ea23f6b15263b8659b369741dbf496e9ba50a78cb1e868b17fc3220d77c2a0",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Manning Jr. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Manning Jr. Passed., 2019-05-29: yea (tally 17–11); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "fae5fd744f2ed2058cd828a8a26c27e06b2db4e614c1f1eced158df9dccb7907",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Roblan. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Roblan. Passed., 2019-02-19: yea (tally 23–6); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "56b4c1fae23512d97d4c610cac3f6d4c73567ac9fab90505e4e211b35129a2bf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Taylor. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Taylor. Passed., 2020-08-10: yea (tally 24–3); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "3c0dadd9eaa055079211e87d9e1bf32ce67bca6263c7321f7d60aaaab1c561ba",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3343",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3343-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3343-2017 (Open States sponsor list): Relating to fossil fuel infrastructure projects..",
+      "subjects": [
+        "Creates a climate test for state permitting agencies to use on new fossil fuel production, transport and storage projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:43:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/OR-HB-3343-2017.introduced.txt",
+          "sha256": "b68449a29782d1eb00d5d9ef5f2e113037c2bf16eddf873c61e62328b3d5350a"
+        }
+      }
+    },
+    {
+      "id": "070b9b8a585f3cebd885833c29c0c877daeaf159d7820542a37638baed662099",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-256-2019 (Open States sponsor list): Relating to ocean resources..",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "c1fe96d91d2976d10bbae2cc62b376bd1531fb7d831ef42eb1b3947606da86bc",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Lew-Frederick",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Senate vote for HB 4127 on payment to nonprofit reproductive health providers; year not printed",
+      "note": "Senate vote for HB 4127 on payment to nonprofit reproductive health providers; year not printed The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients. Passed, 18-11",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5791243f855301675be198d37bc78aec6b602faf226d5ab45d3b5cfcefe64bfa",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Lew-Frederick",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "HB 4127, Oregon Senate: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal M",
+      "note": "Voted Yes on HB 4127 in the Oregon Senate (year not printed on the page). The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients. Passed, 18-11",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "07f57e16f9548b304e921ca3e7dcef8be78f7f35c2b8fc750da40a56bff61cfb",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1532/Enrolled",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Is an asylum seeker, a refugee or any other immigrant, regardless of status […] shall develop and implement a statewide education plan for plan students",
+      "act": "sponsor",
+      "motion": "Oregon Senate Bill 1532 (2024), a bill to create a statewide education plan for students who are asylum seekers, refugees or other immigrants",
+      "note": "ACT: sponsor of Oregon Senate Bill 1532 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d8cd01af714869257a1888be355f746209497568fd2d7d78ab9a9655eeea438",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d614a3a8a042991aec71c792a9ed1f06679fa4ce6255a2bbc99ea3130a9279b5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc7d518493d9431a12822594220233f0c8213e4d74c6c9064080d038fb24efa9",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/SB%201583%20Release.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "Book banning is a widespread tool used to oppress free speech and thought in Oregon and nationwide,",
+      "note": "Quoted in a press release from the Office of Senator Lew Frederick on Senate Bill 1583, as sponsor.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:37.292Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "124be2d9b6f7615f84cfb30c8b7aecc4e3a7b9f33c4db9447aa053bac854490a",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/SB%201583%20Release.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "All kids deserve the opportunity to see themselves, their families, and members of their community represented in the books they read. Oregonians should get to decide what they personally read, not political agendas.",
+      "note": "Quoted in a press release from the Office of Senator Lew Frederick on Senate Bill 1583, as sponsor.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:37.292Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be0fc6fb5f49e5c898cc88f47dc0613c88d6a7656a45a548ecf317c256995a3b",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/Senate%20Bill%20Keeps%20School%20Book%20Decisions%20Local%20and%20Fair.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "Discriminatory book bans in schools—and the censorship that goes along with them— undermine Oregon values, and prevent students from learning about the history, experiences, and viewpoints of all communities,",
+      "note": "Quoted in an Oregon Senate majority office press release on Senate Bill 1098, the Freedom to Read bill, as sponsor.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:32.324Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -625,6 +1016,161 @@
       "found": 1,
       "at": "2026-11-21T17:09:47.056Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lew Frederick\" Oregon state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lew Frederick\" Oregon state senator campaign website issues abortion life reproductive rights; \"Lew Frederick\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Lew Frederick\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Lew Frederick Senator Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:48:53.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lew Frederick\" Oregon state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lew Frederick\" Oregon state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

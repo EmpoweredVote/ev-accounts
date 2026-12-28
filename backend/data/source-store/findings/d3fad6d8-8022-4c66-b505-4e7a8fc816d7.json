@@ -2095,7 +2095,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:46:42.038Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69",
+          "sha256": "446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69"
+        }
       }
     },
     {
@@ -2116,7 +2120,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:46:42.038Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69",
+          "sha256": "446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69"
+        }
       }
     },
     {
@@ -2137,7 +2145,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:46:42.038Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69",
+          "sha256": "446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69"
+        }
       }
     },
     {
@@ -2158,7 +2170,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:46:42.038Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69",
+          "sha256": "446678871f2a64f3bb6ac292d2241e86dc6db4965f735edd4e9105c877f61b69"
+        }
       }
     },
     {
@@ -2271,6 +2287,275 @@
         "fetched_at": "2026-11-13T20:46:42.038Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e15f9b324fa01c8c3eae7217cab15db5f6a8fccc4aee55635e15c43a363e98df",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage (#9)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#9), 2019-02-13: nay (tally 29–18); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "7730c211258283498f85d0871fd8d4217e4be29f75c1566510c018179bc538d6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "nay",
+      "motion": "Senate Final Passage as Amended by the House (#33)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#33), 2019-04-22: nay (tally 30–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "223436c15d2cbfcc7d93be7663b842079eb7a1c077ad225a2bf84a22236c66ea",
+      "kind": "own-words",
+      "url": "https://philfortunato.src.wastateleg.org/?p=824",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "“With so much attention placed on the presidential election, especially since the outcome in some states is still undecided, it’s more important than ever that our state and local election officials get it absolutely right when it comes to the ‘one person, one vote’ principle before any election results are certified in Washington,” said Fortunato, R-Auburn. “That principle is a cornerstone of our entire country’s democratic foundation. Eroding it means eroding confidence and faith in our form of government.”",
+      "note": "Phil Fortunato, quoted in his office's press release and his letter to Wyman. Direct quotes and letter on certifying 2020 results",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/27749da5826809f61ff7ca17e3abd37ea8384ac949062981a8a4a6671b3c692e",
+          "sha256": "27749da5826809f61ff7ca17e3abd37ea8384ac949062981a8a4a6671b3c692e"
+        }
+      }
+    },
+    {
+      "id": "f885babea1eaea5b3935db48c3e4f54afc4bd520a74eba5f7ea4daf910d3d141",
+      "kind": "own-words",
+      "url": "https://philfortunato.src.wastateleg.org/?p=824",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "“Those kinds of numbers should concern anyone, and I want Secretary Wyman and our county elections officials to ensure such an incident doesn’t happen this year or ever.”",
+      "note": "Phil Fortunato, quoted in his office's press release and his letter to Wyman. Direct quotes and letter on certifying 2020 results",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/27749da5826809f61ff7ca17e3abd37ea8384ac949062981a8a4a6671b3c692e",
+          "sha256": "27749da5826809f61ff7ca17e3abd37ea8384ac949062981a8a4a6671b3c692e"
+        }
+      }
+    },
+    {
+      "id": "c89b13b935d67f2ebfc6b12c480958f0821293230e4f1c76c5e9263166362f80",
+      "kind": "own-words",
+      "url": "https://philfortunato.src.wastateleg.org/?p=824",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "Part of it reads: “One of the essential bedrock principles of our democracy is “one person, one vote.” Ensuring that no individual has been able to cast more than the one ballot they are entitled to is critical to maintaining confidence in our electoral system. That is why I respectfully ask that you do not certify any election results this year until you can be absolutely certain that the number of ballots cast directly coincides with the number of voters known to have actually voted in the general election. Such a review will help reassure voters that no person was able to erroneously cast more than one ballot.”",
+      "note": "Phil Fortunato, quoted in his office's press release and his letter to Wyman. Direct quotes and letter on certifying 2020 results",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d26fad836d8ee998b6052c4ef5dc7cc4275204801182039929044c8b543ba92c",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5409/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5409-2023",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bec80491f4b4590621763bace6fd8900e3d757690441254f55405b9aa632e060",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-10: nay (tally 32–17); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30d05add70780eb31ac49647a9cdef13ae44d70a546c162af497627824903fb9",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-28: nay (tally 29–19); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae2f10f2bb02e7f6bcb128d58af4a4b0d961ad3b9a3dd926242f1a0431708de8",
+      "kind": "own-words",
+      "url": "https://www.auburn-reporter.com/?p=58925",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "would I vote for a bill that said (abortion is banned) except for rape and incest? Absolutely, 100 percent,” Fortunato said. “I’d do that tomorrow afternoon. If it saves one life, that’s good.”",
+      "note": "Quoted in a candidate debate report on a ban with rape and incest exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0972094d101d8bff8abc737585ead1debdbc37a2a9c49bd593ab2efefcc9a06e",
+          "sha256": "0972094d101d8bff8abc737585ead1debdbc37a2a9c49bd593ab2efefcc9a06e"
+        }
+      }
+    },
+    {
+      "id": "373727728114e5957f616ba6549ff17c63409c8212371e04984ba479f0e2067a",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5817/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5817-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The only sponsor, as a Washington state senator. Printed on the bill: \"By Senator Fortunato\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eca7232c945aaa45a6e089bd3523a50b164d07331edae9a6a4b48bfbf3c2efa2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate, 2024-02-22: nay (tally 29–20); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2299,6 +2584,187 @@
       "found": 9,
       "at": "2026-11-13T20:46:42.038Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://philfortunato.src.wastateleg.org/?p=824"
+      ],
+      "found": 3,
+      "at": "2026-12-23T21:25:15.929Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick",
+        "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Senate%20Bills/5409.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phil Fortunato\" Washington state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Phil Fortunato\" Washington state senator campaign website issues abortion life reproductive rights; \"Phil Fortunato\" Washington state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Phil Fortunato\" Washington state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 20 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil Fortunato\" Washington state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Phil Fortunato\" Washington state senate official campaign website issues priorities",
+        "search: \"Phil Fortunato\" Washington state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Phil Fortunato\" Washington state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://SenatorPhilFortunato.com",
+        "https://philfortunato.src.wastateleg.org",
+        "https://content.govdelivery.com/accounts/WALEGSRCFORTUNATO/bulletins/4073440",
+        "https://philfortunato.src.wastateleg.org/category/public-safety/",
+        "https://philfortunato.src.wastateleg.org/category/affordability/",
+        "https://philfortunato.src.wastateleg.org/wp-content/uploads/sites/46/2026/04/47068_Fortunato_EOS-Newsletter_2026_11x25_WEB.pdf",
+        "https://content.govdelivery.com/accounts/WALEGSRCFORTUNATO/bulletins/40b57ce",
+        "https://ballotpedia.org/Phil_Fortunato",
+        "https://spokesman.com/elections/2024/washington-general-election-nov-5/candidates/phil-fortunato",
+        "https://spokesman.com/elections/2024/washington-primary-election-aug-6/candidates/phil-fortunato",
+        "https://justfacts.votesmart.org/candidate/biography/26196/phil-fortunato",
+        "https://columbiabasinherald.com/news/2024/apr/09/western-wa-republican-lawmaker-running-for-secretary-of-state",
+        "https://kentreporter.com/northwest/auburns-phil-fortunato-announces-secretary-of-state-run",
+        "https://www.auburn-reporter.com/?p=62523",
+        "https://bluevoterguide.org/district/WA/Washington_State_Senate_District_31/55594/721",
+        "https://philfortunato.src.wastateleg.org/",
+        "https://philfortunato.src.wastateleg.org/about/",
+        "https://philfortunato.src.wastateleg.org/sen-phil-fortunato-named-ranking-republican-on-senate-law-and-justice-committee/",
+        "https://philfortunato.src.wastateleg.org/the-rising-cost-of-state-government/",
+        "https://philfortunato.src.wastateleg.org/news/",
+        "https://philfortunato.src.wastateleg.org/category/archive/",
+        "https://philfortunato.src.wastateleg.org/sen-phil-fortunato-warns-hb-1710-will-invite-lawsuits-burden-counties/",
+        "https://senatorphilfortunato.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phil Fortunato\" Washington state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 1 opened and read, 12 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.cascadiadaily.com/2024/feb/25/wa-senate-passes-legislation-pushing-back-on-book-bans/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/18094/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/5093/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/18094/election/899 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/6888/election/644 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/5075/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22736/race/6888/election/587 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

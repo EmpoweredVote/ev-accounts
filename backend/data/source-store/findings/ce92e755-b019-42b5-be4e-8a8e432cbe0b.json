@@ -1,0 +1,125 @@
+{
+  "politician_id": "ce92e755-b019-42b5-be4e-8a8e432cbe0b",
+  "findings": [
+    {
+      "id": "2065c8d72c8ee1a049a56d5f6b389de2866ec0cdc90c8d2b51b96bd08490627b",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/tom-cool-hopes-leverage-monae-040100721.html?fr=sycsrp_catchall",
+      "date": "2022-11-05",
+      "date_precision": "day",
+      "passage": "In a widely-sharedinterviewwith KELO-TV, Johnson, when asked if \"Biden won the 2020 presidential election legitimately,\" said she was \"not going to acknowledge that.\"She took a similar tact in arecent interviewwith the nonprofit South Dakota Searchlight, though she did say that Biden \"won the nation.\"",
+      "note": "Monae Johnson, short quotations from two interviews. REFUSAL. Daily Republic (Mitchell SD) via Yahoo, by Jason Harward. Question in a KELO-TV interview, as the article reports it: whether \"Biden won the 2020 presidential election legitimately.\" She answered she was \"not going to acknowledge that.\" Interview date not given in the article. Check exact wording against the page. / Same article: in a South Dakota Searchlight interview she said Biden \"won the nation\" (fragment as quoted by the article; fuller sentence not copied, so weak and possibly a",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/192ae9d16c35b52dc8242dd860f6e6ddfeae38a5ff85fc93264657e3aba6e69b",
+          "sha256": "192ae9d16c35b52dc8242dd860f6e6ddfeae38a5ff85fc93264657e3aba6e69b"
+        }
+      }
+    },
+    {
+      "id": "e109389b55bf47e2da4b3782d2c84a78de20273d5c9da4c1c2d74429c00f4c75",
+      "kind": "own-words",
+      "url": "https://boardsandcommissions.sd.gov/bcuploads/Petition%20for%20Rulemaking%20re%20South%20Dakota%20SB%20175_6.2.26.pdf",
+      "date": "2026-06-02",
+      "date_precision": "day",
+      "passage": "an individual who does not provide documentary proof of citizenship at the time of registration must be registered as a federal-only voter",
+      "note": "Office guidance explaining SB 175; no view given SB 175 is a South Dakota law of 2026 on proof of citizenship.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e572632ca5fa66a7dd1c080789d2470a6362c8fae10ae8f45f3f0ce7cb1cdef6",
+          "sha256": "e572632ca5fa66a7dd1c080789d2470a6362c8fae10ae8f45f3f0ce7cb1cdef6"
+        }
+      }
+    },
+    {
+      "id": "aec87ec7939846bcf9dcd98ae4d0371a62c14eda64b06c5dedaa112f00a09d9e",
+      "kind": "own-words",
+      "url": "https://dakotafreepress.com/2022/10/29/cool-consistent-in-statement-of-free-and-fair-2020-election-johnson-flips-and-spins/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Well, one thing is President Trump did win South Dakota, but Joe Biden did win the key states, so he is our President. For me, I wasn’t in the office at the time, so I want to move forward.",
+      "note": "At a debate for secretary of state, asked, \"Do you believe the 2020 election was a free and fair election?\"; the page prints the exchange word for word.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-26T23:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Monae Johnson South Dakota Secretary of State \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Monae Johnson interview 2020 election Biden won nation Searchlight",
+        "opened: https://www.yahoo.com/news/tom-cool-hopes-leverage-monae-040100721.html?fr=sycsrp_catchall",
+        "opened: https://sdpb.org/politics/2025-01-10/johnson-to-seek-secretary-of-state-reelection",
+        "blocked: https://www.newsfromthestates.com/node/150855 (403)",
+        "blocked: https://www.newsfromthestates.com/node/151955 (403)",
+        "blocked: https://minnesotareformer.com/2022/11/29/south-dakotas-new-secretary-of-state-has-ties-to-vocal-minnesota-election-denier/ (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Monae Johnson\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Monae Johnson\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Monae Johnson\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Monae Johnson\" South Dakota Secretary of State asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    }
+  ]
+}

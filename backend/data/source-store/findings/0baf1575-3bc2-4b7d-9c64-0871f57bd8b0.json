@@ -1,0 +1,56 @@
+{
+  "politician_id": "0baf1575-3bc2-4b7d-9c64-0871f57bd8b0",
+  "findings": [
+    {
+      "id": "e5cc32700060ce5669240a8c9df2de243d98a4a81f0b78e84dc3846905bac104",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/1446471.pdf",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "UT-JORDAN-QUEER-2026",
+      "act": "yea",
+      "motion": "Motion to uphold the review committee's decision to remove the book Queer",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Jordan School District Board of Education, Motion to uphold the review committee's decision to remove the book Queer, 2026-05-26: yea (tally 7–0); census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:20:15.651Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn1446471.txt",
+          "sha256": "74982342f128f69f1d3bc9380a0981115cc443fe7a8ab763f0c81c61bb8ba167"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.utah.gov/pmn/files/1492453.pdf",
+        "https://www.utah.gov/pmn/files/1446471.pdf",
+        "search: \"Jordan School District\" board of education vote library book challenge appeal"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

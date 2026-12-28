@@ -1267,6 +1267,7 @@ export async function compareWithPoliticians(
         topic_id: string;
         value: string;
         full_name: string | null;
+        rung_count: number | null;
       }>(
         // One row per topic — their newest season. This feeds the match score,
         // so a duplicated topic would weight it twice.
@@ -1278,7 +1279,12 @@ export async function compareWithPoliticians(
         // the topic would still count in the denominator. Filtered AFTER the
         // collapse: a blank in the newest season means they hold no position
         // now, not that an older season's answer should stand in for one.
-        `SELECT latest.topic_id, latest.value::text, ep.full_name
+        //
+        // rung_count: a topic may have four rungs (2020-election, Season 3), so the
+        // distance is divided by the topic's own count, not a fixed 5.
+        `SELECT latest.topic_id, latest.value::text, ep.full_name,
+                (SELECT count(*)::int FROM inform.compass_stances_current sc
+                  WHERE sc.topic_id = latest.topic_id) AS rung_count
          FROM (
            SELECT DISTINCT ON (a.topic_id) a.topic_id, a.value, a.politician_id
              FROM inform.politician_answers_effective a
@@ -1303,12 +1309,13 @@ export async function compareWithPoliticians(
       politician_value: parseFloat(r.value),
     }));
 
+    const rungCount = new Map(sharedTopics.map(r => [r.topic_id, r.rung_count || 5]));
     const alignmentScore =
       topics.length === 0
         ? 0
         : Math.round(
             (topics.reduce(
-              (sum, t) => sum + (1 - Math.abs(t.user_value - t.politician_value) / 5),
+              (sum, t) => sum + (1 - Math.abs(t.user_value - t.politician_value) / rungCount.get(t.topic_id)!),
               0
             ) /
               topics.length) *

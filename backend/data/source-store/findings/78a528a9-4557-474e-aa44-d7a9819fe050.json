@@ -1,0 +1,170 @@
+{
+  "politician_id": "78a528a9-4557-474e-aa44-d7a9819fe050",
+  "findings": [
+    {
+      "id": "1040e0026c04b552b6dfc296e3df5f7465552f245512726c2d7ee51405111352",
+      "kind": "own-words",
+      "url": "https://www.kunm.org/local-news/2024-10-09/leger-fernandez-touts-climate-laws-as-challenger-clahchischilliage-supports-fossil-fuels",
+      "date": "2024-10",
+      "date_precision": "unknown",
+      "passage": "I don't support abortion, period,",
+      "note": "Quoted in an Oct 2024 interview report while she was a US House candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/976af9544bea480e677bf415f237e3489dc2d2aeb0e7ca84fc9ed5dbf39d45a4",
+          "sha256": "976af9544bea480e677bf415f237e3489dc2d2aeb0e7ca84fc9ed5dbf39d45a4"
+        }
+      }
+    },
+    {
+      "id": "af06d4a0917f4c3bba9a290a452dc2e3e1c4b62c4646cfec7d7e6279fea12d54",
+      "kind": "record",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/votes/HB0390HVOTE.pdf",
+      "date": "2015-03-06",
+      "date_precision": "day",
+      "instrument_id": "NM-HB-390-2015",
+      "act": "yea",
+      "motion": "final passage, RCS# 4993",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NM House, final passage in the House, 2015-03-06: yea (tally 42–26); census gate: none. What the bill does: It bans abortion of a viable fetus of 20 or more weeks, except to preserve the woman's life or physical health, or when she says the pregnancy resulted from sexual abuse, rape or incest. It did not become law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sharon Clahchischilliage\" Public Education Commissioner District 5 New Mexico \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner, District 5 asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner, District 5 guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 2 opened and read, 13 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sharon Clahchischilliage\" New Mexico Public Education Commissioner campaign website issues abortion life reproductive rights; \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sharon E. Clahchischilliage Public Education Commissioner New Mexico 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:36:58.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 2 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

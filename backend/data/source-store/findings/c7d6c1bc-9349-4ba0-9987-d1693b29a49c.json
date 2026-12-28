@@ -1,0 +1,227 @@
+{
+  "politician_id": "c7d6c1bc-9349-4ba0-9987-d1693b29a49c",
+  "findings": [
+    {
+      "id": "3229ec4ab3f67ad67918a2452b9d273b7d93e652c260496f52f2de2a08915338",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/leon-county-commission-at-large-group-1-candidate-forum-for-general-election-october-15-2024-scqjyf",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "BEING A WOMAN, I CERTAINLY SUPPORT THE AMENDMENT. I BELIEVE THAT WOMEN SHOULD HAVE THE RIGHT TO CONTROL WHAT HAPPENS WITH THEIR OWN BODIES. I BELIEVE THE DECISION SHOULD BE BETWEEN A WOMAN AND HER DOCTOR AND NOT THE LEGISLATURE. WHAT HAPPENS IN THOSE SITUATIONS. SO I CERTAINLY SUPPORT THAT AMENDMENT.",
+      "note": "County commission candidate forum transcript; support for Florida Amendment 4 on abortion before viability. Florida Amendment 4 (2024): \"No law shall prohibit, penalize, delay, or restrict abortion before viability or when necessary to protect the patient's health\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:22:28Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/beba2cf0df6337081e67e6f6b470e154d3ff3552abe2dd153027c8a4775281ac",
+          "sha256": "beba2cf0df6337081e67e6f6b470e154d3ff3552abe2dd153027c8a4775281ac"
+        }
+      }
+    },
+    {
+      "id": "4e6cbd43e71f0896a9ab99f3a7c410c48904b6b2bdb451e26bd3337e58c4262e",
+      "kind": "record",
+      "url": "https://cvweb.leonclerk.com/finance/board_minutes/minutes/pdfs/20251028SFLegWorkshopMinF.pdf",
+      "date": "2025-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Leon County commissioner, voted for the motion to make four gun policies a county legislative priority at the state and federal level: universal background checks, closing the loophole for unlicensed dealers, secure gun storage laws, and red-flag orders with a duty to report lost and stolen guns (carried 5-2). The minutes name only the two No votes, Welch and Caban; the Yes vote follows from the list of the seven members present.",
+      "local_record": true,
+      "note": "as a Leon County commissioner, voted for the motion to make four gun policies a county legislative priority at the state and federal level: universal background checks, closing the loophole for unlicensed dealers, secure gun storage laws, and red-flag orders with a duty to report lost and stolen guns (carried 5-2). The minutes name only the two No votes, Welch and Caban; the Yes vote follows from the list of the seven members present. The official record says: Chairman Brian Welch presiding. Vice-Chairman Christian Caban and Commissioners Nick Maddox, Carolyn Cummings, David T. O’Keefe, Rick Minor, and Bill Proctor were present. … Universal background checks. … Closing loopholes that allow people to buy guns from unlicensed dealers without a background check. … Secure gun storage laws … Extreme risk protection order or red flag laws … requiring gun owners to report lost and stolen guns to law enforcement … Commissioner O’Keefe moved, seconded by Commissioner Maddox, to approve a motion to adopt gun reform policies at the state and federal legislative priority. … The motion carried 5 – 2 with Chairman Welch and Vice-Chairman Caban in opposition.",
+      "subjects": [
+        "background checks",
+        "safe storage",
+        "red-flag orders",
+        "lost or stolen guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official local votes from pages opened with Chris (step 71)",
+        "fetched_at": "2026-12-27T22:23:40Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Leon County Florida commission OR sheriff McNeil OR supervisor of elections Mark Earley \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Leon County Commission Florida voter ID OR \"SAVE Act\" OR \"proof of citizenship\" commissioner Proctor OR Maddox OR Minor OR Matlow"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carolyn Cummings\" Leon County Florida asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Carolyn Cummings\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Carolyn Cummings\" Leon County Florida abortion position ban exceptions weeks candidate questionnaire: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Carolyn D. Cummings Commissioner Leon County Florida 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:02:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carolyn Cummings\" Leon County Florida oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page: none found, or the site refused; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 0,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official minutes and gazettes of a local vote, opened in a browser with Chris on 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T22:23:40Z",
+      "by": "gun-policy Stage 5, official local votes from pages opened with Chris (step 71)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carolyn Cummings\" Leon County Florida candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "825047c6e3e2c20f73c2309f37778aa6f8ff7be8c794722759b640756374c5af",
+        "kind": "record",
+        "url": "https://tallahasseereports.com/?p=241667",
+        "date": "2025-11-11",
+        "date_precision": "day",
+        "act": "yea",
+        "motion": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns",
+        "local_record": true,
+        "note": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns The page says: The commonsense gun policies were passed 5-2, with Commissioner Welch and Caban in opposition.",
+        "subjects": [
+          "background checks",
+          "red-flag orders",
+          "secure storage"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+          "fetched_at": "2026-12-24T13:39:55Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Never evidence: a reporter's account of a local act, not the person's own words or an official record. The county's own site refuses us (403).",
+      "at": "2026-12-27T15:01:04Z"
+    }
+  ]
+}

@@ -252,7 +252,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T20:40:10.374Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/11112820067bc2221d612fec612d0a95d116179f12b64732d82f7466caa09363",
+          "sha256": "11112820067bc2221d612fec612d0a95d116179f12b64732d82f7466caa09363"
+        }
       }
     },
     {
@@ -297,7 +301,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T20:40:10.374Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/352330d51ba51a457138040487a20bca51428a8392dc74deac21056320bd5da3",
+          "sha256": "352330d51ba51a457138040487a20bca51428a8392dc74deac21056320bd5da3"
+        }
       }
     },
     {
@@ -318,7 +326,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T20:40:10.374Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/860c2f4e3a7945da7bb6010e0a14c5518dd80bd2c412d633c56415798ed9f5e3",
+          "sha256": "860c2f4e3a7945da7bb6010e0a14c5518dd80bd2c412d633c56415798ed9f5e3"
+        }
       }
     },
     {
@@ -363,6 +375,115 @@
         "fetched_at": "2026-11-21T20:40:10.374Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "51ca981a472999cc93bf6eb3aa502da00bd5f0d2e83c178868ff0154784436de",
+      "kind": "record",
+      "url": "https://governor.hawaii.gov/featured/office-of-the-governor-news-release-gov-green-signs-first-bills-into-law/",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "signed",
+      "note": "Signed SB 1 (2023) into law as governor on 2023-03-22; the governor's own release says SB 1 became Act 2 upon the signature.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff3fd05d31c258216c41fb322ce038e736029dd2c4bcfb93d46e15f4c4ea8e2a",
+      "kind": "own-words",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-23/new-law-expands-abortion-access-protects-local-providers-from-out-of-state-authorities",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "passage": "Women have a right to choose to have an abortion. Doctors, nurses, physician assistants, health care providers have a right to care for their patients in a way that they think is best for them in a private way with those in need. That’s what's at stake here,",
+      "note": "Said at the signing of Senate Bill 1 (2023).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2a08d12f613a897bb3d186a35840804474c499b98d425fa1d6cdb617ae2884b9",
+          "sha256": "2a08d12f613a897bb3d186a35840804474c499b98d425fa1d6cdb617ae2884b9"
+        }
+      }
+    },
+    {
+      "id": "ec4fe69c80ec79a081e308653ffdb28f68eeca708e12b29b6b3f80263625cbac",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-23/new-law-expands-abortion-access-protects-local-providers-from-out-of-state-authorities",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed Senate Bill 1 in 2023.",
+      "note": "signed Senate Bill 1 in 2023. The page says: Gov. Josh Green on Wednesday signed legislation expanding access to abortion and putting into law recent executive orders protecting local health care providers from prosecution by out-of-state authorities.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8beb75f5301bbb88b4a1d384ca8317a379b3130738a3eb0488996f0d1d8ab4a",
+      "kind": "record",
+      "url": "https://mauinow.com/2023/03/23/gov-green-signs-first-bills-into-law-relating-to-felony-prosecutions-and-reproductive-rights/",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed Senate Bill 1 in 2023 (page describes the bill he signed).",
+      "note": "signed Senate Bill 1 in 2023 (page describes the bill he signed). The page says: Another measure, Senate Bill 1 seeks to provide stronger, clearer protections for reproductive health care services, and increases access to those services.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7505ca9e9dfd37e9d80e0155af904e5dbc6e801aaf8ccf4a0ed60cba615b4deb",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/GM1167_.PDF",
+      "date": "2026-05-29",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-2239-2026",
+      "act": "signed",
+      "motion": "Signed into law",
+      "note": "Message of the governor to the legislature: \"on May 29, 2026, the following bill was signed into law: S.B. NO. 2239\"; Act 067. The page is signed Josh Green, M.D., Governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -396,6 +517,107 @@
       "found": 6,
       "at": "2026-11-21T20:40:10.374Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Green Hawaii \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Josh Green Hawaii governor Trump 2020 election Biden legitimately won January 6 statement",
+        "search: Josh Green Hawaii \"2020 election\" interview OR debate",
+        "search: Josh Green Hawaii lieutenant governor statement January 6 2021",
+        "opened: https://www.hawaiipublicradio.org/post/latest-state-officials-congressional-delegation-react-capitol-riot (he is not in it)",
+        "blocked: https://www.mauinews.com/news/local-news/2021/01/hawaii-leaders-condemn-anti-democratic-action/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.041Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "Remain in Mexico",
+        "Title 42",
+        "border bill",
+        "border immigration issues"
+      ],
+      "places": [
+        "search 1 \"Josh Green\" Hawaii asylum seekers border: only parole coalition release and enforcement items; no own words on border asylum rules",
+        "search 2 \"Josh Green\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": nothing on him",
+        "search 3 \"Josh Green\" \"Title 42\" border: other Greens only",
+        "search 4 \"Josh Green\" border bill OR executive order asylum 2024: other Greens only",
+        "search 5 \"Josh Green\" immigration border issues campaign: ontheissues stub and other Greens",
+        "search 6 \"Josh Green\" Governor press release OR letter asylum border: other governors only"
+      ],
+      "found": 0,
+      "at": "2026-12-23T19:15:00Z",
+      "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Josh Green governor \"voter ID\" OR \"photo ID\"",
+        "search: Josh Green governor \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Josh Green Hawaii voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://mauinow.com/2026/06/18/sb2239-automatic-voter-registration-signed-into-law/",
+        "https://news.ballotpedia.org/2024/07/11/hawaii-governor-josh-green-signs-bill-requiring-application-to-eric"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:15:31Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 11"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Green\" Hawaii governor oil gas drilling permits statement: finished",
+        "search 2 \"Josh Green\" offshore drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Josh Green\" Hawaii governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 4 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Josh Green\" Hawaii Governor candidate questionnaire library book bans: finished",
+        "9 pages listed, 7 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

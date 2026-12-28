@@ -344,6 +344,447 @@
         "fetched_at": "2026-12-03T00:27:32.995Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "4281959b5cfc24b51adc334c8f5cd84edabf1ee8b2afe308110fa923987cba01",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2025/01/07/vindman-votes-safeguard-due-process-urges-republican-house-leadership-get/",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "I look forward to putting aside partisan rhetoric and delivering improvements to the asylum system, securing our borders, and treating lawful immigrants with respect.",
+      "note": "In a statement on his vote against H.R. 29 (an ICE detention bill), he says he wants to work on improvements to the asylum system alongside border security. He gives no detail on what the improvements would be.",
+      "subjects": [
+        "asylum system improvements",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.672Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2cba90870a5a36619e954677e2ee7c2c6525d57bfb505d5a8e51360396a8f7e5",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2025/01/07/vindman-votes-safeguard-due-process-urges-republican-house-leadership-get/",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "We know our current immigration system is broken and requires comprehensive reform like the bipartisan Border Act negotiated in good faith by a group of pragmatic Senators.",
+      "note": "He names the 2024 bipartisan Senate border bill as the kind of reform he favors. That bill dealt with asylum screening, but his statement does not describe its asylum parts.",
+      "subjects": [
+        "2024 Senate border bill",
+        "asylum system improvements"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.672Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "77bc5747d82d4f1c0d81baace7ee365b3095cac0a5dc0a13c44d44fee46d071d",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2025/09/10/vindman-votes-no-on-extreme-ineffective-political-attempt-to-distract-from-high-prices/",
+      "date": "2025-09-10",
+      "date_precision": "day",
+      "passage": "I will always look for ways to support smart, effective border security. But with border crossings at an all time low, this bill does nothing to improve our immigration system or protect American families,",
+      "note": "Quoted in his office's release on his vote against H.R. 3486, which sets mandatory minimum sentences for people who re-enter the country. The release's background section lists his border priorities: enforcement technology, stronger ports of entry, a better legal immigration system and fair enforcement. Nothing on asylum.",
+      "subjects": [
+        "ports of entry",
+        "border enforcement technology",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.672Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8411602620308b782880076ba8649835d369bace67a0f1445018ee095cccec1e",
+          "sha256": "8411602620308b782880076ba8649835d369bace67a0f1445018ee095cccec1e"
+        }
+      }
+    },
+    {
+      "id": "8aaf7db7e266f233823959e8882f688545ca49691b83800f0d68a0f2a9aa7778",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2026/03/25/vindman-walkinshaw-demand-answers-on-uscis-processing-delays-affecting-ukrainians-seeking-humanitarian-parole-work-authorization-re/",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "passage": "Ukrainian families who came to the United States through the Uniting for Ukraine program followed the rules and met every requirement, and they deserve timely responses from our government,",
+      "note": "He co-led a letter to USCIS about delays in processing Ukrainian humanitarian parole and work permit requests. This concerns a legal entry route, not asylum at the border.",
+      "subjects": [
+        "humanitarian parole",
+        "legal pathways",
+        "faster decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.672Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71865fc367b13cd92f98dcb118a2c3c2ae035a9ed39f76e126310e42b58ca9ed",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 145)",
+      "note": "Voted no on passing H.R.1, the 2025 budget reconciliation bill, which includes required oil and gas lease sales and coal leasing provisions.",
+      "subjects": [
+        "required lease sales",
+        "coal leasing",
+        "Arctic refuge leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:01.927Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5302e341480643789c9a390cc6bf34d108aa1ece481b982a9bbd948a3946bda0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment (Roll 190)",
+      "note": "Voted no on the final House vote on H.R.1, which carries required oil and gas lease sales and lower drilling royalty rates.",
+      "subjects": [
+        "required lease sales",
+        "lower royalty rates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:01.927Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "6934e8149dc41313ecbafbb8fe36bd5a53c0abfb18f184f2f7c93021500d62fa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2026-02-24): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "2398cb2e006ac0d7037a8c70543e855aac65b3c4ada25a08ee352298a5c38c74",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-11",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2026-02-11): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
     }
   ],
   "searches": [
@@ -419,6 +860,117 @@
       "found": 2,
       "at": "2026-12-03T00:27:32.995Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum system improvements",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "ports of entry",
+        "legal pathways",
+        "humanitarian parole",
+        "border enforcement technology"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-12-03: a one-minute tribute to local constituents, nothing on the subject)",
+        "search 1 (name + asylum): returned his biography, Wikipedia copies and unrelated press releases; nothing by him on asylum policy",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only general policy pages and hearings; none name him",
+        "search 3 (Title 42 border): returned only general pages by others; none name him",
+        "search 4 (border bill asylum 2024): returned 2024 Senate bill material that does not name him, plus his 2025 office releases on the Jan 2025 immigration detention vote and a Sept 2025 reentry-penalties vote",
+        "search 5 (immigration issues border): returned his office's immigration releases, a campaign-rival committee release about his 2024 campaign site, and ICE facility statements",
+        "search 6 (official site only, asylum border): returned one relevant office page (Sept 2025) with no asylum wording; the site's own search for asylum returns a single page, the Jan 7 2025 release",
+        "his official House site: https://vindman.house.gov/category/immigration-and-border-security (read the full list of immigration releases 2025-2026), the Jan 2025, Sept 2025, Dec 2025, Feb 2026 and Mar 2026 releases",
+        "House Clerk roll call 23 of 2025 (https://clerk.house.gov/evs/2025/roll023.xml): read for his vote on S. 5",
+        "blocked: https://ballotpedia.org/Eugene_Vindman (HTTP 403)",
+        "congress.gov sponsorship pages not opened; no asylum bill sponsorship found through the office's immigration release list",
+        "campaign site and debate or interview videos: not reviewed, none found"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.672Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "required lease sales",
+        "oil and gas royalty rates",
+        "Arctic refuge and reserve leasing",
+        "federal coal leasing",
+        "mining on public land",
+        "utility bills (off-subject lead only)"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor one-minute speech on a local business; nothing on the subject)",
+        "search 1 oil gas drilling: nothing naming him",
+        "search 2 offshore drilling OR public lands leasing: only a third-party public-lands scorecard page, used as a lead, not cited",
+        "search 3 fracking OR coal mining: nothing in his own words; same scorecard lead",
+        "search 4 energy issues: his office pages on utility bills (https://vindman.house.gov/?p=43575 and https://vindman.house.gov/?p=43146), read, about utility costs not drilling or mining, nothing saved",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming him",
+        "search 6 official site drilling oil gas energy: returned no pages from his site; his site's own search for drilling, oil and gas, fracking, coal, offshore returned no hits",
+        "House Clerk roll call pages for H.R.1 (rolls 145 and 190), read for the votes saved",
+        "Ballotpedia: nothing on the subject",
+        "the campaign site (https://www.vindmanforcongress.com): loaded, nothing on the subject",
+        "congress.gov: not reviewed, sponsorship pages not opened",
+        "not reviewed: https://morethanjustparks.com/congressional-public-lands-score/m/va-eugene-vindman/ (only seen as a summary; it lists further public-lands mining and coal votes, which need the clerk roll pages before saving)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:01.927Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Eugene Vindman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Eugene Vindman congressman \"2020 election\" interview OR debate Biden legitimately won",
+        "search: Eugene Vindman Biden won 2020 election opponent debate OR interview",
+        "opened: https://vindman.house.gov/2025/01/06/vindman-upholds-will-people-and-peaceful-transfer-power/ (about Jan 6 attack and 2024 certification; does not state who won 2020)",
+        "opened: https://thedailyrecord.com/2026/07/22/senate-nominees-acknowledge-2020-election-results/ (does not mention him)",
+        "(he was not in office in Jan 2021; no Jan 6 2021 statement found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Eugene Vindman \"voter ID\" OR \"photo ID\"",
+        "search: Eugene Vindman \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Eugene Vindman voter ID would support sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eugene Vindman\" Virginia Congress school library books book ban: finished",
+        "13 pages listed, 12 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -731,7 +731,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:41:32.369Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6cc49bae9f9d3e331a8245e5e94b2e350ab83c02e849890b90476e65f11289cb",
+          "sha256": "6cc49bae9f9d3e331a8245e5e94b2e350ab83c02e849890b90476e65f11289cb"
+        }
       }
     },
     {
@@ -753,7 +757,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:41:32.369Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ed6f465b0b5333cf0beca54bfee56463cc3855e18e04505194636e22661f7082",
+          "sha256": "ed6f465b0b5333cf0beca54bfee56463cc3855e18e04505194636e22661f7082"
+        }
       }
     },
     {
@@ -776,7 +784,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:41:32.369Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ce2c23d7f117a0a9a0d8df9d92f687ee56a3e3934b6c016b6141115ac7b5e716",
+          "sha256": "ce2c23d7f117a0a9a0d8df9d92f687ee56a3e3934b6c016b6141115ac7b5e716"
+        }
       }
     },
     {
@@ -798,7 +810,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:41:32.369Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/590947177dc790998fb963c1149e5dcfa901ad523eb6dd71d4ad9f24bef47fb8",
+          "sha256": "590947177dc790998fb963c1149e5dcfa901ad523eb6dd71d4ad9f24bef47fb8"
+        }
       }
     },
     {
@@ -820,6 +836,270 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:41:32.369Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "772aa74e48447ef8187c919ffa0b7f61c2fbe3887eed094d682cf8cb26d9943c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4373&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4373-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-02-28, sponsor list on file",
+      "note": "prime sponsor of MN-HF-4373-2024 (introduced 2024-02-28, sponsor list on file): HF 4373 (2023-2024 Minnesota Regular Session): Book banning prohibited, public library bill of rights established, eligibility requirements modified for various library state aids, and private right of action created and attorney general enforcement provided.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-HF4373-2023",
+          "sha256": "af54ba0d6638ceee7a210128ad4b715b58d43f37c19b356f8f95a01367a9caaf"
+        }
+      }
+    },
+    {
+      "id": "7fc510f6d5dd4ccd5b8daed807599d839ff8c427b1d14d8d065840d5737678c5",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/41379",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "It does nothing to protect our elections. Rather, it undermines our democracy by creating more barriers to voting",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Named co-chair in joint statement against the SAVE Act",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6cc49bae9f9d3e331a8245e5e94b2e350ab83c02e849890b90476e65f11289cb",
+          "sha256": "6cc49bae9f9d3e331a8245e5e94b2e350ab83c02e849890b90476e65f11289cb"
+        }
+      }
+    },
+    {
+      "id": "e371e595c4df5bec10ed5a005c72e2aa30ae839c21cbfaf7593077fc6d0125d4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: yea (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ec4d1a3faf026159ede03d042920e4f453392c8a6612f762b53847c29c7729",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "yea",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: yea (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
+    },
+    {
+      "id": "8309c8598a53c40e7b464f110d62201c4b243704806b09ce17fc2d30ace99a7c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-366-2023 (Open States sponsor list): Reproductive health care; health records release limited, health-related licensing board acts prohibited, background study disqualification prohibited, judgement enforcement prevented, subpoena enforcement restricted, lawsuit cause of action created, and extradition of persons charged in another state prohibited..",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1a38f2d89e85032d6c99f1ac2c41559fe011172552fcc1f43e9fbc4b9a2ff45",
+      "kind": "record",
+      "url": "https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "We have seen Donald Trump incite an insurrection on January 6, pardon the violent convicted criminals who attempted to overturn a free and fair election, pressure elected officials in Georgia to illegally ‘find’ him more votes after losing the 2020 election, fire cybersecurity workers who safeguard our elections, and be convicted of 34 felony counts for misusing campaign funds to illegally influence the 2016 election.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, March 26, 2025",
+      "note": "Joint statement of three legislators, each named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/173d6db3622fe3f360290ff85c009f4afde64556c9a6b9e592a335da6e91e972",
+          "sha256": "173d6db3622fe3f360290ff85c009f4afde64556c9a6b9e592a335da6e91e972"
+        }
+      }
+    },
+    {
+      "id": "c6dab82d5cccddaf2d090d2be6809ce8104747cc85e1a2fe34862262e56a47ed",
+      "kind": "record",
+      "url": "https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Four years ago, the country watched in shock as then-President Trump and his allies incited a violent insurrection at our nation’s Capitol with the goal of overturning an election that he lost.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, January 6, 2025",
+      "note": "Joint statement of the leaders of a caucus.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f8db0a1e696f0d1959c33b525f661096f011473f06b02245573c6e0ac8a5d835",
+      "kind": "own-words",
+      "url": "https://ccxmedia.org/news/newsmakers-rep-frazier-calls-book-ban-legislation-a-net-positive",
+      "date": "2024-05-26",
+      "date_precision": "day",
+      "passage": "It’s about putting a process in place. Each school district will have to have a policy in place to evaluate and determine which types of materials and books that we have in public libraries.",
+      "note": "CCX Media Newsmakers interview, as state representative, about the 2024 school library materials bill.",
+      "subjects": [
+        "school library books",
+        "reviewing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:33.383Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b7b66b645fb176e9e841a27dcc268297e3c0144d049710b0326898d5bb3c748",
+      "kind": "own-words",
+      "url": "https://ccxmedia.org/news/newsmakers-rep-frazier-calls-book-ban-legislation-a-net-positive",
+      "date": "2024-05-26",
+      "date_precision": "day",
+      "passage": "We have not taken away the ability of parents to come in and say, ‘hey, I think these materials and this curriculum is not ok for my kid, I would like the district to review it.’ That process will still be in place, but we will have some uniformity around the process.",
+      "note": "CCX Media Newsmakers interview, as state representative, about parents asking for review of school materials.",
+      "subjects": [
+        "parents' say",
+        "reviewing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:33.383Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70f529142b4cd103a0c0c77de29f97d753f1a15531b121a872f6cb4d7bd365ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Repassage, as amended by Conference,",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN House, Repassage, as amended by Conference,, 2024-05-15: yea (tally 68–59); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -846,6 +1126,160 @@
       "found": 5,
       "at": "2026-12-03T23:41:32.369Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily",
+        "https://www.house.mn.gov/members/profile/news/15548/41379",
+        "https://www.house.mn.gov/members/profile/news/15548/41381",
+        "https://www.house.mn.gov/members/profile/news/15548/40457",
+        "https://www.house.mn.gov/members/profile/news/15552/40456",
+        "https://www.house.mn.gov/members/profile/news/15548/39836",
+        "https://www.house.mn.gov/members/profile/news/15548/41531",
+        "https://www.house.mn.gov/members/Profile/News/15548/41381",
+        "https://www.startribune.com/minnesota-critics-see-new-hurdles-to-voting-in-us-house-measure/601328822",
+        "https://www.cbsnews.com/minnesota/news/minnesota-save-act-steve-simon-tom-emmer",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/",
+        "https://www.house.mn.gov/members/profile/news/15398/41208",
+        "https://www.house.mn.gov/members/profile/news/15548/40347",
+        "https://www.house.mn.gov/members/profile/news/15548/40840",
+        "https://www.house.mn.gov/members/Profile/News/15548/41176",
+        "https://www.house.mn.gov/members/profile/news/15552/41175",
+        "https://www.house.mn.gov/members/profile/news/15552/40831",
+        "https://www.house.mn.gov/members/Profile/News/15552/41533",
+        "https://www.house.mn.gov/members/Profile/News/15576/41417",
+        "https://www.house.mn.gov/Caucus/View/DFL/40820"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cedrick Frazier\" Minnesota state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+        "opened by script: https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cedrick Frazier\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Cedrick Frazier\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Cedrick Frazier\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 15 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cedrick Frazier\" Minnesota state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cedrick Frazier\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54785/race/12340/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54785/race/12200/election/801 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

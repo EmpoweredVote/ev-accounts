@@ -822,6 +822,855 @@
           "sha256": "f02ab301f9938630dc98c3bdbe436c2aebb80b0a565e436b7f3b2ec3e5cd3b9c"
         }
       }
+    },
+    {
+      "id": "93d9bedad1ed0fde87f7eeb360448809323050540125c214e65dc1e21cfaa4ad",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "a7e456d4afe3f994ff26cc647afaef6093431a33e57a05292d76ce7e29f86344",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (64-Y 34-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (64-Y 34-N), 2020-02-04: yea (tally 64–34); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "90308548f43d2563e504b208c3cc96b58d794af84b5e76f44bbfcb7df49b19cc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (60-Y 37-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (60-Y 37-N), 2020-02-26: yea (tally 60–37); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "43e91b2bccddcccae0f8d827357e6e35a84a79d7c7f29caef7f532a1fd0fee35",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2020-02-11: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "27c9272fe33214acfd20db067deaa82eee2a0471febe0e302974eb21454b70d5",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (53-Y 46-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (53-Y 46-N), 2020-03-07: yea (tally 53–46); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "fee2b83688f3530beb6e6e484f301bad5c81870e6224c7a21c297de2f52dcb2d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-03-02: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "25c8a828fbf0646680d645884035ff6e4f18b4b214fce733a2c98a93559b825f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "4237e5e3e6d64dfab0a4a289e3a04c9bfdcb78174b99b94967ae3727c2e3d723",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-02-24: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "nay",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: nay (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "f2a503d8d1c405e2b772da95c81d8a1ce5cba66c01e41bbb923051817dcb554b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Read third time and passed House (64-Y 35-N 0-A), 2026-01-29: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "de23f2985f5b9d09dd2e46c6c9e2f18cb4ea7e23b55d004e518bbe456a4fdb3e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "yea",
+      "motion": "Passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House (64-Y 35-N 0-A), 2026-02-02: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "f0c90a3b388a49aa88c7671957a3950663884b0995b47758922b42e89165be7d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-13: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2bd5930aa8f772b9796436b87e93dfa753c31be734f1d3fc1a2981faf22afe8a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ff68dc0a658bdb22e9766b67d13ec9b1ea0e131806ab438d140e51cad9ddf6c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-20: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b566374dbb24b2aea81b18da342ae6c670d6fe1a7c7f6f2e074c12a21ed242d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+HB1231",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1231-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of VA-HB-1231-2018 (LegiScan sponsor list): Abortion; a pregnant person has a fundamental right to obtain..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-1231-2018/VA-HB-1231-2018.introduced.txt",
+          "sha256": "e19eca1f4d39c2251611cf906f41831c65b441436cdd4b991b9731c7c4ffb66e"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.207Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "21f8f825a784f3106e65e6a1156a5ed3c71fee5ff3e363ce9e42f2ba67abc6c9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE #2 (74-Y 23-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE #2 (74-Y 23-N 1-A), 2016-02-19: nay (tally 74–23); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "6742fbc09b58cea3c0af1c4adfc77441500f25d4a47a383b1d1457d588027ea0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: ADOPTION (70-Y 24-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: ADOPTION (70-Y 24-N 1-A), 2016-03-02: nay (tally 70–24); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "bceb131cd6ce63ac0170975879348b884ebc184d96cff5355f13960c7bba908d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-04-20",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: OVERRIDE GOVERNOR'S VETO (68-Y 30-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: OVERRIDE GOVERNOR'S VETO (68-Y 30-N 1-A), 2016-04-20: nay (tally 68–30); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "84b4ee6277a321b5c7a77e8df148d06cc238cd18503375e2d970a3f40597d8be",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+SB1470",
+      "date": "2017-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1470-2017",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (68-Y 29-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (68-Y 29-N 1-A), 2017-02-15: nay (tally 68–29); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1470-2017.engrossed.txt",
+          "sha256": "43572eda65b6d13f26ed39c87186d3fa7cf49507de7e17bee43514a1311ee1c1"
+        }
+      }
+    },
+    {
+      "id": "ee589010fe92329b9dd953831186f7a1dc6cdce9b592b38c3146d5be63475c1e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+SB44",
+      "date": "2016-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-44-2016",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (74-Y 25-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (74-Y 25-N 1-A), 2016-02-24: nay (tally 74–25); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-44-2016.enrolled.txt",
+          "sha256": "91fc4e07299b20bf207c42bef0f4e5a6b86fc89bfeb0adcc2b8321fc18138c74"
+        }
+      }
+    },
+    {
+      "id": "411d7249d8c5a1684552a2bc2659dbb65953f689c1de1356076d8e798a6c06d3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB378",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-378-2018",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (58-Y 41-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (58-Y 41-N), 2018-02-28: nay (tally 58–41); census gate: none.",
+      "subjects": [
+        "Amends and reenacts the coalfield employment enhancement tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-378-2018.comm-sub.txt",
+          "sha256": "5133aafdfc6ce6a1559a168d24bd0589dc2efc44d67b1d6d889fa18def11c335"
+        }
+      }
+    },
+    {
+      "id": "93b0dea261c14253f22a5180a895216897b28e0f805b83bf429d22709f26a693",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2334",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2334-2023",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (73-Y 26-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (73-Y 26-N), 2023-01-31: nay (tally 73–26); census gate: none.",
+      "subjects": [
+        "Extends the sales tax exemption for oil and gas drilling equipment and supplies to 2024"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T22:14:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2334-2023.introduced.txt",
+          "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
+        }
+      }
+    },
+    {
+      "id": "3df1c2befff7728fed464a021fad946c7a318667a6878efee23682fda8fcf4f8",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1165",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1165-2019",
+      "act": "yea",
+      "motion": "House: VOTE: PASSAGE (81-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (81-Y 17-N), 2019-02-13: yea (tally 81–17); census gate: none.",
+      "subjects": [
+        "Extends the end date of the local gas severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1165-2019.introduced.txt",
+          "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
+        }
+      }
+    },
+    {
+      "id": "6a0d5360d61eee8cc14402ec86480f3788d3090e324f32545b14dfdac63df86c",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/945208",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "House: VOTE: Adoption (54-Y 44-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session SB65, roll call 945208 (House, 2020-03-05, \"House: VOTE: Adoption (54-Y 44-N)\"): Paul Krizek voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab59ad626a475f7f89980a1f92fd5ffb98ac55cbfa16a5e699bae86c1c0ad21d",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/936485",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (56-Y 44-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session SB65, roll call 936485 (House, 2020-02-26, \"House: VOTE: Passage (56-Y 44-N)\"): Paul Krizek voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07a317240a9d18b6a56d65cea30edc7fc264a73a3c76eb11d930b14ca2bcc0f6",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB19/id/920036",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-19-2020",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (57-Y 43-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session HB19, roll call 920036 (House, 2020-02-11, \"House: VOTE: Passage (57-Y 43-N)\"): Paul Krizek voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4583db890f18357145a773fc0d48ef82cabfe75e4b50487e7fe3a43bbdbd0f13",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/bill/HB1904/2017",
+      "date": "2017-01-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1904-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan VA 2017 Regular Session HB1904: Paul Krizek is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "669ee4e7bedfe7f28cf695d3774321f8afa7c5e8f18ebf99fe3cb9efd51514fd",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/bill/HB1079/2018",
+      "date": "2018-01-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1079-2018",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan VA 2018 Regular Session HB1079: Paul Krizek is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c22e59a4a52d230f3da535814a1c55f96e21a8b075e14f366a5fe82c8dc43b49",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2025/06/2025-Offshore-Oil-RFI-Letter-NCEL-Final.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We therefore respectfully request that no new lease sales in the 27 OCS Planning Areas are included in the 11th National OCS Program.",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Bureau of Ocean Energy Management on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 107 named in the letter. It asks that the next federal offshore program hold no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f",
+          "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
+        }
+      }
     }
   ],
   "searches": [
@@ -876,6 +1725,65 @@
       "found": 4,
       "at": "2026-10-28T17:58:27.790Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.207Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Paul Krizek\" Virginia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Krizek\" Virginia state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Krizek\" Virginia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/26794/race/18943/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26794/race/6547/election/848 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26794/race/6547/election/711 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26794/race/4416/election/344 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

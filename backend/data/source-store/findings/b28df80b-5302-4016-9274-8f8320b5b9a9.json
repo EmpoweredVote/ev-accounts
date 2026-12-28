@@ -934,6 +934,1251 @@
           "sha256": "6ac3412f9e51329fa293af248b4527bc8588c4c65705448fa8a2b6c5e1e46734"
         }
       }
+    },
+    {
+      "id": "5c8f4cc8b792758295ac564777fc124b4d34fcb89d4346c3f7190f146ab44304",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-25",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-04-25): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "e638f94772dd9428aba1f8b0d38880d920b97730bb39556d480ae7374ebdd1ea",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-04-26",
+      "note": "prime sponsor of US-HR-2839-2021 (introduced 2021-04-26): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
+    },
+    {
+      "id": "e85cc307c77defb4e48f9a1910a26643d001a1bc5ffe11b966898b0b80b0745e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-21",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2026-01-21): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: nay (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "4cca2ccfd46227be02d838f59ae616c1257522f6443d549bf0a9b6afa5dd726f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: nay (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6f90324bcb4b4624f27ebe2964e0c9b603886b3db65eab48ade207ec7a47d7d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: yea (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "6a3b825659acf81f93e42b088eae25cb50ec95dc234786970125d404e112b81f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: nay (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "c9a3c652a44018718e080de8c463de75c232b2f8b2301fce32e73fb2dd4ff063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4239-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-03",
+      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-03): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "subjects": [
+        "Requires approved offshore lease sales to be held",
+        "Drops BLM drilling permits for certain operations on non-federal surface",
+        "Limits the president's power to withdraw offshore areas from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
+          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+        }
+      }
+    },
+    {
+      "id": "65cea183c5317bf47841a9d1cfd2d0f5a158780098e2f24186bc70a89607bd46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2596",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2596-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-23",
+      "note": "co sponsor of US-HR-2596-2017 (cosponsor 2017-05-23): HR 2596 (115th Congress): Castner Range National Monument Act.",
+      "subjects": [
+        "Withdraws federal land in a new national monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2596-2017.introduced.txt",
+          "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
+        }
+      }
+    },
+    {
+      "id": "0280d267a78f22b94a9317eee3b281fbf173d3039de15bb8167dfcb21ca4f005",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1559",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1559-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-10",
+      "note": "co sponsor of US-HR-1559-2023 (cosponsor 2023-03-10): HR 1559 (118th Congress): More Energy More Jobs Act of 2023.",
+      "subjects": [
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Sets a deadline for offshore permits and requires approval unless there are clear grounds for denial"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1559-2023.introduced.txt",
+          "sha256": "10970f5e70e5d4bcdc5a27fd8ccac289bafc3bccbe31a7c5ae1cc43b900d359d"
+        }
+      }
+    },
+    {
+      "id": "82cfd75132d11983f72128cb7c4919545a11d7e458fa5cecbfb8f9635693edd6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1325",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1325-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-25",
+      "note": "co sponsor of US-HR-1325-2021 (cosponsor 2021-02-25): HR 1325 (117th Congress): More Energy More Jobs Act of 2021.",
+      "subjects": [
+        "Requires at least two region-wide Gulf of Mexico lease sales each year",
+        "Sets a 75-day limit on offshore permit decisions and favors approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1325-2021.introduced.txt",
+          "sha256": "1c41b7786f0f6ab5ee3f40b47f01fba5606170076d001dc2247fe15af3259e01"
+        }
+      }
+    },
+    {
+      "id": "08cbc5d24dc0abb643ca894f7bcfa908518d2933c3ae09de0b0262c1ef912df6",
+      "kind": "own-words",
+      "url": "https://www.npr.org/transcripts/1159607150",
+      "date": "2023-02-26",
+      "date_precision": "day",
+      "passage": "In other words, they're saying, you come in through a port of entry or through the app, and do it in an orderly process. If you come in between a port of entry, you don't ask for asylum in another country - and keep in mind, Michel, is the United States the only place that you can ask for asylum?",
+      "note": "Radio interview (NPR transcript). He backs the proposed rule that presumes people ineligible for asylum if they cross between ports of entry or skip seeking protection in a country they passed through, and asks whether the US is the only place to ask.",
+      "subjects": [
+        "asylum bar for crossing between ports of entry",
+        "asylum bar for not seeking protection in another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba",
+          "sha256": "5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba"
+        }
+      }
+    },
+    {
+      "id": "e6996f9d8814a0475a4643f8c48d2a72e7f4ceb1189ae259534fda3840a58622",
+      "kind": "own-words",
+      "url": "https://www.npr.org/transcripts/1159607150",
+      "date": "2023-02-26",
+      "date_precision": "day",
+      "passage": "What I'm saying is, yes, they can come in. And under the proposed rule, there is an exception where if you don't - if you feel that there's immediate danger to you - rape, assault, human trafficking or whatever the case - there is an exception where you can just come in. But otherwise, we're going to ask you to follow a orderly process.",
+      "note": "Same interview. He describes the proposed rule's exception for people in immediate danger and says everyone else would be asked to use an orderly process.",
+      "subjects": [
+        "asylum bar for crossing between ports of entry",
+        "exception for immediate danger"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba",
+          "sha256": "5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba"
+        }
+      }
+    },
+    {
+      "id": "2d3bbbc88ecfe9a0482ea8d5e48cd97ed253441a04ae87a3c7b7b4e5d4fc3e95",
+      "kind": "own-words",
+      "url": "https://www.npr.org/transcripts/1159607150",
+      "date": "2023-02-26",
+      "date_precision": "day",
+      "passage": "So if the countries are not going to take them, then I think we need to figure out how we can try to help those folks but still screen every person that comes in to make sure that there are no reasons for keeping them out.",
+      "note": "Same interview. On people from countries that will not take returns, he says to help them but still screen each person arriving.",
+      "subjects": [
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba",
+          "sha256": "5060edf771ddcb0da8ca62b2ba1a397b3cb236de9ddb72c3e3706865b39438ba"
+        }
+      }
+    },
+    {
+      "id": "2f8888693de3e3c11836798fab2885bd55cdd5db5150dbcd10b62f5496388af7",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2023/11/28/cuellar-we-can-do-safe-remain-in-mexico-policy-right-now-people-just-get-released-on-honor-system/amp/",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "So, yeah, we can have a safe stay in Mexico process. Because, again, look, if you've got 8,000 people that are trying to cross a day, but you can only process 500 of them, what happens to the other 7,500 people? They are just put on an honor system and they're sent off into the interior.",
+      "note": "Quoted by a news site from a Bloomberg TV interview. He says a safe stay-in-Mexico process is possible, with UN refugee agency help on security, and objects that people beyond processing capacity are released into the interior.",
+      "subjects": [
+        "waiting in Mexico",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/602eeda4ece45661eaa1c9fb7ee6ed65b449c327a86c78ae0846b9b1b2bebc6e",
+          "sha256": "602eeda4ece45661eaa1c9fb7ee6ed65b449c327a86c78ae0846b9b1b2bebc6e"
+        }
+      }
+    },
+    {
+      "id": "d3c7983d62ce9cc29a325f3cb43416ee7434655c13ab0ab452b1114caf5c8be1",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2023/11/28/cuellar-we-can-do-safe-remain-in-mexico-policy-right-now-people-just-get-released-on-honor-system/amp/",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "And, at the end of the day, once they go before an immigration judge at the end of four or five years, you're going to find out that most of them don't qualify under the persecution by a state based on the five reasons why you're allowed under asylum. Most of them are coming in for economic reasons, and, as you know, economic reasons [don't] provide you an asylum relief.",
+      "note": "Same Bloomberg TV interview as quoted by the news site. He says most people reaching an immigration judge after years will not qualify for asylum, since most come for economic reasons.",
+      "subjects": [
+        "faster asylum decisions",
+        "asylum eligibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/602eeda4ece45661eaa1c9fb7ee6ed65b449c327a86c78ae0846b9b1b2bebc6e",
+          "sha256": "602eeda4ece45661eaa1c9fb7ee6ed65b449c327a86c78ae0846b9b1b2bebc6e"
+        }
+      }
+    },
+    {
+      "id": "263e1c83a42cb47194afc91e4d5311ba93dc53f0c57c3419d1663f90414769c6",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/03/12/henry-cuellar-democrats-senate-border-bill/",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "\"We do know that in both political parties, there are some folks that don't support the whole thing,\" Cuellar said. \"But I think somewhere in the middle, you got about 80% of Democrats and Republicans who want to get it done, and I think if they would put the Senate bill on the floor, we would get it passed.\"",
+      "note": "Texas Tribune quotes him urging a House floor vote on the bipartisan Senate border bill. The story says that bill would close crossings between ports of entry at set daily numbers and give federal agents rather than judges more power over asylum claims at the border. He co-chairs a border security task force pushing the bill.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "Senate border deal asylum changes",
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b8f6015d7ebb2ac8312eda84fa171e252f11c82ffaa3b2cd949ad3532f6b3071",
+      "kind": "own-words",
+      "url": "https://cuellar.house.gov/UploadedFiles/FY22_Policy_Paper__Migrant_Influx_Preparedness.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "The analysis will address the infrastructure, staffing, and other resource requirements needed to ensure the safe, humane, and orderly processing of single adults and families who present at ports of entry and make a lawful claim of fear or asylum.",
+      "note": "His official site policy paper on FY22 homeland security funding he secured: $500,000 for a study of asylum processing capacity at land ports of entry.",
+      "subjects": [
+        "asylum processing at ports of entry",
+        "more legal ways or appointments"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0219b7a0bec6bc29f68bb43c537cc0a0e8bae1eef1f2803f679833c704262c35",
+          "sha256": "0219b7a0bec6bc29f68bb43c537cc0a0e8bae1eef1f2803f679833c704262c35"
+        }
+      }
+    },
+    {
+      "id": "ad9ffb459ec72770e84a5b96a25337bebebe23a54e8436eb4d8890cda8bdeb96",
+      "kind": "record",
+      "url": "https://www.cornyn.senate.gov/news/cornyn-manchin-cuellar-gonzales-urge-biden-administration-to-extend-title-42",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Joint letter to the President urging extension of the Title 42 order past December 21, 2022",
+      "note": "He signed a joint letter with two senators and another House member asking the President to extend the CDC Title 42 order, which let border officers turn people away, beyond its deadline. Release is on a senator's site.",
+      "subjects": [
+        "Title 42 asylum pause",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.780Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d349fa170b9c4b92ec893513845127cd4628148bdb66393093f21e8cf4bb2784",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/gonzalez-cuellar-allred-release-joint-statement-after-latest-house-republican",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "passage": "In the face of that crisis, Senate Republicans rejected the opportunity to pass a bipartisan compromise that would help fix our broken immigration system, all in the name of petty politics. This crisis is directly affecting Texans and our border communities, and the time for resolutions has passed. We call on House Republicans and Speaker Johnson to bring the bipartisan compromise to the House floor for a vote.",
+      "note": "Joint statement issued in the names of Cuellar and two other House members, hosted on a co-signer's House site. It calls for a House floor vote on the Senate-negotiated bipartisan border compromise. It does not mention asylum terms directly.",
+      "subjects": [
+        "Senate border bill",
+        "support for bipartisan border deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:40.594Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5829fab7d1adb84545ae08ae8ac9ca7ae9790e1119e6b74357d4e35fc08be0e2",
+      "kind": "own-words",
+      "url": "https://ksat.com/news/local/2020/11/07/texas-politicians-celebrities-react-to-joe-biden-kamala-harris-winning-presidential-election",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Henry Cuellar released the following statement following Biden and Harris' win:\"Congratulations to President-elect Joe Biden and Vice President-elect Kamala Harris on winning this hard-fought race!",
+      "note": "Cuellar's statement as published by KSAT, San Antonio. Says Biden and Harris won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/280427ccce4832d0870cecb9691ca9009dca354d89b67a5020e5d905e6627007",
+          "sha256": "280427ccce4832d0870cecb9691ca9009dca354d89b67a5020e5d905e6627007"
+        }
+      }
+    },
+    {
+      "id": "c78cba7161efce242da43e9c811efa9e09b8096704be8c6a908284ba755c79cc",
+      "kind": "own-words",
+      "url": "https://www.sacurrent.com/the-daily/archives/2021/01/06/us-rep-henry-cuellar-of-texas-warns-election-subversion-by-ted-cruz-and-others-will-backfire",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“To say all these other elections were fine, except the presidential election just doesn’t make sense.”Stay on top of San Antonio news and views.",
+      "note": "Cuellar quoted by San Antonio Current on objections to electors; he also said 'They were elected using the same ballots, the same voting machines, the same scanners, the same election officials,'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3a03c00b254a776468af15e7f73bedb7ef11542f858f7fe98f674229619a5517",
+          "sha256": "3a03c00b254a776468af15e7f73bedb7ef11542f858f7fe98f674229619a5517"
+        }
+      }
+    },
+    {
+      "id": "95493957daebcd56a1e9f2bdd8775a354faa9eff68cbcc0688931b5ccc685607",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Cuellar voted Nay on the Arizona objection.",
+      "note": "House Clerk roll call: Cuellar voted Nay on the Arizona objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58021a23b2cc234d03e649ec68aa683e148c518b0d9ff74c477e1c9af5c73019",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Cuellar voted Nay on the Pennsylvania objection.",
+      "note": "House Clerk roll call: Cuellar voted Nay on the Pennsylvania objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34241eb0018c3e471ae6b86cd90c1f65e323292eb952569e7cea7a2af092b5ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/21/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Biden won the 2020 Presidential election with more than 81 million votes and defeated President Trump 306–232 in the Electoral College, a margin pronounced to be a “landslide” by President Trump when he won by the same Electoral College numbers in 2016, but President Trump never accepted these election results as legitimate and waged a protracted campaign of propaganda and coercive pressure in the Federal and State courts, in the state legislatures, with Secretaries of State, and in Congress to nullify and overturn these results and replace them with fraudulent and fabricated numbers;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 21, 117th Congress: Calling on Vice President Michael R. Pence to convene and mobilize the principal officers of the executive departments of the Cabinet to activate section 4 of the 25th Amendment to declare President Donald J. Trump incapable of executing the duties of his office and to immediately exercise powers as acting President.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3122ba797ec9455617ebe1b78b3be68d0b1611efdbc564308dd60d237efccb4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: yea (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b714be66b40f75969b858b6a784a5f9f919e517785c1894542af7111e1dd152",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: yea (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b78dec072bdcc4e3e113c1994de4a5fdf4c2b28485185ac39c9d982425fa7473",
+      "kind": "own-words",
+      "url": "https://www.whro.org/national-news/2023-02-26/congressman-henry-cuellar-says-biden-s-rule-to-restrict-asylum-is-reasonable",
+      "date": "2023-02-26",
+      "date_precision": "day",
+      "passage": "I know some of the immigration groups are saying, \"Oh, it's a Trump-like rule.\" No, Trump wanted to ban people from coming in. All this is asking is that it would be an unlawful pathway to get into the U.S. People can still ask for asylum to come in.",
+      "note": "NPR All Things Considered interview, edited by NPR for length and clarity, on the proposed 2023 asylum rule; U.S. Representative",
+      "subjects": [
+        "2023 asylum rule",
+        "Asylum eligibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ea4e5ff3afc631fb21802a30b756a77ba089f9195190640c23c62647264636d3",
+          "sha256": "ea4e5ff3afc631fb21802a30b756a77ba089f9195190640c23c62647264636d3"
+        }
+      }
+    },
+    {
+      "id": "0a0abe3d6fd0522d67c42648af88e2104f45033715f8fef2d500d88a82e315e6",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2021/09/22/henry-cuellar-michael-mccaul-border/?campaign=814407",
+      "date": "2021-09-22",
+      "date_precision": "day",
+      "passage": "What does the asylum law call for? Does it cover a political assassination? Does it cover an earthquake? No. It’s got to be a persecution based on certain factors by the state,",
+      "note": "Texas Tribune report on remarks about whether Haitians arriving at Del Rio qualify for asylum; U.S. Representative",
+      "subjects": [
+        "Asylum eligibility",
+        "Haitian migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1e23414b2984bb265c7d110919a00fda17ab9e8e68ec217a6a943b50ec9fea77",
+          "sha256": "1e23414b2984bb265c7d110919a00fda17ab9e8e68ec217a6a943b50ec9fea77"
+        }
+      }
+    },
+    {
+      "id": "e6a6b11cee37b802f447bc99084583cecba445a9c29e92aa821280c5482db302",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2021/09/22/henry-cuellar-michael-mccaul-border/?campaign=814407",
+      "date": "2021-09-22",
+      "date_precision": "day",
+      "passage": "It doesn’t even cover violence.",
+      "note": "Texas Tribune report, continuing the remarks on what asylum law covers; U.S. Representative",
+      "subjects": [
+        "Asylum eligibility",
+        "Haitian migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1e23414b2984bb265c7d110919a00fda17ab9e8e68ec217a6a943b50ec9fea77",
+          "sha256": "1e23414b2984bb265c7d110919a00fda17ab9e8e68ec217a6a943b50ec9fea77"
+        }
+      }
+    },
+    {
+      "id": "c4206db901d7dc9d9c910bd4ff874d49614cf04c9f9dbd3af8ab78a00511b648",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/662",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-662-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-662-2025 (cosponsor 2025-01-23): HR 662 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-662-2025.introduced.txt",
+          "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
+        }
+      }
+    },
+    {
+      "id": "540c68924e1f3f6a2a934c1a42649ce5ea52b22bfaf81b03c917c42b09562302",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=8444",
+      "date": "2020-09-23",
+      "date_precision": "day",
+      "passage": "We are fortunate that we are able to obtain natural resources in an environmentally safe way so we can create jobs, generate revenue and contribute mightily to our state and nation’s economic security and energy independence.",
+      "note": "Quoted at a Texas Oil & Gas Association virtual summit on Eagle Ford and Laredo oil and gas, as U.S. Representative.",
+      "subjects": [
+        "oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/57100c22e462526ea47d346ade81cc2e866d7e0586981ada5648afec88f487ba",
+          "sha256": "57100c22e462526ea47d346ade81cc2e866d7e0586981ada5648afec88f487ba"
+        }
+      }
+    },
+    {
+      "id": "28693902f48232f701520ea9606939e38340ab439566202451a6dee3c25d0ab8",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=8444",
+      "date": "2020-09-23",
+      "date_precision": "day",
+      "passage": "The oil and natural gas industry is a driving force of opportunity in Texas and the Eagle Ford region,",
+      "note": "Quoted at a Texas Oil & Gas Association virtual summit on Eagle Ford and Laredo oil and gas, as U.S. Representative.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/57100c22e462526ea47d346ade81cc2e866d7e0586981ada5648afec88f487ba",
+          "sha256": "57100c22e462526ea47d346ade81cc2e866d7e0586981ada5648afec88f487ba"
+        }
+      }
     }
   ],
   "searches": [
@@ -971,6 +2216,129 @@
       "found": 7,
       "at": "2026-10-31T00:15:18.731Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar for crossing between ports of entry",
+        "asylum bar for not seeking protection in another country",
+        "waiting in Mexico",
+        "Title 42 asylum pause",
+        "asylum processing at ports of entry",
+        "faster asylum decisions",
+        "more immigration judges",
+        "Senate border deal asylum changes",
+        "stricter asylum screening"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (\"Henry Cuellar\" asylum): returned a 2023 radio interview on the asylum rule, his own FY22 policy papers, a 2019 bipartisan bill release, and news stories quoting him",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned a 2019 fact sheet on his site, a 2021 conference story, a 2023 interview clip on a safe stay-in-Mexico process, and a 2022 TV story",
+        "search 3 (Title 42 border): returned a Dec 2022 joint letter urging an extension, several TV and newspaper stories on him asking to keep it",
+        "search 4 (border bill asylum 2024): returned a March 2024 news story on his border task force and the Senate border deal, and the House asylum-reform bill pages (H.R. 3602)",
+        "search 5 (immigration issues border): returned news stories and interviews on his border positions 2021-2026; no campaign issue page surfaced",
+        "search 6 (site:cuellar.house.gov asylum border): returned FY22 policy papers on his official site, including asylum processing at ports of entry",
+        "his official site https://cuellar.house.gov/ (home page loads; read the FY22 migrant influx policy paper PDF)",
+        "congress.gov member page: blocked: https://www.congress.gov/member/henry-cuellar/C001063 (403); sponsorships taken from the on-file list",
+        "Ballotpedia: blocked: https://ballotpedia.org/Henry_Cuellar (returned a challenge page, no content)",
+        "not reviewed: Fox News, Washington Times and PBS interview pages on Title 42 and the border (video or heavy script pages; leads only)"
+      ],
+      "found": 8,
+      "at": "2026-12-22T23:30:19.780Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims at the border",
+        "Senate border bill",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Henry Cuellar\" asylum: mostly 2021-2023 items (NPR 2023-02, Breitbart 2023-11, policy papers) already on file or too old for the cutoff; nothing new dated on or after 2023-07-05 on who may ask for asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: 2019 office brief, 2021-2022 news; all before the cutoff",
+        "search 3 Title 42 border: 2021-2023 news and letters; all before the cutoff; the Fox 2022 story quoted him on Title 42 only, nothing on asylum",
+        "search 4 border bill asylum 2024: found the 2024-03-13 joint statement on the Senate border compromise (saved); the Texas Tribune 2024-03 story is already on file; nothing tying him to a stated view on the compromise's asylum terms",
+        "search 5 immigration issues border: 2026 news (March 2026 story quotes him on law and order and legal immigration, no asylum words); 2025 Fox story has no Cuellar words on asylum",
+        "search 6 site:cuellar.house.gov asylum border: only 2021-2022 policy papers (older than the cutoff, one already on file)",
+        "official site https://cuellar.house.gov/: opened, its search showed nothing on asylum; https://cuellar.house.gov/border returned 404",
+        "an extra search on the June 2024 order, the 2025 proclamation and related terms: no statement by him found",
+        "congress.gov, Ballotpedia and the other URL-pattern pages: not opened; the three sponsorships on file were not re-collected",
+        "https://www.aol.com/articles/cuellar-rejects-welcome-mat-border-130836314.html: blocked (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:52:40.594Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Henry Cuellar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Henry Cuellar statement Biden Harris won 2020 election decisively",
+        "opened: https://www.sacurrent.com/the-daily/archives/2021/01/06/us-rep-henry-cuellar-of-texas-warns-election-subversion-by-ted-cruz-and-others-will-backfire",
+        "opened: https://ksat.com/news/local/2020/11/07/texas-politicians-celebrities-react-to-joe-biden-kamala-harris-winning-presidential-election",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://cuellar.house.gov/news/documentquery.aspx?Page=66 (release not on page)",
+        "blocked: https://votesmart.org/public-statement/1499098/rep-cuellar-i-will-vote-to-certify-the-electoral-college (404)",
+        "blocked: https://votesmart.org/public-statement/1499097/rep-cuellars-statement-on-continuation-of-the-joint-session-of-congress (404)",
+        "not run separately: Jan 6 and interview/debate queries"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.268Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Henry Cuellar\" Texas Congress oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Henry Cuellar\" Texas Congress school library books book ban: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

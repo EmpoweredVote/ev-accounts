@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-8678-2022",
+  "scope": "federal",
+  "title": "HR 8678 (117th Congress): American Energy is Global Security Act of 2022",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/8678",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/hr/BILLS-117hr8678ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "117 HR 8678 IH: American Energy is Global Security Act of 2022 U.S. House of Representatives 2022-08-05 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I117th CONGRESS2d SessionH. R. 8678IN THE HOUSE OF REPRESENTATIVESAugust 5, 2022Ms. Tenney introduced the following bill; which was referred to the Committee on Energy and CommerceA BILLTo direct the Secretary of Energy to restrict certain grants to any State that has in effect a law prohibiting hydraulic fracturing within such State, and for other purposes. 1.Short titleThis Act may be cited as the American Energy is Global Security Act of 2022. 2.Prohibition on hydraulic fracturingSection 545(c) of the Energy Independence and Security Act of 2007 (42 U.S.C. 17155) is amended by adding at the end the following: (6)IneligibilityA State may not be eligible for a grant under the program if such State establishes or continues to enforce a prohibition of hydraulic fracturing, as defined in section 60.5430a of title 40, Code of Federal Regulations (or any successor regulation), within such State..",
+  "sponsors": [
+    {
+      "name": "Claudia Tenney",
+      "politician_id": "e1d8c7bb-cde0-4ec5-8863-0b8ce838cb57",
+      "role": "prime",
+      "version": "introduced 2022-08-05"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:33:16.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8678-2022.introduced.txt",
+      "sha256": "5acbc5682cc7c60b0094087ca06bf8fea6a5e9d71ff74f21d75aea02987ea07a"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "politician_id": "9399f6ca-53a0-41ce-875f-0a9c19c8437c",
+  "findings": [
+    {
+      "id": "5699ea73f08a67b05dafac3a09ba4d42bee2e196cae4a239a65f5cd1a1917beb",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/1189457.pdf",
+      "date": "2024-10-02",
+      "date_precision": "day",
+      "instrument_id": "UT-WEBER-8250-2024",
+      "act": "yea",
+      "motion": "Motion to approve new Policy 8250 on first reading",
+      "gate_by_topic": {
+        "education-library-books": "higher-law-duty"
+      },
+      "note": "Weber School District Board of Education, Motion to approve new Policy 8250 on first reading, 2024-10-02: yea (tally 7–0); census gate: higher-law-duty.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:10.415Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn1189457.txt",
+          "sha256": "8a7cc7f176649788f1a919457ee7147eb324ff5219e0b8a90696d3acc3e1f9c7"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.standard.net/news/education/2022/oct/05/ogden-weber-school-board-hopefuls-touch-on-safety-achievement-equity/",
+        "https://www.utah.gov/pmn/files/1189457.pdf",
+        "search: \"Weber School District\" board library book challenge OR removal OR appeal vote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

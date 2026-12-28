@@ -1,0 +1,389 @@
+{
+  "politician_id": "7fa43c49-867d-4469-b338-970fb2121217",
+  "findings": [
+    {
+      "id": "b582451e99bf52f0ba64a68cb7f61cc97304d21768c9c783679c961d743e4f42",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (28-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf4bed6a3c2791e7c39af20e1fb252218695687b9c52e82817e2d8be7ceb2588",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed; constitutional majority)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Assembly, Roll call on SJR 7 (passed; constitutional majority), 2023-05-10: yea (tally 28–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0675dc1cf9e7c65f0bed790fd9a0465a8356fa65dfaa4b0f4bf6656fc1dbe1bf",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10251/Overview",
+      "date": "2023-04-21",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-355-2023",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2023-04-21: yea (tally 26–14); census gate: none.",
+      "subjects": [
+        "minimum age 21 for semiautomatic shotguns and centerfire rifles",
+        "penalties for adults who let under-21s have them or store guns carelessly",
+        "children 14+ barred from semiautomatic long guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB355_EN.pdf; sha256 78516b8e307333d42bd5f1aab56caa4cbae5f336760b407652ee9f3d6bf20c66); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-355-2023.enrolled.pdf",
+          "sha256": "78516b8e307333d42bd5f1aab56caa4cbae5f336760b407652ee9f3d6bf20c66"
+        }
+      }
+    },
+    {
+      "id": "4658702cbe9cf2d5182c1e02d19ae9378eb2f0521361f4290057568faf4a7de9",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10249/Overview",
+      "date": "2023-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-354-2023",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2023-04-25: yea (tally 28–14); census gate: none.",
+      "subjects": [
+        "no firearms at or near polling places and ballot drop boxes",
+        "ban on unserialized ready and market gun frames or receivers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB354_EN.pdf; sha256 0bea69a1f1ce7c3a89e4bbbed618f613e2db0d30acaa1d683fef8341285a716d); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-354-2023.enrolled.pdf",
+          "sha256": "0bea69a1f1ce7c3a89e4bbbed618f613e2db0d30acaa1d683fef8341285a716d"
+        }
+      }
+    },
+    {
+      "id": "858fe7118045d377988595ea6bfffc0d0cb17a354670e89493487dbe73c96019",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7778/Overview",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-286-2021",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2021-04-20: yea (tally 26–16); census gate: none.",
+      "subjects": [
+        "ban on unserialized firearms and ghost-gun parts",
+        "no possessing, buying or selling unfinished frames or receivers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/81st2021/Bills/AB/AB286_EN.pdf; sha256 34c6c37d215c10bdeccede592f7663b0e242ffb9b6879fc68e230eee1614a6a2); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-286-2021.enrolled.pdf",
+          "sha256": "34c6c37d215c10bdeccede592f7663b0e242ffb9b6879fc68e230eee1614a6a2"
+        }
+      }
+    },
+    {
+      "id": "a145d5822cc63ea6e0790c04b1dfb123f7689a217d623fbd1edcc85863b53e20",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10156/Overview",
+      "date": "2023-06-04",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-294-2023",
+      "act": "yea",
+      "motion": "House Assembly final passage (2nd Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "NV House, House Assembly final passage (2nd Reprint) passed, 2023-06-04: yea (tally 31–9); census gate: multi-subject.",
+      "subjects": [
+        "locking device with every gun sale",
+        "dealer warning sign on negligent storage",
+        "state safe firearm storage education campaign",
+        "schools tell parents about gun storage law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB294_EN.pdf; sha256 2b02e13fd70730ee0956b3c0219b1afb1bd12790982bd80ab9f7c11d9954f33e); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-SB-294-2023.enrolled.pdf",
+          "sha256": "2b02e13fd70730ee0956b3c0219b1afb1bd12790982bd80ab9f7c11d9954f33e"
+        }
+      }
+    },
+    {
+      "id": "483dc1706aa229c3021aa83c288b825d0cc9c3909b20493567966fb7fb72899b",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/9888/Overview",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-171-2023",
+      "act": "yea",
+      "motion": "House Assembly final passage (As Introduced) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (As Introduced) passed, 2023-05-15: yea (tally 27–14); census gate: none.",
+      "subjects": [
+        "firearm ban after hate-crime conviction",
+        "10-year ban for gross-misdemeanor hate crimes",
+        "guns owned before July 1, 2023 may be kept"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB171_EN.pdf; sha256 ceb7e24f187da97aa1e83c61785eb0da861b82001265f20e0f3cf51c28224452); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-SB-171-2023.enrolled.pdf",
+          "sha256": "ceb7e24f187da97aa1e83c61785eb0da861b82001265f20e0f3cf51c28224452"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Nevada Vote411 voter guide candidate Assembly voter ID",
+        "search: Nevada Question 7 voter ID legislators statement Assembly Senate",
+        "search: Nevada Independent candidate questionnaire voter ID Assembly 2024",
+        "search: Nevada Republican legislators SAVE Act proof of citizenship statement",
+        "search: Nevada AB499 voter ID 2025 Assembly testimony Elections Committee",
+        "search: Nevada Current voter ID ballot question lawmakers say",
+        "search: Nevada state senate candidate debate voter ID mail ballots",
+        "search: Jill Dickman voter ID Nevada",
+        "search: Rich DeLong OR Danielle Gallant OR John Ellison voter ID Nevada",
+        "search: Nevada Democrats legislators voter ID petition Question 7 SB 405 ID requirement",
+        "search: Nevada Assembly candidate campaign website election integrity voter ID",
+        "search: Nevada Legislature 2025 voter ID bill Dina Neal OR Ohrenschall OR Scheible OR Daly",
+        "search: Nevada Independent On the Record Assembly district candidates voter ID 2026",
+        "search: Republican Caucus of the Assembly Nevada election integrity op-ed voter ID",
+        "search: Nevada Senate floor AB499 voter ID senators speak",
+        "search: Nevada Independent On the Record Senate district candidates voter ID",
+        "search: Nevada lawmakers react Lombardo veto AB499 statement",
+        "search: Nevada 2023 legislature voter ID bill testimony",
+        "search: Nevada legislators sign letter or pledge voter ID proof of citizenship SAVE America Act",
+        "search: Nevada Question 7 voter ID legislators said Assembly Senate",
+        "search: Nevada AB499 2025 voter ID bill hearing Assembly Legislative Operations Elections testimony",
+        "search: Nevada SB 405 voter ID mail ballot Ellison Gallant Senate",
+        "search: Nevada Independent voter ID bill Lombardo Legislature Democrats Republicans Ohrenschall Daly Scheible",
+        "search: Nevada Legislature voter ID bill 2025 Steinbeck Dickman Hansen Koenig Gurr quoted",
+        "search: Nevada Assembly Bill 499 voter ID Question 7 implementation Legislature 2025 vote",
+        "search: Nevada SAVE Act proof of citizenship legislators statement",
+        "search: Nevada AJR 9 voter ID constitutional amendment 2021 Assembly debate",
+        "search: Nevada voter ID ballot question 2026 Lombardo veto voter ID bill",
+        "search: Nevada voter ID Assembly floor vote Gonzalez Considine Neal",
+        "search: leg.state.nv.us voter identification bill minutes Senate LOE",
+        "search: Nevada Current voter ID legislators mail ballot ID number bill",
+        "search: Nevada AB 499 Senate floor debate voter ID Democrats voted no",
+        "search: Nevada SB 405 2023 Lombardo voter ID hearing Republicans testimony",
+        "search: Nevada AB 147 AB 88 photo ID bill quote",
+        "search: Nevada lawmakers react Question 7 passes second time",
+        "search: Nevada Senate Journal 2025 AB 499 roll call",
+        "search: Nevada 2015 2017 voter ID Assembly debate AB 253 AB 266 SB 100",
+        "search: Nevada voter ID Question 7 legislators Assembly Senate statement",
+        "search: Nevada Legislature voter ID bill 2025 AB 499 Senate testimony",
+        "search: Nevada Senate Republican Caucus press release voter ID Ellison Gallant",
+        "search: Nevada Assembly Republican Caucus voter ID Koenig DeLong Hansen statement",
+        "search: Nevada lawmakers SAVE Act proof of citizenship oppose letter",
+        "search: Nevada Independent voter ID ballot question lawmakers Dina Neal Ohrenschall",
+        "search: Nevada mail ballot ID number driver's license lawmakers Scheible Backus",
+        "search: Nevada Current voter ID legislature quoted Orentlicher Marzola",
+        "search: Nevada Voter ID initiative Repair the Vote legislators support Dickman Gurr",
+        "search: Nevada voter ID Senate Legislative Operations and Elections hearing Daly Taylor",
+        "search: Nevada voter ID 2026 special session Lombardo Yeager Cannizzaro",
+        "search: Nevada candidate questionnaire voter ID Assembly 2024 voter guide",
+        "search: Democrats community leaders challenge SAVE America Act Nevada Orentlicher",
+        "search: Nevada Assembly Republicans op-ed photo ID Gazette-Journal DeLong Dickman Gallant",
+        "search: Nevada Independent On the Record Assembly candidates voter ID Hampton Hatch",
+        "search: Nevada state legislators sign letter oppose SAVE America Act",
+        "search: Nevada Question 7 2026 passes reaction legislators",
+        "search: Nevada Democrat-linked attorneys sue voter ID ballot measure",
+        "search: Nevada Independent Assembly Republican caucus 2020 election reforms voter ID",
+        "search: Nevada Assembly Senate floor debate AB 499 Gonzalez Hafen Ohrenschall Daly"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cameron Miller\" Nevada assembly member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cameron Miller\" Nevada assembly member guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 5,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cameron Miller Assemblymember Nevada 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:48:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cameron Miller\" Nevada state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/74644/race/16107/election/968"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cameron Miller\" Nevada state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74644/race/16107/election/968 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74644/race/32623/election/1472 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
+}

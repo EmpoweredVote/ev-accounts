@@ -379,6 +379,34 @@ describe('rule (h): the Resend key (watchlist #110)', () => {
   });
 });
 
+describe('rule (m): refused LegiScan dataset downloads (CA_0753)', () => {
+  const dec20 = new Date('2026-12-20T14:20:00Z');
+  const dec13 = new Date('2026-12-13T14:20:00Z');
+  const run = (finishedAt: Date, datasetRefusals?: string[]) =>
+    ({ finishedAt, ok: !datasetRefusals?.length, states: 32, loaded: 31, failedStates: datasetRefusals?.length ? ['ND'] : [], datasetRefusals });
+
+  it('emails a refusal by LegiScan (a suspension) in the newest run, and says to write to LegiScan', () => {
+    const [p, ...rest] = evaluate({ ...base, legiscanRuns: [run(dec20, ['ND 2252 legiscan']), run(dec13)] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-legiscan (dataset downloads)');
+    expect(p.what).toMatch(/^1 dataset download was refused in the run of 2026-12-20T14:20:00.000Z: ND 2252 legiscan\. LegiScan refused/);
+    expect(p.since).toEqual(dec20);
+  });
+
+  it('emails a repeat our ledger refused, without the suspension sentence', () => {
+    const [p] = evaluate({ ...base, legiscanRuns: [run(dec20, ['HI 2245 repeat', 'OR 2191 gate']), run(dec13)] });
+    expect(p.what).toMatch(/^2 dataset downloads were refused/);
+    expect(p.what).not.toMatch(/suspended/);
+  });
+
+  it('is silent on a run with none, a run logged before CA_0753, an older run\'s refusal, or no runs', () => {
+    expect(evaluate({ ...base, legiscanRuns: [run(dec20, []), run(dec13)] })).toEqual([]);
+    expect(evaluate({ ...base, legiscanRuns: [run(dec20), run(dec13)] })).toEqual([]);
+    expect(evaluate({ ...base, legiscanRuns: [run(dec20, []), run(dec13, ['ND 2252 legiscan'])] })).toEqual([]);
+    expect(evaluate({ ...base })).toEqual([]);
+  });
+});
+
 describe('rule (i): LegiScan runs that loaded no state (ops.job_run_log job=legiscan)', () => {
   const ALL = ['AK', 'AZ', 'CA', 'CO', 'FL', 'GA', 'HI', 'ID', 'IN', 'KS', 'KY', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS',
     'NC', 'ND', 'NV', 'OH', 'OR', 'PA', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'WA', 'WI'];

@@ -2890,7 +2890,453 @@
           "sha256": "d5f834446cc6a040fda50f1e4b291d7f8e21f60fbc1e43376cbfaa2897b18b8e"
         }
       }
+    },
+    {
+      "id": "7a4ca609a17ea52bfb01a25760d293c17c98891193cbe0328e82031db8737eca",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: yea (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "64599546dee57297e0978ae3037537bc8dc7e83f535b2ebbb100f5341aedd154",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=4003&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2023 (Open States sponsor list): HJM4003 (2023-2024 Regular): Requesting that the United States join in developing a Fossil Fuel Nonproliferation Treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2023.introduced.txt",
+          "sha256": "445360e6657dc4a54cb37f9150751f7e621e7b05d2004b3dc6f935bd3b6c1d7d"
+        }
+      }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
+    },
+    {
+      "id": "e46c9d9817fb308de71c14b977e05e7909fa0f1b2b61aeb106f4e6ac330126df",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (58-40).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa6010fdba2089b2c9b21c3a7519ab15f810f514906a34813c07b995df5142b8",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5079/2019",
+      "date": "2019-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5079-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (95-3). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94dc69c6618840892d720da6d0c7fbd57f86b7e4db6267bf7e0ef81143b930a0",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: yea (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d93d6269d0be469ea89d52d61d3eaa784ba5e18e203c2b1f1c466c61d33a8672",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: yea (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "342b85b399ab6ed89dfabce2acf154bf5a5751c0ca735837006b632508d54b0e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2182&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2182-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of WA-HB-2182-2025 (LegiScan sponsor list): Improving access to abortion medications..",
+      "subjects": [
+        "state stockpile and distribution of abortion pills"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.211Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "45eaab6e2c3a943e25244d7aec6358051b9f3e26737872d4cccff28c65f1b773",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage (#7)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#7), 2024-02-10: yea (tally 58–39); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a050b37a6bc7dcf21f8d00102607212f0838cdd343bd5eaecf7e577d64222e6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the Senate (#24)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#24), 2024-03-05: yea (tally 57–38); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Strom Peterson\" Washington state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Strom Peterson\" Washington state representative campaign website issues abortion life reproductive rights; \"Strom Peterson\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Strom Peterson\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 8 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Strom Peterson\" Washington state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Strom Peterson\" Washington state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/28813/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/4001/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/4001/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/4001/election/899 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/4001/election/802 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22678/race/4001/election/644 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

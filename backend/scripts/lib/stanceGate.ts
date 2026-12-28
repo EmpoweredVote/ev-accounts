@@ -27,6 +27,7 @@ import { BLANK_REASONS } from '../../src/lib/blankReasons.js';
 import { namesPartyTagOrColour } from '../../src/lib/partyLabels.js';
 import { isRollCallXmlUrl, parseRollCallLine } from '../../src/lib/rollCallEvidence.js';
 import { isLegiscanUrl, parseLegiscanLine } from '../../src/lib/legiscanEvidence.js';
+import { isOfficialHost, parseOfficialLine, parseSignedLine } from '../../src/lib/officialRecordEvidence.js';
 import { isIgaRollCallUrl, parseIgaRollCallLine } from '../../src/lib/igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine } from '../../src/lib/maRollCallEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine } from '../../src/lib/stateRollCallEvidence.js';
@@ -144,13 +145,18 @@ const POINTER_ONLY_SOURCE = /vote411\.org|thevoterguide\.org/i;
 const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bH\.?B\.?\s?\d+\b/,
   /\bS\.?B\.?\s?\d+\b/,
-  /\b(?:House|Senate) Bill \d{1,4}\b/,
+  // Wisconsin pages title a bill "2025 Assembly Bill 325" (gun-policy step 57, 2026-12-27); it folds to "ab325".
+  /\b(?:House|Senate|Assembly) Bill \d{1,4}\b/,
   // Mississippi roll-call PDFs head each vote "On S. B. No. 2548." / "H. B. No. 586 passed" (2026-11-05);
   // canonicalizeInstrumentId drops the "no" run after the chamber prefix, so both fold to "sb2548" / "hb586".
-  /\b[HS]\.\s?B\.\s?No\.\s?\d+\b/,
+  // Hawaii prints "H.B. NO. 1704" on every page (voting-rights step 27, 2026-12-27).
+  /\b[HS]\.\s?B\.\s?N[Oo]\.\s?\d+\b/,
   // South Dakota's 2018 and 2019 introduced texts head the bill "HOUSE BILL NO. 1041" / "SENATE BILL NO. 47" in
   // capitals (sd-01, 2026-11-17: a sponsorship cited on that text). Folds to "hb1041" / "sb47" as above.
-  /\b(?:HOUSE|SENATE) BILL NO\.\s?\d{1,4}\b/,
+  // Pennsylvania and Indiana print "HOUSE BILL No. 1675" (voting-rights step 27, 2026-12-27).
+  /\b(?:HOUSE|SENATE) BILL N[Oo]\.\s?\d{1,4}\b/,
+  // Its enrolled acts of 2005 and 2006 close with "House Bill No. 1215" (abortion step 29, 2026-12-26).
+  /\b(?:House|Senate) Bill No\.\s?\d{1,4}\b/,
   // Nevada's bill texts head the bill "ASSEMBLY BILL NO. 80" / "SENATE BILL NO. 143" (nv-01, 2026-11-21: a
   // sponsorship cited on the introduced text, runner's ruling). "ASSEMBLY BILL NO. 80" folds to "ab80".
   /\bASSEMBLY BILL NO\.\s?\d{1,4}\b/,
@@ -162,10 +168,11 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // The U.S. House Clerk prints "H. R. 22" (a space after each period) and "H. J. RES. 44" (2026-10-07).
   /\bH\.?\s?R\.?\s?\d+\b/,
   /\bH\.?\s?(?:J\.?\s?|Con\.?\s?)?Res\.?\s?\d+\b/i,
-  /\bS\.?J\.?\s?Res\.?\s?\d+\b/,
+  // The Clerk's vote pages print "S J RES 80" with spaces (fossil-fuels fed-01, 2026-12-23: 357 instrument-not-cited).
+  /\bS\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d+\b/,
   // Congress.gov's own id spelling, undotted: "SJRES 20" (2026-12-02, gun-policy federal-06-finish). "HJRES 44" is
-  // read by the case-insensitive H pattern above. Both fold to "sjres20" / "hjres44", as storeIdToken does.
-  /\bSJRES\s?\d+\b/,
+  // read by the case-insensitive H pattern above, and "SJRES 20" by the S.J.Res. pattern. Both fold to "sjres20" /
+  // "hjres44", as storeIdToken does.
   // Senate simple and concurrent resolutions (2026-12-11, ruling record-kind.federal-resolutions): "S.Res. 682",
   // "S. CON. RES. 3", "SRES 682", "SCONRES 3"; they fold to "sres682" / "sconres3", as storeIdToken does. The House
   // forms ("H.Res. 5", "H.Con.Res. 14", "HRES 5") are read by the case-insensitive H pattern above. Case-sensitive, so
@@ -177,10 +184,18 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // leniency here cannot admit anything canonicalizeInstrumentId would not already collapse to "ab123".
   /\bA\.?B\.?-?\s?\d+\b/,
   /\bLD\s?\d+\b/,
+  // Nebraska's one chamber numbers every bill "LB 574", and its pages print "LB574" (abortion, 2026-12-24).
+  /\bLB\s?\d{1,4}\b/,
+  // An Assembly joint resolution: "AJR 10" (reasoning), "AJR10" (LegiScan) (Wisconsin, abortion, 2026-12-27).
+  /\bAJR\s?\d{1,4}\b/,
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,
+  // Massachusetts dockets, spelled out only: a bare "HD 815" is also a House district. Folds to "hd815" / "sd391".
+  /\b(?:House|Senate) Docket No\.\s?\d{1,5}\b/,
   /\bSJR\s?\d+\b/,
+  // Joint and concurrent memorials: Washington's "HJM 4003" (2026-12-23, fossil-fuels wa-01).
+  /\b[HS][JC]M\s?\d+\b/,
   // Ohio (oh-01, 2026-11-06): the official texts head a bill "Sub. S. J. R. No. 10", "H. C. R. No. 18" and, on enrolled
   // copies, "(Substitute House Bill Number 458)" / "(Substitute Senate Joint Resolution Number 10)"; coders write the
   // dotted "S.J.R. 10" / "H.C.R. 18". canonicalizeInstrumentId folds the "no"/"number" run and the spelled-out
@@ -198,6 +213,12 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // (official heading); canonicalizeInstrumentId folds all three to "sr838". Case-sensitive: "Sr." never matches.
   /\bSR\s?\d+\b/,
   /\bSenate Resolution \d{1,4}\b/,
+  // State resolutions as the text heads them (2020-election, 2026-12-23): "HOUSE RESOLUTION NO. 325" (Michigan),
+  // "HOUSE RESOLUTION No. 7" (Pennsylvania), "House Resolution No. 2" (Missouri), "SENATE RESOLUTION 3" (Wisconsin),
+  // "HOUSE CONCURRENT RESOLUTION 2033" (Arizona). A House resolution needs the "No.": without it the words would fold
+  // to the federal bill "H.R. 5", which is another thing.
+  /\b(?:HOUSE|House|SENATE|Senate) (?:(?:CONCURRENT|Concurrent) )?(?:RESOLUTION|Resolution) N[Oo]\.\s?\d{1,4}\b/,
+  /\b(?:SENATE RESOLUTION|(?:HOUSE|SENATE) CONCURRENT RESOLUTION) \d{1,4}\b/,
   // Indianapolis numbers its council legislation by PROPOSAL (2026-12-03, Indianapolis municipal slice).
   // The council's public API keys everything on proposal_number + year, and the filed PDF heads itself
   // "PROPOSAL NO. 30, 2026" in capitals while a coder writes "Proposal No. 30, 2026" — canonicalizeInstrumentId
@@ -218,6 +239,18 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // stray "H 12" is never read as a bill.
   /(?<![A-Za-z]\.)\bH\.?\s?\d{4}\b/,
   /\bBan of (?:19|20)\d{2}\b/,
+  // A case on the U.S. Supreme Court's original docket (2020-election, 2026-12-22: the brief 126 House members signed),
+  // as the Court prints it on the filing: "No. 155, Original". ", Original" is required: a bare "No. 155" is anything.
+  /\bNo\.\s?\d{1,3}, Original\b/,
+  // Court and rulemaking papers signed by attorneys general (border-security, 2026-12-23). The Supreme Court heads a brief
+  // "No. 26-239 In the Supreme Court" and a coder writes "No. 26-239, U.S. Supreme Court": the lookahead leaves the number.
+  /\bNo\. \d{2}-\d{1,5}(?=,? (?:In the Supreme Court|U\.S\. Supreme Court)\b)/i,
+  /\b\d:\d{2}-cv-\d{5}\b/i,
+  /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,?\d{3})?\b/,
+  // Federal papers officials signed (fossil-fuels step 30, 2026-12-27): the President's orders, "Executive Order 14008"
+  // (the number alone is taken, as for a city's order below), and the offshore leasing docket, "BOEM-2025-0483".
+  /(?<=\bExecutive Order (?:No\.\s?)?)1\d{4}\b/i,
+  /\bBOEM-20\d{2}-\d{4}\b/,
   /\bR-\d{1,4}-\d{2}\b/,
   // Philadelphia (2026-10-28). Matched by LOOKBEHIND so only the six digits are extracted: the city
   // prints the same bill as "Bill #250568" (phlcouncil.com) and "Bill No. 250568" (Legistar), and
@@ -248,8 +281,28 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
  * sponsorship is cited on the bill's page, leg.colorado.gov/bills/hb25-1164, and its snippet is the sponsor
  * list, which never prints the number (18 instrument-not-cited). The page address names one bill and the page is
  * that bill's own, so the address stands for the number. Only this host and path; never a vote page's #fragment.
+ * congress.gov (border-security, 2026-12-23): the same, /bill/117th-congress/house-bill/1259. The verifier's reader
+ * prints the title, sponsors and summary, not the number (about 200 instrument-not-cited on one federal batch).
  */
 export function officialBillPageIdentifiers(url: string): string[] {
+  const us = url.trim().match(/^https?:\/\/(?:www\.)?congress\.gov\/bill\/\d+(?:st|nd|rd|th)-congress\/(house|senate)-(bill|resolution|joint-resolution|concurrent-resolution)\/(\d{1,5})(?:[/?#].*)?$/i);
+  if (us) {
+    const house = us[1].toLowerCase() === 'house';
+    const kind = { bill: house ? 'R' : '', resolution: 'RES', 'joint-resolution': 'JRES', 'concurrent-resolution': 'CONRES' }[us[2].toLowerCase()];
+    return [`${house ? 'H' : 'S'}${kind} ${us[3]}`];
+  }
+  // LegiScan's US pages name the bill its own way: HB is H.R., SB is S., HR is H.Res., HJR is H.J.Res. A roll-call line
+  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23), and a sponsor line
+  // always (abortion fed-us2-c16, 2026-12-24).
+  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/(?:rollcall|bill)\/([HS])(B|R|JR|CR)(\d{1,5})\/(?:id\/\d+|\d{4})\/?$/);
+  if (ls) {
+    const kind = { B: ls[1] === 'H' ? 'R' : '', R: 'RES', JR: 'JRES', CR: 'CONRES' }[ls[2]];
+    return [`${ls[1]}${kind} ${ls[3]}`];
+  }
+  // Massachusetts (education-library-books ma-01, 2026-12-23): the petitioner list on a bill's PDF, or the bill's page,
+  // prints "SENATE . . . No. 2528", never "S 2528". The address names the bill: /Bills/193/S2528 or S2528.pdf.
+  const ma = url.trim().match(/^https?:\/\/(?:www\.)?malegislature\.gov\/Bills\/\d+\/(HD|SD|H|S)(\d{1,5})(?:\.pdf)?\/?$/);
+  if (ma) return [`${ma[1]} ${ma[2]}`];
   const m = url.trim().match(/^https?:\/\/(?:www\.)?leg\.colorado\.gov\/bills\/([a-z]{2,3}\d{2}[ab]?-\d{3,4})\/?(?:[?#].*)?$/i);
   return m ? extractInstrumentIdentifiers(m[1].toUpperCase()) : [];
 }
@@ -268,8 +321,8 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 // "House Joint Resolution B" match a reasoning's "SB 303" and "HJR B" (Michigan, 2026-10-30).
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
-  [/^senateresolution/, 'sr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
-  [/^legislativedocumentno/, 'ld'],
+  [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
+  [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
 ];
 
 /**
@@ -286,7 +339,7 @@ export function canonicalizeInstrumentId(text: string): string {
   if (co) return co[1] + co[2].replace(/^0+(?=\d)/, '');
   let c = (normalizeText(text).match(/[a-z]+|\d+/g) ?? []).join('');
   for (const [re, short] of SPELLED_OUT) c = c.replace(re, short);
-  c = c.replace(/^([hsa]b|[hs][jc]r)(?:no|number)(?=\d)/, '$1');
+  c = c.replace(/^([hsa]b|sr|[hs][jc]r)(?:no|number)(?=\d)/, '$1');
   return c.replace(/^([a-z]+)0+(?=\d)/, '$1');
 }
 
@@ -358,15 +411,22 @@ export function checkStanceRow(
       // A canonical roll-call or LegiScan line is checked field by field by the verifier, not by length.
       if (isRollCallXmlUrl(url) && parseRollCallLine(e.snippet)) continue;
       if (isLegiscanUrl(url) && parseLegiscanLine(e.snippet)) continue;
+      // A saved official vote or sponsor list (officialRecordEvidence.ts): the verifier refuses it without the page.
+      if (isOfficialHost(url) && (parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet))) continue;
       if (isIgaRollCallUrl(url) && parseIgaRollCallLine(e.snippet)) continue;
       if (isMaRollCallUrl(url) && parseMaRollCallLine(e.snippet)) continue;
       // A legislature's own roll-call page (le.utah.gov svotes.jsp; stateRollCallEvidence.ts), Open States runs.
       if (isStateRollCallUrl(url) && parseStateRollCallLine(e.snippet)) continue;
       if (isActionAgendaUrl(url) && parseActionAgendaLine(e.snippet)) continue;
+      if (isBlank && e.snippet === PHOTO_PAGE_NOTE && PHOTO_PAGES.has(url)) continue;
       const code = PAGE_CODE.exec(e.snippet);
       if (code) { add('snippet-page-code', 'high', `snippet ${e.snippet_index} for ${url} holds page code or an unreadable character ("${code[0].slice(0, 40)}"): the reader saved markup, not the page's words`); continue; }
       const n = wordCount(e.snippet);
-      if (n < MIN_SNIPPET_WORDS) add('snippet-too-short', 'high', `snippet ${e.snippet_index} for ${url} has ${n} words (< ${MIN_SNIPPET_WORDS})`);
+      // An official line on an address that is not taken as official (http, most often) lands here. Its length is not the
+      // fault, and "too short" alone sent a reader to look for a longer passage (GA SR 5, 2026-12-24).
+      const why = parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet)
+        ? '; this is an official-record line, so the address is the fault: it must be https on a legislature or government site' : '';
+      if (n < MIN_SNIPPET_WORDS) add('snippet-too-short', 'high', `snippet ${e.snippet_index} for ${url} has ${n} words (< ${MIN_SNIPPET_WORDS})${why}`);
     }
     if (hasNoPath(url)) add('source-no-path', 'medium', `source URL has no path: ${url}`);
     if (POINTER_ONLY_SOURCE.test(url)) {
@@ -436,8 +496,13 @@ export function checkStanceRow(
     // South Carolina (2026-11-14): a coder's "HB 3594" is "hb3594" but the LegiScan line prints "H3594" ("h3594").
     // Same bill, so the House/Senate "B" is dropped on both sides before comparing (as strangeBills does).
     const loose = (t: string) => t.replace(/^([hs])b(?=\d)/, '$1');
+    // An official record line names its bill in a field of its own ("H179" in Idaho, "HD815" in Massachusetts).
+    const lineBill = (e: EvidenceRow): string[] => {
+      const line = isOfficialHost(e.source_url.trim()) ? parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet) : null;
+      return line ? [line.bill] : [];
+    };
     const snippetIdentifierSet = new Set(
-      citedEvidence.flatMap((e) => [...extractInstrumentIdentifiers(e.snippet), ...officialBillPageIdentifiers(e.source_url)]
+      citedEvidence.flatMap((e) => [...extractInstrumentIdentifiers(e.snippet), ...officialBillPageIdentifiers(e.source_url), ...lineBill(e)]
         .map((x) => loose(canonicalizeInstrumentId(x)))),
     );
     for (const id of identifiers) {
@@ -587,6 +652,18 @@ export function canonicalUrl(url: string): string {
     return `${host}${path}${u.search}`;
   } catch { return url.trim(); }
 }
+
+/**
+ * Old source pages that hold only a photo now, so no passage can be copied from them (ruling 2026-12-27, Chris Andrews:
+ * record these two "as 'opened, only a photo now'"). On a BLANK, that exact note stands in for the passage. The verifier
+ * still finds no passage on the page, so the note counts toward nothing and the blank waits for an approval by name.
+ * Add an address only with a ruling that names it.
+ */
+export const PHOTO_PAGE_NOTE = 'opened, only a photo now';
+const PHOTO_PAGES: ReadonlySet<string> = new Set([
+  'https://www.coloradosun.com/jeff-hurd/',
+  'https://prochoicecalifornia.org/endorsement/fiona-ma/',
+]);
 
 /**
  * blank-unexamined-fallback (spec §3.3; operator ruling 2026-10-07 Q3): a blank may remove a chair

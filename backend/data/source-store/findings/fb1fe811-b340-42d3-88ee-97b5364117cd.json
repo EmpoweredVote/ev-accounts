@@ -899,6 +899,215 @@
         "fetched_at": "2026-11-18T16:46:21.506Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e856018626bb332d698a68231e7e7576c9c70fedfc1ff2e9cc72e6be45c2aa2",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "nay",
+      "motion": "On Third Reading (Emerg/Amend)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg/Amend), 2024-04-04: nay (tally 101–38); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
+    },
+    {
+      "id": "3d1b9bc9289f1039b41304d8276294493ddd4dbf2209ffdc86d101fea045e56e",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "nay",
+      "motion": "On Third Reading (Emerg)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg), 2024-03-15: nay (tally 98–37); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "f2eaf62d79eddf93caaca4d1dcfbba651d6d53e328863705d5974994f19a6c6d",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "nay",
+      "motion": "On Third Reading and Final Passage (Hse concurred)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading and Final Passage (Hse concurred), 2024-04-02: nay (tally 100–36); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "213301a7e4906c7ac62d90caf52df5028b7b49ff0e119ba0d43e21885fb12f33",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0462f.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-462-2026",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 462 (2026). Every in-person voter must show photo ID; a utility bill or similar paper is only an extra beside a non-government photo ID. A voter without it gets a provisional ballot, but the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR ... A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION; AND\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab958b0bdf36f9933dff55e61bc9ca4d2f9f61ba7a5f3248c0a927c577657e73",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-03: nay (tally 98–37); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a6ee5e06d5373113ae1b5e6d7fe409792c8e14f37aaf436bd451265c07dfa72d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2026-03-17: nay (tally 96–37); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d25b5438327fcae5d90c742a261602ad21859d8b8dff6361c8d91b524511cef9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-14: nay (tally 98–33); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b55290e18ef4f51c45fbeb6490aac592219c38d802fc7dc03899a775be4ae8e5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "nay",
+      "motion": "On Third Reading (Amend)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading (Amend), 2024-03-29: nay (tally 100–35); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -926,6 +1135,76 @@
       "found": 1,
       "at": "2026-11-18T16:46:21.506Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Thomas Hutchinson\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Thomas Hutchinson\" Maryland state delegate campaign website issues abortion life reproductive rights; \"Thomas Hutchinson\" Maryland state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Thomas Hutchinson\" Maryland state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Thomas S. Hutchinson Delegate Maryland 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas Hutchinson\" Maryland state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/207026/tom-hutchinson"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Thomas Hutchinson\" Maryland state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

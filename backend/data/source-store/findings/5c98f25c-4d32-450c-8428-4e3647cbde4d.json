@@ -1,0 +1,175 @@
+{
+  "politician_id": "5c98f25c-4d32-450c-8428-4e3647cbde4d",
+  "findings": [
+    {
+      "id": "de10ef32c11c81f3c29619504ce1e4dc578eaf82875227a6cd3166b227d04d0f",
+      "kind": "own-words",
+      "url": "https://seattle.gov/council/members/alexis-mercedes-rinck/about-alexis",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "During her time at Syracuse, she became an outspoken advocate for progressive causes, successfully leading efforts to ban hydrofracking in New York State and improve consumer protections.",
+      "note": "Official biography on the council member's own page of the City of Seattle site. It describes work done as a student at Syracuse, before any office. The page gives no year for it and names no bill.",
+      "subjects": [
+        "ban on fracking in New York State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/72e7b995a76260d20153c84a.txt",
+          "sha256": "415603e8d0447e000cc7d346be890aa51a133e3cff25d74bca70058818053559"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Seattle \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council OR mayor Katie Wilson OR city attorney Erika Evans"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alexis Mercedes Rinck\" Seattle Washington asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alexis Mercedes Rinck\" Seattle Washington guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alexis Mercedes Rinck\" Seattle Councilmember Washington campaign website issues abortion life reproductive rights; \"Alexis Mercedes Rinck\" Seattle Councilmember Washington candidate questionnaire voter guide answers abortion exceptions weeks; \"Alexis Mercedes Rinck\" Seattle Councilmember Washington abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 14 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Alexis Mercedes Rinck Councilmember City of Seattle Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:57:31.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 11 pages listed, 7 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 11 pages listed, 7 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 11 pages listed, 7 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alexis Mercedes Rinck\" Seattle Washington oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alexis Mercedes Rinck\" Seattle Washington candidate questionnaire library book bans: finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

@@ -368,7 +368,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:41.599Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d",
+          "sha256": "5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d"
+        }
       }
     },
     {
@@ -390,7 +394,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:41.599Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d",
+          "sha256": "5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d"
+        }
       }
     },
     {
@@ -411,7 +419,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:41.599Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d",
+          "sha256": "5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d"
+        }
       }
     },
     {
@@ -432,7 +444,435 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:41.599Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d",
+          "sha256": "5caa63452136ef89e591564fa034263ba2f19ee45cec6c4b7fe3799964deee8d"
+        }
+      }
+    },
+    {
+      "id": "9c72021bacee1418a4b3b91fcbadffb4d7bcf7acaf2dcbd4ff77196d17489039",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2107",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2107-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (34-25).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f668307735557124ee9c493ae757b668288beb228d65d361e643e82a5e65a64",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/gomberg/Documents/5-5-2015%20941%20Vote%20Explanation.pdf",
+      "date": "2015-03-30",
+      "date_precision": "day",
+      "passage": "I honestly believe background checks will help keep firearms out of dangerous hands.",
+      "note": "Official press release explaining his yea vote on SB 941, which extends background checks to all private gun sales. [Same words as finding a368b37372, with the spaces in the address written as %20.]",
+      "subjects": [
+        "check every gun buyer",
+        "private gun sales background check"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 19 (2026-12-23)",
+        "fetched_at": "2026-12-23T22:49:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e704318ddc63e0c03b73f91a5129791fe631441e25b0ede2dc8e317fdcc4d548",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/gomberg/Documents/5-5-2015%20941%20Vote%20Explanation.pdf",
+      "date": "2015-03-30",
+      "date_precision": "day",
+      "passage": "On the House floor, I spoke in favor of waiving the background check for buyers with a concealed carry permit, and allowing “safekeeping” where firearms are temporarily transferred for storage or security.",
+      "note": "In the same release he says he backed floor amendments to exempt concealed-carry permit holders and temporary safekeeping transfers from the private-sale check, and that he would seek changes to ease the burden on law-abiding owners. [Same words as finding d199e0364c, with the spaces in the address written as %20.]",
+      "subjects": [
+        "private gun sales background check",
+        "carry permits",
+        "exemptions from background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 19 (2026-12-23)",
+        "fetched_at": "2026-12-23T22:49:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "85b04fe0eb4600f1b22968d5f9ebe18a218f330359f5b97fe779440b637cc24b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2711",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2711-2017",
+      "act": "yea",
+      "motion": "Third reading. Carried by Helm. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Helm. Passed., 2017-04-25: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "Pauses fracking for oil and gas statewide until the end of 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2711-2017.engrossed.txt",
+          "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
+        }
+      }
+    },
+    {
+      "id": "fddc1b29292fba3f14d6082ebda144e2cbbd9e46d3aa4e449ab81d2bb0b2b7be",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Fahey. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Fahey. Passed., 2019-03-18: yea (tally 42–12); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "d68bfc76691a7b7475f93d18fff52d46314e8ae8a94cb55b83e56264683fbfee",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments and repassed bill.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, House concurred in Senate amendments and repassed bill., 2019-06-05: yea (tally 40–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "73a2014a9aab9905ce0d8468c5a4b22d2d7dbc33f81735ba0081bdc5622b4617",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Gomberg, Smith DB. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Gomberg, Smith DB. Passed., 2019-03-19: yea (tally 47–8); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "7da3823eb4a30c2d3e21f76a98ef162dfc863d205eae7facfd306966ee66b61c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Reardon. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Reardon. Passed., 2020-08-10: yea (tally 34–23); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "15313fda56520508360c7f5b8ab0db34d53e93d8f712d72981a1f35aaf36f79e",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-SB-256-2019 (Open States sponsor list): Relating to ocean resources..",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c7a7dc23a19e8411fc462e683701d273d9817ac68a038e3a0cd1c85cc55f113",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/PRESS%20RELEASE%20Offshore%20Drilling%20Ban%20Passes%20Oregon%20House.pdf",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "passage": "The potential and irreversible effects of oil pollution on marine ecosystems and maritime economies do not warrant the questionable, short-term benefits that might be gained from offshore oil and gas exploration.",
+      "note": "Quoted in House press release on Senate Bill 256, the offshore drilling ban, as chief sponsor.",
+      "subjects": [
+        "offshore drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1e8ee2a8274dae0df3d67f74c8437b92636070e12153c0e496036292ce2f946",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354",
+          "sha256": "52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "82047573f1cc826c1684af544a80b381bf9a4b8e4df65f9da96b6099c44b46c8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2586",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Oregon House Bill 2586 (2025), a bill to let asylum seekers who have not lived in another state avoid the higher tuition that public universities charge nonresidents",
+      "note": "ACT: voted Yes in the House on Oregon House Bill 2586 (2025), passed 36 to 18. The text (https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2586/Enrolled): \"A student who is a refugee, asylum seeker or special immigrant visa holder and who has not previously established residence in any state or territory of the United States or the District of Columbia other than Oregon shall qualify for exemption from nonresident tuition\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d8cd01af714869257a1888be355f746209497568fd2d7d78ab9a9655eeea438",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a86392e3b4d6c7c004c65a56c46227bd86841d9e073587eaec5ea7895a2126d",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "Carried by Nelson. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, Carried by Nelson. Passed., 2025-06-09: yea (tally 34–21); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ff45e5ad1d9bc6c9a7d43cbc7b9ef98038e56d4cdeb31ae59ec4635eed1e42e6",
+      "kind": "own-words",
+      "url": "https://www.tillamookcountypioneer.net/news-update-from-state-representative-david-gomberg-some-of-the-good-news/",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "Assaults on the freedom to read continue in Oregon. Parents can certainly manage what materials their own children can access. But the challenge of late has been efforts by some parent groups to challenge what others can read. The issue is often not the content of the book, but rather what kind of person has written it. There have been proposals to remove books with gay, black, Native American, or immigrant authors. The response was the passage of SB 1098 , which I was pleased to co-sponsor. The bill prohibits discrimination when selecting or retaining school library materials, textbooks, instructional materials, or a curriculum. Our libraries are central to the freedom to read, learn, express, and grow.",
+      "note": "Newsletter column by the representative in the Tillamook County Pioneer, on Banned Books Week, SB 1098 and school library materials, as state representative.",
+      "subjects": [
+        "freedom to read",
+        "school library books",
+        "parents' say over books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:31:18.767Z",
+        "method": "curl"
       }
     }
   ],
@@ -462,6 +902,150 @@
       "found": 6,
       "at": "2026-11-21T17:22:41.599Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Gomberg\" Oregon state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"David Gomberg Representative Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:49:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Gomberg\" Oregon state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Gomberg\" Oregon state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/ban-book-bans-oregon-bill-130047167.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/oregon-freedom-read-library-bill-231048285.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

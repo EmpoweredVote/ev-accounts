@@ -1,0 +1,216 @@
+{
+  "politician_id": "c6973125-95c1-4ec4-aa96-69cc8d08cdfe",
+  "findings": [
+    {
+      "id": "30ac6221e9cdbb03cbb63fc74c04c8996823c8acff936b839a2940dc44fef9e9",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/466738/episodes/18728252-democratic-ballot-candidate-forum-for-the-us-house-of-representatives-district-13",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yes.",
+      "note": "Candidate forum, House District 13 primary: answer to 'Do you support a woman's right to choose?'",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c926687b1b199a5143e68d7d52f31de6e0b3643090d40937fe0bd4537882e7e5",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/paul-barringer-democratic-candidate-for-ncs-13th-congressional-district-h8kikv/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "Well, I think we need to secure the border and then",
+      "note": "Spoken in a PBS interview, asked what to do about immigration.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/96e3ef26f4bdd66ddc1a05bc16ecf4a27ee02ab79b3fad069082e4ea59c66f32",
+          "sha256": "96e3ef26f4bdd66ddc1a05bc16ecf4a27ee02ab79b3fad069082e4ea59c66f32"
+        }
+      }
+    },
+    {
+      "id": "56cf83267583578538b15037ef4f6feb41eae50bff0d543e25bb7a998f930e5b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/paul-barringer-democratic-candidate-for-ncs-13th-congressional-district-h8kikv/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "Exactly but I mean I do think that's the right thing to do But also we need to find pathways for people to come here and work and also we need to find pathways for citizenship",
+      "note": "Spoken in a PBS interview, replying that the border is closed now and on legal pathways.",
+      "subjects": [
+        "closed border",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/96e3ef26f4bdd66ddc1a05bc16ecf4a27ee02ab79b3fad069082e4ea59c66f32",
+          "sha256": "96e3ef26f4bdd66ddc1a05bc16ecf4a27ee02ab79b3fad069082e4ea59c66f32"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Paul Barringer\" North Carolina Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 5 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul Barringer\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Paul Barringer\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul Barringer\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 2 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 8 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Barringer\" North Carolina Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Paul Barringer\" North Carolina Congress official campaign website issues priorities",
+        "search: \"Paul Barringer\" North Carolina Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Paul Barringer\" North Carolina Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Paul_Barringer",
+        "https://www.arcamax.com/politics/politicalnews/s-4009373",
+        "https://www.buzzsprout.com/466738/episodes/18728252-democratic-ballot-candidate-forum-for-the-us-house-of-representatives-district-13",
+        "https://branch.vote/races/2026-north-carolina-general-election-nc-state-us-representative-nc-congressional-13/candidates/paul-barringer",
+        "https://www.localcandidates.org/politicians/paul-barringer/about",
+        "https://ivoterguide.com/candidate/93108",
+        "https://bluevoterguide.org/de/NC/candidate_Paul_Barringer/672695"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.857Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Barringer\" North Carolina Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    }
+  ]
+}

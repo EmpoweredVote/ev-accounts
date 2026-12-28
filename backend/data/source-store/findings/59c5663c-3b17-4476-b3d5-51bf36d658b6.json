@@ -2,48 +2,6 @@
   "politician_id": "59c5663c-3b17-4476-b3d5-51bf36d658b6",
   "findings": [
     {
-      "id": "c5a283b16deb6d47ac20c0f486e822b2967cfd3995a361b2ef092e57569baa27",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
-      "date": "2026-03-03",
-      "date_precision": "day",
-      "passage": "Law-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
-      "note": "Questionnaire answer for the 2026 primary on what restrictions on gun ownership are needed to protect public safety. The date is the election date on the page, not the answer date.",
-      "subjects": [
-        "limits on gun ownership",
-        "general Second Amendment statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T22:35:46.462Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "0eedf5e0c3a88174a8531864e7544452e16cb090a452d5a152132fef2f3fd465",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
-      "date": "2026-05-26",
-      "date_precision": "day",
-      "passage": "Law-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
-      "note": "Same answer on the runoff questionnaire. The date is the runoff date on the page, not the answer date.",
-      "subjects": [
-        "limits on gun ownership",
-        "general Second Amendment statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T22:35:46.462Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "8beb0a6e1c689949f1778d61c943b315b12d48de0f72529857cc28f617594afa",
       "kind": "own-words",
       "url": "https://selltexastrue.com/issues",
@@ -60,7 +18,1024 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T22:35:46.462Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/31a2fa166446e9d73340bff9310ebb13aaa729aa3c385bfa721b617651fde2f2",
+          "sha256": "31a2fa166446e9d73340bff9310ebb13aaa729aa3c385bfa721b617651fde2f2"
+        }
+      }
+    },
+    {
+      "id": "a260086a6f9271fc76ad0bdce238974087f9baf2623536e359341e976eb5e3c5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Human life deserves legal protection from conception until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "legal protection from conception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "b3b956a1798a362f7639b75d6f1c50fef84ed2b27932bf0833e29eb415f2ec94",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The lives of human embryos created through artificial methods ought to be protected from purposeful destruction.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of embryos"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "4bb54aa6239fa39f76a71a0d128d6d7248830b9bcaa87d734d6c33638c0ddb98",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Under what circumstances should an elective abortion be allowed?\nElective abortion should not be allowed. Innocent life should be protected.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "d782b22598a1ab9c40f9af07daae5e050e52f7cfda533683c0f421191353193f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should receive taxpayer funds from federal, state, or local governments (including Title X grants).\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "0cc5fb1e88ab740d1384442197e5d1f57bb5b9dd1264c411968a0dde5b502864",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The Comstock Act, which bans interstate transportation of abortion-inducing drugs, should be enforced.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abortion drugs by mail"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "b7554f35fe6789de7e6598797bcea32f50aa9107cf527fadc1e5de88e006ecc2",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "People who can afford to pay more taxes should do so in order to provide relief for working families.\nDisagree\nPeople who make or generate more income will pay more taxes, but using \"who can afford\" as a justification for raising taxes is not good. With lower taxes they can also create more jobs and economic opportunities for working families.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "higher taxes on those who can pay"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "210908508dfc12c93c2e600917e9561a39d7276b6334c056b77e6a46d2b9245b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The government should cut spending in order to reduce the national debt.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts and the debt"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "3f5e50d24e645ab15714f09cfff88935dc7f428c369e10011257850b6d62ff71",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "List your top 3-5 priorities to eliminate government waste.\nControl spending with stronger budget rules requiring a balanced budget. Congress must conduct strenuous oversight to ensure funds are used efficiently. The Department of Government Efficiency (DOGE) should be continued working in concert with Congress.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "cutting government waste"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "d4406390132a172490697d09ec9b982c8f6edd8097f2a6b9d87c9c5e32384132",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "373e314a33dd06d5a105d268924d25c579023e83e19ff1535cc9b0cfeb36789f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nThe government should not establish a particular religion or national church. It also should not interfere with or prohibit the free exercise of religious practices among the people. It does not mean religious voices or views should be excluded from public life.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "9b0c82d35909b50f20a6803f9dd9173322623ef0a5ab4e5458496f7ed150211a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nB - We need a comprehensive overhaul which focuses on personal responsibility among the citizens and empowers doctors and hospitals in urban and rural settings to provide the highest quality services.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "a2c128cedb31d1476cf1f310874f38d0326e3991a125fe042914764d918d5125",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "With regard to America's foreign policy, which view most closely resembles yours: A) The United States should intervene whenever freedom is threatened. B) The United States should selectively help countries trying to grow democracy and fight tyranny. C) The United States has become too involved in others' policies and should remain focused on issues regarding our own sovereignty unless in imminent danger. D) The United States should stay out of foreign conflicts completely.\nB - I believe President Trump's foreign policy is striking a good balance promoting peace through strength.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when to step in abroad"
+      ],
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "f4aa1dc39ac0006c1849c93a4fc1e548857bdf4f3fdf05d1577b6042ee961c20",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Is the United States' relationship with Israel important, and if so why?\nIt is very important. Israel is a key and stable strategic ally in a very important region of the world.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "relationship with Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "9764e0266aaed2b2d92204e4b99b4dacff1583fde77d3ea9c31ce44de819b263",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nI believe our legal immigration and asylum laws should be revamped with a focus on security and national interest. Only those going through the system should be allowed to immigrate.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate",
+        "asylum"
+      ],
+      "topic_keys": [
+        "immigration",
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "45ab59a3cde6f69f7e3d3e44ae162409911610caf5b7e73a04a33f8943714828",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "I support the existence of sanctuary cities to protect undocumented persons.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "1fcf284e03c8dbdab7f8591950a02c8f4a4166c08a09d60099dffff7484327e7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "6393e2761e45c64a94a771d4e93714517f10e2d5aa8148f903ecf5633867e3c0",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nDisagree\nVoting is a privilege, and a photo identification does not strike me as a significant barrier.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "e68a76f4ac380dd6abb754c1e3b2673133cef5c5ef8031bcbe0b5c39ee5bfd45",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "c9440a8629f0d76f249d33202b5259f35f5662f822ac6a890f163841f2c9bbbf",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nI believe we need an \"all of the above\" energy policy -- oil and natural gas and coal and nuclear and geothermal and hydro and solar and bio-based and wind and others.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "ce69f855f93c22764459bd935348745375aa8877771dcdb4b1af309476cba76a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nLaw-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg16-89397.html",
+          "sha256": "3bc14d6beab51bb6a2bfd428b95eb9c08c8ae63e9171ded65296582078e8c715"
+        }
+      }
+    },
+    {
+      "id": "9643c6ea1f7444acabb64e8b7d8d1b0518a9c4e049279cb803902c4f39da63cf",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Human life deserves legal protection from conception until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "legal protection from conception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "4e93f3651097f5be6782461b5c5de5068f7ce9d89914c5d394d5dec737bc42d1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "The lives of human embryos created through artificial methods ought to be protected from purposeful destruction.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of embryos"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "6b5a3858411fe82698ee70a37174779455bafef37e601f5531dd0ee61162ed77",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Under what circumstances should an elective abortion be allowed?\nElective abortion should not be allowed. Innocent life should be protected.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "e9cf88a96cf0b2e8969ac8e9bc97686c580fcdd99f4c93cda4d5a3f0016d5af4",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should receive taxpayer funds from federal, state, or local governments (including Title X grants).\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "f700f75c4abd44c0fe85444736c458cc71a0bd231d7d31ed60f262bb2ff380e8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "The Comstock Act, which bans interstate transportation of abortion-inducing drugs, should be enforced.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abortion drugs by mail"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "280e70e8c0ebe413516d016e309d380fb333775ef4fc1dff2e732ea4f2a8fdcb",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "People who can afford to pay more taxes should do so in order to provide relief for working families.\nDisagree\nPeople who make or generate more income will pay more taxes, but using \"who can afford\" as a justification for raising taxes is not good. With lower taxes they can also create more jobs and economic opportunities for working families.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "higher taxes on those who can pay"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "91ea22ba0f5063ce6d306b7b0c6864d1753c8006e0d1439b49b330180d469ee2",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "The government should cut spending in order to reduce the national debt.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts and the debt"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "f268e4761b6d452157ac6badfc6045235204e576fd3bb9819d2cbfb97b50b793",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "List your top 3-5 priorities to eliminate government waste.\nControl spending with stronger budget rules requiring a balanced budget. Congress must conduct strenuous oversight to ensure funds are used efficiently. The Department of Government Efficiency (DOGE) should be continued working in concert with Congress.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "cutting government waste"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "50b79c9684c6f5a2ad1f49ccd94b4809abf0c59ddc503eecc5ee8b2c4782c133",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "5df0e5c8964db356041bcf34d3acffaac51ff8eb9ee62bb97a0a8745c75301c7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nThe government should not establish a particular religion or national church. It also should not interfere with or prohibit the free exercise of religious practices among the people. It does not mean religious voices or views should be excluded from public life.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "a9a1c283861260056d99887d79c51fc668c2c911b3185e4c38fa5a4016e34e5f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nB - We need a comprehensive overhaul which focuses on personal responsibility among the citizens and empowers doctors and hospitals in urban and rural settings to provide the highest quality services.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "f834c037d02ffa352db33c10a0174317295691ce1be1090d34883d980dd15620",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "With regard to America's foreign policy, which view most closely resembles yours: A) The United States should intervene whenever freedom is threatened. B) The United States should selectively help countries trying to grow democracy and fight tyranny. C) The United States has become too involved in others' policies and should remain focused on issues regarding our own sovereignty unless in imminent danger. D) The United States should stay out of foreign conflicts completely.\nB - I believe President Trump's foreign policy is striking a good balance promoting peace through strength.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when to step in abroad"
+      ],
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "2c854b207cd687502c119465f306cb4385155a5dd25a50b85a4ebd912dc6a1ff",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Is the United States' relationship with Israel important, and if so why?\nIt is very important. Israel is a key and stable strategic ally in a very important region of the world.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "relationship with Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "05d8b61a393b4096d38f67c27c8d43a0a51e27c641d393906ed51f00b3315716",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nI believe our legal immigration and asylum laws should be revamped with a focus on security and national interest. Only those going through the system should be allowed to immigrate.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "7f51fe07f885687d68d8a6716e5b82c71c808a5271eb06273db8f9ac3b80e268",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "I support the existence of sanctuary cities to protect undocumented persons.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "522374bcd2c383bdc34704d037d40e3e894ad5704ea25e5435a335ec1515a875",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "251d4c83695eb29932229d8a56b138dacc3409bb1549fa2f4df193a185f3cd91",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nDisagree\nVoting is a privilege, and a photo identification does not strike me as a significant barrier.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "9f7d6df9714629acb735e0474c15a92a2916f549b58e9cb6cf7630543a5945e3",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "23a80b7b3cad13ff8bd97808f900413c264e376b3dbdeb20dacef325f04ec963",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nI believe we need an \"all of the above\" energy policy -- oil and natural gas and coal and nuclear and geothermal and hydro and solar and bio-based and wind and others.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "887a41caf229249319f6e5ff3c17a2df2966fd130383bec669706ff5f6f4b1ff",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nLaw-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary runoff election, U.S. House, Texas District 19, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg17-89397.html",
+          "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
+        }
+      }
+    },
+    {
+      "id": "1bd299ea1366a50731c56ab7dbbd2abb2a641aae8ac7d4c0a6b4690834382be5",
+      "kind": "own-words",
+      "url": "https://radio.kttz.org/west-texas-dispatch-district-19-gop-primary-candidates/2026-02-26/kttz-tom-sell-republican-candidate-for-congressional-district-19",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "Absolutely support. I think controlling our borders, securing the borders, was a key priority that the voters wanted in the last election. And President Trump – what has been done to eliminate, essentially, illegal immigration across the border has been absolutely remarkable. I think everyone supports that.",
+      "note": "Radio interview answer on the current border and immigration approach",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/16de7a33257d02e8021cfa19cc5aaf568bb00db1084545b23bc5d5f9f3cc7aba",
+          "sha256": "16de7a33257d02e8021cfa19cc5aaf568bb00db1084545b23bc5d5f9f3cc7aba"
+        }
+      }
+    },
+    {
+      "id": "19eccc25a69d55c091a6d6fad1ff24e1a34dfc8368adc5e5d6911afd5f8b6102",
+      "kind": "own-words",
+      "url": "https://selltexastrue.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Promote Energy Dominance",
+      "note": "Issue heading on their campaign site (selltexastrue.com/issues), as candidate for Congress.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31a2fa166446e9d73340bff9310ebb13aaa729aa3c385bfa721b617651fde2f2",
+          "sha256": "31a2fa166446e9d73340bff9310ebb13aaa729aa3c385bfa721b617651fde2f2"
+        }
       }
     }
   ],
@@ -141,6 +1116,173 @@
       "found": 3,
       "at": "2026-10-30T22:35:46.462Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tom Sell\" Texas Congress campaign website issues abortion life reproductive rights; \"Tom Sell\" Texas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Tom Sell\" Texas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 0 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 1,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 8 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Sell\" Texas Congress oil gas drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.848Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tom Sell\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.199Z",
+      "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c5a283b16deb6d47ac20c0f486e822b2967cfd3995a361b2ef092e57569baa27",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89397/race/23545/election/1343",
+        "date": "2026-03-03",
+        "date_precision": "day",
+        "passage": "Law-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
+        "note": "Questionnaire answer for the 2026 primary on what restrictions on gun ownership are needed to protect public safety. The date is the election date on the page, not the answer date.",
+        "subjects": [
+          "limits on gun ownership",
+          "general Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T22:35:46.462Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "0eedf5e0c3a88174a8531864e7544452e16cb090a452d5a152132fef2f3fd465",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89397/race/28730/election/1433",
+        "date": "2026-05-26",
+        "date_precision": "day",
+        "passage": "Law-abiding citizens should have no restrictions per the 2nd Amendment of the U.S. Constitution.",
+        "note": "Same answer on the runoff questionnaire. The date is the runoff date on the page, not the answer date.",
+        "subjects": [
+          "limits on gun ownership",
+          "general Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T22:35:46.462Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

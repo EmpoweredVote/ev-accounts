@@ -289,6 +289,385 @@
         "fetched_at": "2026-11-06T00:02:13.035Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "54224e353663596d7d930da61d440b8a93b886f95f4256b6348a4eef8b7cb929",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-06-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2013-06-07: yea (tally 68–33); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "aca41a424f203bab3945a85dbb58cc826dc71ae354e20ab98c34dd073e1aab20",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-06-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2013-06-07: yea (tally 70–33); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "5e588aeb8dca52c1982e08e520061500c1abc1981c48de7bbb5ee3808abe15db",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-07-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "yea",
+      "motion": "C RPT Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, C RPT Adopted, 2013-07-22: yea (tally 70–40); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "c71d14ae912da767d50fe258d87aaa0a3230cc4f295256daf7b14a49acd4e2f4",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-28",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2014-05-28: yea (tally 63–52); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "dd50b3bce19e6b81563d37b5ebc1cb23ac463d7823645fd27a102c7c37bfc8ac",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2014-05-29: yea (tally 64–50); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "851506c7195ecde014d2094e1d7942d265e745b0176eac4d5de66c10ea60a5c3",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: yea (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "366882303e8075b4c9c256d55b5c5bc3612eee6729fb4d9d4b5d68122cf54ab5",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: yea (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d23947f5c1fb634241f792c83792dad379110ba62d1c3b8495622f77e0e073ca",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "NC-H-716-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-716-2014 (LegiScan sponsor list): Clarify Law/Prohibit Sex-Selective Abortion.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b363f1953832cb45ada6eb092bed69d02ab0f6831eddbfc5a540614c04432737",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: yea (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -344,6 +723,79 @@
       "found": 1,
       "at": "2026-11-06T00:02:13.035Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phil Shepard\" North Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Phil Shepard\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Phil Shepard\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Phil Shepard\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Phil Shepard Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:49:04.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil Shepard\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phil Shepard\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 1 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1991/race/8442/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1991/race/8442/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1991/race/1627/election/246 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1991/race/8442/election/946 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

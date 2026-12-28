@@ -317,6 +317,137 @@
           "sha256": "7fe0e3b1c1fe7619116a643b6d63676aa62578db238bbef405730e155aa67ce7"
         }
       }
+    },
+    {
+      "id": "20f4264ccea5525a59a01143b9ea3a81464c466959bfe7c09be8ce96db635bfd",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "yea",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: yea (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
+    },
+    {
+      "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: yea (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48132da80deacf68099c4469f14b9fbfdbfdb6cc9848226a651b390db0e4c13",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HJR94/id/1167340",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-94-2022",
+      "act": "yea",
+      "motion": "House: HJR 94 HJRs FOR THIRD READING",
+      "note": "MO House, LegiScan MO 2022 Regular Session HJR94, roll call 1167340 (House, 2022-03-10, \"House: HJR 94 HJRs FOR THIRD READING\"): Scott Cupps voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbd17344b596f39ea858306e0bf5a2279348ce5cb491045e06e1cab241a7c441",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259740",
+      "date": "2022-05-12",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-775-2022",
+      "act": "yea",
+      "motion": "House: SB 775 BILLS IN CONFERENCE",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MO House, House: SB 775 BILLS IN CONFERENCE, 2022-05-12: yea (tally 141–0); census gate: near-unanimous.",
+      "subjects": [
+        "explicit sexual material given to students, in a wide law on courts and crime"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -399,6 +530,78 @@
       "found": 0,
       "at": "2026-11-12T21:23:45.949Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Cupps\" Missouri state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Cupps\" Missouri state representative campaign website issues abortion life reproductive rights; \"Scott Cupps\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Cupps\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 3 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Scott Cupps Representative Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 0 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:51:13.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Cupps\" Missouri state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Cupps\" Missouri state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53490/race/11997/election/1245 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53490/race/11997/election/800 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53490/race/11997/election/690 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:08:18.934Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c5f157ab71013513724613752a80c3c61de263a645ea88ea88578526b7ed8a8f",
+          "sha256": "c5f157ab71013513724613752a80c3c61de263a645ea88ea88578526b7ed8a8f"
+        }
       }
     },
     {
@@ -39,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:08:18.934Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c5f157ab71013513724613752a80c3c61de263a645ea88ea88578526b7ed8a8f",
+          "sha256": "c5f157ab71013513724613752a80c3c61de263a645ea88ea88578526b7ed8a8f"
+        }
       }
     },
     {
@@ -366,6 +374,550 @@
         "fetched_at": "2026-10-30T23:57:48.727Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3a1e29c415a67d158f7d11d053bcd6d49e35b0d66c1d9398228142f635286770",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "yea",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: yea (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "1fbf6771d6a6e2b751fae5a61e06eb4956aba3650a7b897095280b5dd8086776",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/Display/SiteFiles/1/2020/120420CongressElection2020B.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "§15, empowers Congress to reject electoral votes that are not 'regularly given' or 'lawfully certified.' The aforementioned conduct has undermined the lawful certification of Pennsylvania's delegation to the Electoral College.",
+      "act": "signed",
+      "motion": "Signed: Letter from members of the Pennsylvania General Assembly to Pennsylvania's Congressional Delegation, Re: 2020 Election Review",
+      "note": "Signed paper, dated 2020-12-04; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.244Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd45c1071f48de08751ea68ddf79649690cee84580f9819c71e5a48c602151da",
+          "sha256": "bd45c1071f48de08751ea68ddf79649690cee84580f9819c71e5a48c602151da"
+        }
+      }
+    },
+    {
+      "id": "bfa4792e086f1d9681bfa9c75ec2a9287e10afdc0c35ed694dd70520985061f2",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20210811113553id_/https://senatorjudyward.com/wp-content/uploads/sites/92/2021/01/1-McConnell-investigateltr.pdf",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "These numbers simply do not add up, and the alleged certification of Pennsylvania's presidential election results was absolutely premature, unconfirmed, and in error resulting in a disparity of 205,122 voters cast without identification with a voter.",
+      "act": "signed",
+      "motion": "Signed: Letter from Pennsylvania state senators and representatives to Sen. Mitch McConnell, RE: General Election Irregularities in Pennsylvania during the November 2020 cycle",
+      "note": "Signed paper, dated 2020-12-30; the same text was read once for every signer. It also says: This has nothing to do with overturning any election results, but rather ascertaining if the allegations of fraud corrupted the outcome of the vote. / Without a thorough investigation into these allegations, the certification of the Pennsylvania election results is suspect at best.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.244Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c7b60f1cdace6a072fd6d962a0fcc88c158a87742969ba217743c4c1824348f3",
+          "sha256": "c7b60f1cdace6a072fd6d962a0fcc88c158a87742969ba217743c4c1824348f3"
+        }
+      }
+    },
+    {
+      "id": "d6189038e283347f273660fb75a310d514650fe1fc7bc0d5e246dd10eb619cb7",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163372/20201210143813616_PA%20Senate%20Amicus%20Brief%20Main%20Document.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Amici further assert that the Pennsylvania Supreme Court, aided by the Pennsylvania Secretary of State, usurped the authority of the Pennsylvania General Assembly when ignoring or rewriting Pennsylvania's duly enacted election regulations.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief on Behalf of Certain Select Pennsylvania State Senators as Amici Curiae in Support of No Party",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: Constitution, and respectfully move for leave of Court to file the accompanying amicus brief in support of neither plaintiffs nor defendants, and instead asks this Court to affirm the grant of authority to state legislatures, and not courts, under the U.S.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.244Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9a5b300b79b60e8555d356cb48a06fa34ffab8a5c7d94654ab8e1fb3c10b2266",
+          "sha256": "9a5b300b79b60e8555d356cb48a06fa34ffab8a5c7d94654ab8e1fb3c10b2266"
+        }
+      }
+    },
+    {
+      "id": "a391793350a2a449155d863da2ed333898a7fdf22fd88b468ed45728d3358777",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2019/0/SR0410/PN2133",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "(4) Declare that the selection of presidential electors and other Statewide electoral contest results in this Commonwealth is in dispute;",
+      "act": "sponsor",
+      "motion": "Sponsor of PA SR410 (2020): A Concurrent Resolution disputing the 2020 General Election and urging the United States Congress to recognize and count as the Commonwealth of Pennsylvania's electoral votes for President and Vice President only the electoral votes as are certified directly by the Senate and House of Representatives by subsequent concurrent resolution.",
+      "note": "The measure they sponsored, dated 2020-11-30; the same text was read once for every signer. It also says: WHEREAS, These and other actions of the Secretary of the Commonwealth and other election officials and actions taken at their direction or under their purview resulted in great confusion, the inconsistent application of rules and practices across this Commonwealth, insecurity and uncertainty regarding the collection, handling, storage, pre-canvassing, canvassing, counting, tabulation and reporting of votes and has undermined the legitimacy and accuracy of the vote count arising from mail- in ballots in certain counties in the Commonwealth; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa505be82aa4f581339606a295355888c7cea8be9f413f39f0824fef019d5606",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/pennsylvania/2026/09/29/house-passes-open-primaries-bill/",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "passage": "continual unwillingness to include advancement of commonsense Voter ID is an impediment to the discussion of additional voting reforms",
+      "note": "Backs voter ID with no kind named",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f2c8aea1b16371228c517b029ef1eaa06ee19911fda4baa79b9c1afe85ae80fa",
+          "sha256": "f2c8aea1b16371228c517b029ef1eaa06ee19911fda4baa79b9c1afe85ae80fa"
+        }
+      }
+    },
+    {
+      "id": "ea16ab594c72634a86663813269b9d6cead81ee4989200b6576dfb4bbb30253c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 321 PN 1404, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA Senate, Senate Floor: HB 321 PN 1404, FINAL PASSAGE, 2019-11-20: yea (tally 27–22); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902aee3ea841d7d53fc112592daa0ffab5ae1e19e3f4d7cb084aa7b41602900d",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=378",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-378-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-378-2021 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-378-2021.txt",
+          "sha256": "21b1bbfc2eea4236038106108016c898162cf13817281a001ca665e84891b6d5"
+        }
+      }
+    },
+    {
+      "id": "002b0e8d0544a3176592088a7a0991e540b40220352a9c95edd48f6bc343cba0",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=912",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-912-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-912-2019 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-912-2019.txt",
+          "sha256": "8db9bba9a3ecd24a9373d3c647397d95be574fb75e0bdc79792e912a461086ff"
+        }
+      }
+    },
+    {
+      "id": "534938a76311d16697c19436ae7b8bc37c1d256305f6e9073ae18955e342d57f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=956",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-956-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-956-2021 (LegiScan sponsor list): A Joint Resolution proposing an amendment to the Constitution of Pennsylvania, providing that there is no right to abortion or funding for an abortion..",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7dd3cae53232f9caf12e2efe5ac0acceaf5801e4dbbc0832bbc2b1410349906f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 1557 PN 2193, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 1557 PN 2193, FINAL PASSAGE, 2019-09-25: yea (tally 46–3); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "ecd4f79a47e80d253fcd6f097372d56035eb0761e50f5212676ef6132756d400",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1191, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1191, FINAL PASSAGE, 2019-09-25: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b0e419ac6e558ae191e0ad6d8ea0ea8c2571c2965f38f943a4f7b77d55b416e7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS, 2019-10-29: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "84eca57d18be30bbd57c34234cf3d10f456d05ff2e8599439584186fc81ed7cb",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2019-10-21",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 790 PN 1051, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1051, FINAL PASSAGE, 2019-10-21: yea (tally 26–23); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "f5c9452dfe29939f67249f49a206c1e8c53ca977185a4c62e2f0531d2381c6cc",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS, 2020-11-17: yea (tally 29–19); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "c0dc74abffdde4485ac43f43ed4d6a653c3bcd55bc16fbc7b847716b5491ba19",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=1219",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1219-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1219-2021 (LegiScan sponsor list): In administrative provisions, providing for definitions, for coal-powered plants, for regulations, for natural gas and coal permit database, for natural gas and coal permit review procedure and for withdrawal from Regional Greenhouse Gas Initiative; in development relating to oil and gas, further providing for well permits and providing for leases in State parks and forests; and making an editorial change..",
+      "subjects": [
+        "Voids the 2015 executive order and bars the Governor from imposing a moratorium on oil and gas leasing in State parks and forests",
+        "Sets a 45-day limit on gas and coal permit reviews, with late applications deemed approved if properly certified"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:52:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1219-2021.introduced.txt",
+          "sha256": "c22d80bc7c089963031e1ffc394b107bd52d67d9739e671ce75f16d79bc160c9"
+        }
+      }
+    },
+    {
+      "id": "16639ebaed82c9ba0b07e2f58e2b3a70b2d06d1c6674569fe33299bf0b9f352e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=534",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-534-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-534-2021 (LegiScan sponsor list): Relating to conventional wells and the development of oil, gas and coal; imposing powers and duties on the Department of Environmental Protection; and providing for preliminary provisions, for general requirements, for underground gas storage, for enforcement and remedies, for related funds, parties and activities and for miscellaneous provisions..",
+      "subjects": [
+        "Creates a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:00:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-534-2021.introduced.txt",
+          "sha256": "68cfc330a1e39ef76a12b8ed546a8560ec664f0aef90c5e33ec9cb1af2854e71"
+        }
+      }
+    },
+    {
+      "id": "d170a6c164e8bae044d4b719a55bbd0ec907cbcb0dbd97181dd6615d8b844094",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=R&bn=256",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-256-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SR-256-2021 (LegiScan sponsor list): Urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress, including actions that result in the continued operation of existing oil and natural gas pipelines, the construction of new pipelines and the end of restrictions on developing our nations onshore and offshore oil and natural gas resources..",
+      "subjects": [
+        "Urges the President to resume federal lease sales and prepare a new five-year offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:01:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SR-256-2021.introduced.txt",
+          "sha256": "9ce753995891152b588a4b1267f7b7433d70879cefe888936c90746d64070f77"
+        }
+      }
+    },
+    {
+      "id": "04901a6515cf9caca0da6d759acbf275dac1e409bfdaa182c1175a95246caf4f",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2023/0/SR0234/PN1354",
+      "date": "2024-02-02",
+      "date_precision": "day",
+      "passage": "urge the President of the United States to secure our border and provide the needed policies and resources to protect American citizens and communities throughout this country from the effects of illegal immigration […] encourage Governor Josh Shapiro to join with dozens of governors from across the country in support of Texas Governor Greg Abbott's actions to protect our citizens […] suspended new enrollments in Migrant Protection Protocols policy, also known as the \"remain in Mexico\"",
+      "act": "sponsor",
+      "motion": "Pennsylvania Senate Resolution 234 (2024), which urged the President \"to secure our border\" and encouraged the governor to support the actions of the governor of Texas",
+      "note": "ACT: sponsor of Pennsylvania Senate Resolution 234 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8135e3514748e440b7f726b85beb6d8f17d9060e52e08db9e1b581e34f38b8dc",
+      "kind": "own-words",
+      "url": "https://www.cityandstatepa.com/personality/2024/02/theres-got-be-all-above-strategy-pa-senate-gop-leader-joe-pittman-talks-energy-policy-pennsylvania/394534/?oref=cspa-next-story",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "There's got to be an all-of-the-above strategy",
+      "note": "Quoted in headline of City & State Pennsylvania interview on energy policy, as Senate majority leader.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a996864a826f2cf48fcbacf10075d4d84d88717552b000a3ab19cf904f697f07",
+          "sha256": "a996864a826f2cf48fcbacf10075d4d84d88717552b000a3ab19cf904f697f07"
+        }
+      }
+    },
+    {
+      "id": "487f0d767d578a6ec8a2cbb95567077460aa6e4dd70eee54eae81120d054e09c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2021/sb422",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-422-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The bill page lists PITTMAN among the sponsors of Senate Bill 422 of 2021, a bill of the Pennsylvania Senate. Introduced on 2021-03-15. The bill lets a voter without photo ID show two papers instead, such as a utility bill and a bank statement.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -445,6 +997,188 @@
       "found": 1,
       "at": "2026-10-30T23:57:48.727Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 4,
+      "at": "2026-12-23T08:23:22.244Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Pennsylvania candidate questionnaire voter ID state house",
+        "search: Pennsylvania voter ID constitutional amendment House vote statements Republicans Democrats",
+        "search: Pennsylvania candidates voter guide voter ID state senate candidates answer",
+        "search: Doug Mastriano voter ID statement",
+        "search: Cris Dush voter ID bill Senate State Government Committee",
+        "search: Joe Pittman voter ID Pennsylvania Senate Republicans statement",
+        "search: Pennsylvania lawmakers SAVE Act proof of citizenship legislators react",
+        "search: Pennsylvania mail ballot ID number date requirement legislators hearing testimony voter ID 2025",
+        "search: Pennsylvania House State Government Committee voter ID hearing Seth Grove Scott Conklin",
+        "search: Pennsylvania state representative campaign website election integrity voter ID priority",
+        "search: Pennsylvania state house candidate debate voter ID question 2024",
+        "search: Pennsylvania Democrats voter ID compromise Shapiro Senate Republicans Kim Kenyatta Bradford",
+        "search: Pennsylvania state representative op-ed voter ID Democrat disenfranchise Kenyatta Krajewski Waxman Schlossberg",
+        "search: Kristin Phillips-Hill OR Judy Ward OR Wayne Langerholc OR Camera Bartolotta voter ID",
+        "search: Pa. state legislators WESA OR WITF OR WHYY candidate survey voter ID 2024 state house",
+        "search: Katie Muth OR Lindsey Williams OR Nick Miller OR Patty Kim voter ID Senate statement",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Walsh Webster Olsommer Nissley statement",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 1 2025 OR 2026 vote Senate roll call",
+        "search: Pennsylvania legislators letter SAVE America Act OR proof of citizenship state lawmakers sign letter",
+        "search: Pennsylvania state house district candidates night League of Women Voters voter ID 2026",
+        "search: Pennsylvania Senate passes voter ID bill January 2026 Scott Martin SB 2 vote",
+        "search: Pennsylvania Senate Democrats voter ID 2026 Senate vote Costa Muth Kim statement",
+        "search: pahouse.com Representative voter ID press release Democrat 2025 Bizzarro Madden Hanbidge Fiedler",
+        "search: Pennsylvania Senate Republican senators voter ID amendment passed 2025 Rothman Stefano Laughlin Robinson",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 735 legislators say",
+        "search: Pennsylvania House State Government Committee voter ID bill hearing testimony Republicans Democrats",
+        "search: Pennsylvania mail ballot ID requirement bill Senate Pittman Dush Mastriano quoted",
+        "search: Pennsylvania House voter ID bill vote floor debate Rep. said 2025",
+        "search: Pennsylvania SAVE Act proof of citizenship state lawmakers react",
+        "search: Pennsylvania voter ID Act 18 Corbett 2012 lawmakers Commonwealth Court legislators statement",
+        "search: Shapiro voter ID compromise Pennsylvania House Democrats Bryan Cutler Kerry Benninghoff",
+        "search: Pennsylvania Senate passes voter ID bill Republicans Democrats debate Kristin Phillips-Hill Judy Ward",
+        "search: Pennsylvania Capital-Star voter ID bill House Democrats Rep. Kenyatta Bizzarro Schweyer",
+        "search: legis.state.pa.us voter identification bill co-sponsorship memo",
+        "search: Pennsylvania voter ID amendment ballot question 2026 lawmakers Senate Bill 22 Rep. quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing Sen. Cris Dush Sen. Lisa Boscola Sen. Muth",
+        "search: Pennsylvania Senate voter ID constitutional amendment 2026 Martin Senate Bill 2 vote senators",
+        "search: Pennsylvania Rep. statement voter ID pahouse.com voter ID Democrat",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Ismail Smith-Wade-El Kenyatta Krajewski committee vote quotes",
+        "search: Pennsylvania state Democrats voter ID Act 18 2012 House debate Democrats Frankel Josephs Cohen",
+        "search: Pennsylvania voter ID constitutional amendment Senate Republicans Pittman Mastriano statement",
+        "search: Pennsylvania House Democrats voter ID bill press release representative quoted",
+        "search: Pennsylvania mail ballot ID number date requirement Senate Republicans op-ed",
+        "search: SAVE Act proof of citizenship Pennsylvania state legislators letter Congress",
+        "search: Pennsylvania Senate Democrats Muth Kim Schwank voter ID statement",
+        "search: Pennsylvania voter ID Shapiro legislature bill 2025 Grove Republican caucus",
+        "search: Pennsylvania lawmakers SAVE America Act proof of citizenship statement",
+        "search: voter ID Pennsylvania state representative newsletter constituents",
+        "search: Pennsylvania voter ID ballot question 2026 House vote quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing testimony Dush Ward",
+        "search: Pennsylvania Democrats oppose voter ID Kenyatta Krajewski Bizzarro McClinton",
+        "search: Pennsylvania voter ID candidate questionnaire state senate 2026",
+        "search: Senator Judy Ward voter ID constitutional amendment SB 735 press release",
+        "search: pahouse.com Waxman Kenyatta voter ID floor remarks HB 771",
+        "search: Pittman voter ID open primaries Senate Republicans statement 2026",
+        "search: Mastriano voter ID mail-in ballots bill cosponsor memo",
+        "search: Senate Republicans voter ID amendment SB 1 Dush Phillips-Hill Langerholc Bartolotta Stefano",
+        "search: Democratic Policy Committee hearing voter ID election Muth Schwank Kim Pisciottano",
+        "search: House Republicans voter ID HB 771 remarks Gebhard Hohenstein Madden",
+        "https://whyy.org/articles/pennsylvania-house-drops-voter-id-passes-election-reforms",
+        "https://www.inquirer.com/politics/election/voter-id-pennsylvania-house-democrats-20250513.html",
+        "https://www.votebeat.org/pennsylvania/2025/05/13/voting-election-legislation-voter-identification-mail-ballot-precanvassing/",
+        "https://whyy.org/articles/pennsylvania-voter-id-disenfranchise-restrictions-elections",
+        "https://www.spotlightpa.org/news/2025/05/voter-identification-election-modernization-pennsylvania-legislature-deadlock-deals/",
+        "https://www.spotlightpa.org/news/2025/01/pennsylvania-expanded-voter-id-mail-ballot-changes-legislature/",
+        "https://www.yahoo.com/news/badly-needed-updates-pennsylvania-election-183558112.html",
+        "https://www.inquirer.com/politics/election/pennsylvania-voter-reforms-identification-democrats-republicans-20250306.html",
+        "https://www.witf.org/2025/06/04/pa-senate-committee-advancing-election-bills-starting-small/",
+        "https://senatorpittman.com/2023/01/11/senate-sends-constitutional-amendments-to-the-house/",
+        "https://senatorpittman.com/?p=2756",
+        "https://senatorpittman.com/?p=1753",
+        "https://www.pasenategop.com/news/senate-majority-leader-pittman-responds-to-governor-shapiros-election-threats-task-force/",
+        "https://www.democracydocket.com/news-alerts/proof-of-id-to-vote-amendment-passes-pennsylvania-senate/",
+        "https://www.erienewsnow.com/story/48190301/voter-id-passes-pa-senate-faces-an-uncertain-future-in-state-house",
+        "https://whyy.org/articles/pa-senate-approves-voter-id-plan/",
+        "https://inquirer.com/politics/pennsylvania/pa-senate-constitutional-amendments-abortion-elections-voting-20220708.html",
+        "https://www.cbsnews.com/pittsburgh/news/pa-senate-passes-constitutional-amendment-to-require-voters-to-show-id/",
+        "https://www.inquirer.com/politics/election/spl/pa-voter-id-election-law-constitutional-amendment-20210622.html",
+        "https://www.inquirer.com/opinion/commentary/pennsylvania-legislature-voter-id-racism-20230116.html",
+        "https://www.spotlightpa.org/news/2026/11/election-law-legislature-priorities-democrats-trifecta-pennsylvania-elections/",
+        "https://www.spotlightpa.org/news/2025/05/voting-election-reform-legislation-voter-identification-mail-ballot-pennsylvania/",
+        "https://www.votebeat.org/pennsylvania/2026/11/13/election-law-legislature-priorities-democrats-trifecta/",
+        "https://whyy.org/articles/pa-gop-circumvented-wolf-on-pandemic-rules-by-ballot-measure-next-up-voter-id",
+        "https://www.legis.state.pa.us/WU01/LI/SJ/2023/0/Sj20230111.pdf",
+        "https://www.spotlightpa.org/news/2023/10/pennsylvania-voter-id-election-rules-expanded-proposal/",
+        "https://penncapital-star.com/government-politics/pa-senate-sends-election-law-rewrite-to-wolf-who-promises-veto-over-voter-id-language/",
+        "https://senatorward.com/2023/01/11/senate-sends-constitutional-amendments-to-the-house/",
+        "https://senatorward.com/?p=7343",
+        "https://www.audacy.com/kywnewsradio/news/local/pennsylvania-constitution-senate-republicans-voter-id-child-sex-abuse",
+        "https://www.politicspa.com/?p=117254",
+        "https://www.pasenategop.com/?p=70099",
+        "https://www.votebeat.org/pennsylvania/2026/09/29/house-passes-open-primaries-bill/",
+        "https://www.spotlightpa.org/news/2026/09/pennsylvania-state-house-passes-open-primaries-bill-harrisburg-elections/",
+        "https://wesa.fm/2025-03-19/voter-id-pennsylvania-election-reform",
+        "https://www.spotlightpa.org/news/2026/08/pennsylvania-governor-race-elections-voting-shapiro-garrity/",
+        "https://www.supremecourt.gov/DocketPDF/25/25-967/401317/20260319131058771_25-967acPresidentProTemporeOfThePennsylvaniaSenate.pdf",
+        "https://www.supremecourt.gov/DocketPDF/25/25-962/401003/20260316144707617_25-962acPresidentProTemporeOfThePennsylvaniaSenate.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joe Pittman\" Pennsylvania state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe Pittman\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joe Pittman\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/45871/race/11734/election/778 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/45871/race/7065/election/656 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -41,6 +41,7 @@
   },
   "quirks": [
     "Struck words are bracketed and added words lose their underline in extracted text.",
-    "Many House roll calls are labelled 'Veto Override' in LegiScan though they are passage votes."
+    "Many House roll calls are labelled 'Veto Override' in LegiScan though they are passage votes.",
+    "The bulk copy lists amendments and committee substitutes beside the bill, and a text called \"Introduced\" can be any version; the file name says which (orig_bill.pdf is the bill as filed). Kentucky bill skeletons built from it carry no votes."
   ]
 }

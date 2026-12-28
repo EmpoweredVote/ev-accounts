@@ -1,0 +1,248 @@
+{
+  "politician_id": "54309178-628d-42cf-af6d-fe25b65e402e",
+  "findings": [
+    {
+      "id": "7869089df565f047b23cdd9177addf82e3db3519d19c79a1c12be29b6415eb95",
+      "kind": "record",
+      "url": "https://www.nebraskalegislature.gov/bills/view_votes.php?KeyID=9764",
+      "date": "2023-06-01",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-514-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (38-1). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c2a21a37be3ae6af2e79ebc82e98e5668a1921e8b0ed7fec6640fa4fb65d81c2",
+      "kind": "record",
+      "url": "https://nebraskalegislature.gov/FloorDocs/106/PDF/Journal/r2journal.pdf",
+      "date": "2020-08-13",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-814-2020",
+      "act": "abstain",
+      "motion": "final reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NE Legislature, final passage, 2020-08-13: present, not voting (tally 33–8); census gate: none. What the bill does: It bans one abortion procedure, which the bill calls dismemberment abortion, except in an emergency. It names no point in pregnancy. It became law in August 2020.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3515ef2c654d8e016e82efbc02b974d11abfa0696d8f0e78b5110c1261761326",
+      "kind": "own-words",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Transcripts/FloorDebate/r2day54.pdf",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "This bill isn't going to stop abortions.",
+      "note": "In the floor debate on LB 933 (2022), a bill to ban abortion at any stage of pregnancy, as a Nebraska state senator.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464",
+          "sha256": "f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464"
+        }
+      }
+    },
+    {
+      "id": "f201a1e533b51481a0dfa85554b73a8ec9e02352739edc4522b2530d54c8c45e",
+      "kind": "own-words",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Transcripts/FloorDebate/r2day54.pdf",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "Making abortion illegal doesn't stop abortion.",
+      "note": "From the same speech, in the floor debate on LB 933 (2022).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464",
+          "sha256": "f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Wendy DeBoer\" Nebraska Public Service Commissioner, District 2 guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 5 opened and read, 8 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Wendy DeBoer\" Nebraska Public Service Commissioner campaign website issues abortion life reproductive rights; \"Wendy DeBoer\" Nebraska Public Service Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Wendy DeBoer\" Nebraska Public Service Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 7 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wendy DeBoer\" Nebraska Public Service Commissioner oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission official campaign website issues priorities",
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://napeafscme.org/?p=4096",
+        "https://www.ballotready.org/people/wendy-deboer",
+        "https://bluevoterguide.org/district/NE/Nebraska_Public_Service_Commission_District_2/47343/783",
+        "https://ballotpedia.org/Wendy_DeBoer",
+        "https://onyourballot.vote411.org/race-detail.do?id=6700033",
+        "https://ballotpedia.org/Nebraska_Public_Service_Commission_election,_2026",
+        "https://assets.noviams.com/novi-file-uploads/nam/pdfs-and-documents/Advocacy/2024_Nebraska_Legislative_Voter_Questionnaire-_FINAL.pdf",
+        "https://leg.ne.gov/FloorDocs/108/PDF/Transcripts/FloorDebate/r1day60.pdf",
+        "https://www.nebraskalegislature.gov/FloorDocs/108/PDF/Transcripts/Judiciary/2023-01-26.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wendy DeBoer\" Nebraska Public Service Commissioner candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/58143/race/17450/election/953 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    }
+  ]
+}

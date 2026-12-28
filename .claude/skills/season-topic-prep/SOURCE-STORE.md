@@ -17,7 +17,8 @@ each stage's PR. A later project (the database source-and-bill library) will imp
 - **A run that cannot commit** (dry mode, or a test run of the skill) writes a staging copy with `--root
   <research folder>/<stage>/store-staging` (the helpers take any root, and `validate --root <dir>` checks it). Merge
   it into the repo store later, in a PR: `npm run source-store --prefix backend -- merge --from <abs staging dir>`.
-  It uses the same merge rules and skips dead ends already present.
+  It uses the same merge rules and skips dead ends already present. An entry this store once held and removed stays
+  out, and is printed. `--people <abs file of ids>` limits it to those people. 🔴 Never copy a store folder over the repo's.
 
 ## When to write each file
 
@@ -32,6 +33,58 @@ each stage's PR. A later project (the database source-and-bill library) will imp
 Read the store **first** at Stage 0 and on the Source path: `jurisdictions/` for portals and rosters,
 `instruments/` for what is already found, `people/` for sources and term dates, `dead-ends.jsonl` so nobody repeats
 a blocked search.
+
+## Bill texts: one shared store, one command
+
+🔴 **Never fetch a state or federal bill's text any other way** (`curl`, WebFetch, a script of your own, LegiScan). The
+text is downloaded once, for every topic (CA_0776, CA_0777). From the repo root, with absolute paths:
+
+```bash
+npm run bill-text --prefix backend -- has TX-SB-13-2023                       # what we hold; no request
+npm run bill-text --prefix backend -- get TX-SB-13-2023 --session 2023-2024 --special '' --out <abs dir>
+npm run bill-text --prefix backend -- get IN-HB-1447-2023 OH-HB-8-2023 --out <abs dir> [--version introduced] [--original]
+npm run bill-text --prefix backend -- put <bill> --file <abs file> --url <official address> --version <name> [--date D]
+```
+
+- It writes `<bill>.<version>.txt`: a `#` line (version, date, address, sha256, marks), then the text with struck words
+  as `[-...-]` and added words as `{+...+}`. Default version: enrolled or chaptered, else the latest listed.
+- 🔴 **Marks have three answers.** `NOT KNOWN` never means "no changes". Before you say a bill changes nothing, open the
+  original (`--original`), then record it: `bill-text -- no-changes <bill> --version <name> --note "<what you checked>"`.
+- 🔴 **Same number, two bills.** When a regular and a special session both hold the number, it stops and lists them. Pick
+  with `--session` and `--special`, or give `--title`. Never guess.
+- `NOT FOUND` is a gap, never "no such text". A refused address is remembered; do not work around it. If you reach the
+  official document in a browser, save it with `put`, which checks that it is this bill.
+- It answers "what does this version say", not "which version was voted on": match the version to the vote's date yourself.
+- In the instrument record, cite the state's address and the sha256 from the `#` line. Voters never see our copy.
+- City, county and school board texts are not in it: look in the local documents (next section), then save as below.
+
+## Local votes and documents: look here before the web
+
+For some places we already hold the council's or board's votes, sponsorships, minutes, memoranda and packet text.
+🔴 **For every local or school-board official, run steps 1 to 3 before any web search.** No model call, no request to
+the place's site. From the repo root:
+
+```bash
+# 1. Do we hold the place?
+npm run local-record:documents --prefix backend -- --scopes
+# 2. Votes and sponsorships of one person on one topic (seconds; reads through indexes)
+(cd backend && npx tsx scripts/record-topics/candidate-record-items.ts --politician <uuid> --topic <key> --season <open|draft> --level local --out <abs file>)
+# 3. The documents of that meeting, or every document that prints a phrase
+npm run local-record:documents --prefix backend -- --scope <scope> --date <vote date> --out <abs dir>
+npm run local-record:documents --prefix backend -- --scope <scope> [--from D] [--to D] [--kind minutes] --search "<phrase>"
+```
+
+- Step 2 gives leads, never evidence. Read the item and its vote in the step 3 document, and take the final-passage vote:
+  one item often holds several votes on one day (amendments, a motion to postpone).
+- 🔴 **"subjects the topic points at: (none)" means step 2 cannot see the topic, not that the person has no votes**
+  (`surveillance-technology`, 2026-12-26). Then, and whenever step 2 finds nothing, search the documents for two or
+  three plain phrases of the topic and for the person's surname with them.
+- "Our copies do not show it" is a gap, never "it did not happen". Open what it could not read or date: `NOT READ` (a scan),
+  `PARTLY READ` (pages without text) and `NOT PLACED` (a meeting document with no date we know).
+- The words around a hit may be another speaker's, or a packet's draft. Read who says it before you credit anyone.
+- Cite the official address on the file's `#` line, never our copy. Votes come from minutes or a memorandum; a packet
+  or a passage marked `[agenda …]` is written before the meeting and proves no vote.
+- A place that is not in `--scopes`: search its official site as before.
 
 ## The topic-list hash
 
@@ -90,6 +143,10 @@ Every instrument, person source and portal records who fetched it (`fetched_by`)
 never recorded one) and, for a saved copy, its path and SHA-256.
 A hand-saved source keeps the existing rule: the source and method on its first line, with the runner's OK.
 
+🔴 **An address is only an address.** Write a finding's `url` with no space in it (`%20` for a space) and no remark after
+it; a remark such as "403 via curl" goes in the note. The summary writer refuses the rest, and `source-store -- validate`
+now reports it. An instrument's `urls` may hold older remarks: take the plain address from it, never the whole line.
+
 ## Large copies stay out of the repo
 
 PDFs, page captures and OCR output are **not** committed. Text extraction drops strike-through: when a saved PDF
@@ -97,6 +154,110 @@ shows markup, also keep the rendered page images (`pdftoppm -png`) as saved copi
 `operative_text` which words are struck. Keep them in the research folder (for example
 `stage1/raw/`) and reference them from the store by path and SHA-256 (`shasum -a 256 <file>`), in
 `provenance.saved_copy`. A later reader finds the copy by its hash.
+
+## Web pages: one private store for every topic
+
+Chris Andrews, 2026-12-26: "we want this to be available to other topics". A page saved for one topic often answers another:
+a voter guide questionnaire asks about ten topics at once.
+
+- **Before you search for anybody**, look in the pages already saved, for every topic (from `backend/`, about a second per
+  1,500 people, no model):
+
+  ```bash
+  npm run page -- find --words "<regex>" --people <file of ids> --out <stage5>/saved-page-hits.tsv
+  ```
+
+  It asks the store in Supabase (CA_0799), so it works on any computer. `the store did not answer` in its output means that
+  only this computer's lists were searched: run it again before you write "nothing found".
+
+  A hit only shows that the words stand on a page saved for this person. Read the page: who says it, and is it this person?
+  Pages that have the words and name nobody go to `<out>.nobody.tsv`: match them by the name on the page or in the address.
+  🔴 `N pages were NEVER READ` in its output: under 400 characters came for them, so no hit there is not "nothing found"
+  (`<out>.unread.tsv` names the people; STAGE5.md section 9 says what to do with them).
+- 🔴 **Save every page with one command**, script or session:
+  `npm run page -- save --url "<address>" --topic <key> --people "<ids>"` (`--nobody` when it is about no one; `--urls <file>` for a
+  list, one `address<TAB>ids` a line). It asks the robots file, waits between pages of one site, keeps the page on this computer
+  with its address and date, and sends it to the store. If the store does not answer, the page waits and goes with the next `save`
+  or `npm run page -- sync`. A script of your own calls `saved_pages.keep(...)` for what it saved.
+  `pagesOneDoor.test.ts` fails when a script in the repo saves pages another way, and when a skill sends a session to the web
+  without naming one of our stores.
+- **`save` looks in the store before it opens a page.** `ON FILE` = we had it: nothing was opened, your people and topic were added to
+  our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
+  campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
+- **A page without an address is refused,** and one from a site that bars us is never opened by the command.
+- 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
+  `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
+  finding's `url` does not change. It also sets the method to `hand-saved` when a finding on a site that bars us stands on a page a person
+  opened; a finding there with another method fails CI. Run it (with `--people <file>`) before the commit of new findings.
+- **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
+  is not in the store, or a new page file has no address. `check-explained.ts` runs it.
+  A script's working copies (`pages/<first 24 of sha256(address)>.txt`) pass when `pagemap.json` beside the folder lists the address and
+  the store has it.
+  🔴 It looks at the pages we saved, never at the pages we **cite**: border-security closed with a clean check while 1,016 cited
+  addresses had no copy, because a session had read them without `save` (2026-12-27). So before a topic closes, list and save those too:
+
+  ```bash
+  npm run page -- link --out <stage5>/left.tsv
+  awk -F'\t' -v k=<key> '$5=="page not in the store" && (","$3",") ~ (","k",") {p[$4]=p[$4]" "$1} END{for(u in p) print u"\t"substr(p[u],2)}' \
+    <stage5>/left.tsv > <stage5>/cited-not-saved.tsv
+  npm run page -- save --topic <key> --urls <stage5>/cited-not-saved.tsv
+  ```
+
+  Take the bill texts out of the list first: they come through `bill-text`, never through `save`. Then run `link --out` again: "the
+  words are not on our copy" means that the page changed, moved, or keeps the words in a linked PDF. Look at each one.
+  `link` itself reads past "he said" between two halves of a quotation, page, footnote and line numbers, and PDF columns. What is
+  left was, for 98 quotes of border-security (2026-12-27; no placement changed): words of the speaker left out without "[…]", or two
+  passages in the wrong order (correct the passage to the page's words; the id changes, so carry it into the code files); a scanned
+  PDF (read its pictures, save the text beside the PDF); a meeting page of our own (save the transcript from
+  accounts-api, `/api/meetings/<id>/transcript`, under the page's address); a page that refuses us (a person opens it;
+  pasting the text into the chat is enough, no download is needed: save it as a `.txt` with who opened it, through `save --manifest`).
+  "Under four words, too short to prove by script" is no fault: read the words on the copy, or store the whole sentence. With `--people`
+  the list covers every topic of those people, so read the topic column before you call it your topic's gap (abortion, 2026-12-27).
+- **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
+  `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
+  searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,
+  and the pages belong to others.
+- **Then hand it over:** `npm run page -- save --manifest <tsv>` (columns `file url people topic how date`). Name
+  **everybody** the page speaks for, by id: all signers of a letter, all candidates of a questionnaire.
+- **Store what the page answers on every topic**, not only yours: one finding per answer, with that topic's key. Leave the
+  coding to that topic.
+- Pages that older scripts saved came in with the scan in `.planning/research/person-pages` (its README), then
+  `npm run page -- sync --lists`. About 10,000 files had no address in any record and could not go in.
+- Some pages are kept and never found: sites that bar us and VOTE411 (`usable = false`). A copy is not permission to use it.
+
+## Working files of a closed topic: private storage, then off the Mac
+
+Chris Andrews, 2026-12-27: put the research files in Supabase, then delete them, "other than the Legiscan and Open States files".
+Only when the topic is closed, no session uses its folder, and `npm run page -- check --topic <key>` says 0 wait and 0 are not
+in the store. Pages with an address go into the store of web pages above and nowhere else. The rest (notes, readers' answers, undo
+files, before-and-after copies, old page files without an address) is no evidence and is never cited; it goes here:
+
+```bash
+# from backend/. <topic folder> is the real folder name, not a link
+python3 scripts/legiscan/research_copies.py save <topic folder>        # pack, store, read back; can stop and go on
+python3 scripts/legiscan/research_copies.py free <topic folder>        # the plan; add --go to delete what was read back and is equal
+python3 scripts/legiscan/research_copies.py find <topic folder> <regex>          # which piece holds a file
+python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>       # put it back; never writes over a file
+```
+
+- The list is `scripts/legiscan/research-copies.tsv`: commit it before `free --go`. Without it nobody finds the pieces.
+- Links are never followed. Look first whether another folder links INTO this one: `s3-prep-gun-policy` holds the LegiScan
+  sessions (`stage5/legiscan/ds`) and is used by most topics, and `s3-prep-voting-rights/stage5/remaining-states/{ky,tn,sc}` holds more.
+  🔴 Never free those, nor `legiscan-cache/` or `bill-history/`.
+- A script that reads sessions uses the one door, never `glob(<ds>/<ST>-*)`: `_door.files` (Python) or `sessionFolders` (TypeScript), see
+  `scripts/legiscan/README.md`. By hand: `npm run session --silent --prefix backend -- session <ST>-<id>`. A link in a `ds` folder stays when
+  its session leaves the Mac; never delete the links.
+- `grep` the other topics' NEXT files and scripts for the folder's name before `free`: a method that another topic copies (gun-policy
+  copies the search scripts of border-security) is set aside and put back in its place after it.
+- These stay on the Mac: files at the top of the topic folder and of each stage folder, `stage5/codes`, `stage5/blind-check`, `stage5/legiscan`.
+- 🔴 Before `save`, write the topic's two lists in `TOPICS` at the top of the tool (`s3-prep-voting-rights` is the worked example):
+  - **Left out: never stored, never deleted.** Every folder with "legiscan" or "openstates" in its name is left out by itself. Raw data also
+    sits under other names (`winners21/ds21`, a `masterlist.json`, bulk rows of votes), so search the files for `roll_call_id`, `people_id`
+    and `change_hash`. Leave out a browser profile too: it holds cookies and sign-ins, and the check for our own keys does not see those.
+  - **Stays here, stored as well.** What the topic's start file names; folders that scripts of other topics read (search them for the folder
+    name); the folders of saved bill texts that the source store points at (`saved_copy`: `git grep <topic folder> -- backend/data`),
+    because `bill_readers.py` and `bill_table.py` open them; every folder of coded results; and what a link in a kept folder points at.
+- `free` prints what is left out. Read that list and the plan before `--go`.
 
 ## One-time import of the pilots
 

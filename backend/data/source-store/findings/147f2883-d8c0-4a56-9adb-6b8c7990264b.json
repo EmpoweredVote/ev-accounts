@@ -309,7 +309,894 @@
           "sha256": "b8f771e36906d74c17b43c374e789b4fc50b5e10422fdd280358ad6bb18e78d7"
         }
       }
+    },
+    {
+      "id": "43356e12901262f748ebf3bdef0cba020825edba0007ca434d656834b7e0a753",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-05",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2026-03-05): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "5188ce2bc8dc87cde4296b2e4674e8dfc97d5bbe5c8bd4b777aca7dea2692289",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2881",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2881-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-15",
+      "note": "co sponsor of US-HR-2881-2025 (cosponsor 2026-04-15): HR 2881 (119th Congress): COAST Anti-Drilling Act of 2025.",
+      "subjects": [
+        "Permanently bans oil and gas leases and other drilling authorizations in four offshore planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2881-2025.introduced.txt",
+          "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
+        }
+      }
+    },
+    {
+      "id": "d709c645c2a8e51e05bc0d8ba8fe25efb77dfd4cda6ddc0b86d98a1ef924ccf3",
+      "kind": "own-words",
+      "url": "https://latimer.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "I believe that our nation’s immigration system must balance national security and public safety with the fair and just treatment of immigrants. As a descendant of immigrants, I strongly support comprehensive immigration reform that includes fair and adequately staffed immigration courts, competent border protection, a pathway to citizenship for undocumented persons, and provides recipients of Deferred Action for Childhood Arrivals (DACA) permanent status.",
+      "note": "Member issue page. General statement favouring adequately staffed immigration courts and border protection alongside a pathway to citizenship. Does not address asylum screening, waiting outside the country or crossing rules. Page date not shown; year only.",
+      "subjects": [
+        "fair and adequately staffed immigration courts",
+        "border protection",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7aac32b839de070b0987e10da1751efe8b346b653183777ea95c666b7587ea59",
+      "kind": "own-words",
+      "url": "https://latimer.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "There is no need to choose between border enforcement and the dignity of immigrants when both can be responsibly legislated on.",
+      "note": "Same member issue page; says border enforcement and the dignified treatment of immigrants can both be legislated. No specific asylum terms.",
+      "subjects": [
+        "border enforcement",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9499d0a2f3f149f85e69cd4e6d12289a343e0ab9858375de3709d794bc38faa5",
+      "kind": "own-words",
+      "url": "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "This would allow immigration judges to be on duty and handle those cases of individuals that may be placed in Westchester or anywhere else in the Hudson Valley and assure speedy adjudication of their cases.",
+      "note": "Quoted by News 12 while he was county executive, on his proposal for a federal satellite immigration court in White Plains to hear migrants' cases faster. Year inferred from the story's reference to his later renewed request in October 2023; exact day not shown.",
+      "subjects": [
+        "faster asylum decisions",
+        "hearing before a judge",
+        "immigration court backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e73fbbf20b1f3ff7e4f8fba66b77804fcb974b63689c1b462e2b7b303b6e714",
+      "kind": "own-words",
+      "url": "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "There are jobs that are unfilled at the present time. Minimum paying jobs in the restaurant industry and in the gardening landscape industry, that there's a way to have people gainfully employed while they're here awaiting their resolution of their asylum case.",
+      "note": "Quoted by News 12 while he was county executive; supports letting people with pending asylum cases work while they wait. Year inferred as above.",
+      "subjects": [
+        "work while asylum case is pending",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e8ad238f249dc15c977c18c9c3997b91819c35eeffb2442c7fa41da040f8360e",
+      "kind": "own-words",
+      "url": "https://westfaironline.com/?p=129984",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "I think we will see the kind of bipartisan efforts to improve our country that we have missed over the last four years.",
+      "note": "Westfair Business Publications (Westchester County Business Journal), Nov 12 2020. Latimer, then Westchester County Executive, speaking of the coming Biden administration (the same article quotes him as excited for 'the coming of the Biden administration'; the page's apostrophes were garbled so that sentence is not saved as a quote). Only treats Biden as the incoming president; does not address fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe",
+          "sha256": "0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe"
+        }
+      }
+    },
+    {
+      "id": "c49c03b2571aad472b7693d6882e4b85e5d7402fee0927129c8044adb3eb7651",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1456",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1456-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-25",
+      "note": "co sponsor of US-HR-1456-2025 (cosponsor 2025-03-25): HR 1456 (119th Congress): Gun Trafficker Detection Act.",
+      "subjects": [
+        "reports of lost or stolen guns",
+        "time-limited bar on receiving guns after repeated failure to report"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-1456-2025.introduced.txt",
+          "sha256": "12ffa0ccda7e92bcb81f3e305c17c1b3355efab47b76b925e9ce25d75deaceda"
+        }
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "51434c2a13546390c03e91419be6ba79603bd75e41ecd1688e7b3e54792e0b33",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2618",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2618-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-29",
+      "note": "co sponsor of US-HR-2618-2025 (cosponsor 2025-04-29): HR 2618 (119th Congress): Federal Firearm Licensee Act.",
+      "subjects": [
+        "gun sales through marketplaces must go through a licensed dealer",
+        "gun dealer business rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2618-2025.introduced.txt",
+          "sha256": "26d75127a9f84c49451341531f217886c9c3b4cb51a236b2323ac366cf50b20e"
+        }
+      }
+    },
+    {
+      "id": "70bf585ebd668b6b45b8986e73cd6e2f5e7dd82bb4df5070870a248984c9e21f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2790-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-08",
+      "note": "co sponsor of US-HR-2790-2025 (cosponsor 2026-06-08): HR 2790 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2790-2025.introduced.txt",
+          "sha256": "7b9a9d8074d6539ac08d94649083a6cf478e5a803779512513b14e4adb4c2635"
+        }
+      }
+    },
+    {
+      "id": "b104960fed2c21f66e31192e1b618ab18a51b25b7481805887ae2503ac596b6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-04-30): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "619ee4cad36e2a6ded2e28301d621da679fe59ea3e6898089c86091c9800547f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3823",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3823-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-06",
+      "note": "co sponsor of US-HR-3823-2025 (cosponsor 2025-06-06): HR 3823 (119th Congress): TRACE Act.",
+      "subjects": [
+        "second hidden serial number on every new gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3823-2025.introduced.txt",
+          "sha256": "9eb7399216dd7df9daf73cc629d2efaeffe122aadcc9dca5df45f8f3328b4d3c"
+        }
+      }
+    },
+    {
+      "id": "dfd84ab467eb1fbf1c6444e0a5b4d2fb09e4e5b8eb42927dd45dd4509bcfa094",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-16",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-07-16): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "2a35b57fc35ab20e2ad00feb73e90a25e8ee4c0c5532487aaf77a02e5028c262",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4173",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4173-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-08",
+      "note": "co sponsor of US-HR-4173-2025 (cosponsor 2025-09-08): HR 4173 (119th Congress): Preventing Pretrial Gun Purchases Act.",
+      "subjects": [
+        "gun bar for people under a pretrial no-gun order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4173-2025.introduced.txt",
+          "sha256": "4b8e126504879d8756eab41f35f50458930b4cf16e4bdc9fa15da46ff5435239"
+        }
+      }
+    },
+    {
+      "id": "023ab852c98a0f10b1c832b5d91507d573f4e2d1edab6659264a62a62c87e3d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4688",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4688-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-03",
+      "note": "co sponsor of US-HR-4688-2025 (cosponsor 2025-10-03): HR 4688 (119th Congress): COOL OFF Act.",
+      "subjects": [
+        "three-business-day wait for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4688-2025.introduced.txt",
+          "sha256": "66e8eaf9de374ed4bccdcd7bf92ab0638628fb2d91841e5642e935535bc3b031"
+        }
+      }
+    },
+    {
+      "id": "068b75b0f91d1962b83892af09a52114278b8765849e2a12330e56998c0cc19e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7599",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7599-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-17",
+      "note": "co sponsor of US-HR-7599-2026 (cosponsor 2026-02-17): HR 7599 (119th Congress): Federal Extreme Risk Protection Order Act of 2026.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-7599-2026.introduced.txt",
+          "sha256": "75c79db92cbee0f7445dcf48c671e5da1dc07d43cdabbcbac68e998194a8314f"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "d57b73d2951c5f78a272d25c249dd3a3ec10b674e5d75596ccbbba9af0d41cf3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-06/html/CREC-2026-01-06-pt1-PgH5-2.htm",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "Five years ago today, I watched with the American people the events that took place as an attempt to overturn the outcome of the 2020 election took place, all incited by the President.",
+      "note": "On the House floor (Congressional Record).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6a826da902f59ff45851700eb642c322a3931e1689f2a6334f05c5985be3be71",
+          "sha256": "6a826da902f59ff45851700eb642c322a3931e1689f2a6334f05c5985be3be71"
+        }
+      }
+    },
+    {
+      "id": "8ff839d976a2d618fc606c086bd404f3ad6fc5ff050b743533eb60e16316f175",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-05/html/CREC-2026-03-05-pt1-PgH2453-5.htm",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "We continue to hear the big lie about the 2020 election and pressure lawmakers across the country to redraw congressional districts for political purposes.",
+      "note": "On the House floor (Congressional Record).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/efd1132b7938972f815b393f5ecf112622339cd801f49eddd6b7e89f00d2d108",
+          "sha256": "efd1132b7938972f815b393f5ecf112622339cd801f49eddd6b7e89f00d2d108"
+        }
+      }
+    },
+    {
+      "id": "f16ec86abc688ede9b1eb073d0b388b4e9be8273b54e89e7a0807177caad0a16",
+      "kind": "own-words",
+      "url": "http://latimerforny.com/priorities/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "These efforts underscore George’s commitment to sustainability and how in Congress he will be an advocate for combating climate change, investing in renewable energy sources to transition away from fossil fuels, and creating sustainable green jobs.",
+      "note": "Latimer for Congress campaign site, priorities page, on moving away from fossil fuels, as candidate.",
+      "subjects": [
+        "fossil fuels",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ca9c153e1cf576895064f109efc13f8e003d54ad075cc887ea598c262f64ade9",
+          "sha256": "ca9c153e1cf576895064f109efc13f8e003d54ad075cc887ea598c262f64ade9"
+        }
+      }
+    },
+    {
+      "id": "a8263d00d2dbb31bdef2e63922720b661106033705643567eba2d7a0bc03db52",
+      "kind": "record",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-huffman-pallone-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "Halt any steps toward new offshore oil and gas leasing in the Atlantic, Pacific, off the coast of the Arctic and Bering Sea coasts of Alaska, and the Eastern Gulf",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the President and the Secretary of the Interior on new offshore oil and gas leases",
+      "note": "Signed as a member of Congress, one of more than 100 named in the release. It asks the government to halt steps toward new offshore oil and gas leasing in the Atlantic, the Pacific, the Arctic and Bering Sea coasts of Alaska and the Eastern Gulf.",
+      "subjects": [
+        "no new offshore leases",
+        "keep closed coasts closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb",
+          "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "faster asylum decisions",
+        "immigration court backlog",
+        "work while asylum case is pending",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "border enforcement and immigration reform"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, 2026-11-17 and 2026-12-03): one-minute tributes only, nothing on the subject",
+        "search 1 \"George Latimer\" asylum: returned only unrelated pages about mental asylums and a 1842 namesake; nothing on this person",
+        "search 2 \"George Latimer\" Remain in Mexico / Migrant Protection Protocols: general policy pages, none naming him",
+        "search 3 \"George Latimer\" Title 42 border: general Title 42 pages, none naming him",
+        "search 4 \"George Latimer\" border bill asylum 2024: Congressional Record and bill analyses, none naming him",
+        "search 5 \"George Latimer\" immigration issues border: found his member issue page, News 12 story on a satellite immigration court, and a Daily Voice story",
+        "search 6 site:latimer.house.gov asylum border: no pages from his site indexed; read his immigration issue page directly instead",
+        "official House site, immigration issue page https://latimer.house.gov/issues/immigration: read, saved",
+        "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis: read, saved",
+        "blocked: https://dailyvoice.com/new-york/whiteplains/politics/latimer-speaks-out-against-mistreatment-of-immigrant-families-at-border/738822/ (HTTP 403)",
+        "not reviewed: Ballotpedia, congress.gov bill pages beyond the one already on file, the Delaney Hall news stories, and the House site press-release pages (allowance used on the pages above)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.121Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: George Latimer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: George Latimer Westchester County Executive January 6 2021 Trump election Biden legitimately won statement",
+        "search: Rep. George Latimer congressman 2025 January 6 anniversary OR \"2020 election\" statement",
+        "search: Latimer Bowman debate 2024 January 6 Trump election Latimer said 2020 election",
+        "no page opened; no result contained his own words on the 2020 result",
+        "search: George Latimer Westchester January 6 2021 electoral votes statement objection",
+        "search: George Latimer \"2020 election\" interview OR debate",
+        "search: Westchester County Executive George Latimer statement Capitol attack January 6 Trump election lie",
+        "search: Latimer congressman Biden won the election OR legitimately elected OR stolen Trump 2020 latimer.house.gov",
+        "search: Latimer Westchester county executive January 6 Capitol insurrection Trump statement 2021 lohud",
+        "search: Rep. George Latimer January 6 anniversary statement democracy election",
+        "search: George Latimer Trump peaceful transfer of power OR election denier OR Biden is the legitimate Westchester",
+        "opened: https://latimer.house.gov/media/press-releases?page=3 (nothing on 2020 result)",
+        "opened: https://westfaironline.com/?p=129984"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: George Latimer \"voter ID\" OR \"photo ID\"",
+        "search: George Latimer \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: George Latimer voter ID would support instead sworn statement utility bill interview",
+        "https://latimer.house.gov/media/press-releases/rep-latimer-votes-against-bill-suppress-voting",
+        "https://latimer.house.gov/media/press-releases/congressman-latimer-local-elected-officials-voting-rights-advocates-denounce",
+        "https://yonkerstimes.com/congressman-latimer-local-elected-officials-voting-rights-advocates-denounce-save-act/",
+        "https://latimer.house.gov/media/in-the-news/washingtons-voter-registration-debate-comes-home-westchester",
+        "https://latimer.house.gov/media/in-the-news/taking-it-streets-rallies-against-voter-disenfranchisement-and-con-edison-rate",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Latimer\" New York Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"George Latimer\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

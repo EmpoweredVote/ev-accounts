@@ -66,7 +66,8 @@ since no rung is about which level decides (see Q5 for the one exception).
   each lower act must still be stated, and nothing is inferred from silence. Acts from both sides of the middle (a
   restriction from rungs 1–3 and a loosening from rungs 4–5) → BLANK `adjacent-chairs`, **except under the licence
   rule (S4)**: a rung 4 act that keeps the permit does not conflict with a rung 3 act on who may have a gun, how guns
-  are bought or made, or where guns may not be carried, and such a record sits at rung 3. A gated act (near-unanimous vote, gated sponsorship) never
+  are bought or made, or where guns may not be carried, and such a record sits at rung 3; **and except for rung 5
+  beside rung 3**, which sits at rung 5 (2026-12-24). A gated act (near-unanimous vote, gated sponsorship) never
   makes a record two-sided (S7). Across a
   person's records, the newest governs only where it contradicts an older one (V5 `superseded-by-later`); two records
   on different objects on the same side are read together under furthest act.
@@ -224,7 +225,8 @@ Source: rung review 2 (research folder `stage5/RUNG-REVIEW-2-2026-11-21.md`), af
   proves or demands less (R4-2) count here; the rest of those two kinds are direction only*) does not conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks,
   red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun
   rules); the record sits at rung 3. It does conflict with a type ban (rungs 1–2): those records stay
-  `adjacent-chairs`. Permit repeal (rung 5) conflicts with every rung 1–3 act. The rule always resolves toward rung 3:
+  `adjacent-chairs`. Permit repeal (rung 5) conflicts with every rung 1–2 act; beside a rung 3 act the record sits at
+  rung 5 (Chris Andrews, 2026-12-24, `gun-policy.s5-rung5-beside-rung3`). The rule always resolves toward rung 3:
   the screening act sets who passes the licence gate, and the carry act works inside it.
   Evidence: the 22 two-sided Stage 5 records were rung 3 + rung 4, 16 of them voted to keep the permit; a Florida
   roll-call test found this bloc small (about 5) and the emergency-carry repeal the crossover vote.
@@ -232,7 +234,8 @@ Source: rung review 2 (research folder `stage5/RUNG-REVIEW-2-2026-11-21.md`), af
     a free re-application, a narrow carry widening such as a pistol while bow hunting, honoring other states' permits,
     emergency carry) also does not conflict with a rung 3 ban on carrying in named places (polling places,
     ballot-counting places, the Capitol). The 2026-11-03 text listed a place ban beside type bans as a conflict; it no
-    longer does. Type bans and permit repeal conflict as before. Evidence: 32 of Michigan's 35 records that did not fit
+    longer does. Type bans and permit repeal conflict as before (permit repeal beside rung 3: rung 5 since
+    2026-12-24). Evidence: 32 of Michigan's 35 records that did not fit
     were a Yea on the 2023 polling-place bans (HB 4127/4128) beside a Yea on a permit-keeping carry easing; 31 moved to
     rung 3, and the one that stayed two-sided also co-sponsored a magazine ban. The records already written for the
     federal list, Virginia, Texas, Pennsylvania, Indiana and Massachusetts held no record of this shape (in Virginia

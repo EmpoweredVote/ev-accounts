@@ -10,6 +10,13 @@
  * batch (lib/stage5Write.planBatch). In a dry run `--csv-out` receives the seats and blanks as research.csv for the
  * existing pipeline (stance-gate.ts → verify-stance-research.ts --season draft); this script never writes answers.
  *
+ * A seat whose rung differs from the bill tables, or whose bill two readers have since read otherwise, is refused
+ * (lib/stage5RungCheck.ts; exceptions in `<research>/stage5/rung-check-ok.tsv`, each with its reason). The dry run also
+ * writes `rung-carriers.json` beside `--csv-out`: what carries each seat's rung, read by verify-stance-research.ts.
+ *
+ * It names each person about to be written as a blank whom an older season placed on a page that is not among their
+ * findings (lib/stage5OlderSeason.ts): read that page first. This is a warning; it refuses nothing.
+ *
  * DRY RUN BY DEFAULT: it reads the database only to resolve the season and prints what it would write.
  * `--apply` writes inform.topic_research_outcomes and inform.own_words_passages in one transaction, and only
  * after Chris Andrews' yes for this batch (Global Constraints). `--season` must name the draft season
@@ -37,11 +44,16 @@ import { Stage5CodeSchema, type Stage5Code } from './lib/stage5Code.js';
 import { parseUnit } from './lib/stage5Find.js';
 import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
+import { loadRungContext } from './lib/stage5RungCheck.js';
 import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
+import { olderSeasonUnread } from './lib/stage5OlderSeason.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
+import { refusingBarred } from './lib/barredSites.js';
+import { ClaudeBarredError, robotsBarsClaude } from '../src/lib/verificationFetch.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
+const BASELINE = join(backendDir, 'data', 'stance-source-baseline.json');
 const flag = (name: string) => readFlag(process.argv, name);
 /** A page as text for the re-check. Not HTML or text (a PDF, say) → throw, so it is listed, never refused. */
 async function fetchPage(url: string): Promise<string> {
@@ -50,6 +62,7 @@ async function fetchPage(url: string): Promise<string> {
     signal: AbortSignal.timeout(20_000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (new URL(res.url).origin !== new URL(url).origin && (await robotsBarsClaude(res.url))) throw new ClaudeBarredError(res.url);
   const type = res.headers.get('content-type') ?? '';
   if (!/text\/html|text\/plain|xhtml/i.test(type)) throw new Error(`not an HTML page (${type || 'no content type'})`);
   return res.text();
@@ -113,10 +126,19 @@ async function main(): Promise<number> {
     const season = await resolveSeasonTarget(seasonSpec, q).finally(() => q('ROLLBACK'));
     assertDraftSeason(season);
 
-    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names });
+    // One-page sites already recorded as exceptions, so a repeat run of such a row is not refused.
+    const baseline = JSON.parse(readFileSync(BASELINE, 'utf8')) as { rows: Record<string, string[]> };
+    const { rows: topicRows } = await q('SELECT id::text AS id FROM inform.compass_topics WHERE topic_key = $1', [topic]);
+    const suffixes = topicRows.map((r) => `:${r.id}:${season.id}`);
+    const bareAllowed = new Set((baseline.rows.PRIMARY_SITE_NO_PATH ?? [])
+      .filter((k) => suffixes.some((s) => k.endsWith(s))).map((k) => `${k.split(':')[0]} ${topic}`));
+    const rungs = loadRungContext(join(research, 'stage5'));
+    console.log(`rung check: ${rungs.table.size} bill(s) in the tables, ${rungs.readings.size} later reading(s), ${rungs.ok.size} exception(s)${rungs.sides ? '' : '; the profile names no sides, so "a cited bill goes further" is not checked'}`);
+    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed, rungs });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
-    const plan = verify ? await refusePassagesNotOnPage(planned, fetchPage) : { ...planned, unchecked: [] };
+    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage, robotsBarsClaude)) : { ...planned, unchecked: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
+    if (csvOut) writeFileSync(join(dirname(csvOut), 'rung-carriers.json'), `${JSON.stringify(plan.rungCarriers, null, 1)}\n`);
 
     const by = (o: string) => plan.outcomes.filter((x) => x.outcome === o).length;
     console.log(`topic ${topic} — season ${season.number} (${season.name}) [draft]; ${codes.length} codes read`);
@@ -135,6 +157,21 @@ async function main(): Promise<number> {
     if (plan.refused.length) {
       console.log(`refused (${plan.refused.length}):`);
       for (const r of plan.refused) console.log(`  ${r.politician_id}  ${r.kind === 'code' ? 'CODE: ' : ''}${r.reason}`);
+    }
+
+    // A blank over an older season's placement: the page that carried it must be read first (a warning; nothing is refused).
+    const { rows: older } = await q(
+      `SELECT a.politician_id::text AS politician_id, s.name AS season, a.value::float AS value, c.sources
+         FROM inform.politician_answers a
+         JOIN inform.seasons s ON s.id = a.season_id
+         LEFT JOIN inform.politician_context c USING (politician_id, topic_id, season_id)
+        WHERE a.topic_id = ANY($1::uuid[]) AND a.season_id <> $2 AND a.value > 0 AND a.politician_id = ANY($3::uuid[])`,
+      [topicRows.map((r) => r.id), season.id, plan.outcomes.filter((x) => x.outcome !== 'seated').map((x) => x.politician_id)]);
+    const read = new Map([...findings].map(([id, f]) => [id, f.findings.filter((x) => x.topic_keys.includes(topic)).map((x) => x.url)]));
+    const unread = olderSeasonUnread(plan.outcomes, older, read);
+    if (unread.length) {
+      console.log(`OLDER SEASON PLACED THEM (${unread.length}) — read these pages before you write a blank:`);
+      for (const u of unread) console.log(`  ${u.politician_id}  ${names.get(u.politician_id) ?? ''}  ${u.season}, rung ${u.value}: ${u.unread.join(' ')}`);
     }
 
     if (!apply) {

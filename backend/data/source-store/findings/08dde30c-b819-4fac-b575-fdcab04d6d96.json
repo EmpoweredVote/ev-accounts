@@ -1,0 +1,128 @@
+{
+  "politician_id": "08dde30c-b819-4fac-b575-fdcab04d6d96",
+  "findings": [
+    {
+      "id": "f906cffadd8969f138831ada59885222eb7ddf5caca662ca7564a4ef485f0a7e",
+      "kind": "record",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=5711955&GUID=FFA95C79-0930-48CB-AA94-54E000CAFF18&FullText=1",
+      "date": "2022-07-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "As a council member, sponsored Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest priori",
+      "note": "As a council member, sponsored Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest priority. It names no point in pregnancy. The city record lists the sponsors by name. The page says: WHEREAS, the Metropolitan Council supports the right to abortion for all Americans and objects to the Court’s stunning and unprecedented reversal of Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Nashville Metro Council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" resolution mayor O'Connell",
+        "search: Nashville Metro Council member voter ID SAVE America Act Davidson County election commission Tennessee citizenship"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Antoinette Lee\" Nashville Tennessee asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Antoinette Lee\" Nashville Tennessee guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Antoinette Lee\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Antoinette Lee\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Antoinette Lee\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Antoinette Lee Council Member Nashville Tennessee 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:26:15.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Antoinette Lee\" Nashville Tennessee oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Antoinette Lee\" Nashville Tennessee candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

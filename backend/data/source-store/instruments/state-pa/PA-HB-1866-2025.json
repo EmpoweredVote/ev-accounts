@@ -1,0 +1,54 @@
+{
+  "id": "PA-HB-1866-2025",
+  "scope": "state:pa",
+  "title": "HB 1866 (2025-2026): adds machine gun conversion devices to the prohibited offensive weapons",
+  "urls": [
+    "https://www.palegis.us/legislation/bills/2025/hb1866",
+    "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1866/PN2315"
+  ],
+  "version": "as-filed",
+  "operative_text": "AN ACT\nAmending Title 18 (Crimes and Offenses) of the Pennsylvania\nConsolidated Statutes, in inchoate crimes, further providing\nfor prohibited offensive weapons.\nThe General Assembly of the Commonwealth of Pennsylvania\nhereby enacts as follows:\nSection 1. Section 908(c) of Title 18 of the Pennsylvania\nConsolidated Statutes is amended to read:\n§ 908. Prohibited offensive weapons.\n* * *\n(c) Definitions.--As used in this section, the following\nwords and phrases shall have the meanings given to them in this\nsubsection:\n\"Firearm.\" Any weapon which is designed to or may readily be\nconverted to expel any projectile by the action of an explosive\nor the frame or receiver of any such weapon.\n{+\"Machinegun.\" As defined in 26 U.S.C. § 5845(b) (relating to+}\n{+definitions).+}\n{+\"Machinegun conversion device.\" A part or combination of+}\n{+parts designed and intended to accelerate the rate of fire of a+}\n{+semiautomatic firearm to simulate the rate of fire of a+}\n{+machinegun.+}\n\"Offensive weapons.\" Any bomb, grenade, [machine gun,]\n{+machinegun, machinegun conversion device,+} sawed-off shotgun with\na barrel less than 18 inches, firearm specially made or\nspecially adapted for concealment or silent discharge, any\nblackjack, sandbag, metal knuckles, any stun gun, stun baton,\ntaser or other electronic or electric weapon or other implement\nfor the infliction of serious bodily injury which serves no\ncommon lawful purpose.\n* * *",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2025-10-01",
+      "body": "PA House",
+      "motion": "House Floor: PN2315, Final Passage",
+      "kind": "roll-call",
+      "yes": 101,
+      "no": 102,
+      "note": "from our vote tables",
+      "members": [
+        {
+          "name": "Dan Goughnour",
+          "politician_id": "e787b1a7-9263-46bc-987d-8ff50b1d7c49",
+          "vote": "yea"
+        },
+        {
+          "name": "Jacklyn Rusnock",
+          "politician_id": "d2d7b00c-143b-4f7c-8132-a2c7c22e1acd",
+          "vote": "yea"
+        },
+        {
+          "name": "Nathan Davidson",
+          "politician_id": "22c7f2c8-1317-406d-bc7d-0e2ec8f35ca8",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 46",
+    "fetched_at": "2026-12-24T22:56:38.000Z",
+    "method": "curl"
+  }
+}

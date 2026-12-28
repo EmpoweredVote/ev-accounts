@@ -331,6 +331,252 @@
           "sha256": "3aaf5420de53bef1bf18d7ed5c88cda96951528d75fb2331337afa67ef725805"
         }
       }
+    },
+    {
+      "id": "9c805c38736c99a78d59ab45fce0f58b39f2eaabff1124c6d5e7332903dceba3",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "nay",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "10f22d2cdee9b2ce5d7e6f9ed97467c6f9092274d0a0d2e8cb12dd097aece424",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/sb926",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-926-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-10-03, sponsor list on file",
+      "note": "co sponsor of PA-SB-926-2023 (introduced 2023-10-03, sponsor list on file): SB 926 (2023-2024 Pennsylvania Regular Session): Providing for State aid requirement for libraries relating to book removal and for prohibited removal of instructional materials and voluntary inquiry materials in public school entities.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. PN1131); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-926-2023.txt",
+          "sha256": "be6dcddcfecb29f87cd9e481cf544b1a498e55d0e63e01fd7c66973dff0e9dfe"
+        }
+      }
+    },
+    {
+      "id": "7cfb6b8b2a29772acf29fbe03e8be5fae582c77e5db490af6b978c7a4f6bfd58",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB442/2025",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-442-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4eb631fb45c517f844645423bfa70454a8770753f6ca5ddf3c8cede860d31044",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB953/2023",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "284f1d7cd9b5b8858d14a48de64a4834222ee1e9f7fcf7c0ae7fe469fed8eb64",
+      "kind": "record",
+      "url": "https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They were stoked by hate, lies, and misinformation and steeped in white supremacy. They were led by Donald Trump and his enablers across this country, including a sitting Pennsylvania state senator who joined the insurrection and seven Pennsylvania congress members who voted to overturn the presidential election.",
+      "act": "signed",
+      "motion": "Signed: joint statement of seven Philadelphia officials on January 6, 2021",
+      "note": "Joint statement of seven Philadelphia officials, each named in it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4",
+          "sha256": "a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4"
+        }
+      }
+    },
+    {
+      "id": "6243eca171d51ba9fd9a038174a162f3bd6569777fb613cacec3b4bde13fc863",
+      "kind": "record",
+      "url": "https://www.senatorstevesantarsiero.com/?p=119472",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Every vote cast for Joe Biden was cast freely and fairly, whether in person or by mail. In each state the vote-counting process was transparent and undertaken pursuant to law. Local and state officials, both Republican and Democratic alike, have attested to those facts, and, as noted, the courts have agreed. Joe Biden won the election. Donald Trump has lost his bid for re-election; he seems incapable of accepting that fact.",
+      "act": "signed",
+      "motion": "Signed: joint statement of 16 Pennsylvania state senators and senators-elect on the Texas lawsuit, December 10, 2020",
+      "note": "Joint statement; every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f311cfad9a83d12e74b1ea3aaf15ba4dc0cc64246f24ff642bb2f986c188bd45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb837",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-837-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-837-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-SB-837-2025/PA-SB-837-2025.introduced.txt",
+          "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
+        }
+      }
+    },
+    {
+      "id": "0014bc6b56196a22227f1b6d93de36390e34a487f2e91ca2866cfa90bb210cd6",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=950",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-950-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-950-2023 (LegiScan sponsor list): In development, further providing for well permits..",
+      "subjects": [
+        "bans new wells for injecting oil and gas waste fluids"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-950-2023.introduced.txt",
+          "sha256": "6a62640d8cb3297570074fef8fd7b4c78e269342173da4ce1c4114e947e65d57"
+        }
+      }
+    },
+    {
+      "id": "ec04e1a4d6a5b6c90487c3b3eb075fbb19bd50d073eab3e085e545a3b6e13728",
+      "kind": "record",
+      "url": "https://www.palegis.us/senate/roll-calls/summary?sessYr=2023&sessInd=0&rcNum=390",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Pennsylvania Senate Resolution 234 (2024), which urged the President \"to secure our border\" and encouraged the governor to support the actions of the governor of Texas",
+      "note": "ACT: voted No in the Senate on Pennsylvania Senate Resolution 234 (2024), 28 to 21. The text (https://www.palegis.us/legislation/bills/text/PDF/2023/0/SR0234/PN1354): \"urge the President of the United States to secure our border and provide the needed policies and resources to protect American citizens and communities throughout this country from the effects of illegal immigration […] encourage Governor Josh Shapiro to join with dozens of governors from across the country in support of Texas Governor Greg Abbott's actions to protect our citizens […] suspended new enrollments in Migrant Protection Protocols policy, also known as the \"remain in Mexico\"\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab4bda7e7726278819d644097ceaa07148417419f84cfbb7b8e05d537d7b4e80",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb910",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-910-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-910-2025 (LegiScan sponsor list): Providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-910-2025.introduced.txt",
+          "sha256": "34d34f6c7f65bdbad836d068fa5cc1258afdcbb919f001eafd19cf07acb314cf"
+        }
+      }
     }
   ],
   "searches": [
@@ -416,6 +662,105 @@
       "found": 6,
       "at": "2026-10-30T22:42:40.667Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:16:58.424Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:24:18.451Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:24:31.737Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nikil Saval\" Pennsylvania state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nikil Saval\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://fastdemocracy.com/legislator/pa/legislators/PAL000428"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nikil Saval\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

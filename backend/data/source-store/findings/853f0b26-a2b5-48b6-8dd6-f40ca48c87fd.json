@@ -229,6 +229,483 @@
         "fetched_at": "2026-11-01T01:44:04.832Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "424068479e921e5c1b3b262e12d2c30d4c8db67abcb40763857c9faa9f8b427f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3598",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3598-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-16, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-3598-2025 (filed 2025-01-16, petitioner list printed on the bill): H 3598 (2025-2026 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-H3598-2025",
+          "sha256": "0d3bb75a0d8d984614ab6059f98e96b24dc4fcbfcc27be6c7525f693d781c7d0"
+        }
+      }
+    },
+    {
+      "id": "65d559b3a7f15f45de78ccf5637805c9649afd6b623c8e92f609d7f97f6e6f18",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4005",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4005-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-14, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4005-2023 (filed 2023-06-14, petitioner list printed on the bill): H 4005 (2023-2024 Massachusetts Regular Session): Ensuring freedom to read in the Commonwealth.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4005-2023.introduced.txt",
+          "sha256": "a88ea758e26d43f853063a5094b229175c4121097d6490fe02a23cf1aac90f7e"
+        }
+      }
+    },
+    {
+      "id": "7e4b305aff4b7a6e8e3de4af72c7aa01354e5be9f894430dba22e12dab687249",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4229",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4229-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-12-04, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4229-2023 (filed 2023-12-04, petitioner list printed on the bill): H 4229 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4229-2023.introduced.txt",
+          "sha256": "2853d3ac64e5c2112e170d5464387a104d3310ac357faaabb38b7300f09bd584"
+        }
+      }
+    },
+    {
+      "id": "fdceeadfdfa895332ad897d69fad80d315205eecafdbb07c8cb7bfb4c35f2608",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4235",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4235-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-07-06, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4235-2023 (filed 2023-07-06, petitioner list printed on the bill): H 4235 (2023-2024 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4235-2023.introduced.txt",
+          "sha256": "fc9613c35553440b69538a3fc38d07e900b2500211e6bfb76dc8fa67c7d70ac7"
+        }
+      }
+    },
+    {
+      "id": "4f47bce1958c5f1c6d03115bfbfdbe512dc2c3e8c846eaa791943f7ecd49b0ab",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H688/2023",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "MA-H-688-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H688 (2023). People may register and vote on the same day by showing proof of where they live. Photo ID is not required: a utility bill or bank statement is accepted alone. The bill says: \"by presenting proof of residence ... a copy of a current utility bill, bank statement, government check, residential lease agreement\". Joined as a sponsor of Massachusetts bill S396 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H688 (2023). People may register and vote on the same day by showing proof of where they live. Photo ID is not required: a utility bill or bank statement is accepted alone. The bill says: \"by presenting proof of residence ... a copy of a current utility bill, bank statement, government check, residential lease agreement\". Joined as a sponsor of Massachusetts bill S396 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a50a86b3fe36d78147f9cb4d610a918fe8e02e303d55b5f69833e060e226f426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2370",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2370-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-2370-2025 (LegiScan sponsor list): Prioritizing patient access to care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MA-H-2370-2025/MA-H-2370-2025.introduced.txt",
+          "sha256": "f629ee3e9e20153e557db387a04acf4df87c404daf3c583ba339401758b2e76a"
+        }
+      }
+    },
+    {
+      "id": "89956c32c0bf96a27ce82e82d7516be6c71247f61c076d6f3d101b78e82a6a96",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H815",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-815-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-815-2023 (LegiScan sponsor list): To eliminate hydraulic fracturing in the Commonwealth.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-815-2023.introduced.txt",
+          "sha256": "a367582565338f876d8dfab10f3aac624ceb23f2640463295a0ca9ff3d55a8ae"
+        }
+      }
+    },
+    {
+      "id": "c0fb4c49d38dd0420d4afbdbd49efce4dec05f9fedabc7c1a03b948b0539ba0b",
+      "kind": "own-words",
+      "url": "https://www.gazettenet.com/Sabadosa-column-37399051",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "I had made it as far as Crafts Avenue when I heard the news: Pennsylvania had been called. Biden had 270 electoral votes. It felt so … anticlimactic. Cars kept driving down the street, and people kept going in and out of stores. How in the age of social media and news alerts did everyone not know what had happened immediately? The man who had made a mockery of democracy and led the country to the brink of fascism had lost the election. It seemed like the world was continuing on, blissfully ignorant that poll workers had completed their task and a victor had been declared.",
+      "note": "Own column in a local newspaper, \"Celebrating the return of hope\", November 19, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.326Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba",
+          "sha256": "4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba"
+        }
+      }
+    },
+    {
+      "id": "fde7636824a94ca08c29dcae26d58c4b55c4cdb9e9d8b8a9e19af7ac0fd08664",
+      "kind": "own-words",
+      "url": "https://www.gazettenet.com/Sabadosa-column-37399051",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "We know that Native Americans pushed Arizona into the win column for Biden. We know that Black organizers in Georgia turned that state blue. Progressives united with moderates in a common goal. Young people voted in record numbers. As it turns out, when you make it easy for people to vote, they do.",
+      "note": "Own column in a local newspaper, \"Celebrating the return of hope\", November 19, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.326Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba",
+          "sha256": "4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba"
+        }
+      }
+    },
+    {
+      "id": "7f99910d358b1eba412205a26e0a587d6ac74ee5045df0330f5021e2c581f362",
+      "kind": "own-words",
+      "url": "https://www.gazettenet.com/Sabadosa-column-37399051",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Northampton’s regular Saturday protesters were in front of the courthouse, protesting war, nuclear weapons and our never-ending hunger for fossil fuels that is a driver for so much malfeasance.",
+      "note": "Their column in the Daily Hampshire Gazette, mentioning fossil fuels in describing protesters.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba",
+          "sha256": "4be9bd6390b00340b936a1f80e7eb6811f94a0db99a85edaeede79aaed41e3ba"
+        }
+      }
+    },
+    {
+      "id": "de802670abcb740200dfb99177d79df1f8a9f215b3ac729fdfc368b02faa5c07",
+      "kind": "record",
+      "url": "https://senatoreldridge.com/s/President-Biden-Letter-Climate-Action-pkcn.pdf",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "We urge you to stop approving fossil fuel projects, declare a climate emergency, and phase out fossil fuel production on all public lands and waters.",
+      "act": "signed",
+      "motion": "Letter of members of the Massachusetts Legislature to the President on climate action",
+      "note": "Signed as a member of the Massachusetts Legislature, one of 28 named at the end of the letter. It asks the President to stop approving fossil fuel projects and to phase out fossil fuel production on all public lands and waters; it also calls for an end to all new coal, oil and gas extraction.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9",
+          "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
+        }
+      }
+    },
+    {
+      "id": "78eaa0c8adbe9d6d0f5334562f18af5f919d9b5c948b124fbcd53967d24270e6",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20260321025842/https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf",
+          "sha256": "5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf"
+        }
+      }
+    },
+    {
+      "id": "ffd7ab68d386646b8c0ba0669c84e0b4078ba74818382f7af0c32632e9e72ee1",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20260307092106/https://www.ncelenviro.org/app/uploads/2025/06/2025-Offshore-Oil-RFI-Letter-NCEL-Final.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We therefore respectfully request that no new lease sales in the 27 OCS Planning Areas are included in the 11th National OCS Program.",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Bureau of Ocean Energy Management on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 107 named in the letter. It asks that the next federal offshore program hold no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/550b824fdbf599a2b4f0ab8b2e03b74a5463a64b3bbd408b9fdadd88bea993c8",
+          "sha256": "550b824fdbf599a2b4f0ab8b2e03b74a5463a64b3bbd408b9fdadd88bea993c8"
+        }
+      }
+    },
+    {
+      "id": "d55dd5676eeeb011e6fd61528f39660edf6ff3111668132226df69c06e85492c",
+      "kind": "record",
+      "url": "https://www.foodandwaterwatch.org/wp-content/uploads/2021/04/Elected-Officials-Against-Fracking-4.13.21-formatted-letter.pdf",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "Ban the practice of fracking nationwide, effective no later than 2025.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President and Congress on fracking",
+      "note": "Signed as an elected official, named with the office held then. It asks for a national ban on fracking by 2025, no new fracking permits on federal land, and an end to wells within 2,500 feet of homes and schools.",
+      "subjects": [
+        "ban fracking",
+        "no wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda",
+          "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
+        }
+      }
+    },
+    {
+      "id": "a4050b23515653c57f2c127887f52344dd758108a21d5c66ab03c570c57a550f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3594",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-3594-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -307,6 +784,61 @@
       "found": 3,
       "at": "2026-11-01T01:44:04.832Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindsay Sabadosa\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.gazettenet.com/Sabadosa-column-37399051"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:48:55.326Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lindsay Sabadosa\" Massachusetts state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lindsay Sabadosa\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

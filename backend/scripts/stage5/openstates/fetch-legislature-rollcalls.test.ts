@@ -607,6 +607,13 @@ describe('the legislature\'s own vote list — Colorado', () => {
     expect(INDEX.CO.read(ksFixture('co-2019-hb19-1049-bill'), '2019A', 'HB 19-1049')).toMatchObject({ floor: [], motion: 0, committee: 2 });
   });
 
+  it('reads the vote rows as the site prints them since December 2026, with no role on the row', () => {
+    // 2026-12-23: SB25-063 "prints 3 votes and lists 0"
+    const now = CO_HB1177.replaceAll(`<tr class='mb-0' role="row">`, `<tr class='mb-0'>`);
+    expect(now).not.toBe(CO_HB1177);
+    expect(INDEX.CO.read(now, '2019A', 'HB 19-1177')).toEqual(INDEX.CO.read(CO_HB1177, '2019A', 'HB 19-1177'));
+  });
+
   it('knows a vote on the bill from a vote on a motion, and stops on an action it does not know', () => {
     for (const a of ['Third Reading|BILL', 'Senate Amendments|REPASS', 'House Amendments|CONCUR', 'Conference Committee Report|ADOPT CCR']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(true);
@@ -658,6 +665,14 @@ describe('the legislature\'s own vote list — North Dakota', () => {
       .toMatchObject({ voice: 1, motion: 0 });
     const d = INDEX.ND.read(tamper(ND_HB1279, '<td>Second reading, passed as amended, yeas 47 nays 0</td>', '<td>Division A passed, yeas 47 nays 0</td>'), '65', 'HB 1279');
     expect([d.floor.length, d.motion]).toEqual([2, 1]);
+  });
+
+  it('reads a vote over the Governor\'s veto as a vote on the bill, passed or sustained', () => {
+    // the words of 2023 SB 2360 and 2025 SB 2307 (ndlegis.gov, read 2026-12-23)
+    for (const words of ['Passed over veto, yeas 33 nays 14', 'Veto sustained, yeas 25 nays 20']) {
+      const d = INDEX.ND.read(tamper(ND_HB1279, '<td>Second reading, passed as amended, yeas 47 nays 0</td>', `<td>${words}</td>`), '65', 'HB 1279');
+      expect(d.floor[1]).toMatchObject({ motion: words, tally: [...words.match(/\d+/g)!.map(Number), -1] });
+    }
   });
 
   it('stops on another bill\'s page, an action it does not know, or a vote linked to the other chamber\'s journal', () => {

@@ -57,7 +57,7 @@ function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: st
 }
 
 /** A fake database: context rows keyed by politician id; records every statement. */
-function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<string, string>; answersElsewhere?: string[]; pins?: number; failInsertFor?: string; onAnswerInsert?: (pid: string) => void } = {}) {
+function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<string, string>; answersElsewhere?: string[]; olderValue?: number; inDraft?: boolean; pins?: number; failInsertFor?: string; onAnswerInsert?: (pid: string) => void } = {}) {
   const log: { sql: string; params?: unknown[] }[] = [];
   const ctx = new Map<string, { reasoning: string; sources: string[] }>(
     ['p1', 'p2', 'p3'].filter((p) => !opts.missing?.includes(p)).map((p) => [p, { reasoning: `old ${p}`, sources: [`https://old/${p}`] }]));
@@ -69,7 +69,7 @@ function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<s
     if (s.includes('FROM inform.compass_topics')) return { rows: [{ id: 'T1' }], rowCount: 1 };
     if (s.includes('FROM inform.season_questions')) { const n = opts.pins ?? 1; return { rows: Array.from({ length: n }, (_, i) => ({ topic_revision_id: i === 0 ? 'R1' : `R${i + 1}` })), rowCount: n }; }
     if (s.includes('FROM inform.topic_research_outcomes')) { const o = opts.outcomes?.[String(params![0])]; return { rows: o ? [{ outcome: o }] : [], rowCount: o ? 1 : 0 }; }
-    if (s.includes('FROM inform.politician_answers')) { const has = opts.answersElsewhere?.includes(String(params![0])); return { rows: has ? [{ n: 1 }] : [], rowCount: has ? 1 : 0 }; }
+    if (s.includes('FROM inform.politician_answers')) { const has = opts.answersElsewhere?.includes(String(params![0])); return { rows: has ? [{ value: opts.olderValue ?? 2, in_draft: opts.inDraft ?? false }] : [], rowCount: has ? 1 : 0 }; }
     if (s.startsWith('SELECT reasoning')) { const c = ctx.get(String(params![0])); return { rows: c ? [c] : [], rowCount: c ? 1 : 0 }; }
     if (s.startsWith('INSERT INTO inform.politician_answers') || s.startsWith('INSERT INTO inform.politician_context')) {
       const pid = String(params![0]);
@@ -298,6 +298,48 @@ describe('summary-write', () => {
     expect(u.params).toContain(shownSha256(mkText('p1')));
   });
 
+  it('a bare site address never replaces the precise link the row has, and never becomes a row\'s only source', async () => {
+    const { dir } = setup();
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    for (const e of rows) e.summary.sources = ['https://old'];
+    rows[1].summary.sources = ['https://elsewhere.org'];
+    const db = fakeDb();
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(db.ctx.get('p1')!.sources).toEqual(['https://old/p1']);
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringMatching(/bare site address \(https:\/\/elsewhere\.org\)/) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+  });
+
+  it('keeps a survey link over the plain Ballotpedia page, and never leaves a seat on plain Ballotpedia alone (2026-12-27)', async () => {
+    const { dir } = setup({ outcome: { p3: 'doesnt-fit' } });
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    for (const e of rows) e.summary.sources = [`https://ballotpedia.org/${e.summary.politician_id}`];
+    const db = fakeDb();
+    db.ctx.get('p1')!.sources = ['https://ballotpedia.org/p1#Campaign_themes'];
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(db.ctx.get('p1')!.sources).toEqual(['https://ballotpedia.org/p1#Campaign_themes']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringMatching(/plain Ballotpedia page.*ballotpedia\.org\/p2.*#Campaign_themes/) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+    // A blank carries no position, and CI's check skips it.
+    expect(r.written).toEqual(['p1', 'p3']);
+  });
+
+  it('refuses a source address with a note stuck to it, for that person only (voting-rights, 2026-12-23: 241 rows)', async () => {
+    const { dir } = setup();
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    const noted = 'https://www.legis.ga.gov/legislation/ (detail pages answer 401; not used)';
+    rows[1].summary.sources = ['https://a.gov/1', noted];
+    const db = fakeDb();
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringContaining(noted) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+  });
+
   it('refuses a seated person with no context row, and inserts nothing', async () => {
     const { profile } = setup();
     const db = fakeDb({ missing: ['p2'] });
@@ -346,6 +388,16 @@ describe('summary-write', () => {
     expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
     expect(r.refused[0].reason).toMatch(/review queue/);
     expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+  });
+
+  it('creates the blank when the newest older answer is itself a blank, and not over one in the draft', async () => {
+    for (const inDraft of [false, true]) {
+      const { profile } = blank();
+      const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, answersElsewhere: ['p2'], olderValue: 0, inDraft });
+      const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+      expect(r.created).toEqual(inDraft ? [] : ['p2']);
+      expect(r.refused.map((x) => x.politician_id)).toEqual(inDraft ? ['p2'] : []);
+    }
   });
 
   it('refuses creating rows without --editor-id, and still runs the updates', async () => {

@@ -183,6 +183,147 @@
         "fetched_at": "2026-11-01T01:54:58.502Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fec770d59bfd313fd9cd3f1bcacdb07c2dccf53d627c3f31cc1375d4eb6ef1ff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2715",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2715-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2715-2025, An Act relative to firearms features: takes two features out of the definition of assault-style firearm. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8403314ddeaf6f0b74385c137eb9ee09398720b7ec2ee525b6e61026a75782b4",
+      "kind": "own-words",
+      "url": "https://wareham.theweektoday.com/node/71392",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "staunchly pro-life",
+      "note": "Local news profile quotes him calling himself this; page matched first name only (Wareham, MA).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "700276b5bd8911b76f8c2f9acb5db17630e11d7e28bfd13b87c2c691e0b86174",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: nay (tally 119–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2850b6b69d1edf1a022b40f05ec29bc870034a4bd75e0026a852f46dfcf3b085",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: nay (tally 121–35); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa863870cd156724f9c4964fbab1e281710b71c81fab02c48ddaf50e284e843f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "nay",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: nay (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32a82dd1c91cc0e7fd68f1f9fdcf05aed6e6f80cba7e8409abec1c5d70766e58",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "nay",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: nay (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -265,6 +406,76 @@
       "found": 4,
       "at": "2026-11-01T01:54:58.502Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Gaskey\" Massachusetts state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Gaskey\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"John Gaskey\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"John Gaskey\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 9 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John R. Gaskey Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:29:52.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Gaskey\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Gaskey\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 6 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://wtop.com/national/2026/06/massachusetts-house-passes-bill-safeguarding-libraries-from-book-bans/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

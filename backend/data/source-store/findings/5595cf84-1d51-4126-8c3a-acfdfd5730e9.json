@@ -105,6 +105,54 @@
           "sha256": "40e53d7ae3a5f8da35cb38ebd5e3cc683e93f493dbb1a441ec504dc03c4c69f7"
         }
       }
+    },
+    {
+      "id": "938dbccd8275c71663b4ede438c574966fea6f3dbf7fa73314485949c4a95a75",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-01-12/abortion-as-homicide-debate-in-south-carolina-exposes-gop-rift-as-states-weigh-new-restrictions",
+      "date": "2026-01",
+      "date_precision": "unknown",
+      "passage": "move this pro-life football down the field and to save as many babies as we can.",
+      "note": "Said at a November subcommittee hearing on a South Carolina abortion bill that he did not support as written.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a93acbe460e2034b19bb39cf979307329f15a958cee5b4f2dc1264d11849049c",
+          "sha256": "a93acbe460e2034b19bb39cf979307329f15a958cee5b4f2dc1264d11849049c"
+        }
+      }
+    },
+    {
+      "id": "95ef21c45f4cfa4954fa61019af28e84981ce062f7eed2b250eaa93ddcb551e4",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-01-12/abortion-as-homicide-debate-in-south-carolina-exposes-gop-rift-as-states-weigh-new-restrictions",
+      "date": "2026-01",
+      "date_precision": "unknown",
+      "passage": "they’re not interested in this bill right now or this issue right now.",
+      "note": "Said at the same hearing about the bill that would penalize women who obtain abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a93acbe460e2034b19bb39cf979307329f15a958cee5b4f2dc1264d11849049c",
+          "sha256": "a93acbe460e2034b19bb39cf979307329f15a958cee5b4f2dc1264d11849049c"
+        }
+      }
     }
   ],
   "searches": [
@@ -175,6 +223,77 @@
       "found": 0,
       "at": "2026-11-14T17:52:52.309Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeff Zell\" South Carolina state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeff Zell\" South Carolina state senator campaign website issues abortion life reproductive rights; \"Jeff Zell\" South Carolina state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeff Zell\" South Carolina state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jeff Zell Senator South Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:53:04.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Zell\" South Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Zell\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80553/race/21257/election/1229 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80553/race/21257/election/1175 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

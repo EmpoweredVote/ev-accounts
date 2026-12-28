@@ -1031,23 +1031,208 @@
       }
     },
     {
-      "id": "8099b47a7a71b3244af36ea0e8fac1eefacb58746e2bd518e48c1d7b2600614c",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/47226/race/8412/election/763",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "Voter-guide questionnaire entry for his 2020 general-election race (the page says its ratings apply to the 2020 race). Question and his answer are shown together. On the same page the question about what gun restrictions are needed to protect public safety is marked 'Did not answer'.",
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
       "subjects": [
-        "teachers carrying guns at school"
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
       ],
       "topic_keys": [
-        "gun-policy"
+        "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T13:59:57.348Z",
-        "method": "webfetch"
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "9cd786d916bf0a4983059e6a47eb729c972a935d6b324266e7b1028bd8e20b77",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-981-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-981-2021 (LegiScan sponsor list): Expressing Support for Ukraine.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a90427773aad5bdb0276cfd4f985974a0f60aaedc38e523c54aa8819146d269",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: yea (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b363f1953832cb45ada6eb092bed69d02ab0f6831eddbfc5a540614c04432737",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: yea (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -1128,6 +1313,104 @@
       "found": 3,
       "at": "2026-11-06T13:59:57.348Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Humphrey\" North Carolina state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Humphrey\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Chris Humphrey\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Humphrey\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Chris Humphrey Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:48:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Humphrey\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Humphrey\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/47226/race/8412/election/946 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47226/race/8412/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47226/race/8412/election/1206 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "8099b47a7a71b3244af36ea0e8fac1eefacb58746e2bd518e48c1d7b2600614c",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/47226/race/8412/election/763",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "Voter-guide questionnaire entry for his 2020 general-election race (the page says its ratings apply to the 2020 race). Question and his answer are shown together. On the same page the question about what gun restrictions are needed to protect public safety is marked 'Did not answer'.",
+        "subjects": [
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T13:59:57.348Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

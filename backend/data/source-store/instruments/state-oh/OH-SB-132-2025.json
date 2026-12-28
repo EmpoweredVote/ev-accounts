@@ -1,0 +1,56 @@
+{
+  "id": "OH-SB-132-2025",
+  "scope": "state:oh",
+  "title": "SB132 (136th Legislature (2025-2026)): Enact the PRESERVE Act",
+  "urls": [
+    "https://www.legislature.ohio.gov/legislation/136/sb132",
+    "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb132/00_IN/pdf/"
+  ],
+  "version": "as-filed",
+  "operative_text": "As Introduced 136th General Assembly Regular Session S. B. No. 132 2025-2026 Senator Antonio Cosponsors: Senators DeMora, Smith, Hicks-Hudson To enact section 1509.023 of the Revised Code to 1 prohibit the removal of oil or gas from under 2 state lands via horizontal wells and to name 3 this act the Protecting public Resources, 4 Ecosystems, and Sensitive lands from Extraction, 5 Violation, and Exploitation (PRESERVE) Act. 6 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That section 1509.023 of the Revised Code be 7 enacted to read as follows: 8 {+Sec. 1509.023. Notwithstanding any section of the Revised+} 9 {+Code to the contrary, the director of natural resources or any+} 10 {+other state authority shall not issue any permit, make any+} 11 {+lease, or otherwise grant authorization to take or remove oil or+} 12 {+natural gas from and under any land owned or controlled by the+} 13 {+state via horizontal well.+} 14 Section 2. This act shall be known as the Protecting 15 public Resources, Ecosystems, and Sensitive lands from 16 Extraction, Violation, and Exploitation (PRESERVE) Act. 17",
+  "sponsors": [
+    {
+      "name": "Nickie Antonio",
+      "politician_id": "76a979da-1c4c-4c99-9fbd-bebefeb4cc06",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Bill DeMora",
+      "politician_id": "ade41ff2-eb0c-4778-a3e7-67eb4710aee0",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Paula Hicks-Hudson",
+      "politician_id": "8a208c28-1273-4e27-93d4-c2c0bb5a1dbc",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Kent Smith",
+      "politician_id": "ed114b22-4c6b-4fe3-8672-5bc3bc32a129",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+    "fetched_at": "2026-12-23T23:22:43.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SB-132-2025.introduced.txt",
+      "sha256": "1ba4926504f8e325f64b36e07311dbc5232a8bb332e3e3c3e0f67e68cb64ef1d"
+    }
+  }
+}

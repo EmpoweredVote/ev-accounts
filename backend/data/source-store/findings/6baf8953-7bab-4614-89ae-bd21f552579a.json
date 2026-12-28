@@ -1,0 +1,566 @@
+{
+  "politician_id": "6baf8953-7bab-4614-89ae-bd21f552579a",
+  "findings": [
+    {
+      "id": "af634f4cea661e68985c5aefcd0525e582a621d65c52966b7048197c1371cfbc",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0314/",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-314-2023",
+      "act": "yea",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2023-03-20: yea (tally 40–30); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H314-2023",
+          "sha256": "8cd31e3a565726572b21bda1fd53bdf34cb154c9147192b8424d3d137b689918"
+        }
+      }
+    },
+    {
+      "id": "6912b40b6d8b4f472380294efa91982408d5818f9ce1d83c893cf725935e334f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "yea",
+      "motion": "Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in full as required –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in full as required –, 2024-03-13: yea (tally 47–23); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H710-2024",
+          "sha256": "07a6d3fe2acd8bc815687af142ae1d7acdc8fc54534857433cec42a967bfd130"
+        }
+      }
+    },
+    {
+      "id": "5ab300f294e901922ac207f28d2bc70c6a6a19de8d38acc9c11ad96f08a59cc0",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "yea",
+      "motion": "Rules Suspended: Ayes 65 Nays 3 Abs/Excd 2, read in full as required –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 65 Nays 3 Abs/Excd 2, read in full as required –, 2024-04-03: yea (tally 45–24); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H710-2024",
+          "sha256": "07a6d3fe2acd8bc815687af142ae1d7acdc8fc54534857433cec42a967bfd130"
+        }
+      }
+    },
+    {
+      "id": "10d391616235ac4b600801ef071ecaea880da60f76b11079a49b1ce55a7fb55b",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0124/",
+      "date": "2023-02-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-124-2023",
+      "act": "yea",
+      "motion": "official vote or sponsor list",
+      "note": "Voted for Idaho House Bill 124 on February 20, 2023. The bill takes student cards off the accepted list and leaves only cards that carry a photo, so voters must show photo ID. It does not say what happens to a voter who has none. The bill says: \"All voters shall be required to provide personal identification before voting at the polls\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32f0bbdbe9eb82bb9f74c25b26489d35475c2df3df4e134a5a11a98aedcf7179",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0295/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "ID-H-295-2023",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 65 nays 4",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 65 nays 4, 2023-03-30: yea (tally 65–4); census gate: near-unanimous.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-295-2023.introduced.txt",
+          "sha256": "0f912d2e96368e80cba59c0be3d53332b0cc5e7f10661b760c946c721783ea2c"
+        }
+      }
+    },
+    {
+      "id": "57bbe2de556554e84b5ba9ddd80e3a1ae8502bf764605354ba5b436be9088a32",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0376/",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-376-2025",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 56 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 56 nays 10, 2025-03-13: yea (tally 56–10); census gate: none.",
+      "subjects": [
+        "hidden guns at private or ticketed events on public property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-376-2025.introduced.txt",
+          "sha256": "d2d317bad36f991a432d73c3c49ebeed18cdd86de7aa814d733c197640d90a1a"
+        }
+      }
+    },
+    {
+      "id": "4fc21da30821b3ea37cf45632ad5176460c3077213898c864653fe6c6fb23e64",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0415/",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "instrument_id": "ID-H-415-2024",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 53 nays 16",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 53 nays 16, 2024-01-31: yea (tally 53–16); census gate: none.",
+      "subjects": [
+        "school staff carrying guns at school"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-415-2024.introduced.txt",
+          "sha256": "388066dddb27324e093e16e7100c2ecd0d25e8caf8fa1f28a40a6ca6f4055dc2"
+        }
+      }
+    },
+    {
+      "id": "d5107f88a1c0b33870d80e0471f9c810a34c15f1a94b57d789d7cec4b0e1043a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 65 nays 2",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 65 nays 2, 2025-02-20: yea (tally 65–2); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "c1424308d3f0dd9be39c895b24ffe3db2c7a511020210cca91cd646786f9798f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0573/",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-573-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 68 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 68 nays 0, 2026-02-13: yea (tally 68–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-573-2026.introduced.txt",
+          "sha256": "d5c9b5a734c63d256b00b8e7b9d53cfd79f376f44c4a8479912d917495e8df28"
+        }
+      }
+    },
+    {
+      "id": "793ec8dbd250ff835eebfcc002fed28da77105afbe108b4387610e944ae5780f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0621/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-H-621-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 56 nays 11",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 56 nays 11, 2026-04-02: yea (tally 56–11); census gate: none.",
+      "subjects": [
+        "hidden guns in courthouses outside the courtrooms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-621-2026.introduced.txt",
+          "sha256": "1e9c10178521e5eac6faab8a32598d052cb9c41e847c461626b8fccf9f48fc94"
+        }
+      }
+    },
+    {
+      "id": "67fde07b71ff7b2dfd385d8e1359f6ac9d089c8db8ae8f6753eeeab948a7c38e",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/S1173/",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1173-2023",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 60 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 60 nays 10, 2023-03-28: yea (tally 60–10); census gate: none.",
+      "subjects": [
+        "showing a gun in self-defense"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1173-2023.introduced.txt",
+          "sha256": "e8c71c8d65a1cb25cc1995532537a85dce32845c0cda7d590ca9951b1dfece26"
+        }
+      }
+    },
+    {
+      "id": "cc4e248d549b24224d89572ddce7e9119c8b3b1f959ebc5f16e11b376edda54d",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1275/",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1275-2024",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 60 nays 9",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 60 nays 9, 2024-03-14: yea (tally 60–9); census gate: none.",
+      "subjects": [
+        "lawsuits over workers carrying guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1275-2024.introduced.txt",
+          "sha256": "2af6a04b550fb1079581e7684c69d50081298448ced8b307a385052bb427d09b"
+        }
+      }
+    },
+    {
+      "id": "a162f6344b389837845fade807eb4549f1b04ab33cc5fdeae02f82563514baf3",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1374/",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1374-2024",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 58 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 58 nays 10, 2024-03-20: yea (tally 58–10); census gate: none.",
+      "subjects": [
+        "hidden guns on public property that is rented or used by others"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1374-2024.introduced.txt",
+          "sha256": "9469b96e162a9ea79f6bd9fb2f94722495872de5bc6401ac1189ef330b27b468"
+        }
+      }
+    },
+    {
+      "id": "01944cd55e38d100f0bb58b07b09099662d298254a0bd91e328247e1f17a909c",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/SJM102/",
+      "date": "2024-03-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho Senate Joint Memorial 102 (2024), which asked for federal immigration changes, with a secure border, a guest worker program and no \"amnesty\" for people without legal status",
+      "note": "ACT: voted Yes in the House on Idaho Senate Joint Memorial 102 (2024), 62 to 5. The text (https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2024/legislation/SJM102.pdf): \"An effective system of external and internal security at and within the borders of the United States that excludes from entry people who do not have lawful permission to enter the United States […] An effective guest worker program that meets the labor needs […] Not granting amnesty to those currently in the United States without legal status […] take action with all deliberate speed to adopt and implement targeted immigration reform\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c126d83a0ff71a14d67cfe353be9c69982f43b6dc104f680fe8f40d43de76fdd",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/legislation/H0242E1.pdf",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "An adult who, with the intent to conceal an abortion from the parents or guardian of a pregnant, unemancipated minor, either procures an abortion [...] by recruiting, harboring, or transporting the pregnant minor within this state commits the crime of abortion trafficking.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 242 in the House, 58 to 11",
+      "note": "Voted yes on House Bill 242 in the House on 2023-03-30 (58 to 11), which makes it a crime to help a minor get an abortion and hide it from the parents.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1a6ce751d40da135f5e619c2b13f25b29bfda14d772435a8fe17f275cba0d98",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2024/legislation/H0666.pdf",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "TO PROHIBIT ABORTION PROVIDERS FROM FURNISHING MATERIALS OR INSTRUCTION [...] TO SEX EDUCATION CURRICULA",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 666 in the House, 57 to 10",
+      "note": "Voted yes on House Bill 666 in the House on 2024-03-08 (57 to 10), which bars abortion providers from supplying materials or lessons for sex education.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af1acf82c4c9bb59e03f4666fa3fb9007f5de136b4dcf6f0859651e8f40246b2",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/legislation/H0374.pdf",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "passage": "AMENDING SECTION 18-622, IDAHO CODE, TO REVISE THE SECTION CAPTION [...] Except as provided in subsection (2) of this section, every person who performs or attempts to perform an abortion as defined in this chapter commits the crime of criminal abortion. [...] that the abortion was necessary to prevent the death of the pregnant woman. [...] during the first trimester of pregnancy and: [...] she is the victim of an act of rape or incest",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 374 in the House, 59 to 1",
+      "note": "Voted yes on House Bill 374 in the House on 2023-03-29 (59 to 1), which amends an Idaho law that makes abortion a crime, with exceptions for rape, incest and the woman’s life. The bill amends section 18-622 of the Idaho Code, which already held this ban.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Josh Wheeler\" Idaho state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Josh Wheeler\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Josh Wheeler\" Idaho state representative campaign website issues abortion life reproductive rights; \"Josh Wheeler\" Idaho state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Josh Wheeler\" Idaho state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 2 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Josh Wheeler Representative Idaho 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:25:26.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Wheeler\" Idaho state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Josh Wheeler\" Idaho state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/76836/race/32978/election/1476 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/76836/race/16023/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/76836/race/16023/election/1106 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
+}

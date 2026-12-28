@@ -1,0 +1,217 @@
+{
+  "politician_id": "39345779-a4ce-44af-8e15-48437813c282",
+  "findings": [
+    {
+      "id": "6f52dc2a3f3411fd5eabf4fb4f9ed6901e61bf2c0bc1a09f7968efbab075912d",
+      "kind": "own-words",
+      "url": "https://www.sweethomenews.com/?p=357551",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "I’ll fight against new taxes, advocate for living-wage jobs and protect the Second Amendment rights of Oregonians while bringing a local perspective as the mayor of a rural community to government decisions in Salem.",
+      "note": "Quoted in campaign announcement for House District 11 while Lebanon mayor",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f062f5067f287a3043a296dac3a584c8dbe06a98bc95a9152cece548c1935a97",
+          "sha256": "f062f5067f287a3043a296dac3a584c8dbe06a98bc95a9152cece548c1935a97"
+        }
+      }
+    },
+    {
+      "id": "9375974b4859a34c3424bff93292469393bc2c265321be7f0fddf7777dac19f9",
+      "kind": "own-words",
+      "url": "https://www.votekenjackola.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "STAND UP FOR THE SECOND AMENDMENT RIGHTS OF OREGONIANS",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0e153460b3d7076a9a817c0fe48554e2a2417e47d35066243ffc5b0a11059565",
+          "sha256": "0e153460b3d7076a9a817c0fe48554e2a2417e47d35066243ffc5b0a11059565"
+        }
+      }
+    },
+    {
+      "id": "d6eeaafb5f9cebf28631de78cd183a9e1bf150b7e8f1fb55882f3ca1091ade7b",
+      "kind": "own-words",
+      "url": "https://static1.squarespace.com/static/612e5ce9a0a4c6733f4a0c7c/t/6ac94d3058cf2d5e49987623/1791577392080/OFC+VG+2026+GENERAL+STATEWIDE.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "1. Life. Do you support a law in Oregon restricting abortion with exceptions only for rape, incest, and the life of the mother? [...] R Ken Jackola (541) 224-6940 YES YES YES YES YES YES YES YES",
+      "note": "Own answer as a candidate for the Oregon House in 2026 to the printed questionnaire of an advocacy group's voter guide. The guide prints one YES or NO for each question. One star means that the candidate added a comment; two stars mean that the candidate did not answer and the group filled in a position. The first answer after the name, printed here without two stars, is to question 1: \"Life. Do you support a law in Oregon restricting abortion with exceptions only for rape, incest, and the life of the mother?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e",
+          "sha256": "5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ken Jackola\" Oregon state representative guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ken Jackola\" Oregon state representative campaign website issues abortion life reproductive rights; \"Ken Jackola\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ken Jackola\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 9 pages listed, 6 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ken Jackola\" Oregon state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ken Jackola\" Oregon house of representatives official campaign website issues priorities",
+        "search: \"Ken Jackola\" Oregon house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ken Jackola\" Oregon house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.oregonvotes.gov/voters-guide/pdf/book14.pdf",
+        "https://www.lebanonlocalnews.com/may-2026-election-house-district-11/",
+        "https://www.lebanonlocalnews.com/?p=553511",
+        "https://www.ballotready.org/people/kenneth-e-jackola",
+        "https://bluevoterguide.org/district/OR/Oregon_House_of_Representatives_District_11/48278/792"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ken Jackola\" Oregon state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
+}

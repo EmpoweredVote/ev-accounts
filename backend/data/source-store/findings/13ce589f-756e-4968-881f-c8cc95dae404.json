@@ -82,6 +82,142 @@
         "fetched_at": "2026-11-21T17:12:02.526Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "615ea06cac39bea7ec8ea09fd37172b0abc1b642b72bcf49aa7137ef6da11fa5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB666",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-666-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-666-2025 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-666-2025/OR-SB-666-2025.introduced.txt",
+          "sha256": "f989417117cd0983825997e8d0deb84877646fdfa77f8891bbd2c565c8ecbef4"
+        }
+      }
+    },
+    {
+      "id": "c355bfba0b3fba39eb98f2f8b4e0592ee8569b1c0aabde2d6b6b24eac77c80e8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1554",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1554-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1554-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "331c41c41ceeee25a0c7f89877081e753bd61da89005d9520a4d5c737b6eb0cd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2586",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Oregon House Bill 2586 (2025), a bill to let asylum seekers who have not lived in another state avoid the higher tuition that public universities charge nonresidents",
+      "note": "ACT: voted No in the Senate on Oregon House Bill 2586 (2025), passed 21 to 8. The text (https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2586/Enrolled): \"A student who is a refugee, asylum seeker or special immigrant visa holder and who has not previously established residence in any state or territory of the United States or the District of Columbia other than Oregon shall qualify for exemption from nonresident tuition\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cdb8e153b20ac552ca12f87514efb9ccb647b37ae265ed6677789102709f4097",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: nay (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b040a16b589fe0ee1a55e89291518b2e67bdcf32bde626882e38ebb60491d41",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senaterepublicans/Documents/2025-3-31%20Senate%20Democrats%20Undermine%20Local%20Control%20and%20Parental%20Rights%20by%20Passing%20SB%201098.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "“We need parents to encourage their children to read from school libraries without having to worry about them finding inappropriate books on their shelves,”",
+      "note": "Quoted in Oregon Senate caucus press release on SB 1098 about school library content, as state senator.",
+      "subjects": [
+        "school library books",
+        "age appropriateness"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:48.973Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5789f2163341041f991f70c392322fc6648ec6220b990b0fd2b1c5cf39c13d0e",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senaterepublicans/Documents/2025-3-31%20Senate%20Democrats%20Undermine%20Local%20Control%20and%20Parental%20Rights%20by%20Passing%20SB%201098.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "“Instead, SB 1098 handcuffs local school districts and parents, forcing them to accept materials that may be graphic, violent, or simply inappropriate for young minds. This isn’t about censorship. It’s about common sense.”",
+      "note": "Quoted in Oregon Senate caucus press release on SB 1098 about school library content, as state senator.",
+      "subjects": [
+        "school library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:48.973Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -108,6 +244,148 @@
       "found": 1,
       "at": "2026-11-21T17:12:02.526Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Noah Robinson\" Oregon state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Noah Robinson Senator Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 2 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:50:36.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Noah Robinson\" Oregon state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Noah Robinson\" Oregon state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

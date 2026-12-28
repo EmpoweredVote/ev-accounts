@@ -1,0 +1,202 @@
+{
+  "politician_id": "521cadac-3940-4a4f-85fd-85370a00c7bd",
+  "findings": [
+    {
+      "id": "284f1d7cd9b5b8858d14a48de64a4834222ee1e9f7fcf7c0ae7fe469fed8eb64",
+      "kind": "record",
+      "url": "https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They were stoked by hate, lies, and misinformation and steeped in white supremacy. They were led by Donald Trump and his enablers across this country, including a sitting Pennsylvania state senator who joined the insurrection and seven Pennsylvania congress members who voted to overturn the presidential election.",
+      "act": "signed",
+      "motion": "Signed: joint statement of seven Philadelphia officials on January 6, 2021",
+      "note": "Joint statement of seven Philadelphia officials, each named in it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4",
+          "sha256": "a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4"
+        }
+      }
+    },
+    {
+      "id": "a9acd0aca937a78b8509100f64046a1d4372395dfe4073c51ccb2fdc72ca5b5c",
+      "kind": "own-words",
+      "url": "https://phlcouncil.com/statement-from-minority-leader-kendra-brooks-on-the-supreme-court-decision-in-johnson-vs-grants-pass/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When the Supreme Court allowed attacks on reproductive rights with the Dobbs decision two years ago, we responded with legislation to protect those rights, and we made Philadelphia the safest city in the country for patients and providers of reproductive healthcare.",
+      "note": "Statement as Philadelphia City Council Minority Leader, referring to Dobbs and city legislation.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-22T18:22:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f9d608aad44459a4eb8a44ffa69529641f67e2fd189fb5b2c10ead57d4183358",
+          "sha256": "f9d608aad44459a4eb8a44ffa69529641f67e2fd189fb5b2c10ead57d4183358"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Philadelphia \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Parker commissioners",
+        "search: Philadelphia City Commissioners Bluestein Deeley Sabir SAVE America Act voter ID statement",
+        "search: Philadelphia City Council resolution SAVE Act OR \"voter ID\" Krasner OR Parker OR Brooks OR Landau"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kendra Brooks\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kendra Brooks\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kendra Brooks\" Philadelphia Councilmember Pennsylvania campaign website issues abortion life reproductive rights; \"Kendra Brooks\" Philadelphia Councilmember Pennsylvania candidate questionnaire voter guide answers abortion exceptions weeks; \"Kendra Brooks\" Philadelphia Councilmember Pennsylvania abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 13 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kendra Brooks\" Philadelphia Pennsylvania oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kendra Brooks\" Philadelphia Pennsylvania candidate questionnaire library book bans: finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

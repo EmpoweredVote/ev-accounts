@@ -63,7 +63,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:17:05.068Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9fcd5f72d879ee81c15ce4cdde796db360334049cd255a06b074f311026dd04c",
+          "sha256": "9fcd5f72d879ee81c15ce4cdde796db360334049cd255a06b074f311026dd04c"
+        }
       }
     },
     {
@@ -364,6 +368,482 @@
         "fetched_at": "2026-11-11T04:17:59.805Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a30c2a30fc2d991c910d75d9a3528121eac369174a630eb13cec68d493be8b6e",
+      "kind": "own-words",
+      "url": "https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "Arizona voters should know that the election “was conducted with transparency, accuracy and fairness in accordance with Arizona's laws and election procedures, despite numerous unfounded claims to the contrary,” Hobbs said.",
+      "note": "Katie Hobbs, then Secretary of State. Hobbs, then Secretary of State, at certification on Nov 30, 2020 (KJZZ). Sentence is cut in the page excerpt (the article quotes her saying the election \"was conducted with...\"). Act: she signed the certification of Arizona's results for Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b88609df2ec2e78af49ba22f1862238517854481c94c8cded5b11f26bcd3b37d",
+          "sha256": "b88609df2ec2e78af49ba22f1862238517854481c94c8cded5b11f26bcd3b37d"
+        }
+      }
+    },
+    {
+      "id": "4136721bfc9329de6d6137027b51b8d60c5477a7e8055e090782ff338421cd7e",
+      "kind": "record",
+      "url": "https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "Democratic Secretary of State Katie Hobbs certified the election results alongside Gov. Doug Ducey and Attorney General Mark Brnovich, both Republicans, and state Supreme Court Chief Justice Robert Brutinel.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: As Secretary of State, she certified Arizona's 2020 election results, saying the election was conducted with transparency, accuracy and fairness under Arizona law.",
+      "note": "What the page reports they did: As Secretary of State, she certified Arizona's 2020 election results, saying the election was conducted with transparency, accuracy and fairness under Arizona law.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b88609df2ec2e78af49ba22f1862238517854481c94c8cded5b11f26bcd3b37d",
+          "sha256": "b88609df2ec2e78af49ba22f1862238517854481c94c8cded5b11f26bcd3b37d"
+        }
+      }
+    },
+    {
+      "id": "08dd52b7c1d61dfa6bfd3567109e4e6a6fecf16a6ae7f134034650fd22f7386f",
+      "kind": "own-words",
+      "url": "https://foxnews.com/politics/arizonas-democratic-gov-mobilizes-national-guard-border-washington-tries-reach-border-deal.amp",
+      "date": "2023-12-16",
+      "date_precision": "day",
+      "passage": "\"Yet again, the federal government is refusing to do its job to secure our border and keep our communities safe,\" Hobbs said in a statement. \"With this Executive Order, I am taking action where the federal government won’t.",
+      "note": "Written statement quoted by a national news site.",
+      "subjects": [
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 statewide own-words search",
+        "fetched_at": "2026-12-23T19:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/009424bb60bd2bf73058a82bef44c9356107c2eab4acfe73697628eb985ce9ac",
+          "sha256": "009424bb60bd2bf73058a82bef44c9356107c2eab4acfe73697628eb985ce9ac"
+        }
+      }
+    },
+    {
+      "id": "2c682f394311f42bd95284c3f2f93b85bbed82bb77220a363e4ffa2bb0794de5",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/bill/SB1337/2018",
+      "date": "2018-01-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1337-2018",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Arizona Senate Bill 1337 (2018). The bill strikes both the ID rule at the polls and the proof-of-citizenship rule for registering. Voters give their name and address, are checked against the voter list, and sign the roster. The bill says: \"repeat the name and the qualified elector shall be allowed within the voting area ... each qualified elector shall sign the elector's name in the signature roster\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89f9c4b3b8096148558f11f73c52713e1dfc5d89ebce5ab6394a5c0e054a29c4",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-03: nay (tally 20–10); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "66169a60ed101bd570237383488a1ea4b9b986f76dba6776f0651ffc9219616f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2018-04-19: nay (tally 18–12); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "fb35c8be2ddcede468966752b718bebbde0c1e1a0dd8898e162f0120a39b36c3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-25: nay (tally 18–11); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4872b9f4c356832c9cafb196f48a2650e13a1123021531ffb22a3939d59a732",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2016-02-25: nay (tally 18–10); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "234c5fb78307708f036547fe5710aa4475a997eb8e4719de820458fd2e70fb2b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2017-03-29: nay (tally 18–11); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7d95f869145730f52f3a9ae60f2d652aa957d8c836949695d3cf773a1983f0d",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Knowledge is power, not a weapon, and at a time when literacy rates are on the decline nationwide, I will not support legislation that deprives our children of the resources they need to reach their full potential,",
+      "note": "Veto letter as governor on House Bill 2008 (2026), on dues of school libraries to library groups.",
+      "subjects": [
+        "library groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-23T08:14:20Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e1df5dffd204680582864f6a6d49d6f2144e32047240846c40c4e09dc37c67c0",
+          "sha256": "e1df5dffd204680582864f6a6d49d6f2144e32047240846c40c4e09dc37c67c0"
+        }
+      }
+    },
+    {
+      "id": "6a99feeca2482f175f1f7577dd64cffcc8894d954f3abd8afc3fc45c08f4d0c5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79820?SessionId=128",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1007-2024",
+      "act": "vetoed",
+      "motion": "vetoed as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: vetoed by the governor on June 18, 2024.",
+      "subjects": [
+        "sexually explicit materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b299525f36f2db3672d2519a2220ee44674952fe9342d54fd3faa483791ce882",
+      "kind": "record",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "act": "vetoed",
+      "motion": "Arizona House Bill 2008 (2026), School libraries; professional associations; prohibitions: vetoed as governor",
+      "note": "A radio station says the bill would have barred school libraries from paying dues to library groups with public money.",
+      "subjects": [
+        "library groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-08T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff6c1c618294117ab5971946fe71ea5fb8b99c6fd99f102c67f8a2480263690b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "This ban needs to be repealed, I said it in 2022 when Roe was overturned, and I said it again and again as governor,",
+      "note": "Said on signing repeal of the 1864 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff244887372412cfe01e8fb436cf5549bdf3547f03fcd4574bdaa1087218305c",
+          "sha256": "ff244887372412cfe01e8fb436cf5549bdf3547f03fcd4574bdaa1087218305c"
+        }
+      }
+    },
+    {
+      "id": "e8ece8cfd7c6bc8f72526e12d9076d235fd2c638a3440cdc5d85e9b03159648d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "a ban that was passed by 27 men before Arizona was even a state, at a time when America was at war about the right to own slaves.",
+      "note": "Her description of the 1864 ban when signing its repeal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff244887372412cfe01e8fb436cf5549bdf3547f03fcd4574bdaa1087218305c",
+          "sha256": "ff244887372412cfe01e8fb436cf5549bdf3547f03fcd4574bdaa1087218305c"
+        }
+      }
+    },
+    {
+      "id": "d3314fdbd12d24983a7c928ad897e89af65f008812053562bf0503e7e7a1e477",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed bill repealing the 1864 abortion ban on May 2, 2024; bill number not printed.",
+      "note": "signed bill repealing the 1864 abortion ban on May 2, 2024; bill number not printed. The page says: Democratic Arizona Gov. Katie Hobbs has relegated a Civil War-era ban on most abortions to the past by signing a repeal bill Thursday.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee9c7175554106d7dd64927c8833d2dc910271e325ed880db5c0394880a22a08",
+      "kind": "own-words",
+      "url": "https://www.democracydocket.com/analysis/candidate-qa-katie-hobbs-on-her-run-for-governor-of-arizona/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "The 2020 election was the most secure in our nation’s history. But those who refuse to accept the election results continue attempting to undermine our free and fair elections by attacking the very same processes by which we conduct our elections securely, and harassing and threatening the election workers who uphold the sanctity of our elections.",
+      "note": "Candidate Q&A while Secretary of State and running for governor, on the security of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-10-30T22:51:32.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9fcd5f72d879ee81c15ce4cdde796db360334049cd255a06b074f311026dd04c",
+          "sha256": "9fcd5f72d879ee81c15ce4cdde796db360334049cd255a06b074f311026dd04c"
+        }
+      }
+    },
+    {
+      "id": "911564c82d7b7abbd7dd706a6ad343ef819b1f25202f638854bd569297c07238",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-signs-budget-vetoes-bill-that-would-have-criminalized-certain-library-materials-for-children,517537",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "This legislation is an attack on public schools and public libraries, and does nothing to protect minors,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's entire veto message on a bill about sexually explicit material in public schools and libraries, as governor. Signed paper.",
+      "subjects": [
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:53.614Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "23e77a3781d69145187ad5f7fedfe2fe11cda0371a865a585b81e7e2043e293c",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "shameful and misguided attack on public school librarians.",
+      "note": "KJZZ, quoting Hobbs's veto letter on House Bill 2008, as governor, on school library membership dues. Signed paper.",
+      "subjects": [
+        "librarians",
+        "school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:28:09.541Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60967f49fa7eb5e6f56fa83bffdbc98ecf20e1ec26965deea999d3b930747ba7",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-calls-queen-creek-senators-bill-attempt-to-ban-books,401851",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The sponsor has stated that this bill was aimed at preventing a specific action from reoccurring, while in reality it is written in such a vague manner than it serves as little more than a thinly veiled effort to ban books,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's veto message on a 2023 bill on sexually explicit materials and minors, as governor. Signed paper.",
+      "subjects": [
+        "book bans",
+        "veto message"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:50.737Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d7a23a13b6f9c4d8148dde557ddb4c9f9d581acc3a33e6fe372de44fa12f280",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-calls-queen-creek-senators-bill-attempt-to-ban-books,401851",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While I agree that not all content is appropriate for minors, this bill is a poor way to address those concerns,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's veto message on a bill on sexually explicit materials and minors, including in libraries, as governor. Signed paper.",
+      "subjects": [
+        "age limits on materials",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:50.737Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -441,6 +921,67 @@
       "found": 11,
       "at": "2026-11-11T04:17:59.805Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Katie Hobbs \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Katie Hobbs secretary of state statement January 6 2021 OR Biden certified Arizona election secure",
+        "opened: https://www.kold.com/2021/02/05/hobbs-other-state-officials-discuss-election-conspiracy-circus/",
+        "opened: https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+        "opened: https://ktar.com/arizona-news/sec-hobbs-affirms-election-confidence-as-some-continue-to-balk-at-results",
+        "blocked: https://tollbit.wishtv.com/?p=476809 (402)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katie Hobbs\" Arizona governor oil gas drilling permits statement: finished",
+        "search 2 \"Katie Hobbs\" public lands drilling fracking governor said: finished",
+        "5 pages listed, 4 opened, 1 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Katie Hobbs\" Arizona governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 6 pages listed, 2 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Katie Hobbs\" Arizona Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2135/race/30423/election/1455 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

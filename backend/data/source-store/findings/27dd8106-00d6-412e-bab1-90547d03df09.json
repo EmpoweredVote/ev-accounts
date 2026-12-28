@@ -1,0 +1,52 @@
+{
+  "politician_id": "27dd8106-00d6-412e-bab1-90547d03df09",
+  "findings": [
+    {
+      "id": "0ccc4440aac169b6eff61e746f214aafae28fa597cd230ad887f333130b639b3",
+      "kind": "own-words",
+      "url": "https://easyreadernews.com/api/posts/rbusd-parents-comments-lead-to-further-online-controls-book-policy-review",
+      "date": "2024-11-14",
+      "date_precision": "day",
+      "passage": "“We’re looking into it all of it,” said Boardmember Rachel Silverman Nemeth. “And doing the best we can to monitor appropriately.”",
+      "note": "Board member comment in the same article on a parent's complaints about library books and Chromebook internet access; this remark follows the passage on Chromebook filtering. Only the words in quotation marks are the person's own. Source type: local news, direct quote (Easy Reader, Garth Meyer).",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T22:33:00.066Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave2-F/er_rb_policy.txt",
+          "sha256": "8b58bcef7e43b9d42d8548c37ac76d1e3fd4e27073a6df41d86daf04b5a49bda"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://easyreadernews.com/api/posts/rbusd-parents-comments-lead-to-further-online-controls-book-policy-review",
+        "search: South Bay school board candidates 2024 book banning question Easy Reader Manhattan Beach Redondo Beach Hermosa Palos Verdes El Segundo",
+        "search: Palos Verdes OR Redondo Beach OR Manhattan Beach OR El Segundo school board book challenge Gender Queer",
+        "search: Manhattan Beach OR Redondo Beach OR Torrance school board book banning candidates 2022",
+        "search: Redondo Beach school board Raymur Flinn library books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:35:35.797Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

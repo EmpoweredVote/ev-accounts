@@ -124,6 +124,418 @@
           "sha256": "2677881b400709b8e0c4e144c8d6b60dd2f535e497141f572eda2dea8df87ff1"
         }
       }
+    },
+    {
+      "id": "93d9bedad1ed0fde87f7eeb360448809323050540125c214e65dc1e21cfaa4ad",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "a7e456d4afe3f994ff26cc647afaef6093431a33e57a05292d76ce7e29f86344",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (64-Y 34-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (64-Y 34-N), 2020-02-04: yea (tally 64–34); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "90308548f43d2563e504b208c3cc96b58d794af84b5e76f44bbfcb7df49b19cc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (60-Y 37-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (60-Y 37-N), 2020-02-26: yea (tally 60–37); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "43e91b2bccddcccae0f8d827357e6e35a84a79d7c7f29caef7f532a1fd0fee35",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2020-02-11: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "27c9272fe33214acfd20db067deaa82eee2a0471febe0e302974eb21454b70d5",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (53-Y 46-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (53-Y 46-N), 2020-03-07: yea (tally 53–46); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "fee2b83688f3530beb6e6e484f301bad5c81870e6224c7a21c297de2f52dcb2d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-03-02: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "25c8a828fbf0646680d645884035ff6e4f18b4b214fce733a2c98a93559b825f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "4237e5e3e6d64dfab0a4a289e3a04c9bfdcb78174b99b94967ae3727c2e3d723",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-02-24: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "45c7d1cf3311b352390ca0d49b17be05fcc9a18ecf5ea0ecc034b4001e34c2e8",
+      "kind": "own-words",
+      "url": "https://www.wtkr.com/virginia-governor-signs-assault-weapons-ban-into-law",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "My team looks forward to defending this law, and all other gun violence prevention laws that make Virginians safer.",
+      "note": "As attorney general, statement on a new state law that bans assault weapons.",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-11-04T05:33:13Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/338be0761c537a92410da812873a3a168e820cd9b9584a724e07f0a193599002",
+          "sha256": "338be0761c537a92410da812873a3a168e820cd9b9584a724e07f0a193599002"
+        }
+      }
+    },
+    {
+      "id": "c795d6eadedafac929c85b2be9eff8fb0fbe41cd9f9f44b424ada039143bc349",
+      "kind": "own-words",
+      "url": "https://giffords.org/press-release/2025/07/giffords-pac-endorses-ghazala-hashmi-for-lieutenant-governor-and-jay-jones-for-attorney-general-in-virginia/",
+      "date": "2025-07-02",
+      "date_precision": "day",
+      "passage": "As attorney general, I’ll work relentlessly to enforce commonsense gun safety laws that protect our communities and save lives.",
+      "note": "As a candidate for attorney general, in a group's news release.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T09:36:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/96b91f074b17181c308947ed4a5d2f651d4ff26a848fdb6db378c1003cec162a",
+          "sha256": "96b91f074b17181c308947ed4a5d2f651d4ff26a848fdb6db378c1003cec162a"
+        }
+      }
+    },
+    {
+      "id": "5c5ccc91fa3e3d940eead10f3fbdd675df4534472dc94eff3b019fc902690e6c",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/09/18/new-ad-jay-jones-releases-new-ad-highlighting-jason-miyares-anti-abortion-record/",
+      "date": "2025-09-18",
+      "date_precision": "day",
+      "passage": "I’ll stop an abortion ban in Virginia",
+      "note": "Spoken by him in a campaign ad transcript when running for attorney general.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/32e50bf1b0cd86aa1e4ed3598e050d569a64a6b9ed8ba2dd619784b43b627ee9",
+          "sha256": "32e50bf1b0cd86aa1e4ed3598e050d569a64a6b9ed8ba2dd619784b43b627ee9"
+        }
+      }
+    },
+    {
+      "id": "c43eebc74113b40330db87861fb3d813913bca120e12050167da077437387764",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/08/26/icymi-jay-jones-hosts-reproductive-freedom-roundtable-with-planned-parenthood-advocates-of-virginia/",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "We want to make sure that women across Virginia know that we have their back, that they have the access to the healthcare that they need",
+      "note": "His words to a TV station, quoted on his campaign site after a roundtable with Planned Parenthood Advocates of Virginia.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/891b2e2b9773c7ed528ed2585c3e60b555c73bcfd49fc2f27636b8912a23ff34",
+          "sha256": "891b2e2b9773c7ed528ed2585c3e60b555c73bcfd49fc2f27636b8912a23ff34"
+        }
+      }
+    },
+    {
+      "id": "22e70542c57a38a63840cb451f09ca2a019c556cfac3eefb0f06ec05b46e5054",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/08/26/icymi-jay-jones-hosts-reproductive-freedom-roundtable-with-planned-parenthood-advocates-of-virginia/",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "Jones led a conversation on reproductive healthcare access in Virginia and the Attorney General’s role in defending abortion rights.",
+      "note": "Text of his campaign site on a roundtable he held.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/891b2e2b9773c7ed528ed2585c3e60b555c73bcfd49fc2f27636b8912a23ff34",
+          "sha256": "891b2e2b9773c7ed528ed2585c3e60b555c73bcfd49fc2f27636b8912a23ff34"
+        }
+      }
+    },
+    {
+      "id": "583e40c0d3f0f8f35177dc9dc78dbf6c76d47e9cc83851c10f136d590f6a6968",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/23012026/virginia-attorney-general-takes-steps-to-rejoin-the-regional-greenhouse-gas-initiative/",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "Today, the Commonwealth reopened the door for participation in RGGI, which we know lowers costs for the most vulnerable Virginians while holding industries accountable to transition to cleaner, more stable, and more affordable sources of energy",
+      "note": "Their statement quoted by Inside Climate News, on rejoining the regional carbon market, as attorney general.",
+      "subjects": [
+        "carbon market",
+        "transition to cleaner energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/145269a406002c062697389fee17a5839c883cd95b14f9128ed6cd68cbce0517",
+          "sha256": "145269a406002c062697389fee17a5839c883cd95b14f9128ed6cd68cbce0517"
+        }
+      }
     }
   ],
   "searches": [
@@ -150,6 +562,83 @@
       "found": 2,
       "at": "2026-10-28T16:32:10.711Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jay Jones Virginia attorney general \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jay Jones Virginia 2020 election Trump stolen OR big lie OR Biden won statement delegate",
+        "search: Jay Jones Virginia \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jay Jones Virginia 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Jay Jones Virginia \"2020 election\" interview OR debate",
+        "search: Jay Jones Virginia delegate January 2021 Trump election Capitol insurrection statement",
+        "search: Jay Jones attorney general Virginia free and fair OR election deniers OR stolen 2020 election Trump",
+        "search: Jay Jones attorney general candidate 2025 2020 election Trump democracy",
+        "no page opened; nothing found to open (results covered his 2025 race and text-message controversy, not his words on the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jay Jones\" Virginia governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jay Jones\" Virginia attorney general abortion position ban weeks exceptions viability statement: finished; 11 pages listed, 9 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jay Jones\" Virginia Attorney General oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jay Jones\" Virginia Attorney General candidate questionnaire library book bans: finished",
+        "13 pages listed, 2 opened and read, 11 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/37078/race/22986/election/1312 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

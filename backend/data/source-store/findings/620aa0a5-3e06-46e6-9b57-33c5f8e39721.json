@@ -1,0 +1,196 @@
+{
+  "politician_id": "620aa0a5-3e06-46e6-9b57-33c5f8e39721",
+  "findings": [
+    {
+      "id": "c92c7523937cc028debcf81f8a40266902f24c74e49f34e7bcf61ac87d332865",
+      "kind": "own-words",
+      "url": "https://idahonews.com/newsletter-daily/ada-county-clerk-shares-voting-tips-before-election-day",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "you do have the ability to sign an affidavit",
+      "note": "Explains current rules, gives no view",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c56851cefcb6aa6a277267557f6631cce3692114fad346000f7b4c8356a77636",
+          "sha256": "c56851cefcb6aa6a277267557f6631cce3692114fad346000f7b4c8356a77636"
+        }
+      }
+    },
+    {
+      "id": "485a52e1046ef41a0dcd3e396544f24ffb20189f932ad13746b60949e68d2ca5",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "People are being incarcerated while family members watch. People are being fined. Parents are potentially losing custody of their kids. Ex-spouses are battling over livelihoods,",
+      "note": "Said as Ada County Clerk about House Bill 621, which would let people carry guns in administrative areas of county courthouses; date from the page address",
+      "subjects": [
+        "guns in courthouses",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a2485ded3d41936b61756c6751341b818d7361b4d8e042685682d6711b21e629",
+          "sha256": "a2485ded3d41936b61756c6751341b818d7361b4d8e042685682d6711b21e629"
+        }
+      }
+    },
+    {
+      "id": "311111a15f15c4632c51d8cd0dc8948972bb72bf21b0f5b4073eec97d8c58f25",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "All of those folks are interacting with my employees at the front counter and in the hallways before and after court.",
+      "note": "Said as Ada County Clerk about House Bill 621 on carrying guns in parts of county courthouses; continues the quote above; date from the page address",
+      "subjects": [
+        "guns in courthouses",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a2485ded3d41936b61756c6751341b818d7361b4d8e042685682d6711b21e629",
+          "sha256": "a2485ded3d41936b61756c6751341b818d7361b4d8e042685682d6711b21e629"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Ada County Idaho voter ID OR proof of citizenship OR SAVE Act commissioners OR clerk OR sheriff",
+        "https://idahonews.com/newsletter-daily/ada-county-clerk-shares-voting-tips-before-election-day"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Trent Tripple\" Ada County Idaho asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Trent Tripple\" Ada County Idaho guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Trent Tripple\" Ada County Clerk of the Idaho campaign website issues abortion life reproductive rights; \"Trent Tripple\" Ada County Clerk of the Idaho candidate questionnaire voter guide answers abortion exceptions weeks; \"Trent Tripple\" Ada County Clerk of the Idaho abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 1 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Trent Tripple Clerk of the Ada County Idaho 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:28:01.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Trent Tripple\" Ada County Idaho oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Trent Tripple\" Ada County Idaho candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

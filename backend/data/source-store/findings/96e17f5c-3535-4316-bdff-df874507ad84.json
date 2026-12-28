@@ -111,6 +111,101 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "85fceaf7d1c69aa62ee1bc393a30400b8ac7b8f6e750f65dcfbbd39b83161c2d",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Resolution 838 on March 6, 2026. The amendment requires voters to present photo ID before casting a ballot, and does not say what happens to a voter who has none. It limits voting to citizens but asks nobody for proof of citizenship. The proposal says: \"registered electors must present ... photographic identification, the forms of which the General Assembly shall provide by law, prior to casting a ballot in any election\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "abd03b8abc7c6c08b546acea0b0fae0f2526a4cb280ee99506a51a8bfad4a7e6",
+      "kind": "own-words",
+      "url": "https://www.tampafp.com/georgia-abortion-battle-heats-up-as-bottoms-takes-aim-at-gop-senate-wall/",
+      "date": "2026-11-06",
+      "date_precision": "day",
+      "passage": "“This is a non-starter for a divided government,” Echols wrote in a social media post. “Repealing the Heartbeat Bill will not get through our chamber.”",
+      "note": "Own social media post as a state senator, quoted by a news site. The Heartbeat Bill is Georgia's law that bans most abortions after about six weeks, with exceptions.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c36ad994ab1b717d53efa9e291a1c9125d20769c322954327eca362d3d18fe66",
+          "sha256": "c36ad994ab1b717d53efa9e291a1c9125d20769c322954327eca362d3d18fe66"
+        }
+      }
+    },
+    {
+      "id": "565722757af1cd266efd9c702fb2f6c834f1c752b9b4c4e85dc93a0bbf8465c7",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "yea",
+      "motion": "Senate Senate Vote #125 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #125 - 2025-2026 Regular Session, 2025-03-03: yea (tally 32–23); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2b3c19fdc2dffa7ae07078576b6defaa049320da99ef4a62345c395b0bb9727",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -165,6 +260,89 @@
       "found": 0,
       "at": "2026-11-12T01:42:01.995Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Drew Echols\" Georgia state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Drew Echols\" Georgia state senator campaign website issues abortion life reproductive rights; \"Drew Echols\" Georgia state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Drew Echols\" Georgia state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 2 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Drew Echols Senator Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:18:21.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Drew Echols\" Georgia state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Drew Echols Georgia state senator campaign website issues abortion; Drew Echols Georgia candidate questionnaire forum abortion Roe v. Wade; What has state senator Drew Echols of Georgia said about abortion?); 17 pages listed or crawled, 8 opened, 8 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Drew Echols\" Georgia state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79983/race/19964/election/1103 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

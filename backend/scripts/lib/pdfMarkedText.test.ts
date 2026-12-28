@@ -2,8 +2,9 @@ import { describe, expect, it } from 'vitest';
 import fixture from './__fixtures__/in-hea1296-2022-p16.geometry.json';
 import p29Line from './__fixtures__/in-hea1296-2022-p29-struck-line.geometry.json';
 import p17Line from './__fixtures__/in-hea1296-2022-p17-struck-line.geometry.json';
+import ndP3 from './__fixtures__/nd-sb2034-2019-p3.geometry.json';
 import {
-  snapshotRefusal,
+  snapshotRefusal, changeMarkedTextFromGeometry,
   markedTextFromGeometry, markedTextFromGeometryWithStats, type PageGeometry, type PdfTextItem,
 } from './pdfMarkedText.js';
 
@@ -173,5 +174,65 @@ describe('snapshotRefusal — pdf-snapshot.ts writes only what it read with conf
   it('refuses on ambiguous words or width fallbacks', () => {
     expect(snapshotRefusal(st('x', { ambiguous: 1, fences: 3 }))).toMatch(/ambiguous/);
     expect(snapshotRefusal(st('x', { widthFallbacks: 1 }))).toMatch(/fallback/);
+  });
+});
+
+describe('changeMarkedTextFromGeometry — North Dakota SB 2034 (2019) page 3 (stroked lines; exam of 53, 2026-12-16)', () => {
+  // The readers saw this enrolled act through pdftotext, which drops the drawn lines: the added "or other place of
+  // worship" (a new place where carry is banned) read as old law, and both readers answered rung 4 against Chris.
+  const r = changeMarkedTextFromGeometry(ndP3 as PageGeometry);
+
+  it('positive control: the page has stroked lines and no filled strike rects (the Indiana reader sees nothing here)', () => {
+    expect((ndP3 as PageGeometry).rects.length).toBe(0);
+    expect((ndP3 as PageGeometry).lines!.length).toBeGreaterThan(20);
+    expect(markedTextFromGeometryWithStats(ndP3 as PageGeometry).fences).toBe(0);
+  });
+
+  it('marks the added place of worship', () => {
+    expect(r.text).toContain('a school, a church {+or other place of worship+}, and a publicly');
+  });
+
+  it('splits a struck word run together with an added one, by glyph width', () => {
+    expect(r.text).toContain('[-having charge or custody-]{+authorized by the parent or+}');
+    expect(r.text).toContain("[-shall have-]{+has+} twenty days");   // a justified line: the extra width is in the spaces
+  });
+
+  it('reads every character with confidence', () => {
+    expect(r.uncertain).toBe(0);
+    expect(r.widthFallbacks).toBe(0);
+  });
+});
+
+describe('changeMarkedTextFromGeometry — synthetic geometry', () => {
+  const words = item('keep gone new', 0, 130);   // 13 characters, 10 pt each with no font widths (fallback)
+  const line = (x0: number, x1: number, y: number) => ({ x0, x1, y0: y - 0.3, y1: y + 0.3 });
+
+  it('positive control: no lines → no marks', () => {
+    const r = changeMarkedTextFromGeometry({ items: [words], rects: [], lines: [] });
+    expect(r.text).toBe('keep gone new');
+    expect(r.struck + r.added + r.uncertain).toBe(0);
+  });
+
+  it('a line above the baseline strikes, one just below it underlines', () => {
+    const r = changeMarkedTextFromGeometry({ items: [words], rects: [], lines: [line(50, 90, 103), line(100, 130, 99)] });
+    expect(r.text).toBe('keep [-gone-] {+new+}');
+    expect(r.struck).toBe(4);
+    expect(r.added).toBe(3);
+  });
+
+  it('a filled thin rect is read the same way as a stroked line', () => {
+    const r = changeMarkedTextFromGeometry({ items: [words], rects: [line(50, 90, 103)] });
+    expect(r.text).toBe('keep [-gone-] new');
+  });
+
+  it('a line well below the text (a rule under the line) marks nothing', () => {
+    const r = changeMarkedTextFromGeometry({ items: [words], rects: [], lines: [line(0, 130, 94)] });
+    expect(r.text).toBe('keep gone new');
+  });
+
+  it('a character half covered is uncertain and left unmarked', () => {
+    const r = changeMarkedTextFromGeometry({ items: [words], rects: [], lines: [line(50, 53, 103)] });
+    expect(r.text).toBe('keep gone new');
+    expect(r.uncertain).toBe(1);
   });
 });

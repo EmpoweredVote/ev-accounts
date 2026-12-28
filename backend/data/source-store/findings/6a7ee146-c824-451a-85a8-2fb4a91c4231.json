@@ -1,0 +1,181 @@
+{
+  "politician_id": "6a7ee146-c824-451a-85a8-2fb4a91c4231",
+  "findings": [
+    {
+      "id": "d4837ab896952934acffd38df59b9e2fd91e7d580a92d7665d11a1edbccfb5d2",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "It baffles me — the idea that an 18-year-old can’t buy cigarettes, an 18-year-old can’t go to the bar and buy a drink, but he can walk into a gun shop and buy an assault rifle,",
+      "note": "Radio interview remark on the age to buy an assault rifle",
+      "subjects": [
+        "minimum age",
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4",
+          "sha256": "dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4"
+        }
+      }
+    },
+    {
+      "id": "77b74be941e1886d78a0173a76e7a23bd59926b2fa4ff338ab2f0edf146c0c0f",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "And then the story is, well he likes to go hunting. The name of it is ‘assault rifle’ not ‘hunting rifle’ – there is a difference.",
+      "note": "Radio interview remark distinguishing assault rifles from hunting rifles",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4",
+          "sha256": "dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4"
+        }
+      }
+    },
+    {
+      "id": "4a6049b5c7cdb64a0f126a78eabe6a498643e52db4802139932b1bd30a2317ff",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "I carried a gun for 50 years. The gun itself is not always the problem. But if you spice it up so much that you allow it to be the problem, and make it to be a fascination for kids and others, we’ve really gone down the wrong road.",
+      "note": "Radio interview remark on guns and gun regulation",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4",
+          "sha256": "dec791c219a1cb7fb6d0f59a0dfad30d58f9dd952b72041e39e61b676f5d24d4"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Wayne County Michigan \"proof of citizenship\" OR \"SAVE Act\" OR \"voter ID\" commission clerk Garrett Evans",
+        "search: Wayne County Commission resolution oppose proof of citizenship \"Michigan SAVE Act\" commissioners vote Kinloch Baydoun"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Warren Evans\" Wayne County Michigan asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Warren Evans\" Wayne County Michigan guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Warren Evans\" Wayne County County Executive Michigan campaign website issues abortion life reproductive rights; \"Warren Evans\" Wayne County County Executive Michigan candidate questionnaire voter guide answers abortion exceptions weeks; \"Warren Evans\" Wayne County County Executive Michigan abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Warren C. Evans Wayne County Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:36:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Warren Evans\" Wayne County Michigan oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Warren Evans\" Wayne County Michigan candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.isidewith.com/candidates/jim-evans/policies/education/school-book-bans (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

@@ -91,7 +91,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T15:15:44.784Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d",
+          "sha256": "3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d"
+        }
       }
     },
     {
@@ -303,6 +307,514 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "04421b409aeeda50a03ec7b9b8b03969615de6dd012070756a2dd19dfa44ed3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-03-19: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c466e862ca1ed0082a270237946536ffb52317b32331f753b8d2fbf0042a76c9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, adopts conference committee report, 2025-05-31: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "f345d3659f5b6eca49faf7e5a329d7302a6d33d3a48e3b628d36ac64db553376",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-23: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "3524c93069502083e16816ace4b837ec916b8bdb96fe4035ff2ccf1a82545f0a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=SB13",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-04-13: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2023",
+          "sha256": "11d36c1f4a16836958b96f4b17d2aeddb81450e586813d0c3d826a4283ea6e8f"
+        }
+      }
+    },
+    {
+      "id": "f933fac4ed8319b2d49405f3f16fada53d20a4ebf34eed7482ceafd528c566a6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-12, sponsor list on file",
+      "note": "co sponsor of TX-SB-13-2025 (introduced 2025-02-12, sponsor list on file): SB 13 (2025-2026 Texas Regular Session): Relating to a school district's library materials and catalog, the establishment of local school library advisory councils, and parental rights regarding public school library catalogs and access by the parent's child to library materials.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "8fbaeec610d5083377ba0b39b633f36a72c0bd3388ef513bb43512b712537821",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "05a3945c1ab8fa113a4c514d67801f5a15fc01ea762f8ee5f109c4ec2adc5349",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=SB13",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-13-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-09, sponsor list on file",
+      "note": "co sponsor of TX-SB-13-2023 (introduced 2023-03-09, sponsor list on file): SB 13 (2023-2024 Texas Regular Session): Relating to a school district's library materials and catalog, the creation of local school library advisory councils, and parental rights regarding public school library catalogs and access by the parent's child to library materials.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2023",
+          "sha256": "11d36c1f4a16836958b96f4b17d2aeddb81450e586813d0c3d826a4283ea6e8f"
+        }
+      }
+    },
+    {
+      "id": "4304e7944bd69b51ae71b30f25c118d27e3fda7dd70622a24508325aa8ba6866",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-03: yea (tally 17–8); census gate: none.",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02d349812698fc083cdfd00876a68f73df63dcb7f66cdeee63bc85d554fa9f95",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: yea (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62d16c1354d7d148d30a4cd5ef096196c5d653a93af30ce413673847b9b52f1a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-31-2025 (LegiScan sponsor list): Relating to exceptions to otherwise prohibited abortions based on a physician's reasonable medical judgment..",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "597ce5751ab49bc3f0ccfa5a5c8bce7862c153ceb7e6d1177f506e6e0f283fe5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1baf8b18e446823497225b3f2af8676b0ddda20fb3db059b13354658eb7ff612",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-10: nay (tally 26–4); census gate: none.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "d6f6fa5ce1b6ffd695762483b68178a03a0f0a2aa66dd9919ae683058dd26877",
+      "kind": "own-words",
+      "url": "https://www.kevinsparksfortexas.com/#:~:text=At%20a%20time%20when%20far%2Dleft%20activists",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "At a time when far-left activists seek to nationalize our elections, indoctrinate our kids with so-called critical race theory, and surrender our southern border to the drug cartels, the hard-working families of Senate District 31 deserve a state senator who will proudly defend our conservative values.",
+      "note": "Quote on his campaign site that mentions the southern border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d",
+          "sha256": "3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d"
+        }
+      }
+    },
+    {
+      "id": "71765e221934d7c2ef1e2dfe647b8b4e1068f17a78434c245bdf988811a6d3c2",
+      "kind": "own-words",
+      "url": "https://www.kevinsparksfortexas.com/#:~:text=Secure%20the%20Border",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the Border",
+      "note": "Value listed on his campaign site",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b956fef2b3a3e478261e90adf30994a284fd5e73ae0ffde1a610a7574516ae8c",
+          "sha256": "b956fef2b3a3e478261e90adf30994a284fd5e73ae0ffde1a610a7574516ae8c"
+        }
+      }
+    },
+    {
+      "id": "cda8893443cbe482c0aa9ec0e8210e19729b53d72c5552fb60ba8379b50a8204",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/members/d31/press/en/p20231031a.pdf",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "Border Security YES Voted to protect the southern Texas border both defensively and SB 423 SB 1403 offensively",
+      "note": "ACT: his constituent newsletter lists his yes votes on border security bills in the 88th Legislature",
+      "subjects": [
+        "border security",
+        "state border operations"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2324c46e4e223c88c92984f243a03c9da89853e1ef68803d9e528456c581b633",
+          "sha256": "2324c46e4e223c88c92984f243a03c9da89853e1ef68803d9e528456c581b633"
+        }
+      }
+    },
+    {
+      "id": "5ffefdc9692c98d2be202a47a7f4b08db5277dc4b8a4c582e19a3036758a8efc",
+      "kind": "own-words",
+      "url": "https://www.kevinsparksfortexas.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Kevin Sparks is president of Discovery Operating, Inc, a family owned and operated oil and gas company in Midland that has created hundreds of local jobs over almost fifty years.",
+      "note": "Campaign site, Kevin Sparks for Texas State Senate, on their oil and gas company and local jobs, as candidate.",
+      "subjects": [
+        "oil and gas jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d",
+          "sha256": "3eea4a3d73d4c0eac9a7170e64a71cdd4dc27c28fa9dc4fa6660608713818b5d"
+        }
+      }
+    },
+    {
+      "id": "4421c446b5b1dcc6a2ba3548a3d7b9df17c5c985dc8eef98288574a43fc43d79",
+      "kind": "own-words",
+      "url": "https://senate.texas.gov/member.php?d=31",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Kevin's passion for energy runs deep, rooted in his nearly 40-year career in the oil and gas industry.",
+      "note": "Texas Senate office page for Senator Sparks, on their energy background, as official.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bbd887e996738625a56d61ede016264320965c76c21748157f6b5fdd0318c5b2",
+          "sha256": "bbd887e996738625a56d61ede016264320965c76c21748157f6b5fdd0318c5b2"
+        }
+      }
+    },
+    {
+      "id": "dbd6aa96ec34a865a0f4164bf37251c52b45151236371192a08afaff479107ad",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/incoming-texas-senator-blasts-biden-administration-for-oil-and-gas-regulations/",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "passage": "We’ve got to continue to push back against the federal government",
+      "note": "Interview quoted in Texas Scorecard about federal oil and gas regulation, as state senator-elect.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f3919a0b6da942182335c63ef5338649633006864876cb23543d80e9a7fa3346",
+          "sha256": "f3919a0b6da942182335c63ef5338649633006864876cb23543d80e9a7fa3346"
+        }
+      }
+    },
+    {
+      "id": "5ee3d791565060f19eb1da1f65c7002a0bac8747bedc4d9234b51a53177c399e",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/incoming-texas-senator-blasts-biden-administration-for-oil-and-gas-regulations/",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "passage": "We saw during the Obama administration … it’s a huge onslaught of regulation against producing hydrocarbons. And during the Trump era, they were able to peel most of that back.",
+      "note": "Interview quoted in Texas Scorecard about federal regulation of oil and gas production, as state senator-elect.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f3919a0b6da942182335c63ef5338649633006864876cb23543d80e9a7fa3346",
+          "sha256": "f3919a0b6da942182335c63ef5338649633006864876cb23543d80e9a7fa3346"
+        }
+      }
     }
   ],
   "searches": [
@@ -350,6 +862,90 @@
       "found": 2,
       "at": "2026-10-30T15:15:44.784Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kevin Sparks\" Texas state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kevin Sparks\" Texas state senator campaign website issues abortion life reproductive rights; \"Kevin Sparks\" Texas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Kevin Sparks\" Texas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kevin Sparks Senator Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:42:47.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 12 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kevin Sparks\" Texas state senator oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kevin Sparks\" Texas state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60406/race/13410/election/871 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

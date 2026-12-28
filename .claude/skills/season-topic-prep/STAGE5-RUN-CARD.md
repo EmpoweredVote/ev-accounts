@@ -55,10 +55,11 @@ A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check ins
 | Exit | Where | Stop | What you do |
 |---|---|---|---|
 | 4 | 1 record | the standing check failed (a blind Opus code differs from the script's) | Code every script person with Opus; a `fault` item shows both codes. No stop. |
-| 10 | any split | codes sent back | `run_state.py … --round sb1` (a new name each round); never code by hand. Then `--from <next>`. |
+| 10 | any split | codes sent back | `run_state.py … --round sb1` (a new name each round; a round cut off part way: re-run its name to get `owed-ids.txt`, then `--ids` it); never code by hand. Then `--from <next>`. |
 | 10 | 3 / 4 search | the import refused search files | Fix the file or brief the person again; import; `--from 4`. |
 | 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; a report line. No stop. |
 | 4 | 7 check | the early check is over its bar | A ladder proposal with the split, the themes and one recommendation. The topic's coding and writes wait; searching goes on. |
+| 4 / 5 | ladder health (STAGE5.md §5a, after every batch) | a ruled bar (4) or only a proposed bar (5) | The proposal file and a `decision` item are filed (`--file`). 4: coding and writes wait, as the early check. 5: coding goes on; Chris rules the proposed bars. |
 | 4 | any coding step | topic waits on <id> | Searching is done; write the hand-over and end the leg (`DONE B`). |
 | 0 | end | nothing waiting | Bills the searchers named with no stored bill, then the write (`run_recipe.py <batch>`). |
 
@@ -74,6 +75,9 @@ federal: `leg.py job --card federal --profile $P --unit federal`; late bills and
 python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --ids <ids file> --why <why file>
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves
 python3 -I scripts/stage5/rule_impact.py check --stage5 <stage5> --changes <tsv> --sides <profile sides> --out <run.json> --log <log.tsv>   # before ANY rung change: reference/rule-impact.md
+python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <stage5> --sides <profile sides>   # after the re-code, and before a topic opens: placements left with no support
+python3 -I scripts/stage5/two_chambers.py --findings <staging findings> --against data/source-store/findings --days 60   # before each merge, and again on data/source-store/findings before summaries: `OPPOSITE` = a motion of the same day was taken for the final vote, so use the vote on passage; a person in both chambers on one day holds a namesake's votes. Remove those votes (move one only when the chamber list has exactly one person of that surname), add a data-error row, and check the member id map for two LegiScan ids matched by name
+python3 -I scripts/stage5/early_votes.py --findings <staging findings, or data/source-store/findings> --member-ids <member-ids.tsv>   # before each merge: a vote from before the person took office is a predecessor's with the same surname. Look up each listed start date (a returning member or a second LegiScan record is listed too), then drop the early votes and add a data-error row
 ```
 
 ## One-person cases never stop a run
@@ -100,6 +104,9 @@ python3 -I scripts/stage5/run_recipe.py <batch> [--from N] [--to 12]
 
 Stops at an agent or hand step (exit 10, with the `--from` to resume). Then the desk runs `desk.py write --profile $P
 --state xx --auto` (check, write, verify, read back, approve); exit 4 is a held batch on the list.
+Last, `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> --codes <stage5>/codes`: `DIFFERS` is a
+recode that was never saved, or a row with no code file. `PAGES`: run `npm run page -- sync`, then again (SOURCE-STORE.md "Web pages"). `MISSING ... doesnt-fit` means section 7b
+(position summaries) is still owed for people whose evidence fits no rung (STAGE5.md step 16). A topic's first write: STAGE5.md "A topic's first write".
 
 ## Checks and commit
 

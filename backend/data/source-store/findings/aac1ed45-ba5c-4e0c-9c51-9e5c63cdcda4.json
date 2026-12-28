@@ -48,6 +48,132 @@
       "found": 0,
       "at": "2026-11-23T21:49:04.657Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Official page https://schools.utah.gov/board/members/utah/colekelley: member profile of a first-term State Board of Education member (elected 2024, eastern Utah County, Wasatch, Duchesne, Daggett, Uintah); nothing on the subject. Holds a state education board seat, which does not touch drilling or mining, so searches 1 and 4 would suffice.",
+        "search 1 (\"Cole Kelley\" oil gas drilling): only unrelated well and lease records; nothing on the subject",
+        "search 2 (offshore drilling OR oil and gas leasing Utah): only federal land lease sale notices; nothing on the person",
+        "search 3 (fracking OR coal mining): general articles on fracking and coal; no mention of the person",
+        "search 4 (energy issues): general Utah energy pages; nothing on the person",
+        "search 5 (fossil fuels OR natural gas OR coal mine statement Utah): general coal and energy news; no statement by the person",
+        "search 6 (site search of schools.utah.gov for drilling oil gas energy): only the member profile page, which says nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Cole_Kelley: search summary shows a State Board of Education District 12 member; direct fetch returned no text, not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:01.808Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Cole Kelley Utah State Board of Education District 12 \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ivoterguide.com/candidate/86728/race/20357/election/1233"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cole Kelley\" Utah State Board of Education District 12 asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 6 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cole Kelley\" Utah State Board of Education campaign website issues abortion life reproductive rights; \"Cole Kelley\" Utah State Board of Education candidate questionnaire voter guide answers abortion exceptions weeks; \"Cole Kelley\" Utah State Board of Education abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cole Kelley State Board of Education Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:27:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Cole Kelley Utah State Board of Education District 12 campaign website issues abortion; Cole Kelley Utah candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education District 12 Cole Kelley of Utah said about abortion?); 20 pages listed or crawled, 9 opened, 6 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cole Kelley\" Utah State Board of Education candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86728/race/20357/election/1233 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

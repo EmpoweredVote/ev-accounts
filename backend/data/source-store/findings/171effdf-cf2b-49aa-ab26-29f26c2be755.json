@@ -465,6 +465,178 @@
           "sha256": "4d5d3ae7bcb7cb37e37d6ead10ff6eca36965f39c49c317cc6d7a5b4bcb1806b"
         }
       }
+    },
+    {
+      "id": "6a43b1ba536728222cd8a8572ad9b4b142cf7edb6876d53f2564c03f8d9faf99",
+      "kind": "own-words",
+      "url": "https://signalohio.org/ohio-secretary-of-state-candidate-robert-sprague-wants-upfront-citizenship-checks-when-registering-november-election-2026/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Do you believe Donald Trump won the 2020 election? Look, Joe Biden won. He was president for four years. Everybody knows that. Do you think he rightfully won the election? Do you think there was a fair counting of the votes that led to Joe Biden assuming the powers of the president? Look, I don’t know what happened. I’m not the secretary of state in all those other states. I know we did it right here in the State of Ohio. … Yes. I guess Joe Biden rightfully won.",
+      "note": "Sprague, answering an interviewer's questions. Interview in Signal Ohio during his 2026 run for Secretary of State. Question: \"Do you believe Donald Trump won the 2020 election?\" Date is the year only; the exact day was not on the page text I received. / Same Signal Ohio interview. Question: \"Do you think there was a fair counting of the votes that led to Joe Biden assuming the powers of the president?\" He first answered \"Look, I don't know what happened.\" and \"I know we did it right here in the State of Ohio.\" Then, pressed on whether Biden",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.051Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59",
+          "sha256": "6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59"
+        }
+      }
+    },
+    {
+      "id": "53b2047f9b632738ea5ee3e27185e770286671d88f24e712938de6c2757254b6",
+      "kind": "own-words",
+      "url": "https://wtop.com/national/2026/06/dewine-vetoes-bill-requiring-photo-id-for-mail-voting-in-ohio/",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Photo ID is a common sense, commonplace requirement in everyday life and the most trustworthy means of ensuring that a person is who they say they are",
+      "note": "Backed Ohio House Bill 472 in July 2026, after the governor vetoed it. The bill requires photo ID from people who vote by mail as well as in person. Their words: \"Photo ID is a common sense, commonplace requirement in everyday life and the most trustworthy means of ensuring that a person is who they say they are\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a946ec5f826802cccdac7e22fa9366fba386d9ed2f6800588ac8b6986a22149a",
+          "sha256": "a946ec5f826802cccdac7e22fa9366fba386d9ed2f6800588ac8b6986a22149a"
+        }
+      }
+    },
+    {
+      "id": "699dd0742d0b4b56b8c208d4937cf37a45f23f5143378bf2c531af03e0f703dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-430-2017 (Open States sponsor list): HB430 (132st Legislature (2017-2018)): Expand sales tax exemption for oil and gas production property.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "89ffbbcb97a2818c332a7c633e52be5f521936e016bd8385f6b2d34c96c38d27",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-258",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-258-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-258-2017 (Open States sponsor list): Prohibit abortion if unborn has detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-258-2017/OH-HB-258-2017.introduced.txt",
+          "sha256": "43c644c2c41551365611862a55e903202b08f017d6cc47119e7a1da4e811e6a3"
+        }
+      }
+    },
+    {
+      "id": "61674e4bda4b75b0f70005fd94dbb4bbcb8987754c55cf24c719d95624a627f8",
+      "kind": "own-words",
+      "url": "https://signalohio.org/ohio-secretary-of-state-candidate-robert-sprague-wants-upfront-citizenship-checks-when-registering-november-election-2026/",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "passage": "I think it’s the biggest issue. Yeah, we have photo ID for in-person voting. It needs to be added for our mail-in ballots. It’s not anti-voter. It’s not voter suppression. That’s what the Democrats all said when it was on the floor of the House two years ago. We voted with in-person photo ID now for the last two years in the state of Ohio. Not a single American has been disenfranchised because of that.",
+      "note": "As state treasurer and candidate for secretary of state, in an interview.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T13:41:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59",
+          "sha256": "6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59"
+        }
+      }
+    },
+    {
+      "id": "141b1757c6f06ce776249cc370076703a1de5835e2c6314e6dea6a1ba8af2a93",
+      "kind": "own-words",
+      "url": "https://signalohio.org/ohio-secretary-of-state-candidate-robert-sprague-wants-upfront-citizenship-checks-when-registering-november-election-2026/",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "passage": "So we should have upfront citizenship checks. That’s another big difference between me and my opponent. Something else that she voted against on the floor of the House. I want to have an upfront citizenship to make sure that when people are registering that they’re an American citizen and then we check for their residency and then we check for either of their criteria like being over the age of 18, right?",
+      "note": "Same interview, on registration.",
+      "subjects": [
+        "citizenship checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T13:41:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59",
+          "sha256": "6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59"
+        }
+      }
+    },
+    {
+      "id": "d6f86ae5fba59db0d4c2cd3ea7e323ec1fbfd36427648a5b072c7cbc9f40d589",
+      "kind": "own-words",
+      "url": "https://signalohio.org/ohio-secretary-of-state-candidate-robert-sprague-wants-upfront-citizenship-checks-when-registering-november-election-2026/",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "passage": "Not at all. You’ve got to follow the rules. You’ve got to follow the rules. The bar is very, very low. It’s just that you have to show that you are who you say you are. People show their driver’s license. Over 98% of the people show their driver’s license. If you don’t have a photo ID, we’ll give you one for free. So it’s not an undue burden. It’s just a rule that we make sure that people are who they say they are.",
+      "note": "Same interview, on ballots not counted for lack of ID.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T13:41:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59",
+          "sha256": "6aa029c941fc7bc444ab3710e915f0af303fcd4a0c8b63080f6a52278d32ef59"
+        }
+      }
     }
   ],
   "searches": [
@@ -481,6 +653,140 @@
       "found": 5,
       "at": "2026-11-06T16:28:34.673Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Sprague Ohio Treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Robert Sprague treasurer asked who won 2020 election Biden answer",
+        "search: Robert Sprague Ohio secretary of state candidate 2020 election who won Biden drop boxes interview",
+        "search: Sprague Ohio treasurer 2020 election legitimate Biden secretary of state primary Ohio Capital Journal question",
+        "blocked: https://www.newsfromthestates.com/article/ohio-treasurer-looking-play-musical-chairs-statewide-office-spreads-false-election-hysteria (403; a columnist's piece, lead only)",
+        "opened: https://signalohio.org/ohio-secretary-of-state-candidate-robert-sprague-wants-upfront-citizenship-checks-when-registering-november-election-2026/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.051Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Sprague\" Ohio Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.spragueforohio.com/election-security",
+        "https://www.dailysignal.com/2026/08/03/ohio-secretary-of-state-priorities/",
+        "https://www.wcpo.com/news/state/state-ohio/ohio-sec-of-state-candidates-split-on-mail-in-voter-id-bill-dewine-is-considering-a-veto-on",
+        "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-sec-of-state-candidates-split-on-mail-in-voter-id-bill-dewine-considering-veto-on",
+        "https://www.newsfromthestates.com/article/ohio-treasurer-looking-play-musical-chairs-statewide-office-spreads-false-election-hysteria",
+        "https://thenerdstash.com/quit-trying-to-fix-a-problem-that-doesnt-exist-ohio-candidate-robert-spragues-citizenship-verification-pledge-divides-voters/",
+        "https://www.hometownstations.com/news/sprague-discusses-2026-secretary-of-state-bid-during-lima-visit/article_5eb1ed7d-b25b-4826-8fdd-598eaa8e3f19.html",
+        "https://dailysignal.com/2026/09/01/voter-registration-ohio-midterms"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Robert Sprague\" Ohio Treasurer asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Robert Sprague\" Ohio Treasurer guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Sprague\" Ohio Treasurer oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Sprague\" Ohio Treasurer official campaign website issues priorities",
+        "search: \"Robert Sprague\" Ohio Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Robert Sprague\" Ohio Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.tos.ohio.gov",
+        "https://www.tos.ohio.gov/newsroom/article/treasurer-sprague-unveils-the-ohio-gains-initiative-to-modernize-investment-strategies",
+        "https://www.yahoo.com/news/ohio-treasurer-robert-sprague-indicates-231834080.html",
+        "https://www.aol.com/news/two-republicans-running-ohio-treasurer-012533924.html",
+        "https://daytondailynews.com/news/state--regional-govt--politics/state-treasurer-candidates-lay-out-plans-protect-ohio-money/B1oR8dVlG7LwKXIFiDrqjM",
+        "https://www.wvxu.org/2022-10-19/ohio-election-2022-robert-sprague-and-scott-schertzer-run-for-ohio-treasurer",
+        "https://justfacts.votesmart.org/candidate/biography/128754/",
+        "https://toledoblade.com/local/politics/2018/10/14/ohio-state-treasurer-election-robert-sprague/stories/20181011132",
+        "https://highlandcountypress.com/headlines/primary-contests-ohio-secretary-state-debate-features-gerrymandering-election-integrity",
+        "https://ballotpedia.org/Robert_Sprague",
+        "https://www.ballotready.org/people/robert-sprague",
+        "https://www.pressreader.com/usa/the-columbus-dispatch/20181018/281689730785678",
+        "https://www.dailysignal.com/2026/09/24/appeals-court-voter-registration/",
+        "https://www.dailysignal.com/2026/08/03/ohio-secretary-of-state-priorities/",
+        "https://www.dailysignal.com/2026/09/01/voter-registration-ohio-midterms",
+        "https://news.ballotpedia.org/2026/09/01/federal-judge-temporarily-blocks-ohio-documentary-proof-of-citizenship-requirement/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Robert Sprague\" Ohio Treasurer candidate questionnaire library book bans: finished",
+        "12 pages listed, 1 opened and read, 11 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1035/race/26065/election/1396 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1035/race/18386/election/978 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1035/race/2861/election/478 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

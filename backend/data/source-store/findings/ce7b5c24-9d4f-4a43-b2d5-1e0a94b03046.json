@@ -144,27 +144,6 @@
       }
     },
     {
-      "id": "e1f6abe315b36751e490d64765c3639b530fa48bb997a20941a21043add0ea68",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52728/race/11613/election/789",
-      "date": "2020-01-01",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 3, 2020). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID required to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:46:56.175Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "0d46ecb91a31ee5cd1e1e87159cd4301382bc37721ea5bb099f789780020ffed",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/26RS/hb139/vote_history.pdf",
@@ -547,7 +526,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:09:41.594Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a236811e69ff46a7e856bb04f3767f50c856d7613e42f83165608bcafc9dc8fc",
+          "sha256": "a236811e69ff46a7e856bb04f3767f50c856d7613e42f83165608bcafc9dc8fc"
+        }
       }
     },
     {
@@ -567,7 +550,319 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T14:09:41.594Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a236811e69ff46a7e856bb04f3767f50c856d7613e42f83165608bcafc9dc8fc",
+          "sha256": "a236811e69ff46a7e856bb04f3767f50c856d7613e42f83165608bcafc9dc8fc"
+        }
+      }
+    },
+    {
+      "id": "3e42f1baf7a54610261cae8df99773178e9a68899b9673856578b1968ed2b8dd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS# 275",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY House, Third Reading RCS# 275, 2023-03-15: yea (tally 80–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "6661812d8c9e2ec151566cb3c5964fdf8832c39a30e2e365e238d5050db414c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb85.html",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-85-2024",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 260",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 260, 2024-03-11: yea (tally 75–18); census gate: none.",
+      "subjects": [
+        "lets coal mine shifts with ten or fewer workers have one emergency technician instead of two"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-85-2024.introduced.txt",
+          "sha256": "01fc5fba7ef50608d1f9aca62c37bcae0d507b94b8dc139e82a229ffbcb15a31"
+        }
+      }
+    },
+    {
+      "id": "736759401956c3513a572d063c22b982b4bdaf991eb04157610802fc1ccc0840",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 223",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Third Reading RCS# 223, 2023-03-13: yea (tally 78–20); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "3eb1663f68c86d64d30b9c8b353590c67f34bcd1ae9f7eb10b7e365a13648a8e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "House: Veto Override RCS# 345",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Veto Override RCS# 345, 2023-03-29: yea (tally 79–18); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "ff3454f1fc9ecfbd6a800e365fe9d7732c506de78699b52c63d88daa98f41c03",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 375",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 375, 2020-04-15: yea (tally 70–19); census gate: none.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
+    },
+    {
+      "id": "f32d3a854c1eda8cfb01980f1bfea4c622d8df7788eec1ded4e95ce2fbdd7b49",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 127",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 127, 2021-02-25: yea (tally 76–20); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93a1e73c73c8ae03abbc1a5b4445b9e724dc1f84d10d4baab2239e30fce3d86f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb9.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 382",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 382, 2020-04-15: yea (tally 70–16); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6eceb00840b2fedb4c6dfbae2f59fb2139f461152ce3ee98a01b8827dbc50a53",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb9.html",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2021",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 22",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 22, 2021-01-09: yea (tally 76–18); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07de84c6f785ed7313e22982052dec4439c07eaccfaa96a034ba2fb109036a89",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-91-2021 (LegiScan sponsor list): AN ACT proposing an amendment to the Constitution of Kentucky relating to abortion..",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba574a0061b54e59ec5cc29e4ecb1aabd87e4e2643ea32ef813d5a1a3354f771",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25rs/hb523.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-523-2025",
+      "act": "sponsor",
+      "note": "Main sponsor of KY-HB-523-2025, AN ACT relating to unborn children (HB 523, 2025). What the bill does: It applies homicide law to ending a pregnancy from fertilization, with an exception for life-saving procedures and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "29664c906a2647a04af1618ee91d5a1d35392d2b5065075ec9a52be7cb5ea615",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26rs/hb714.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-714-2026",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of KY-HB-714-2026, AN ACT relating to unborn children (HB 714, 2026). What the bill does: It applies homicide law to ending a pregnancy from fertilization, with an exception for life-saving procedures and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c78ebfdbfc0953d2ce4e1f03e969ade7b41a1774f41bccaed958275bae923c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hr63/orig_bill.pdf",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "urging President Joe Biden to repel the invasion at the United States' southern border",
+      "act": "sponsor",
+      "motion": "Kentucky House Resolution 63 (2024), which urged the President \"to repel the invasion at the United States' southern border\"",
+      "note": "ACT: sponsor of Kentucky House Resolution 63 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/hr63.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -634,6 +929,122 @@
       "found": 2,
       "at": "2026-11-14T14:09:41.594Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Richard White\" Kentucky state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richard White\" Kentucky state representative campaign website issues abortion life reproductive rights; \"Richard White\" Kentucky state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Richard White\" Kentucky state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 5 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Richard White Representative Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 0 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:08:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Richard White\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/52728/race/11613/election/955"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Richard White\" Kentucky state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/52728/race/11613/election/955 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52728/race/11613/election/720 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52728/race/11613/election/789 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52728/race/31263/election/1461 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/94163/race/31223/election/1461 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e1f6abe315b36751e490d64765c3639b530fa48bb997a20941a21043add0ea68",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52728/race/11613/election/789",
+        "date": "2020-01-01",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 3, 2020). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID required to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:46:56.175Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

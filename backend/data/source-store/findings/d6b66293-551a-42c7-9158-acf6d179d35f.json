@@ -1,6 +1,31 @@
 {
   "politician_id": "d6b66293-551a-42c7-9158-acf6d179d35f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d025c6a4cfc958d40cf57a3151a1ab3797e975edd33560b0616ebc0147788ef1",
+      "kind": "own-words",
+      "url": "https://arizonaballotguide.com/candidates/jacob-weinberg",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support the right to choose that every legislative district in our state voted to approve of in our Arizona Constitution in 2024 instead of working to undermine the will of the people like our current representatives.",
+      "note": "Own candidate statement for the Arizona House, reprinted in a ballot guide (undated, read in December 2026). In November 2024 Arizona voters approved an amendment to the state constitution (Proposition 139) that protects a right to abortion until viability, the point when a fetus could survive outside the womb, and after it when needed for the patient's life or health.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/65ccdaec454e589b7860f2c32859126e4cd89f34371517055c21efea4c46c87a",
+          "sha256": "65ccdaec454e589b7860f2c32859126e4cd89f34371517055c21efea4c46c87a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -30,6 +55,182 @@
       ],
       "found": 0,
       "at": "2026-11-11T04:17:07.176Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jacob Weinberg\" Arizona state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 6 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jacob Weinberg\" Arizona state representative campaign website issues abortion life reproductive rights; \"Jacob Weinberg\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jacob Weinberg\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 4 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 10 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jacob Weinberg\" Arizona state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jacob Weinberg\" Arizona house of representatives official campaign website issues priorities",
+        "search: \"Jacob Weinberg\" Arizona house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jacob Weinberg\" Arizona house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.kjzz.org/elections/2026-10-06/2026-arizona-house-13th-legislative-district-race-the-candidates-elex",
+        "https://electweinberg.com",
+        "https://blogforarizona.net/as-a-representative-from-arizona-ld-13-lieutenant-colonel-jacob-weinberg-will-prioritize-affordability-water-security-protecting-veterans-and-combating-esa-fraud/",
+        "https://www.ballotready.org/people/jacob-weinberg",
+        "https://www.dlcc.org/?p=19019",
+        "https://www.azfamily.com/2026/08/10/politics-unplugged-podcast-jacob-weinberg-his-legislative-race/",
+        "https://bluevoterguide.org/AZ/candidate_Jacob_Weinberg/744680",
+        "https://goodparty.org/candidate/jacob-weinberg/arizona-house-of-representatives-district-13",
+        "https://bluevoterguide.org/es/AZ/candidate_Jacob_Weinberg/744680",
+        "https://bluevoterguide.org/district/AZ/Arizona_House_of_Representatives_District_13/54836/841",
+        "https://electweinberg.com/",
+        "https://electweinberg.com/about",
+        "https://electweinberg.com/issues",
+        "https://electweinberg.com/news",
+        "https://electweinberg.com/news/candidate-weinberg-officially-on-to-general-election"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jacob Weinberg Arizona state representative campaign website issues abortion; Jacob Weinberg Arizona candidate questionnaire forum abortion Roe v. Wade; What has state representative Jacob Weinberg of Arizona said about abortion?); 18 pages listed or crawled, 15 opened, 3 barred by the site's robots file, 0 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jacob Weinberg\" Arizona state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95985/race/30488/election/1455 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.193Z",
       "by": "source-collector"
     }
   ]

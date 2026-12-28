@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T14:41:34.756Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cb20465c07290c8d218d6b617983189e6336e968b4a9877cc8ea2e9d4749701e",
+          "sha256": "cb20465c07290c8d218d6b617983189e6336e968b4a9877cc8ea2e9d4749701e"
+        }
       }
     },
     {
@@ -256,7 +260,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.506Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793",
+          "sha256": "5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793"
+        }
       }
     },
     {
@@ -278,7 +286,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.506Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793",
+          "sha256": "5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793"
+        }
       }
     },
     {
@@ -300,7 +312,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.506Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793",
+          "sha256": "5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793"
+        }
       }
     },
     {
@@ -320,7 +336,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.506Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793",
+          "sha256": "5eae6ed652953346dfc762d253f18157937c08e3ea7ccdea783b382335c0b793"
+        }
       }
     },
     {
@@ -409,6 +429,551 @@
         "fetched_at": "2026-12-03T00:28:15.506Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "7c2c635b70671ea45deba8a4dd9028480616adcce2e3a321ec53bb94eb967dd7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1373",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1373-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-03",
+      "note": "co sponsor of US-HR-1373-2019 (cosponsor 2019-06-03): HR 1373 (116th Congress): Grand Canyon Centennial Protection Act.",
+      "subjects": [
+        "Withdraws about 1 million acres of federal land from mineral leasing, subject to existing rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1373-2019.introduced.txt",
+          "sha256": "a93b9671ebb589a4717081742f7d9ddc512d8995ef9d8b1f66e4c5a3c5c5488c"
+        }
+      }
+    },
+    {
+      "id": "ac385d0b04b97bb23a1a8b56ff79228d9280ff742503482db3c75c11777e96a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1050-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-25",
+      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-03-25): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
+          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
+        }
+      }
+    },
+    {
+      "id": "3103c4aa9b34dd371276be6dccad922dec18c1be474e1d6edd1c1b6e97d0e5a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2135-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-26",
+      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-26): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
+          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+        }
+      }
+    },
+    {
+      "id": "41c5f95ebedf79007979f956a0ea1396a678148141f3a3a1ec4e13288a4f540e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3671",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3671-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-09-01",
+      "note": "prime sponsor of US-HR-3671-2017 (introduced 2017-09-01): HR 3671 (115th Congress): Off Fossil Fuels for a Better Future Act.",
+      "subjects": [
+        "Sets a moratorium with no end date on federal permits for listed fossil fuel projects",
+        "Includes all fossil fuel exploration in that moratorium",
+        "Ends percentage depletion tax treatment for oil and gas properties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3671-2017.introduced.txt",
+          "sha256": "36cc8f0d9f5bdc4873df16e622d53913e1320e5ca83f6d0d5b0be25d307133a1"
+        }
+      }
+    },
+    {
+      "id": "0d1041717f03e9e8ecd6797cc64db940534cac8f19cb275bde9d3481265e2ee3",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/news/amp/ncna1038016",
+      "date": "2019-07-31",
+      "date_precision": "day",
+      "passage": "We will have to stop separating children from their parents, make it so that it's easier for people to seek asylum in this country, make sure that we are securing our borders and making it so that people are able to use our legal immigration system by reforming those laws.",
+      "note": "Her answer in a televised 2019 candidate debate in Detroit (NBC News transcript). She said asylum should be made easier to seek, alongside secure borders and reform of legal immigration.",
+      "subjects": [
+        "easier asylum access",
+        "general support for the right to asylum",
+        "more legal ways",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.668Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8a53cda082d5c2623fc9c029f04e3f524427e6584a96a8c16e0f207c9a705703",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/presidential-candidate-tulsi-gabbard-calls-u-s-immigration-system-outdated-and-broken",
+      "date": "2019-05-09",
+      "date_precision": "day",
+      "passage": "lack of resources being sent there to deal with the large numbers of people who are seeking asylum or trying to come across our borders.",
+      "note": "Fox News quotes her blaming high detention numbers on too few resources for handling asylum seekers and border crossers; in the same story she calls the legal immigration system vastly outdated and broken and asks Congress for funds for the agencies.",
+      "subjects": [
+        "funding for agencies processing asylum claims",
+        "faster asylum decisions",
+        "legal immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.668Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "23f46d919760b1dcd97cb29586ff059d3c921de4fb4c80223c4c991d75fb12f3",
+      "kind": "own-words",
+      "url": "https://www.dailywire.com/news/more-suffering-and-hardship-tulsi-gabbard-unloads-on-bidens-plan-to-end-title-42",
+      "date": "2022-04-24",
+      "date_precision": "day",
+      "passage": "The establishment's plan to repeal Title 42 will make the situation even worse…",
+      "note": "Daily Wire quotes her posts of April 24, 2022, opposing the plan to end the Title 42 border expulsion policy; she said repeal would cause more suffering to illegal immigrants and Americans.",
+      "subjects": [
+        "Title 42",
+        "stopping or pausing claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.668Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ae9cbcfe75c8b95ace805cf9dc1fcf65ea24e84ad9d8df24799cbb3b6e303fef",
+          "sha256": "ae9cbcfe75c8b95ace805cf9dc1fcf65ea24e84ad9d8df24799cbb3b6e303fef"
+        }
+      }
+    },
+    {
+      "id": "7da1774160fb3769247b755d4596839f80779fb34ba3f9e25e90c58da5faf05d",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/tulsi-gabbard-torches-congress-failing-border-security-foremost-responsibility",
+      "date": "2022-12-22",
+      "date_precision": "day",
+      "passage": "There's a lot to be done at the border. There's a lot that should be done at the border, things like let's deploy more of the National Guard… to actually supplement and provide this immediate need to help secure our border, fix this broken asylum process…",
+      "note": "In a TV interview quoted by Fox News she calls for more National Guard at the border and for fixing the asylum process, without saying how. The same story says she called for immediate deportation and a reentry ban for people proven to have entered illegally.",
+      "subjects": [
+        "asylum process reform",
+        "border agents or troops",
+        "National Guard at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.668Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "75447e6f3aeb66a084a9ca463bd6f9cdfe3323decc9b259156d0adbc022227a6",
+      "kind": "own-words",
+      "url": "https://www.dailywire.com/news/biden-gave-asylum-to-nearly-600-migrants-with-terrorism-ties-trump-says",
+      "date": "2025-04-30",
+      "date_precision": "day",
+      "passage": "Just yesterday, our NCTC identified almost 600 individuals with ties to other terrorists who came through our border illegally, claimed asylum, and under the Biden administration were paroled here within our borders.",
+      "note": "Daily Wire quotes her at a cabinet meeting as Director of National Intelligence. She says the counterterrorism center found people with terror ties who crossed illegally, claimed asylum and were paroled; she links this to vetting and says her office is working with DHS and the FBI to locate them.",
+      "subjects": [
+        "asylum claims by people who crossed illegally",
+        "vetting of asylum seekers",
+        "parole of asylum claimants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.668Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b7c30525c4615255fd65b1a4a9018b3d0c08b2f7b4098f63aa7939845d95d044",
+          "sha256": "b7c30525c4615255fd65b1a4a9018b3d0c08b2f7b4098f63aa7939845d95d044"
+        }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
+      "id": "09a68a6cfbae8c5af224edfb8f6db4e43e870f4f376688aaef37f56a6f4f30d4",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/gabbard-responsible-energy-independence-possible-left-right-battle-fracking-bans",
+      "date": "2022-06-16",
+      "date_precision": "day",
+      "passage": "I can say broadly, [Biden] has put restrictions in place that have inhibited our ability to be able to provide the energy that the American people need, especially during this critical time",
+      "note": "A news story quoting her in a TV interview as a former member of Congress. She says the sitting president's restrictions have held back energy supply. The story's own summary, not her quote, says she told the host the country has the resources to extract energy if done responsibly, and that some domestic drilling has contaminated aquifers.",
+      "subjects": [
+        "restrictions on energy production",
+        "responsible drilling",
+        "Arctic refuge reopening",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe39b7a1a2c0868436e4249610e62a74adff5cfece0c176c329579ad24255f2b",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2020/https://www.tulsi2020.com/issues/environment-protection",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "As president, I’ll tackle climate change by ending subsidies to big fossil fuel and agribusiness corporations, ban offshore drilling, harness innovation to create jobs in renewable energy, provide better opportunities for our farmers, and ensure every American has clean air and water.",
+      "note": "Her 2020 presidential campaign issue page, read through an archive copy. She lists a ban on offshore drilling among her climate steps.",
+      "subjects": [
+        "ban on offshore drilling",
+        "ending fossil fuel subsidies",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/93b5a79c0c85528af19d7661739c8a0167818c29bd598f7dfeeaadc56a86b2f8",
+          "sha256": "93b5a79c0c85528af19d7661739c8a0167818c29bd598f7dfeeaadc56a86b2f8"
+        }
+      }
+    },
+    {
+      "id": "5e25217fce6dee749c615f908a9b127e31f847a9bc9f3834f21915575e72b64c",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2020/https://www.tulsi2020.com/issues/environment-protection",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "I also support a ban on fracking, ending the $26 billion/year in fossil fuel subsidies, as well as all subsidies or waivers to the nuclear power industry, which should itself be completely responsible for paying for its own insurance and paying the long term cost for safe storage of nuclear waste over centuries.",
+      "note": "Her 2020 presidential campaign issue page, read through an archive copy. She says she supports a fracking ban and ending fossil fuel subsidies.",
+      "subjects": [
+        "no fracking",
+        "ending fossil fuel subsidies",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/93b5a79c0c85528af19d7661739c8a0167818c29bd598f7dfeeaadc56a86b2f8",
+          "sha256": "93b5a79c0c85528af19d7661739c8a0167818c29bd598f7dfeeaadc56a86b2f8"
+        }
+      }
+    },
+    {
+      "id": "a1890cc6192880c51fe25631e0fda32a36c547f4dc471bc828969593b26fba2a",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20170111235901/https://gabbard.house.gov/issues/energy-and-environment",
+      "date": "2017-01",
+      "date_precision": "month",
+      "passage": "We must continue to utilize our abundant renewable energy resources such as solar, wind, hydroelectric, and more, and move away from foreign oil and fossil fuels.",
+      "note": "Her House office energy and environment page, as archived in January 2017. She calls for moving away from foreign oil and fossil fuels toward renewable sources. A general statement, not about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "move away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e43b3cb8be9768f55dfb07a6ca9a905c6c31c46d74783e84c5abbbdbc789c5f",
+      "kind": "own-words",
+      "url": "https://eenews.net/articles/they-fought-fracking-now-theyre-on-team-trump",
+      "date": "2017",
+      "date_precision": "year",
+      "passage": "We must do all we can to end our addiction to fossil fuels and deploy the technologies that will put America on the path toward a clean, sustainable energy future today and in the years to come,",
+      "note": "A 2024 trade-press story quoting her 2017 statement on her fossil fuel bill, which the story says would also have banned fracking. The quote is general about fossil fuels, not drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "no fracking",
+        "end fossil fuel use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff1f81b37f9a1eb49301fa104effa86ba1311c3aae8d153a0d3e241f9b9479b5",
+      "kind": "own-words",
+      "url": "https://justthenews.com/accountability/cancel-culture/gabbard",
+      "date": "2022-12-19",
+      "date_precision": "day",
+      "passage": "\"If the polls are accurate, we have a president who won because Dems/National Security State/MSM rigged the election by deliberately suppressing Hunter Biden laptop story,” the former Hawaii congresswoman wrote.",
+      "note": "Just the News report of Gabbard's Truth Social post of 19 Dec 2022. The post was conditional ('If the polls are accurate') and says the election was rigged by suppressing a story. It does not say fraud in vote counting. Published by Just the News; the post itself was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8adcd210addeeff0518cfb4537826c5a6eef8406f67e6f048b4c3de61814e0f4",
+          "sha256": "8adcd210addeeff0518cfb4537826c5a6eef8406f67e6f048b4c3de61814e0f4"
+        }
+      }
+    },
+    {
+      "id": "f9043623468a391cf32067d45f1240edd36eebd186472e448b2c7ecfd30caacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4888",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4888-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-13",
+      "note": "co sponsor of US-HR-4888-2018 (cosponsor 2018-02-13): HR 4888 (115th Congress): Safe COAST Act.",
+      "subjects": [
+        "Writes offshore production safety and well control rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4888-2018.introduced.txt",
+          "sha256": "7132ac45b06fc9129aa790ed08077e7e0594e05ae8d636a804f673bd59b7b006"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2efe7ce9483be108408bdb2ce74c127c343310dc624283ce055f04cb290bb13",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: nay (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "43554668879742fa10d19502aed8ff6fcd01eeedf82ec980dbf7dec4ae77c412",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/8939/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8939-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of US-HR-8939-2019 (LegiScan sponsor list): Late Term Abortion Ban Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8939-2019/US-HR-8939-2019.introduced.txt",
+          "sha256": "9f056c8657c2d3ada517adb19ddeb802db1b1d66b000a31f89d0daccbf121d3d"
+        }
+      }
+    },
+    {
+      "id": "d3d5c2ace1ae1b00044f0c147021d7961dd55ad1de4bab93b5f8277a93f5fb0d",
+      "kind": "own-words",
+      "url": "https://fairvote.org/let_s_debate_rcv_it_s_the_reform_we_need_and_a_growing_number_of_presidential_candidates_agree/",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "She indicated her support for RCV, saying RCV can “make sure our voices are heard accurately and represented through our elections.",
+      "note": "As a candidate for president, asked about a ranked vote for president; a group quotes part of the answer.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T17:06:42Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a611024a0d719e8e90c15b01074284a128d2865d9fa24692e38f40de7e3daa29",
+          "sha256": "a611024a0d719e8e90c15b01074284a128d2865d9fa24692e38f40de7e3daa29"
+        }
+      }
     }
   ],
   "searches": [
@@ -476,6 +1041,125 @@
       "found": 13,
       "at": "2026-12-03T00:28:15.506Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum seekers",
+        "easier asylum access",
+        "faster asylum decisions",
+        "asylum process reform",
+        "Title 42 asylum expulsions",
+        "waiting in Mexico",
+        "asylum claims by people who crossed illegally",
+        "border agents or troops",
+        "funding for agencies processing asylum claims",
+        "legal immigration reform"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1, name + asylum: returned a 2025 cabinet-meeting story, her 2019 and 2022 border remarks, and lead pages; opened the stories quoting her",
+        "search 2, name + Remain in Mexico / Migrant Protection Protocols: nothing on the subject; no result mentioned her",
+        "search 3, name + Title 42 border: returned an April 2022 news story quoting her posts on ending Title 42 and a December 2022 interview; both opened",
+        "search 4, name + border bill asylum 2024: nothing on the subject; results were about 2024 bills and none mention her (she left Congress in January 2021)",
+        "search 5, name + immigration issues border: returned a 2019 news story quoting her on asylum resources and 2025 agency releases; news story opened",
+        "search 6, site search of the DNI office site for asylum border: only border and cartel releases and threat-assessment statements, nothing on asylum policy; blocked: https://www.odni.gov/3529/pr-07-25/ (access denied to curl; fetch summary showed no asylum text, so nothing saved from it)",
+        "blocked: https://www.dni.gov/?p=3529 (access denied)",
+        "blocked: https://www.congress.gov/member/tulsi-gabbard/G000571 (bot check page); the one sponsorship on file was not re-collected",
+        "Ballotpedia: pages returned empty to curl, so not reviewed: https://ballotpedia.org/Tulsi_Gabbard",
+        "ontheissues.org used only as a lead for the 2019 candidate debate asylum line; original transcript fetched from NBC News",
+        "her own substack page was not found; the substack hit was a third-party channel, so not used",
+        "her official or campaign site pages: not reachable (official site blocked, 2020 campaign site no longer returned by search); no own page read, own words are taken from news stories quoting her and a debate transcript",
+        "nothing on the subject from search 2 (waiting in Mexico) or 4 (2024 border bills)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.668Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ban on fracking",
+        "ban on offshore drilling",
+        "Arctic refuge opening",
+        "responsible domestic energy extraction",
+        "move away from fossil fuels",
+        "ending fossil fuel subsidies",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (oil gas drilling): returned her House-era pages, a 2022 news story quoting her, and vote trackers; the news story was fetched and used",
+        "search 2 (offshore drilling or public lands leasing): returned only other officials' and groups' statements on offshore leasing; nothing from her",
+        "search 3 (fracking or coal mining): returned a 2024 trade-press story quoting her 2017 statement, plus profiles of her 2020 positions; nothing on coal mining",
+        "search 4 (energy issues): returned her archived House issue page and her 2020 campaign page; both fetched via archive copies",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned only other officials' statements; nothing from her",
+        "search 6 (her official office site, dni.gov): no dni.gov results on drilling or energy; the DNI office page fetched showed nothing on the subject",
+        "her archived House issue page (energy and environment), read",
+        "her 2020 campaign site: direct fetch blocked: https://www.tulsi2020.com/issues/environment-protection; read through an archive copy instead",
+        "Senate intelligence committee nomination questionnaire (confirms DNI nomination, Jan 2025): nothing on drilling or mining beyond a list of her 2018 fossil fuel bill talk",
+        "Ballotpedia: page fetched, nothing usable on the subject",
+        "congress.gov: not opened; the four bills on file were already covered",
+        "ontheissues.org and vote tracker pages: leads only, not cited",
+        "video interviews: not reviewed: https://www.foxnews.com/media/gabbard-responsible-energy-independence-possible-left-right-battle-fracking-bans (the video; the article text was read)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:03:31.036Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tulsi Gabbard \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tulsi Gabbard January 6 2021 electoral votes statement objection",
+        "search: Tulsi Gabbard \"2020 election\" interview Biden legitimately won",
+        "search: Tulsi Gabbard 2026 Biden won 2020 election rigged OR legitimate Fulton County",
+        "opened: https://justthenews.com/accountability/cancel-culture/gabbard",
+        "not found: any January 6 2021 statement (her House term ended 3 Jan 2021); no direct 2026 quote from her on who won"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tulsi Gabbard\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Tulsi Gabbard\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Tulsi Gabbard\" voter ID support sworn statement OR utility bill interview OR questionnaire",
+        "https://ontheissues.org/2020/Tulsi_Gabbard_Government_Reform.htm",
+        "https://ontheissues.org/2024/Tulsi_Gabbard_Government_Reform.htm",
+        "https://ontheissues.org/House/Tulsi_Gabbard_Government_Reform.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tulsi Gabbard\" Director of National Intelligence school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

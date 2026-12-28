@@ -106,6 +106,153 @@
           "sha256": "44aa84fd2022c4fe857f2ee2443a4cec6a4dd720f0590e9cdde0e487b9a44723"
         }
       }
+    },
+    {
+      "id": "5d10a0067c417cff233aaa515de49070c60b1c7884b9f534b186b1b8320d1477",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "yea",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: yea (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "c02caf71c9e26f5484af9eb35ebefb227215d66ab85f8b8139df7e12fa94746a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1640",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1640-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1640-2025 (LegiScan sponsor list): In rules of evidence, providing for protection of reproductive health services records..",
+      "subjects": [
+        "shield law: reproductive health records privacy"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ad52b73d58e78b29ea25ff3b43b47fd9814abe8b4c4a58aab3ad4a948b0a490",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1641",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1641-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1641-2025 (LegiScan sponsor list): In insurance, providing for adverse actions against legal reproductive health care..",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67ad6743fa301670430d502fa340a28e736246be526009edc6937acb457fbb9e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1957-2025 (LegiScan sponsor list): A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for personal reproductive liberty..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "d0b0075e36d9ae4d94e7250b4da4df32460c414f58219fc2604a8597469eb15a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb670",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-670-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-670-2025 (LegiScan sponsor list): In abortion, providing for access to reproductive health services facilities; in particular rights and immunities, providing for action for blocking access to reproductive health services facility; and imposing penalties..",
+      "subjects": [
+        "clinic access protection against obstruction"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1cd93ea1049d9e495d377cbb34a7e74c7c26473433dad6166f0c898216c3d2f9",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2129-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2129-2025 (LegiScan sponsor list): In unconventional gas well fee, repealing provisions relating to expiration; imposing a natural gas tax; and imposing penalties..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-2129-2025.introduced.txt",
+          "sha256": "64bde1ca043a6e2b0c7f559db6eea237e3906581740c771a713cf55129e08659"
+        }
+      }
     }
   ],
   "searches": [
@@ -168,6 +315,149 @@
       "found": 0,
       "at": "2026-10-30T23:17:02.064Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Pennsylvania candidate questionnaire voter ID state house",
+        "search: Pennsylvania voter ID constitutional amendment House vote statements Republicans Democrats",
+        "search: Pennsylvania candidates voter guide voter ID state senate candidates answer",
+        "search: Doug Mastriano voter ID statement",
+        "search: Cris Dush voter ID bill Senate State Government Committee",
+        "search: Joe Pittman voter ID Pennsylvania Senate Republicans statement",
+        "search: Pennsylvania lawmakers SAVE Act proof of citizenship legislators react",
+        "search: Pennsylvania mail ballot ID number date requirement legislators hearing testimony voter ID 2025",
+        "search: Pennsylvania House State Government Committee voter ID hearing Seth Grove Scott Conklin",
+        "search: Pennsylvania state representative campaign website election integrity voter ID priority",
+        "search: Pennsylvania state house candidate debate voter ID question 2024",
+        "search: Pennsylvania Democrats voter ID compromise Shapiro Senate Republicans Kim Kenyatta Bradford",
+        "search: Pennsylvania state representative op-ed voter ID Democrat disenfranchise Kenyatta Krajewski Waxman Schlossberg",
+        "search: Kristin Phillips-Hill OR Judy Ward OR Wayne Langerholc OR Camera Bartolotta voter ID",
+        "search: Pa. state legislators WESA OR WITF OR WHYY candidate survey voter ID 2024 state house",
+        "search: Katie Muth OR Lindsey Williams OR Nick Miller OR Patty Kim voter ID Senate statement",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Walsh Webster Olsommer Nissley statement",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 1 2025 OR 2026 vote Senate roll call",
+        "search: Pennsylvania legislators letter SAVE America Act OR proof of citizenship state lawmakers sign letter",
+        "search: Pennsylvania state house district candidates night League of Women Voters voter ID 2026",
+        "search: Pennsylvania Senate passes voter ID bill January 2026 Scott Martin SB 2 vote",
+        "search: Pennsylvania Senate Democrats voter ID 2026 Senate vote Costa Muth Kim statement",
+        "search: pahouse.com Representative voter ID press release Democrat 2025 Bizzarro Madden Hanbidge Fiedler",
+        "search: Pennsylvania Senate Republican senators voter ID amendment passed 2025 Rothman Stefano Laughlin Robinson",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 735 legislators say",
+        "search: Pennsylvania House State Government Committee voter ID bill hearing testimony Republicans Democrats",
+        "search: Pennsylvania mail ballot ID requirement bill Senate Pittman Dush Mastriano quoted",
+        "search: Pennsylvania House voter ID bill vote floor debate Rep. said 2025",
+        "search: Pennsylvania SAVE Act proof of citizenship state lawmakers react",
+        "search: Pennsylvania voter ID Act 18 Corbett 2012 lawmakers Commonwealth Court legislators statement",
+        "search: Shapiro voter ID compromise Pennsylvania House Democrats Bryan Cutler Kerry Benninghoff",
+        "search: Pennsylvania Senate passes voter ID bill Republicans Democrats debate Kristin Phillips-Hill Judy Ward",
+        "search: Pennsylvania Capital-Star voter ID bill House Democrats Rep. Kenyatta Bizzarro Schweyer",
+        "search: legis.state.pa.us voter identification bill co-sponsorship memo",
+        "search: Pennsylvania voter ID amendment ballot question 2026 lawmakers Senate Bill 22 Rep. quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing Sen. Cris Dush Sen. Lisa Boscola Sen. Muth",
+        "search: Pennsylvania Senate voter ID constitutional amendment 2026 Martin Senate Bill 2 vote senators",
+        "search: Pennsylvania Rep. statement voter ID pahouse.com voter ID Democrat",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Ismail Smith-Wade-El Kenyatta Krajewski committee vote quotes",
+        "search: Pennsylvania state Democrats voter ID Act 18 2012 House debate Democrats Frankel Josephs Cohen",
+        "search: Pennsylvania voter ID constitutional amendment Senate Republicans Pittman Mastriano statement",
+        "search: Pennsylvania House Democrats voter ID bill press release representative quoted",
+        "search: Pennsylvania mail ballot ID number date requirement Senate Republicans op-ed",
+        "search: SAVE Act proof of citizenship Pennsylvania state legislators letter Congress",
+        "search: Pennsylvania Senate Democrats Muth Kim Schwank voter ID statement",
+        "search: Pennsylvania voter ID Shapiro legislature bill 2025 Grove Republican caucus",
+        "search: Pennsylvania lawmakers SAVE America Act proof of citizenship statement",
+        "search: voter ID Pennsylvania state representative newsletter constituents",
+        "search: Pennsylvania voter ID ballot question 2026 House vote quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing testimony Dush Ward",
+        "search: Pennsylvania Democrats oppose voter ID Kenyatta Krajewski Bizzarro McClinton",
+        "search: Pennsylvania voter ID candidate questionnaire state senate 2026",
+        "search: Senator Judy Ward voter ID constitutional amendment SB 735 press release",
+        "search: pahouse.com Waxman Kenyatta voter ID floor remarks HB 771",
+        "search: Pittman voter ID open primaries Senate Republicans statement 2026",
+        "search: Mastriano voter ID mail-in ballots bill cosponsor memo",
+        "search: Senate Republicans voter ID amendment SB 1 Dush Phillips-Hill Langerholc Bartolotta Stefano",
+        "search: Democratic Policy Committee hearing voter ID election Muth Schwank Kim Pisciottano",
+        "search: House Republicans voter ID HB 771 remarks Gebhard Hohenstein Madden"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nikki Rivera\" Pennsylvania state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nikki Rivera\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Nikki Rivera\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Nikki Rivera\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Nikki Rivera Representative Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:54:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nikki Rivera\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nikki Rivera\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86639/race/3852/election/1228 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

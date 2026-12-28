@@ -1,0 +1,85 @@
+{
+  "id": "US-HR-1443-2023",
+  "scope": "federal",
+  "title": "HR 1443 (118th Congress): Florida Coastal Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/1443",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/1/hr/BILLS-118hr1443ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 HR 1443 IH: Florida Coastal Protection Act U.S. House of Representatives 2023-03-08 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I 118th CONGRESS1st Session H. R. 1443 IN THE HOUSE OF REPRESENTATIVES March 8, 2023 Ms. Castor of Florida (for herself, Mr. Buchanan, Mr. Soto, Mr. Frost, Mrs. Cherfilus-McCormick, Ms. Lois Frankel of Florida, Mr. Moskowitz, Ms. Wilson of Florida, and Ms. Wasserman Schultz) introduced the following bill; which was referred to the Committee on Natural Resources A BILL To amend the Outer Continental Shelf Lands Act to prohibit oil and gas preleasing, leasing, and related activities in certain areas of the Outer Continental Shelf off the coast of Florida, and for other purposes. 1.Short titleThis Act may be cited as the Florida Coastal Protection Act. 2.Prohibition of oil and natural gas preleasing, leasing, and related activities in certain areas off the coast of FloridaSection 18 of the Outer Continental Shelf Lands Act (43 U.S.C. 1344) is amended by adding at the end the following: (j)Prohibition of oil and natural gas preleasing, leasing, and related activities in certain areas off the coast of Florida (1)ProhibitionNotwithstanding any other provision of this section or any other law, the Secretary may not offer for oil and gas leasing, preleasing, or any related activity any tract located in— (A)any area of the Eastern Gulf of Mexico that is referred to in section 104(a) of the Gulf of Mexico Energy Security Act of 2006; (B)the portion of the South Atlantic Planning Area south of 30 degrees 43 minutes North Latitude; or (C)the Straits of Florida Planning Area. (2)Limitation on effectNothing in this subsection affects any right under any lease issued under this Act before the date of enactment of this subsection..",
+  "sponsors": [
+    {
+      "name": "Kathy Castor",
+      "politician_id": "12623f00-b182-4511-a5a1-c715113b96cc",
+      "role": "prime",
+      "version": "introduced 2023-03-08"
+    },
+    {
+      "name": "Vern Buchanan",
+      "politician_id": "8ee77a4f-4653-45d4-ab9c-15061ff4ecbb",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Darren Soto",
+      "politician_id": "f0b782ce-1d2a-4c62-9773-c6a36b5ef291",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Maxwell Frost",
+      "politician_id": "eeeab0bd-ce73-4152-8e80-679d3d031ad7",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Sheila Cherfilus-McCormick",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Lois Frankel",
+      "politician_id": "b4040115-b3ea-4500-89cf-1ddaecafc94e",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Jared Moskowitz",
+      "politician_id": "1cb8827c-6ae0-4fcf-884c-94ad2246f15d",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Frederica S. Wilson",
+      "politician_id": "3fc35d7d-a121-4b5e-b243-b150daf6e628",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Debbie Wasserman Schultz",
+      "politician_id": "097623b0-3063-4943-a13c-89d213ca5829",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:35:30.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1443-2023.introduced.txt",
+      "sha256": "920debbc7cd9f143a5ff6d2a41a0fa1b859b878335f66a90e73c1d1cda60e837"
+    }
+  }
+}

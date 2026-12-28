@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:39:15.064Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/237fa7360945e8903d7070f5a2d7e3cd40112baf6c89798757f405d55fafba33",
+          "sha256": "237fa7360945e8903d7070f5a2d7e3cd40112baf6c89798757f405d55fafba33"
+        }
       }
     },
     {
@@ -190,6 +194,101 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "841c5bdaf5996f6c1722cb8c36004cf1abaa6d78bf071f120ce882520a156326",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (32-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "beeab0de6cf062ca6e4a02e4719d87de3d7de2d218da8f1a5b65937509b8b30b",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB274/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-274-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a2e0d16c85460056e27226ef862b7530b59671aaa54a098e51f375decf68148",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70721",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-246-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-246-2025 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-246-2025/GA-SB-246-2025.introduced.txt",
+          "sha256": "702354680827e4575a634cbd00f4c18a3b6a57aeffe2e50724636f41c83eb709"
+        }
+      }
+    },
+    {
+      "id": "9985789a0e4dc211cc316545a20fcaba09eac29a8d819ab0515db2e66ac0e973",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "nay",
+      "motion": "Senate Senate Vote #125 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #125 - 2025-2026 Regular Session, 2025-03-03: nay (tally 32–23); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -293,6 +392,132 @@
       "found": 0,
       "at": "2026-11-12T01:54:11.307Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Randal Mangham\" Georgia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Randal Mangham Senator Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:20:21.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randal Mangham\" Georgia state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/randal-mangham-5492/ga/legislatures/2025/2025-r/legislation"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Randal Mangham\" Georgia state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.gpb.org/news/2024/01/31/election-season-coastal-georgia-lawmakers-turn-attention-libraries (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/83246/race/19970/election/1226 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

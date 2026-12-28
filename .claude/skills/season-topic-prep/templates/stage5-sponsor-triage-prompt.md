@@ -24,6 +24,8 @@ each bill, mark exactly one of:
 
 - `"fill"` when the bill could put a person on one of the rungs above: {{RUNG_ACTS}}. **Mark "fill" whenever you are unsure.** A bare title
   ("Firearms.", "Weapons.") or a summary that only lists code sections tells you nothing: that is "fill".
+  A resolution or memorial that asks for, backs or opposes something on the question is "fill": it states its sponsors' position. One that
+  only commends or honors someone is "skip".
 - `"stub"` only when the title or summary shows plainly that the bill is on the topic but can carry no rung: {{NO_RUNG_KINDS}}. A stub is not read; it is listed for the
   runner, and a record on it cannot seat anyone.
 - `"skip"` only when the title is plainly about something else (a tax credit for storage, hunting seasons, a

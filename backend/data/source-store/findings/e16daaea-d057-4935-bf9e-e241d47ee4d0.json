@@ -1,0 +1,171 @@
+{
+  "politician_id": "e16daaea-d057-4935-bf9e-e241d47ee4d0",
+  "findings": [
+    {
+      "id": "885867f17d6c1eb23c0d5724c486612ef3ee05619d15fcd6b4e48b8d6d0ba62f",
+      "kind": "own-words",
+      "url": "https://www.upr.org/post/cache-county-sheriff-says-he-ll-protect-residents-against-unconstitutional-gun-control",
+      "date": "2021-04-12",
+      "date_precision": "day",
+      "passage": "critical we continue to work to keep firearms out of the hands of those who would use them to commit acts of violence.",
+      "note": "From Jensen's statement as sheriff, quoted by Utah Public Radio after new federal executive orders on guns, about who should not have firearms",
+      "subjects": [
+        "who may have a gun",
+        "gun violence laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c8e6b5fbcea7d3069e424cbee85439f6cb00e4b85e6971bb066fe1e602b4fc57",
+          "sha256": "c8e6b5fbcea7d3069e424cbee85439f6cb00e4b85e6971bb066fe1e602b4fc57"
+        }
+      }
+    },
+    {
+      "id": "97d7f2f32e80f854ed745b607a984493354088ecb9fbc8cbd18994bf0d742dd1",
+      "kind": "own-words",
+      "url": "https://www.upr.org/post/cache-county-sheriff-says-he-ll-protect-residents-against-unconstitutional-gun-control",
+      "date": "2021-04-12",
+      "date_precision": "day",
+      "passage": "entire law enforcement family took an oath to support, obey and defend",
+      "note": "From Jensen's statement as sheriff, quoted in part by Utah Public Radio, about constitutional rights including owning a firearm",
+      "subjects": [
+        "gun rights",
+        "sheriff's oath"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c8e6b5fbcea7d3069e424cbee85439f6cb00e4b85e6971bb066fe1e602b4fc57",
+          "sha256": "c8e6b5fbcea7d3069e424cbee85439f6cb00e4b85e6971bb066fe1e602b4fc57"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Cache County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council clerk sheriff"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chad Jensen\" Cache County Sheriff Utah campaign website issues abortion life reproductive rights; \"Chad Jensen\" Cache County Sheriff Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Chad Jensen\" Cache County Sheriff Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Chad Jensen Sheriff Cache County Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 0 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:29:09.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

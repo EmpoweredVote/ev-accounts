@@ -1,6 +1,366 @@
 {
   "politician_id": "d488d5e8-b357-4f11-99bb-8df3e0b1c43c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4fa4361fb6386c13d7976cde4bbdd6483b2fac84a6f5b79198c26f6be38dea75",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "I am opposed to the current immigration policy. We are a country of immigrants, first and foremost. So unless you're Native American, you or your ancestors immigrated here at some point and there was a process to get in. And unfortunately, right now, the immigration process for years has just been bogged down in bureaucracy and red tape.",
+      "note": "In a radio Q&A she opposes current federal immigration policy and says the legal process is bogged down. No mention of asylum.",
+      "subjects": [
+        "general immigration statement",
+        "legal immigration backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9758ff0e36eb15492c7fc2d92f2bb6726f2867c155f233e24d7375b77e0852bd",
+          "sha256": "9758ff0e36eb15492c7fc2d92f2bb6726f2867c155f233e24d7375b77e0852bd"
+        }
+      }
+    },
+    {
+      "id": "4763240f2ed7d6b2d1da684209b193935c7e65f28c9d643d5907592d18b86b76",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "At the same time, they are human beings who are just trying to do the very best that they can. And so. We need to find a better balance on maintaining the laws, but also being the beacon of light and hope that America is for the world.",
+      "note": "Says the country needs a balance between keeping the laws and being a place of refuge. No mention of asylum rules.",
+      "subjects": [
+        "general support for people seeking refuge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9758ff0e36eb15492c7fc2d92f2bb6726f2867c155f233e24d7375b77e0852bd",
+          "sha256": "9758ff0e36eb15492c7fc2d92f2bb6726f2867c155f233e24d7375b77e0852bd"
+        }
+      }
+    },
+    {
+      "id": "aee53b230849f23690a05d6fbb690f7d751aba829455c63e0e34c0a89bbb3b88",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "At the same time, I will not let anyone paint most immigrants as criminals: many are families seeking safety or opportunity, and they should be treated as human beings.",
+      "note": "Campaign immigration page: says many migrants are families seeking safety and should be treated as human beings.",
+      "subjects": [
+        "general support for people seeking safety"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "d7a0f9123b1a1c027dec8e24d61ffcffbf2bea5680a9e959b099d8c761530476",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Secure the border and enforce the law — let good people in, keep bad actors out.",
+      "note": "First item of her campaign immigration plan.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "c34acf6175e4e0dd1af47c12467bb41fd343087baa8bd648f3b831b505ee4a92",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Move the immigration courts out of the Justice Department into an independent Article I court.",
+      "note": "Plan item: make immigration courts independent of the Justice Department.",
+      "subjects": [
+        "independent immigration courts"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "9b203ad88ecffe4fa4e4da8c1dc80d256a78bd807fd89ef061e4b1dc4af13815",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Focus enforcement on traffickers, smugglers, organized crime, and violent criminals — not families seeking safety.",
+      "note": "Plan item: enforcement should target traffickers and violent criminals rather than families seeking safety.",
+      "subjects": [
+        "enforcement priorities",
+        "general support for people seeking safety"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "f60348811a189f2935a8a8f1b8a9748d9036e9ef677dca2ebcc23e3a7aa9ff45",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Oppose family detention: a child fleeing danger should never end up behind bars.",
+      "note": "Plan item: opposes detaining families, including children fleeing danger.",
+      "subjects": [
+        "family detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "0dff90f8ad4b2010bdb4ff631e1fc82fa87df9c60ac41594b6cea1edd946b5fb",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Keep the military out of immigration enforcement: no active-duty troops or federalized National Guard running raids, checkpoints, or detention on U.S. soil.",
+      "note": "Plan item: no active-duty troops or federalized Guard in immigration raids, checkpoints or detention inside the country.",
+      "subjects": [
+        "troops and immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "276451102cddb41240c202a7e8574558cd9d008b52fe016f7877bf45d00d1eb4",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026-06-29",
+      "date_precision": "day",
+      "passage": "Our nation needs and deserves secure borders. And no one is above the law. But national security has always been about letting people from all walks of life come here freely while ensuring those who wish us harm are kept out and held accountable.",
+      "note": "Her statement on ICE raids in Bozeman: supports secure borders alongside open entry for people who pose no threat; focus is due process, not asylum.",
+      "subjects": [
+        "border security general",
+        "due process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087",
+          "sha256": "e80d104c6d18d6d5b83cb259670ecca24fad0c5360894b21bdc7ac0ca53f7087"
+        }
+      }
+    },
+    {
+      "id": "6382c092f1b70bad3c66afe436bc7b558ef6dba70763728e3f0f05140ea067c5",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We just have to streamline that process and make sure that we are doing our due diligence to ensure that we're holding traffickers and bad people accountable while allowing good people in because we are a country of immigrants and part of our greatness is in face that we have people from diverse backgrounds",
+      "note": "Quoted by NBC Montana: wants the immigration process streamlined while screening out traffickers. No mention of asylum.",
+      "subjects": [
+        "legal immigration backlog",
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "99f5d63e9bced1c843cdd954320b55f699f32aef6265aa31e51d0993d161a2b9",
+      "kind": "own-words",
+      "url": "https://projects.montanafreepress.org/election-guide-2026/candidates/alani-bankhead/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I would never allow the exploitation or development of our public lands.",
+      "note": "Her answer in a Montana Free Press candidate guide, listing public lands as a top priority. It does not name oil, gas or coal; saved because nothing closer exists.",
+      "subjects": [
+        "public lands kept from development",
+        "public lands (general, no fuel named)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:49.358Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6015948581aeb77f1718056caf31744e4ddc2c167cdf5f7ba7638a160664b5d3",
+          "sha256": "6015948581aeb77f1718056caf31744e4ddc2c167cdf5f7ba7638a160664b5d3"
+        }
+      }
+    },
+    {
+      "id": "134b7904a88c2f699c9845f859d3221dac77f73b691af50b7941aa871a0594cc",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "our gas and our diesel is over six bucks a gallon, which is insane.",
+      "note": "Quoted by a TV station on her linking fuel prices to the Iran war. About fuel prices only, not about drilling or mining; saved because nothing closer exists.",
+      "subjects": [
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:49.358Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ecf50d0f952b627446e04680ed327ea096844a6a2b5b89a88258f50f0085923",
+      "kind": "own-words",
+      "url": "https://alaniformt.com/#:~:text=Reproductive%20freedom%20trust%20people%20not%20the",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reproductive freedom: trust people, not the government",
+      "note": "Campaign website, heading of the women's rights plan, U.S. Senate candidacy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T07:27:51Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/78de5114d6d1ea73aa49f60f3ad6fbcbd82fa080a0158a86e5cdba3f0cbec862",
+          "sha256": "78de5114d6d1ea73aa49f60f3ad6fbcbd82fa080a0158a86e5cdba3f0cbec862"
+        }
+      }
+    },
+    {
+      "id": "5e4b622e6d96904c03c737972d0cbf895a1f3f8723996393bb109853f123f628",
+      "kind": "own-words",
+      "url": "https://alaniformt.com/why-alani",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Alani BankheadGun owner; no bans on lawfully owned semi-automatics; universal background checks; red-flag laws with due process.",
+      "note": "Campaign site for U.S. Senate (Montana), candidate comparison table, row on guns",
+      "subjects": [
+        "weapon bans",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ae9bd6220f04a63a04b8a17403bdf0bb2f94253cad3aa14bf5f0e260bf6b670",
+          "sha256": "0ae9bd6220f04a63a04b8a17403bdf0bb2f94253cad3aa14bf5f0e260bf6b670"
+        }
+      }
+    },
+    {
+      "id": "642387826882811a7d8be0051bc2217b5fd49bd01419f6b084ff1214e2352762",
+      "kind": "own-words",
+      "url": "https://alaniformt.com/rumors",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "asked whether Congress should codify Roe, she said, “I absolutely think we should,” [...] She supports the Women’s Health Protection Act and a constitutional amendment protecting abortion rights, and she opposes any federal abortion ban.",
+      "note": "Own campaign website as a candidate for the U.S. Senate in Montana in 2026, undated (read in December 2026). Roe v. Wade protected a right to abortion until a fetus could survive outside the womb. The Women's Health Protection Act prints a right to abortion before viability, and after viability when the pregnancy is a risk to the patient's life or health.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/121d60b1a1040a176cdcd164d3d87e63841c87cabd4821ce178c28469dd6cb1f",
+          "sha256": "121d60b1a1040a176cdcd164d3d87e63841c87cabd4821ce178c28469dd6cb1f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +391,156 @@
       "found": 0,
       "at": "2026-12-02T21:53:36.637Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal ways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "scope note: this person is not a sitting member of Congress and never served; she was a 2026 candidate for U.S. Senate in Montana, was on the general-election ballot, and conceded on Nov. 4, 2026 (campaign site home page, https://www.alaniformt.com). The brief's 'sitting member' label does not fit.",
+        "search 1 (name + asylum): returned only pages on historic mental hospitals, nothing about her",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general policy pages, nothing naming her",
+        "search 3 (name + Title 42 border): returned only 2022 news on the end of Title 42, nothing naming her",
+        "search 4 (name + border bill asylum 2024): returned Senate border bill analyses and Congressional Record pages, nothing naming her; she held no office then",
+        "search 5 (name + immigration issues border): returned general border news, nothing naming her; a follow-up search on the Senate race led to the pages saved below",
+        "search 6 (site:alaniformt.com asylum border): the site filter returned no pages from her site; I read her site directly instead (https://www.alaniformt.com/immigration, /positions, /guide)",
+        "On the Record (0 meetings)",
+        "campaign site: https://www.alaniformt.com/immigration read in full; no mention of asylum, Remain in Mexico, Title 42, credible fear, or ports-of-entry rules; /positions and /guide checked for the subject words",
+        "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate (read from the page HTML; immigration answer saved, no asylum mention)",
+        "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate (read; immigration quote saved, no asylum mention)",
+        "nothing on the subject: https://ktvq.com/news/montana-politics/democrat-alani-bankhead-focuses-on-housing-trafficking-and-accountability-in-montana-u-s-senate-race",
+        "nothing on the subject: https://projects.montanafreepress.org/election-guide-2026/candidates/alani-bankhead/",
+        "blocked: https://ballotpedia.org/Alani_Bankhead (403 to curl, empty to fetch tool)",
+        "not reviewed: https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/ (debate video)",
+        "congress.gov: not applicable, she never served in Congress, so no votes, sponsorships or bills",
+        "web search for her Senate-race immigration coverage found no asylum, Remain in Mexico or Title 42 statement by her"
+      ],
+      "found": 10,
+      "at": "2026-12-22T23:30:19.896Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "public lands kept from development",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "moving to clean energy",
+        "data centers and electric prices",
+        "fuel prices"
+      ],
+      "places": [
+        "scope note: the sources found describe Alani Bankhead as a 2026 candidate for the U.S. Senate in Montana (named among four general-election candidates in a July 2026 news story), not as a sitting member of Congress; she holds no office that touches the subject, so congress.gov sponsorship and vote search was not applicable",
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + oil gas drilling): returned only Texas lease and operator pages with no link to her; nothing on the subject",
+        "search 2/3 (name + public lands leasing, fracking, coal mining, combined): returned only general federal leasing news that does not name her; nothing on the subject",
+        "search 4 (name + energy issues, Montana Senate): returned her Montana Free Press candidate guide, a public radio Q&A, a TV policy roundup, and a tracker site that lists no energy stance; used the guide and the TV roundup",
+        "search 5 (name + drilling permits, lease sale, Arctic refuge): returned only Arctic refuge lease news that does not name her; nothing on the subject",
+        "search 6 (site: her campaign site + drilling oil gas energy): returned only unrelated drilling-news sites; fetched the campaign home page directly instead: it lists a public lands item and a data centers item but nothing on oil, gas or coal",
+        "campaign site https://alanibankhead.com: home page read; blocked: https://alanibankhead.com/positions (returned not found)",
+        "blocked: https://alanibankhead.com/data-centers (returned not found)",
+        "blocked: https://ballotpedia.org/Alani_Bankhead (page returned no text to me)",
+        "public radio Q&A https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate: read, nothing on drilling or mining",
+        "Daily Montanan profile of 2026-10-20: read, nothing on the subject",
+        "campaign response PDF to a TV reporter (Oct 2026): read, nothing on the subject",
+        "ontheissues.org: lead only; shows no energy and oil stance recorded",
+        "not reviewed: https://nbcmontana.com/news/beyond-the-podium/alani-bankhead-seeks-to-turn-service-into-us-senate-power (page gave no text)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:45:49.358Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alani Bankhead Montana Senate \"2020 election\"",
+        "search: Alani Bankhead Biden won 2020 election Trump Jan 6 interview",
+        "opened: https://projects.montanafreepress.org/election-guide-2026/candidates/alani-bankhead/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: \"Alani Bankhead\" OR \"Kurt Alme\" \"book bans\" school library books Montana Senate",
+        "web search: \"Bankhead said\" Alani Bankhead libraries books parents interview Montana 2026",
+        "campaign site: https://alaniformt.com/ , nothing on the subject",
+        "campaign site: https://alaniformt.com/issues/ , page not found (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:28:40.517Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Alani Bankhead\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Alani Bankhead\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Alani Bankhead\" voter ID would support instead sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 19 pages listed, 14 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alani Bankhead\" Montana U.S. Senate campaign website issues abortion life reproductive rights; \"Alani Bankhead\" Montana U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Alani Bankhead\" Montana U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 4 opened, 8 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

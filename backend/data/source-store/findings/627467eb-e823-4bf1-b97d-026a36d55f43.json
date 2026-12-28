@@ -50,7 +50,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T11:53:03.327Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a",
+          "sha256": "753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a"
+        }
       }
     },
     {
@@ -71,7 +75,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T11:53:03.327Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a",
+          "sha256": "753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a"
+        }
       }
     },
     {
@@ -92,7 +100,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T11:53:03.327Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a",
+          "sha256": "753c2922448fe0223022035bb52dd91b6848509fb7a2814834961b33f1fb230a"
+        }
       }
     },
     {
@@ -1038,6 +1050,28 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/IN-SB-43-2017.enrolled.pdf",
           "sha256": "db45e4868a76f99bc336496193d41182472f3efe2dc277b8edb92828c9fafefc"
         }
+      }
+    },
+    {
+      "id": "774ed2f81bcb472629eda4c38c70274bb76550e61499fda14a8ac00bfdf9b53e",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (64-30).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
       }
     }
   ],

@@ -1,0 +1,120 @@
+{
+  "politician_id": "846e83a4-ba11-4241-904e-f011108ca7c3",
+  "findings": [
+    {
+      "id": "abd2709fbc765d004e49fa1091d79af300c0c66a357a7a0aa552381967e5c62f",
+      "kind": "own-words",
+      "url": "https://plannedparenthoodaction.org/planned-parenthood-advocates-dc-maryland-nova/dc-pre-primary-questionnaire",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Anita Bonds* YES YES YES YES YES",
+      "note": "Own answer as a candidate in the 2022 primary to a printed questionnaire of an advocacy group; each candidate could answer yes or no. The first question, answered here with the first word: \"Access to abortion: Do you support protecting and expanding access to reproductive healthcare services, including abortion?\" The question names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/15a8627dc79cd2b962712689a9b115ea6fc92d491dafe9bdbcfd0034f8818d3e",
+          "sha256": "15a8627dc79cd2b962712689a9b115ea6fc92d491dafe9bdbcfd0034f8818d3e"
+        }
+      }
+    },
+    {
+      "id": "09cad5dc311ef7f40eec7b1e7c4c716b1ad8547ad45c2c1ae7401deb5a1b5cac",
+      "kind": "record",
+      "url": "https://robertwhiteatlarge.com/?p=340",
+      "date": "2022-06-01",
+      "date_precision": "day",
+      "passage": "Chairman Phil Mendelson, Councilmember Mary Cheh, Councilmember Anita Bonds, Councilmember Elissa Silverman, Councilmember Brianne Nadeau, Councilmember Charles Allen, Councilmember Brooke Pinto, Councilmember Christina Henderson, and Councilmember Janeese Lewis George for joining me in co-introducing these bills",
+      "act": "sponsor",
+      "motion": "co-introduced three council bills on abortion care",
+      "note": "Co-introduced three council bills of 2022: one requires private insurers to cover abortion care at no cost to the patient; two protect the licences and the insurance of health professionals who provide abortions. None names a point in pregnancy. The list of co-introducers is printed in the statement of the introducer.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/db6dbe814d2d5701f4399bc2d2ec85d4c1c996bb8ca776fba7cd8de4b4f3aa7b",
+          "sha256": "db6dbe814d2d5701f4399bc2d2ec85d4c1c996bb8ca776fba7cd8de4b4f3aa7b"
+        }
+      }
+    },
+    {
+      "id": "45307eb9a5548995f8c84cbd1558c77109d317a39b3420b018320b6b72388a7f",
+      "kind": "record",
+      "url": "https://matt-grosso.squarespace.com/grosso-analysis/2019/9/17/councilmember-grosso-introduces-legislation-to-p",
+      "date": "2019-09-17",
+      "date_precision": "day",
+      "passage": "Councilmembers Anita Bonds, Elissa Silverman, Brianne Nadeau, Mary Cheh, and Charles Allen joined Grosso as a co-introducer of the bill",
+      "act": "sponsor",
+      "motion": "co-introduced a council bill on abortion rights",
+      "note": "Co-introduced the Strengthening Reproductive Health Protections Amendment Act of 2019, a council bill that recognizes the right to choose or refuse abortion care and bars making self-managed abortion a crime. As described in the release, it names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 1 pages listed, 1 opened and read, 0 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Anita Bonds\" Washington DC Council campaign website issues abortion life reproductive rights; \"Anita Bonds\" Washington DC Council candidate questionnaire voter guide answers abortion exceptions weeks; \"Anita Bonds\" Washington DC Council abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open or are barred by the site's robots file; words or acts of the person on abortion found"
+      ],
+      "found": 3,
+      "at": "2026-12-27T15:04:00Z",
+      "by": "abortion Stage 5 step 36 (officials missing from the list)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Anita Bonds\" District of Columbia candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

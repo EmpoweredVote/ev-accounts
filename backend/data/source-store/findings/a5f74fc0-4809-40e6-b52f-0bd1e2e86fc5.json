@@ -88,13 +88,13 @@
       }
     },
     {
-      "id": "93550a8f2ab09cdfbdb9825f0878bdfd34191b06c9dee267c29bd1ba32ae7475",
+      "id": "c465652611d038f0beb4cec1260cd78e14b23f2e7664dd57f1031c4114a3ccc8",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1169",
+      "date": "2024-08-13",
+      "date_precision": "day",
       "passage": "What restrictions on gun ownership are needed to protect public safety? Background checks - both criminal and mental",
-      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted.",
+      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted. Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2024-08-13. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "check every gun buyer",
         "limits on who may own a gun (criminal and mental health checks)"
@@ -105,17 +105,21 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.309Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/424c9bc0b5f25787f040e5034bb4162d4fefd1fc3e0c0399d881526e1778298e",
+          "sha256": "424c9bc0b5f25787f040e5034bb4162d4fefd1fc3e0c0399d881526e1778298e"
+        }
       }
     },
     {
-      "id": "89c97b438f22cc5462fc9aae8c5ddef34e340a5cee2ee2ba6022e29b6c396f19",
+      "id": "b11c26c3670938e488a38318880af0bd9d1c4f0caa892f6f6dc5150149a526fe",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1169",
+      "date": "2024-08-13",
+      "date_precision": "day",
       "passage": "Should teachers be allowed to carry guns at school? Yes After background checks",
-      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page).",
+      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page). Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2024-08-13. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "guns in schools",
         "armed teachers",
@@ -127,7 +131,55 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.309Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/424c9bc0b5f25787f040e5034bb4162d4fefd1fc3e0c0399d881526e1778298e",
+          "sha256": "424c9bc0b5f25787f040e5034bb4162d4fefd1fc3e0c0399d881526e1778298e"
+        }
+      }
+    },
+    {
+      "id": "51c42b2cda65888a1c4b120e30354202d976d25dfa33dd9274f6e99e40384cbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-384-2025 (LegiScan sponsor list): Requirements for children born alive following abortion or attempted abortion and providing a penalty..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
       }
     }
   ],
@@ -219,6 +271,128 @@
       "found": 3,
       "at": "2026-11-10T22:15:40.309Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindee Brill\" Wisconsin assembly member asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lindee Brill\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Lindee Brill\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Lindee Brill\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 3 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Lindee Brill Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:42:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lindee Brill\" Wisconsin state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lindee Brill\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "93550a8f2ab09cdfbdb9825f0878bdfd34191b06c9dee267c29bd1ba32ae7475",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? Background checks - both criminal and mental",
+        "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted.",
+        "subjects": [
+          "check every gun buyer",
+          "limits on who may own a gun (criminal and mental health checks)"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.309Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/82317/race/3404/election/1169; use finding c465652611d038f0beb4cec1260cd78e14b23f2e7664dd57f1031c4114a3ccc8.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "89c97b438f22cc5462fc9aae8c5ddef34e340a5cee2ee2ba6022e29b6c396f19",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Should teachers be allowed to carry guns at school? Yes After background checks",
+        "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page).",
+        "subjects": [
+          "guns in schools",
+          "armed teachers",
+          "carry permits"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.309Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/82317/race/3404/election/1169; use finding b11c26c3670938e488a38318880af0bd9d1c4f0caa892f6f6dc5150149a526fe.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -2,10 +2,11 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { mkdtempSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
 
 const accumulate = vi.fn(async (rows: unknown[]) => rows.length);
 vi.mock('../../src/lib/researchEvidenceService.js', () => ({ accumulateEvidence: (rows: unknown[]) => accumulate(rows) }));
-const { applyRefresh, planRefresh } = await import('./stanceRefresh.js');
+const { applyRefresh, planRefresh, isWrittenSummary } = await import('./stanceRefresh.js');
 
 const PAIR = { politicianId: 'p1', topicId: 't1', seasonId: 's3' };
 const stored = {
@@ -44,6 +45,17 @@ function fakeClient(over: { value?: string; reasoning?: string; summary?: string
   return c;
 }
 
+const sha = (t: string) => createHash('sha256').update(t, 'utf8').digest('hex');
+
+describe('isWrittenSummary', () => {
+  it('is true only when the hash is the hash of the stored reasoning', () => {
+    expect(isWrittenSummary({ reasoning: 'Über “rules”', summary_sha256: sha('Über “rules”') })).toBe(true);
+    expect(isWrittenSummary({ reasoning: 'a seat approved over the blank', summary_sha256: sha('the blank summary') })).toBe(false);
+    expect(isWrittenSummary({ reasoning: 'old words', summary_sha256: null })).toBe(false);
+    expect(isWrittenSummary({ reasoning: null, summary_sha256: sha('') })).toBe(false);
+  });
+});
+
 describe('applyRefresh', () => {
   let undoPath: string;
   beforeEach(() => { undoPath = join(mkdtempSync(join(tmpdir(), 'refresh-')), 'refresh-undo.jsonl'); accumulate.mockClear(); });
@@ -61,7 +73,14 @@ describe('applyRefresh', () => {
     expect(lines[1]).toMatchObject({ run_id: 'run-1', committed: true });
     expect(c.sql[0]).toBe('BEGIN');
     expect(c.sql.at(-1)).toBe('COMMIT');
-    expect(c.sql.some((s) => /summary_sha256 IS NULL/.test(s) && s.startsWith('UPDATE inform.politician_context SET'))).toBe(true);
+    expect(c.sql.some((s) => /summary_sha256 IS NOT DISTINCT FROM \$8/.test(s) && s.startsWith('UPDATE inform.politician_context SET'))).toBe(true);
+  });
+  it('refreshes a row that still carries the hash of an older text, and clears that hash (fossil-fuels, 2026-12-24)', async () => {
+    const c = fakeClient({ summary: sha('the blank summary that stood here before the seat') }); c.setUndo(undoPath);
+    await applyRefresh(c as never, args());
+    expect(c.sql.at(-1)).toBe('COMMIT');
+    expect(c.sql.some((s) => /^UPDATE inform\.politician_context SET .*summary_sha256 = NULL/.test(s))).toBe(true);
+    expect(JSON.parse(readFileSync(undoPath, 'utf8').split('\n')[0]).old.summary_sha256).toBe(sha('the blank summary that stood here before the seat'));
   });
   it('🔴 never writes the answer row (only reads it FOR UPDATE)', async () => {
     const c = fakeClient(); c.setUndo(undoPath);
@@ -72,7 +91,7 @@ describe('applyRefresh', () => {
   });
   it.each([
     ['the value moved', { value: '3.0' }, /never changes a value/],
-    ['a summary was written since', { summary: 'abc' }, /position summary/],
+    ['a summary was written since', { summary: createHash('sha256').update('old words', 'utf8').digest('hex') }, /position summary/],
     ['the reasoning changed since the dry run', { reasoning: 'someone else' }, /changed since the dry run/],
   ])('refuses and rolls back when %s, writing no undo line', async (_n, over, msg) => {
     const c = fakeClient(over); c.setUndo(undoPath);

@@ -254,7 +254,1469 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "67de280a0bed964950087ada44c3b727bf3120a9f3aeac59162676d0a4ab9723",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1445-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-05-14",
+      "note": "prime sponsor of US-S-1445-2019 (introduced 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
+      "subjects": [
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
+        }
+      }
+    },
+    {
+      "id": "8376b1a5a5c58988e2eb548c78cd576703ff1b9e70922264a875fa87a9eeb435",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "c0a3afaf654d36d4560e17e9d81ca99632c0ade4cd9cae309d671719c5a560d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: nay (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "eeabd615c4c380a3c8c15fe9f5a90466829c1451a7666e0bb668b0dbfb88284c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/865",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-865-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-06",
+      "note": "co sponsor of US-S-865-2017 (cosponsor 2017-04-06): S 865 (115th Congress): FRAC Act.",
+      "subjects": [
+        "Brings fracking under federal underground injection rules by ending its exemption",
+        "Requires disclosure of fracking chemicals before and after operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-865-2017.introduced.txt",
+          "sha256": "4af0e603e29f95adb564ddeec0914f0824e1e0a2f9c3d7ab2586f3aab5fae49b"
+        }
+      }
+    },
+    {
+      "id": "bcd29314e0920f66f05aab3c030526e2c2ea3c516a699f99442c10513f88757a",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-decrying-the-supreme-courts-decision-helping-trump-administration-evade-asylum-laws",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Today’s Supreme Court decision enables the Trump administration to do what Congress never authorized: evade our immigration laws by blocking anyone from seeking protection.",
+      "note": "Statement in his name on a Supreme Court ruling that officials may turn away asylum seekers at the border. He says the ruling lets the administration block people from seeking protection, which Congress did not authorize.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "right to seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bba09e409ce42fa1ef28e83a4888adcd4d8f67b2f25867b62e46991526f3f6ee",
+          "sha256": "bba09e409ce42fa1ef28e83a4888adcd4d8f67b2f25867b62e46991526f3f6ee"
+        }
+      }
+    },
+    {
+      "id": "ed5eff190276587d881905ecc377d87c7e2be9c3e07656d6dff6915b98e8510b",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-decrying-the-supreme-courts-decision-helping-trump-administration-evade-asylum-laws",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Congress must work together to build a fair asylum system that meets today’s realities by managing people in an orderly manner while making sure that our borders are secure.",
+      "note": "Same statement. He calls for Congress to build an asylum system that is fair, orderly and keeps the border secure.",
+      "subjects": [
+        "general support for the right to asylum",
+        "orderly asylum processing",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bba09e409ce42fa1ef28e83a4888adcd4d8f67b2f25867b62e46991526f3f6ee",
+          "sha256": "bba09e409ce42fa1ef28e83a4888adcd4d8f67b2f25867b62e46991526f3f6ee"
+        }
+      }
+    },
+    {
+      "id": "20f8873674deab4ffd27e66be182377ba16fd4818bc9d278dfe9c3f1aac534f6",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-floor-remarks-on-the-completely-unacceptable-treatment-of-haitian-asylum-seekers-at-our-southern-border",
+      "date": "2021-09-21",
+      "date_precision": "day",
+      "passage": "I urge President Biden and Secretary Mayorkas to immediately put a stop to these expulsions and to end this Title 42 policy at our southern border. We cannot continue these hateful and xenophobic Trump policies that disregard our refugee laws. We must allow asylum seekers to present their claims at our ports of entry and be afforded due process.",
+      "note": "Senate floor speech. He asks the administration to end Title 42 expulsions and let asylum seekers present claims at ports of entry with due process.",
+      "subjects": [
+        "ending Title 42 expulsions",
+        "asylum claims at official crossings",
+        "due process for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f83fae783eed7ac4c3808b0f0e9efe33c30c06dcf41cdf6d17b76eed5a8ba803",
+          "sha256": "f83fae783eed7ac4c3808b0f0e9efe33c30c06dcf41cdf6d17b76eed5a8ba803"
+        }
+      }
+    },
+    {
+      "id": "4ce4dea8a247e4ce84fcaefc572c135e9b0002bdb1ccb68b1375855b7fe16c57",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-schumer-statement-on-ending-title-42",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "As the Biden administration works to end Title 42, it must build and ensure an orderly and humane system to process asylum seekers at the border, and restore our values as a nation of immigrants.",
+      "note": "Joint statement of Schumer and Senator Padilla welcoming the plan to end Title 42 and asking for an orderly, humane way to process asylum seekers at the border. The same statement calls Title 42 a health rule that should never have been used for border enforcement.",
+      "subjects": [
+        "ending Title 42 expulsions",
+        "orderly asylum processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/86874204fdfcbc815d38b4be6c087614d97dbece75b241673e792985d64d137e",
+          "sha256": "86874204fdfcbc815d38b4be6c087614d97dbece75b241673e792985d64d137e"
+        }
+      }
+    },
+    {
+      "id": "e89a74a9efc6cdf4a218e854dbb2bd17687337c776b3bac987d8dbce6be0d473",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-dear-colleague-on-the-senate-voting-on-the-bipartisan-border-act",
+      "date": "2024-05-19",
+      "date_precision": "day",
+      "passage": "The Border Act overhauls our asylum laws, hires thousands of new border agents, invests in cutting edge technology to stop the flow of fentanyl and gives the President new authorities to close the border.",
+      "note": "Dear Colleague letter announcing a stand-alone Senate vote on the bipartisan Border Act. He describes it as changing asylum law, adding border agents and giving the President new power to close the border. He adds that he does not expect every senator to back every provision.",
+      "subjects": [
+        "asylum changes in the 2024 border bill",
+        "stopping asylum claims at the border",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7e27c2aba3fe992f5ab978ff7ed0de8955cc92dacfaa9888a02f39ef39c93877",
+          "sha256": "7e27c2aba3fe992f5ab978ff7ed0de8955cc92dacfaa9888a02f39ef39c93877"
+        }
+      }
+    },
+    {
+      "id": "a8f4b86c6631e56ef16ae19688dbde2f82a0707f60d653008056d64c3861b912",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/news/press-releases/majority-leader-schumer-floor-remarks-on-todays-senate-vote-to-advance-the-bipartisan-border-act-three-months-after-republicans-blocked-action-on-border-security",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "And this is a bill that will hire thousands of new border agents and officers. A bill that will finally reform asylum. A bill that will commit billions to stop the flow of fentanyl.",
+      "note": "Floor remarks before the May 23, 2024 vote. He backs the border bill as adding agents, reforming asylum and funding fentanyl enforcement.",
+      "subjects": [
+        "asylum changes in the 2024 border bill",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/30f5d291bceae8c72abed4e229404f1a2ac39cb3ad3017b5f5b036c45a864fff",
+          "sha256": "30f5d291bceae8c72abed4e229404f1a2ac39cb3ad3017b5f5b036c45a864fff"
+        }
+      }
+    },
+    {
+      "id": "31d481da7267502d439035870f4c3595a471370b55592f040b69ec3abf3ea05f",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to S. 4361, border security and fentanyl emergency supplemental",
+      "note": "Voted yes on the motion to start debate on the stand-alone border bill, which changes asylum rules. The vote failed 43 to 50 (60 needed).",
+      "subjects": [
+        "asylum changes in the 2024 border bill",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.768Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0254f6cda36fd4f28afed63dbf682c158ba51808b2a97e4686fbdc649db9c99a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3036",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3036-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-07",
+      "note": "co sponsor of US-S-3036-2018 (cosponsor 2018-06-07): S 3036 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3036is.xml",
+          "sha256": "b14f1e8424c79e059cbd3df1b68428b1f643fcf336114b4ae6d9cec62cdf3416"
+        }
+      }
+    },
+    {
+      "id": "9815fb7372de5578cfceb4ae27ffe40d898c24c7a4c66b5d437c43c4095fa233",
+      "kind": "own-words",
+      "url": "https://www.schumer.senate.gov/newsroom/press-releases/schumer-gillibrand-demand-answers-on-acting-secretary-of-interiors-plan-for-offshore-drilling-",
+      "date": "2019-03-20",
+      "date_precision": "day",
+      "passage": "In their letter, the Senators reiterated local leaders’ requests to remove the Atlantic and Pacific Oceans and Gulf of Mexico from the next draft of the OCS Oil and Gas Leasing Proposed Program for 2019-2024.",
+      "note": "Press release from his office on a letter he joined with 16 other senators to the acting Interior Secretary; it asks that the Atlantic, Pacific and Gulf of Mexico be left out of the offshore leasing plan.",
+      "subjects": [
+        "coast kept closed to drilling",
+        "offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:03.855Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "010204f45feb1680a71dd89fc0c69f4797f575a18b84a1f109b804fc46ab0a4d",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/-schumer-statement-following-meeting-with-nominee-for-interior-secretary-david-bernhardt",
+      "date": "2019-04",
+      "date_precision": "month",
+      "passage": "“In our meeting, I pressed Mr. Bernhardt on whether he would open up waters for drilling off of states opposed to offshore drilling, including New York, Florida, Georgia, Virginia, and North and South Carolina.",
+      "note": "His statement after meeting the Interior nominee; he objects to opening waters off states that oppose offshore drilling. Date is from a page stamp 04.10.2019, read as month only.",
+      "subjects": [
+        "coast kept closed to drilling",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:03.855Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d5934f6d4b98d5015b2aad9e724d89862a95369e1a9e87f9b38f41e18c49d543",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-floor-remarks-on-the-gops-dead-on-arrival-energy-package",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "passage": "No serious energy package would gut important environmental safeguards on fossil fuel projects while leaving out necessary permitting reforms needed to bring transmission and clean energy projects online.",
+      "note": "Floor remarks on the House energy bill H.R. 1; he opposes weakening safeguards on fossil fuel projects and ties a real package to permitting for clean energy and transmission.",
+      "subjects": [
+        "looser drilling rules opposed",
+        "moving to clean energy",
+        "permitting reform"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:03.855Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c02b70a0cebec270a2976180ece4d597edcd19e3c6124acb3f7ffea56faf23e7",
+          "sha256": "c02b70a0cebec270a2976180ece4d597edcd19e3c6124acb3f7ffea56faf23e7"
+        }
+      }
+    },
+    {
+      "id": "026b5cfe17b401ce04a3fd4a1aa9c0e27f99549a21ae48bf06315c895adf22bc",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-floor-remarks-on-republicans-energy-emergency-gimmick-that-puts-big-oil-over-the-american-people",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "Because really what they're doing is just hugging Big Oil, because Big Oil hates clean energy, and because they know clean energy eventually means the great reduction of polluting oil and gas and what they put into our atmosphere.",
+      "note": "Floor remarks against the 'energy emergency' declaration; he says clean energy leads to a great reduction of oil and gas.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:03.855Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "461cc12924d02e45a4261252744d38cf4cb3301fd7bc59c27c4684684ca2c734",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "The Biden-Harris ticket won the Electoral College 306 to 232, the very same total that President Trump called a “landslide” for himself then just four years ago.Since the election process, President Trump and his acolytes have lost more than 50 lawsuits falsely claiming fraud",
+      "note": "Schumer's floor remarks, published by Senate party Dec 30, 2020. Also states the Biden-Harris ticket won the Electoral College 306 to 232 and that Congress will ratify the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78b844922d08d4a42d32affaa9b3a1d78b1188c0935b0fa339f97f986d5eac55",
+          "sha256": "78b844922d08d4a42d32affaa9b3a1d78b1188c0935b0fa339f97f986d5eac55"
+        }
+      }
+    },
+    {
+      "id": "d4a557d1f075910be109e420ed36de750a82b6ae0b89c1391e12fd9723b982b2",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "The process has been followed fully, fairly. The results have been duly certified by the governors of the states, and they have been reviewed and confirmed by the courts, many times over.The result is that Joe Biden and Kamala Harris won the election by overwhelming margins in both the popular vote and electoral vote. The Biden-Harris ticket received more than 81 million votes – more than any ticket in American history. That was over 7 million votes more than Trump-Pence. The Biden-Harris ticket won the Electoral College 306 to 232, the very same total that President Trump called a “landslide” for himself then just four years ago.Since the election process, President Trump and his acolytes have lost more than 50 lawsuits falsely claiming fraud or other irregularities in the conduct of the 2020 election – including the unanimous decision by the Supreme Court to dismiss a lawsuit brought by the Attorney General of Texas and more than half of Republican Members of the House.",
+      "note": "More of the same source: Schumer's floor remarks, published by Senate party Dec 30, 2020. Also states the Biden-Harris ticket won the Electoral College 306 to 232 and that Congress will ratify the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78b844922d08d4a42d32affaa9b3a1d78b1188c0935b0fa339f97f986d5eac55",
+          "sha256": "78b844922d08d4a42d32affaa9b3a1d78b1188c0935b0fa339f97f986d5eac55"
+        }
+      }
+    },
+    {
+      "id": "0063f4d564c573d17d7883b00a03ed80ec72bca4392e5a2bbd0084dcbb91fd6c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB1/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b107bc4e22b03250932a762a1c2f04ecd35f2265d8f76a8f6eeda2524ab9a74",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB2747/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2747-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d03174cb7dac3408c3281a8f13218c8b2a1fc853058b45e705ae5149d3865ee",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/news/press-releases/transcript-leader-schumer-and-legal-experts-on-the-dangers-of-the-save-america-act-ahead-of-upcoming-senate-vote",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "they're helping Donald Trump disenfranchise millions of Americans and undermine democracy by pushing this despicable SAVE Act",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE America Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7cbf12e900641992dd65d537d249b178b50e4fd48356580f7eab8838ad8e2687",
+          "sha256": "7cbf12e900641992dd65d537d249b178b50e4fd48356580f7eab8838ad8e2687"
+        }
+      }
+    },
+    {
+      "id": "492a3b370531f13616ad6e56e6417a837eb7f49ef712e2ea6a7de3efc64f227f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1531-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-S-1531-2025 (cosponsor 2025-04-30): S 1531 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1531-2025.introduced.txt",
+          "sha256": "acd0691574e0714e2671dee298657bce6961ba4ce893ea28cc222bc56052f3ee"
+        }
+      }
+    },
+    {
+      "id": "0023f8133f91001995f15eea1c561f833aedbd5da7e0b11f7c0557a623bbd396",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/25",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-25-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-23",
+      "note": "co sponsor of US-S-25-2023 (cosponsor 2023-01-23): S 25 (118th Congress): Assault Weapons Ban of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-25-2023.introduced.txt",
+          "sha256": "5049fceb054a19d256685cd55b93df5ad35b3f03b393947521f85661ec33e279"
+        }
+      }
+    },
+    {
+      "id": "4c2eef78b97454354e24ac75fe4556fad33147ada88a1e16916a25e9026fcd3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-19",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2025-11-19): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
+    },
+    {
+      "id": "42a2ecd6ab9e2863d9560a3b524d1b24a91dc8358fefe9ba74c447cc21ca2422",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-02-28: yea (tally 46–48); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "75bd9e5a8bcdd5b3fd5f6290ce488672e5646e926ffb9f5276125f1431fe1711",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2311-2017",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure RC# 25",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 25, 2018-01-29: nay (tally 51–46); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "100cfa0f062d03dd259fff00d88217fa876b323a0d9904f164f12c4ae1c0044b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-S-3275-2019",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure RC# 57",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 57, 2020-02-25: nay (tally 53–44); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "c750baa491effc949ba5ad39105b18327c0287d3e92b32dc6e0ffd62dff55323",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4132/all-info",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-4132-2021",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-05-11: yea (tally 49–51); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4132-2021/US-S-4132-2021.pcs.txt",
+          "sha256": "5cb9b3b68945406d689580cca7f88cb2736bbd69898d52e703e49642e3f63d39"
+        }
+      }
+    },
+    {
+      "id": "aa4e115f0bf43b0fd891d51c00a49e561f8103b5635700c342dde63f57685ea8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: nay (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd697522eb0a8e0e8169687741d96481530f835e61384fd190f0739543831127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: nay (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7d46291e38faca4f2477036eccb6d09abf025cd8deac8915491870d340f95b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1645/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1645-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1645-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1645-2019/US-S-1645-2019.introduced.txt",
+          "sha256": "60d1672a8255c5845d075db360e47c4cc0c9cfde53ee9357788b39673eba6283"
+        }
+      }
+    },
+    {
+      "id": "55424f739617f08ee95a1e6144906590eb0f80e454ddc2dd1ced73439db2084d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1975/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1975-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1975-2021 (LegiScan sponsor list): Women’s Health Protection Act of 2021.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1975-2021/US-S-1975-2021.introduced.txt",
+          "sha256": "4f55a66de0eff2de5643e34f7e485193ebd9d84e738f175a2bdcd88fe08a122e"
+        }
+      }
+    },
+    {
+      "id": "436828108ace1c3328633b3cddc1c5fa34dc43d0567e41d5891de1490b9a5769",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2150/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2150-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2150-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2150-2025/US-S-2150-2025.introduced.txt",
+          "sha256": "defe3c00af8a5faa02772e93f9ea6f0f72ca957930586a0210bc91fb50265120"
+        }
+      }
+    },
+    {
+      "id": "a2a86461ca6ed6e516a29938b13cffb7cf631b59b8d6c54cd28fe65b8415a7d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/510/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-510-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-510-2017 (LegiScan sponsor list): Women's Health Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-510-2017/US-S-510-2017.introduced.txt",
+          "sha256": "5a37ea046906f9e7dde359dda146b7e91ac924bbb96e588eeda6e54bd30210f3"
+        }
+      }
+    },
+    {
+      "id": "6ca167592776ba15500989e9f3f0ce1689c101deb20e5c9d4d14a0fd361384c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/701/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-701-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-701-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-701-2023/US-S-701-2023.pcs.txt",
+          "sha256": "82bebedc2576441357e06713c4b827e0a4cf6fd5e1edbc8061915ce958694f93"
+        }
+      }
+    },
+    {
+      "id": "3eeafb5d2907a5536902dec92beb215454aa8706dfabf93b64d028dc0fa19784",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-4554-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-4554-2023 (LegiScan sponsor list): Reproductive Freedom for Women Act.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f9ab7ca86fc392c90b77bbf28e63d494b54bdf12552adac0311ecd0b23e85194",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1710",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1710-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-08-02",
+      "note": "co sponsor of US-S-1710-2017 (cosponsor 2017-08-02): S 1710 (115th Congress): Close Big Oil Tax Loopholes Act.",
+      "subjects": [
+        "Limits the deduction for drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1710-2017.introduced.txt",
+          "sha256": "f026ede8ec7f1c72039faf382369205b592e2c71d0e931534065f27c86e4687e"
+        }
+      }
+    },
+    {
+      "id": "b9d83e6c05d53a583adac56929d6ec5fbdc37972c8f8ca1990031a5d58357105",
+      "kind": "own-words",
+      "url": "https://westfaironline.com/?p=129984",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "Joe Biden has won this election fair and square and Republican leaders must unequivocally condemn the current president”™s rhetoric and work to ensure the peaceful transfer of power on January 20.",
+      "note": "News article on reaction to the 2020 result; on who won; U.S. Senator.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-22T23:32:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe",
+          "sha256": "0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe"
+        }
+      }
+    },
+    {
+      "id": "f10ef1ad8378e99187bb4b2a2329f9e6d91715ce9997ec0f2e47980fb4ddff3d",
+      "kind": "own-words",
+      "url": "https://westfaironline.com/?p=129984",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "The current president is wrong to make baseless accusations of election fraud and claim that the election is being stolen from him. These false allegations are an assault on the most bedrock principle in our democracy: free and fair elections,",
+      "note": "News article on reaction to the 2020 result; on fraud and stolen-election claims; U.S. Senator.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-22T23:32:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe",
+          "sha256": "0d650ab04e87c07740672fad74080fd0ddf6affdfacf32b63d23541ef1523fbe"
+        }
+      }
+    },
+    {
+      "id": "68dd62136984ac4056a60fcac846a948b38a23a59f98caabad1d64b0b361b94e",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-01-22/html/CREC-2019-01-22-pt1-PgS318-2.htm",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "passage": "incredibly partisan changes to our asylum system so as to make it nearly impossible for migrants to claim asylum at our border. This is a dramatic change in what America has been all about--a dramatic turning around from what America has always had as its symbol",
+      "note": "On the Senate floor (Congressional Record). On a bill to end the government shutdown.",
+      "subjects": [
+        "asylum limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:22:26Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/32126e8e849a13ab878445ee7a75bc567a9febd9958135b749748ec78b837b8a",
+          "sha256": "32126e8e849a13ab878445ee7a75bc567a9febd9958135b749748ec78b837b8a"
+        }
+      }
+    },
+    {
+      "id": "a73983c37346cadfe0ec6db3389e9b8e7f1a151afaae7a7102da4a0ac42ba305",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-06-10/html/CREC-2019-06-10-pt1-PgS3276-3.htm",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "First, we would allow asylum seekers to apply for asylum within their own countries.",
+      "note": "On the Senate floor (Congressional Record).",
+      "subjects": [
+        "asylum claims in home countries"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:22:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406",
+          "sha256": "261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406"
+        }
+      }
+    },
+    {
+      "id": "2552f8edbf1fe1206ac9756908bfe5b13d9f89f10a40d476760cb89b4f72892b",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-06-10/html/CREC-2019-06-10-pt1-PgS3276-3.htm",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "Let them apply for asylum in their home countries, not at the border with the United States.",
+      "note": "On the Senate floor (Congressional Record).",
+      "subjects": [
+        "asylum claims in home countries"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:22:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406",
+          "sha256": "261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406"
+        }
+      }
+    },
+    {
+      "id": "9eb78a722dce87f36d189666d199a40a64a861167da688313ee2e84d38a1acc8",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-06-10/html/CREC-2019-06-10-pt1-PgS3276-3.htm",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "we could increase the number of immigration judges to process the cases faster so people wouldn't have to wait so long. Their case could be adjudicated. If they meet the asylum requirements, fine, and if they don't, they don't get in.",
+      "note": "On the Senate floor (Congressional Record).",
+      "subjects": [
+        "immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:22:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406",
+          "sha256": "261271055da9e7969d262dff3b6c9b09db9aef35027bb2be356495de8444b406"
+        }
+      }
+    },
+    {
+      "id": "1f0c7c4e6662de38cb3b7f0220969cb431aa8422e3d267ad95c7904e665746f5",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1092/vote_109_2_00219.xml",
+      "date": "2006-08-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "S 3711, on passage",
+      "note": "S 3711 (Gulf of Mexico Energy Security Act of 2006): yea, 71-25. From our vote records, compared with the Senate's own record (vote 219, 2006). The bill text was read.",
+      "subjects": [
+        "requires two lease sales in the Gulf of Mexico and bars leasing near Florida until 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81819b41dfa1bf169f2a314c858a898c69f2898ced195e76ac76ccde8bda8185",
+      "kind": "record",
+      "url": "https://democrats-naturalresources.house.gov/download/2026-03-03-moc-letter-to-doi-re-opposition-to-arctic-refuge-lease-sale?download=1",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The repeated failure of prior lease sales makes clear that Arctic Refuge drilling is not a sound or reliable fiscal strategy and should not be pursued.",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the Secretary of the Interior on an oil and gas lease sale in the Arctic National Wildlife Refuge",
+      "note": "Signed as a member of Congress, on the signature pages of the letter. It opposes a lease sale in the Arctic National Wildlife Refuge and says drilling there should not be pursued.",
+      "subjects": [
+        "no drilling in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e",
+          "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
+        }
+      }
+    },
+    {
+      "id": "9eb46b1a55b0e9339995c417368ff9544965c02e96a8eb900bb992942c74baee",
+      "kind": "record",
+      "url": "https://markey.senate.gov/download/20201216-final-arctic-leasing-letter-to-doi?download=1",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "The Coastal Plain of the Arctic Refuge is a national treasure that is no place for oil and gas exploration and development activities, and none should occur there.",
+      "act": "signed",
+      "motion": "Letter of U.S. Senators to the Secretary of the Interior on oil and gas leasing in the Arctic National Wildlife Refuge",
+      "note": "Signed as a U.S. Senator, on the signature pages of the letter. It opposes a lease sale on the Coastal Plain of the Arctic refuge and says no oil and gas exploration or development should occur there.",
+      "subjects": [
+        "no drilling in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b",
+          "sha256": "087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b"
+        }
+      }
+    },
+    {
+      "id": "5e970d7979e78612147fc08171f41024e11aaa1df829bfd131cc5f6930912a28",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgS917-7.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "As we speak, House Republicans are considering a sweeping piece of legislation that would nationalize school policy, endanger billions in nutrition funding, and accelerate the trend of book bans across the Nation. The House Republicans' school control bill is Orwellian to the core, and it will not see the light of day here in the Senate. If passed, schools across the Nation would be forced to adhere to a panoply of Federal regulations that take power away from parents and school districts. Again, let me repeat that. It would take power away from parents and school districts, away from educators, and put it in the hands of elected politicians. Again, the GOP that treasured small government and local control is long since gone, replaced once again by hard-right MAGA ideologues. The bill could be devastating to our communities. According to one report from CBO, schools that fail to comply with these MAGA mandates would be excluded from Child Nutrition Programs, impacting over 9 million kids who rely on schools for their meals. That is it. Punish the poor kids. Make sure they don't have a meal if the school board doesn't comply with these extreme provisions. The GOP would also expose school districts to even greater risks of book banning, censorship, and intimidation. Last year alone, there were over 2,500 book bans across the country on titles that oftentimes aren't remotely offensive but would still draw the ire of the hard right.",
+      "note": "U.S. Senate speech on H.R. 5.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-27T01:26:05Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/943eb461d084c75b688b77d82717537cae78ca5e325b9828d9cced391405fbec",
+          "sha256": "943eb461d084c75b688b77d82717537cae78ca5e325b9828d9cced391405fbec"
+        }
+      }
+    },
+    {
+      "id": "eb2f60ac751c78a809174fda3e25f97b20281bd068159048f1e0200d7931fedf",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-22/html/CREC-2023-06-22-pt1-PgS2197-7.htm",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "libraries and classrooms, and many of these books focus, at least in part, on LGBTQ identity and history. This is not a coincidence because these book bans are not only an affront to the First Amendment; they are a shameful and deliberate effort to erase the LGBTQ community from the American story.",
+      "note": "U.S. Senate speech.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-27T01:26:05Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2",
+          "sha256": "49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at ports of entry",
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "asylum changes in the 2024 border bill",
+        "faster asylum decisions",
+        "right to seek asylum",
+        "asylum bar by court ruling",
+        "border security funding and agents"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1, \"Chuck Schumer\" asylum: returned caucus press releases, a 2021 floor speech, 2022 Title 42 statements, 2024 border-bill coverage and a June 2026 court-ruling statement",
+        "search 2, Remain in Mexico or Migrant Protection Protocols: nothing from him on that policy; results were about the program itself and other members",
+        "search 3, Title 42 border: joint statements in 2021 and 2022 and news stories quoting him on ending Title 42",
+        "search 4, border bill asylum 2024: coverage of the February 2024 bipartisan package and the May 2024 stand-alone vote, plus his Dear Colleague letter",
+        "search 5, immigration issues border: a list of his 2024 floor remarks on the bipartisan border bill and the June 2026 statement; no campaign issue page",
+        "search 6, official-site-only search: returned no pages from his own senate site, only the Senate caucus site and the Congressional Record",
+        "his official senate site: fetched its search page for asylum (only grants and nominee items) and its immigration issue page (nothing on the subject)",
+        "the Senate caucus newsroom: read four releases (2021 floor speech, 2024 letter, 2024 floor remarks, 2026 statement)",
+        "senate.gov roll call votes: read the May 23, 2024 vote on S. 4361",
+        "blocked: https://www.congress.gov/member/chuck-schumer/S000148 (bot check, 403)",
+        "not reviewed: https://ballotpedia.org/Chuck_Schumer (page returned empty to the fetch tool)",
+        "not reviewed: February 2024 floor remarks and the other 2024 border-bill speeches, left unopened after the searches"
+      ],
+      "found": 7,
+      "at": "2026-12-22T23:30:19.768Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept closed",
+        "no new offshore leasing",
+        "public lands drilling",
+        "fracking",
+        "coal and gas expansion",
+        "all of the above energy",
+        "moving to clean energy",
+        "methane",
+        "Big Oil energy package"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned Senate floor remarks and press releases, the 2019 offshore letter, and a March 2026 reserve-release call",
+        "search 2 offshore drilling or public lands leasing: returned the 2018 and 2019 offshore letters co-signed by him; nothing from him on the 2025-26 offshore plan",
+        "search 3 fracking or coal mining: returned a 2021 gas power plant story and older coverage; no usable passage found on the page when fetched",
+        "search 4 energy issues: returned floor remarks and an energy-cost plan, mostly about prices and clean energy",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing from him on the subject; other senators' statements only",
+        "search 6 his official site: returned the 2019 offshore press release and floor remarks hosted on the Senate caucus site",
+        "official Senate site and caucus site pages fetched (2019 offshore letter, 2019 Interior nominee statement, 2023 and 2025 floor remarks)",
+        "blocked: https://ballotpedia.org/Chuck_Schumer (empty response)",
+        "blocked: https://www.congress.gov/member/charles-schumer/S000148 (access challenge page)",
+        "scope: sitting senator, term runs to January 2029, not on the 2026 ballot"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:46:03.855Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuck Schumer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chuck Schumer January 6 2021 electoral votes statement objection",
+        "search: Chuck Schumer \"2020 election\" interview OR debate",
+        "opened: https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuck Schumer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chuck Schumer January 6 2021 electoral votes statement objection",
+        "search: Chuck Schumer \"2020 election\" interview OR debate",
+        "opened: https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Chuck Schumer \"voter ID\" OR \"photo ID\"",
+        "search: Chuck Schumer \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Chuck Schumer voter ID would support instead sworn statement utility bill interview",
+        "https://www.democrats.senate.gov/news/press-releases/transcript-leader-schumer-and-legal-experts-on-the-dangers-of-the-save-america-act-ahead-of-upcoming-senate-vote",
+        "https://www.cbsnews.com/news/save-america-act-photo-id-amendment-senate-vote",
+        "https://lite.aol.com/news/story/0001/20260319/2d44f778d671ff4d8e2caec1a85bcb36",
+        "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-following-house-passage-of-the-save-act",
+        "https://www.democrats.senate.gov/news/press-releases/leader-schumer-floor-remarks-on-republicans-pursuing-a-radical-voter-suppression-bill-the-save-act",
+        "https://www.democrats.senate.gov/news/press-releases/leader-schumer-floor-remarks-on-republicans-pushing-another-maga-voter-suppression-amendment",
+        "https://www.foxnews.com/politics/schumer-says-dems-fight-voter-id-push-tooth-nail-balks-dhs-role-elections",
+        "https://www.realclearpolitics.com/legislation/video/schumer-bill-requiring-proof-of-citizenship-to-vote-would-be-jim-crow-20-2026-02-04"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chuck Schumer\" New York U.S. Senate school library books book ban: finished",
+        "6 pages listed, 6 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

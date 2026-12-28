@@ -58,7 +58,7 @@ const { rows: rungs } = await pool.query(`
   JOIN inform.compass_topic_revisions r ON r.id = sr.topic_revision_id`);
 
 const { rows: ctx } = await pool.query(`
-  SELECT c.politician_id, c.topic_id, c.season_id, s.name AS season, tr.title AS topic,
+  SELECT c.politician_id, c.topic_id, c.season_id, s.name AS season, s.status AS season_status, tr.title AS topic,
          p.full_name, c.reasoning, c.sources, a.value::int AS chair
   FROM inform.politician_context c
   JOIN inform.compass_topic_revisions tr ON tr.id = c.topic_revision_id
@@ -93,7 +93,19 @@ const bump = (tid, title, w, n = 1) => {
   tf.set(w, (tf.get(w) || 0) + n);
 };
 for (const r of rungs) for (const w of toks(`${r.text} ${r.title}`)) bump(r.topic_id, r.title, w, 3);
-for (const row of ctx) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
+// 🔴 LEARN ONLY FROM ROWS THAT SEAT A CHAIR. A blank (value 0) carries an explanation too, and that
+// text describes evidence that did NOT fit the topic. On 2026-12-23 one write of 2,195 explained
+// blanks for the Season 3 voting-rights draft widened that topic's vocabulary until "requiring proof
+// of citizenship to register to vote" scored higher on Immigration (0.0446 vs 0.0430), and this
+// self-test blocked every PR. Seated rows alone: Voting Rights 0.0745, Immigration 0.0620.
+// Blanks are still JUDGED below; they just do not teach.
+// 🔴 AND NEVER FROM A DRAFT SEASON. Draft rows are written in bulk by script, hundreds of people sharing one bill
+// sentence, and they change daily. On 2026-12-24 about 900 seated abortion rows in the Season 3 draft thinned that
+// topic's vocabulary until "barring MaineCare from covering abortion" read as Medicaid (0.081 vs 0.078), and every PR
+// was blocked again. Without draft rows: 0.091 vs 0.078. Draft rows are still JUDGED. When a season opens its rows
+// start to teach, so run this self-test before opening one.
+const teaching = ctx.filter((row) => row.chair > 0 && row.season_status !== 'draft');
+for (const row of teaching) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
 
 const N = topicDoc.size;
 const df = new Map();

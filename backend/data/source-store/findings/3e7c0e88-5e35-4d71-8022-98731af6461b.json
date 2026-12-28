@@ -150,7 +150,9 @@
       },
       "note": "VA Senate, Conference report agreed to by Senate, 2020-03-07: yea (tally 23–17); census gate: none.",
       "subjects": [
-        "check every gun buyer"
+        "check every gun buyer",
+        "no person may sell a firearm unless a licensed dealer has had the State Police check the buyer; exempt sales are listed",
+        "the person-to-person check was a choice before; the bill makes it required"
       ],
       "topic_keys": [
         "gun-policy"
@@ -179,7 +181,9 @@
       },
       "note": "VA Senate, Conference report agreed to by Senate, 2020-03-07: yea (tally 23–16); census gate: none.",
       "subjects": [
-        "check every gun buyer"
+        "check every gun buyer",
+        "no person may sell a firearm unless a licensed dealer has had the State Police check the buyer; exempt sales are listed",
+        "the person-to-person check was a choice before; the bill makes it required"
       ],
       "topic_keys": [
         "gun-policy"
@@ -708,7 +712,1810 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "41f807a32f7725f99607559de0cfe9cce61462cd9628eb5a0b5a7d38b9fb1cf3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2886",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2886-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2886-2025 (cosponsor 2025-04-10): HR 2886 (119th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases off the Mid-Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2886-2025.introduced.txt",
+          "sha256": "6bf1f5ff40fa31f6a95051a3892a3f084aa15cc2b8902e6bd0d0028d21b30d86"
+        }
+      }
+    },
+    {
+      "id": "78dc5294304092f76986b255233af3d7708bdcf5009e9b6931c618a1aa198c3a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1327",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1327-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-13",
+      "note": "co sponsor of US-HR-1327-2023 (cosponsor 2023-04-13): HR 1327 (118th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1327-2023.introduced.txt",
+          "sha256": "b15eff6d8536144d5a4a13d9e3de6be5dfe3ab59a05b8e216bc89150612eb0c0"
+        }
+      }
+    },
+    {
+      "id": "a987f92db9f9b76dcf5fc15769c769f9d7ae1cc800f4122197186cab1a4c20e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-12",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-12-12): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "ecc116b9687ed100cb8e957b453e91c2eca3411b63938068ac5e35b368631d6c",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/?p=4394",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "For over 400 years, people have come to America seeking sanctuary from religious persecution, violence and instability in their home countries. Today, the Supreme Court handed the Trump Administration the ability to turn its back on those seeking to do the same by blocking asylum seekers at the border and ending TPS for Haitians and Syrians living and working legally in this country.",
+      "note": "Statement from her office after the Supreme Court decisions allowing asylum seekers to be turned away at the southern border; she describes the ruling as turning away people seeking sanctuary.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "turning asylum seekers away at official crossings",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1a012ae6bf1dab86a63318b59d9d32a38c26e57bd3470f55a100e783127df90",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/media/press-releases/mcclellan-opposes-republicans-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "H.R. 2 is an extreme, unworkable piece of legislation that would cripple our ports of entry, undermine America’s asylum system, jeopardize the safety and well-being of unaccompanied children, and create chaos at the border,",
+      "note": "Quote in her release on voting against H.R. 2; she says the bill would weaken the asylum system and cripple ports of entry.",
+      "subjects": [
+        "general support for the right to asylum",
+        "official crossings",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8a99de1aca6fae8bc0f8ccdee844e130f08e3b995b631c223bc8b35145a98c7b",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/media/press-releases/mcclellan-opposes-republicans-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Speaker McCarthy and House Republicans are holding the American economy hostage and threatening a default due to ‘spending concerns,’ while they peddle this legislation that would end our asylum immigration system at a cost of $6.1 billion dollars. I voted no on this divisive piece of legislation, because it does nothing to improve our nation’s immigration system.",
+      "note": "She says H.R. 2 would end the asylum system and that she voted no.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6b45a767d20af3048c03b1311461392adfafa4aa3d96e8b0b4cbaebf2107ae91",
+      "kind": "record",
+      "url": "https://mcclellan.house.gov/media/press-releases/mcclellan-opposes-republicans-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted no on H.R. 2 (border bill that her release says would restrict asylum, expedite deportation of unaccompanied children and require border wall construction); the House passed it 219 to 213. Vote taken from her own release.",
+      "subjects": [
+        "asylum restrictions at the border",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5a094709743d03582e86eea87971ec036d0af5438d76949161c50a5ec69db370",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/media/press-releases/mcclellan-statement-republicans-hyper-partisan-immigration-messaging",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "Let’s not forget it was House Republicans who killed a comprehensive immigration and border security bill at the behest of former President Donald Trump, who wants to leverage the issue for his own endeavors.",
+      "note": "Statement after voting against H.Res. 1065; she refers to the bipartisan 2024 border and immigration bill and blames its failure on House opponents. Does not describe its asylum terms.",
+      "subjects": [
+        "2024 bipartisan border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8e7f37e8c7ddbe2c8fa79352ccdc44c3a2f74850f997658e549e9dca45c3a934",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/media/press-releases/mcclellan-opposes-extreme-maga-republicans-harmful-anti-migrant-bill",
+      "date": "2023-11-30",
+      "date_precision": "day",
+      "passage": "It’s clear Congress must do more to advance comprehensive immigration reform, but House Republicans aren’t interested in that.",
+      "note": "From her statement on voting against H.R. 5283 (a bill on federal land used for migrant housing); she calls for comprehensive immigration reform. Only loosely on the subject.",
+      "subjects": [
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.281Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/23cc8f78d5e63281afa121431f770ddf323a058449c95c5e1815222436e5f943",
+          "sha256": "23cc8f78d5e63281afa121431f770ddf323a058449c95c5e1815222436e5f943"
+        }
+      }
+    },
+    {
+      "id": "00882d210f7a410fccb1e2a50aeb144deb094a42babab5b059feacf74facda69",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/946122",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia Senate Bill 65 on March 7, 2020. The bill ends Virginia's photo ID rule. Voters may show other proof, such as a utility bill or bank statement, and a voter with no ID may sign a statement and vote. The bill says: \"a copy of a current utility bill, bank statement, government check, paycheck, or other government document containing the name and address of the voter ... any voter who does not show one of the forms of identification specified in this subsection shall be allowed to vote after signing a statement\". Voted for Virginia House Bill 19 on March 7, 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ea7b120c9b5c093981324b08157482a1810bcc2eed4cd69e9febfddc59b69fa",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB19/id/946115",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-19-2020",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia Senate Bill 65 on March 7, 2020. The bill ends Virginia's photo ID rule. Voters may show other proof, such as a utility bill or bank statement, and a voter with no ID may sign a statement and vote. The bill says: \"a copy of a current utility bill, bank statement, government check, paycheck, or other government document containing the name and address of the voter ... any voter who does not show one of the forms of identification specified in this subsection shall be allowed to vote after signing a statement\". Voted for Virginia House Bill 19 on March 7, 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "e0e9fed42b6c0c9f288246d0074ce98729bda7941b0c8c3774bff88f93f628ef",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2403",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2403-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-30",
+      "note": "co sponsor of US-HR-2403-2023 (cosponsor 2023-03-30): HR 2403 (118th Congress): Enhanced Background Checks Act of 2023.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2403-2023.introduced.txt",
+          "sha256": "672a73345d30c18677a0c5080355f04d763fefc30fb7e7bc5934ac136cbffecc"
+        }
+      }
+    },
+    {
+      "id": "ac34c06105782d4a1a26979695ab199e86d942e33e1eac31cada4336c7a26839",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2870",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2870-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-08",
+      "note": "co sponsor of US-HR-2870-2023 (cosponsor 2023-11-08): HR 2870 (118th Congress): Raise the Age Act of 2023.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2870-2023.introduced.txt",
+          "sha256": "a0aee4013315b854be3e0e6ff62c2499e13de08154e097f441067731e20dd601"
+        }
+      }
+    },
+    {
+      "id": "42ce942e592696f9ae320e2fc0d78fb3eb376ee81f1da559918e526610729ecb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3018",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3018-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-14",
+      "note": "co sponsor of US-HR-3018-2023 (cosponsor 2023-12-14): HR 3018 (118th Congress): Federal Extreme Risk Protection Order Act of 2023.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-3018-2023.introduced.txt",
+          "sha256": "81db52c6cabd75ee38f446c5cd74d29ace59b075a2745a019836f99d5cbae51b"
+        }
+      }
+    },
+    {
+      "id": "b104960fed2c21f66e31192e1b618ab18a51b25b7481805887ae2503ac596b6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-04-30): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "9c68b406a9bb213114aa531f58b653d79146f2e4291bea943a496cf04ba41829",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-06-10): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "9b9aca48db933e80be1c84caf3ac90bc2cd17ce59ea5d153241cc4c8e88b3b2e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6596",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6596-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-06",
+      "note": "co sponsor of US-HR-6596-2023 (cosponsor 2023-12-06): HR 6596 (118th Congress): Gun Violence Prevention and Community Safety Act of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons",
+        "federal licence to have a gun",
+        "background checks on private transfers",
+        "waiting period",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-6596-2023.introduced.txt",
+          "sha256": "5b12719147a05aed89cb813fc0b65294d011872f0ca6733c66596d7c343d856b"
+        }
+      }
+    },
+    {
+      "id": "068b75b0f91d1962b83892af09a52114278b8765849e2a12330e56998c0cc19e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7599",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7599-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-17",
+      "note": "co sponsor of US-HR-7599-2026 (cosponsor 2026-02-17): HR 7599 (119th Congress): Federal Extreme Risk Protection Order Act of 2026.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-7599-2026.introduced.txt",
+          "sha256": "75c79db92cbee0f7445dcf48c671e5da1dc07d43cdabbcbac68e998194a8314f"
+        }
+      }
+    },
+    {
+      "id": "3f26701addebacc4ab921472cc393c46146e159e111950b02b1a33e9657b50a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8907",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8907-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-28",
+      "note": "co sponsor of US-HR-8907-2024 (cosponsor 2024-06-28): HR 8907 (118th Congress): Virginia Plan to Reduce Gun Violence Act of 2024.",
+      "subjects": [
+        "background checks on private transfers",
+        "one handgun a month",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8907-2024.introduced.txt",
+          "sha256": "1e110d2ca18103f5f96ddbc1dd52f086adde1f03891ac4258f43cbf4e36a2b65"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "80065fabaafcfbc9f100f25c3ba4b25853c4a536cd5160d151ace81364db5748",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SJ255",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SJR-255-2023",
+      "act": "yea",
+      "motion": "Senate: Read third time and agreed to by Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and agreed to by Senate (21-Y 18-N), 2023-02-07: yea (tally 21–18); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SJR-255-2023/VA-SJR-255-2023.prefiled.txt",
+          "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
+        }
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "0eaa98e4c5ed9f4edea7056c0b22a8839f2acd900cbb740d89d54ea8bcf1f9ef",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB910",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-910-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-SB-910-2018 (LegiScan sponsor list): Abortion; a pregnant person has a fundamental right to obtain..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-910-2018/VA-SB-910-2018.introduced.txt",
+          "sha256": "0023da69a86b3800ed5d4591242cc2c24d3f8b6ba9f6231551fe0ea7071d2273"
+        }
+      }
+    },
+    {
+      "id": "03df7534e15e3b4071da68aa3b4ee840d5883a33edffcffb04f8bbefbb8dcc8c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SJ255",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-SJR-255-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-SJR-255-2023 (LegiScan sponsor list): Constitutional amendment; fundamental right to reproductive freedom (first reference)..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SJR-255-2023/VA-SJR-255-2023.prefiled.txt",
+          "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
+        }
+      }
+    },
+    {
+      "id": "d67579f4a9c6838b589ba6b1d2863ea5d5d6d03699e2aa0b3276d1dd573f9d9e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "yea",
+      "motion": "Senate Passed Senate (23-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate Passed Senate (23-Y 17-N), 2020-01-29: yea (tally 23–17); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "9ea1a927e840bf6bc7b66881e55a349e000c552543a59df7017b357e1c6a8644",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "yea",
+      "motion": "Senate House substitute agreed to by Senate (26-Y 14-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate House substitute agreed to by Senate (26-Y 14-N), 2020-02-26: yea (tally 26–14); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "53cc2be268d14c5fdd54a4c76b72dc43aee7cbc3991bd040fbeaab26bd031205",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1165",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1165-2019",
+      "act": "yea",
+      "motion": "Senate: Read third time and passed Senate (40-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA Senate, Senate: Read third time and passed Senate (40-Y 0-N), 2019-01-22: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the end date of the local gas severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1165-2019.introduced.txt",
+          "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
+        }
+      }
+    },
+    {
+      "id": "0b64d8cbffa938a59b70b6fa5e9a6289468b38ea3fb7cf134f41d610ed7830b5",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-01-27",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "Senate Read third time and passed Senate (26-Y 13-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate Read third time and passed Senate (26-Y 13-N), 2020-01-27: yea (tally 26–13); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "fd28987ecc605880a221c7f47f76351a2545fbb1f2b7d5148149b51c674b54c7",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-03",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "Senate House amendments agreed to by Senate (25-Y 15-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate House amendments agreed to by Senate (25-Y 15-N), 2020-03-03: yea (tally 25–15); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "1706b44925997d6e00720b2d3e1e4cdce9ba720cc4a4316ddc0d3011c591e1aa",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2334",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2334-2023",
+      "act": "nay",
+      "motion": "Senate: Passed Senate (28-Y 12-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (28-Y 12-N), 2023-02-13: nay (tally 28–12); census gate: none.",
+      "subjects": [
+        "Extends the sales tax exemption for oil and gas drilling equipment and supplies to 2024"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:14:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2334-2023.introduced.txt",
+          "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
+        }
+      }
+    },
+    {
+      "id": "efb7e51c8b0543b2ec0b42f200ba4f32a7f5f5f5ff327faa0b8ffee2617fa97e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-18",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "Senate Passed Senate (38-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA Senate, Senate Passed Senate (38-Y 0-N), 2021-02-18: yea (tally 38–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "554fec3fa1c31feba83a1d7a2776345c289b9166d45515438383b74fee7c16a2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-18",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "Senate Passed Senate (39-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA Senate, Senate Passed Senate (39-Y 0-N), 2021-02-18: yea (tally 39–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "120c3e0bfd31d7a780eb04600870a93f2d87b33f8cb798ba236b9d3d208130ba",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "yea",
+      "motion": "Senate Passed Senate (21-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate Passed Senate (21-Y 17-N), 2021-02-17: yea (tally 21–17); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "1609e50669fe0c46578df0a196cb562636ad7dd98a5c46093e037525cd43b844",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "yea",
+      "motion": "Senate Read third time and passed Senate (22-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate Read third time and passed Senate (22-Y 17-N), 2021-02-05: yea (tally 22–17); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "034285d295fa1ea670a07b4acf1f951c18837461c2bc5fe7d755100abdef42f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "Senate Passed Senate with amendment (23-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate Passed Senate with amendment (23-Y 17-N), 2020-02-24: yea (tally 23–17); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "76edf0ecd24e8a360018446b6b49cf9bac8540a297bd0520694d9617f9ee14d5",
+      "kind": "record",
+      "url": "http://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB2555",
+      "date": "2019-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2555-2019",
+      "act": "yea",
+      "motion": "Senate Passed Senate",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA Senate, Senate Passed Senate, 2019-02-07: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the local gas severance tax for two years, from 2020 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:06:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2555-2019.chaptered.txt",
+          "sha256": "d3a76413c459b34799a8b4382952129e0a94acb9830b97599cbdbdf9f5b2ff55"
+        }
+      }
+    },
+    {
+      "id": "3f11afcc75a132da7d93d54b04c4b7877f3058db616ef058008de2601c25a67e",
+      "kind": "record",
+      "url": "http://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB951",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-951-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of VA-SB-951-2018 (bill record in our database): SB951 (2018 Regular): Eastern Virginia; hydraulic fracturing prohibited..",
+      "subjects": [
+        "Bans fracking in one groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:12:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-951-2018.introduced.txt",
+          "sha256": "b0c56822d54cc3caa44ab5d2aeaa68b07d9c427ebaf4ce9c0615367d41adca1e"
+        }
+      }
+    },
+    {
+      "id": "14ed53f611f9936a4beb3aeda6ef5146910dce3e07a62d25f95d56943c3cdd96",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+SB1161",
+      "date": "2015-02-18",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1161-2015",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (66-Y 31-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (66-Y 31-N 1-A), 2015-02-18: nay (tally 66–31); census gate: none.",
+      "subjects": [
+        "Extends the period for earning redeemable coal tax credits from July 2016 to January 2019"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1161-2015.enrolled.txt",
+          "sha256": "a29db61416ede087449f72e9b722d6c2f7fdba2bd6abf53550fbb0a0d11d0c87"
+        }
+      }
+    },
+    {
+      "id": "57e522107a0477c5bdba74f10cb0407b54c3636eccf291b01ebefef634e404b0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+SB1470",
+      "date": "2017-02-03",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1470-2017",
+      "act": "nay",
+      "motion": "Senate: Read third time and passed Senate (25-Y 15-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and passed Senate (25-Y 15-N), 2017-02-03: nay (tally 25–15); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1470-2017.engrossed.txt",
+          "sha256": "43572eda65b6d13f26ed39c87186d3fa7cf49507de7e17bee43514a1311ee1c1"
+        }
+      }
+    },
+    {
+      "id": "844298df4fe3575eeeb81db35622f35da46569436b47597452367ac46512eeab",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB378",
+      "date": "2018-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-378-2018",
+      "act": "nay",
+      "motion": "Senate: Read third time and passed Senate (29-Y 11-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and passed Senate (29-Y 11-N), 2018-02-05: nay (tally 29–11); census gate: none.",
+      "subjects": [
+        "Amends and reenacts the coalfield employment enhancement tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-378-2018.comm-sub.txt",
+          "sha256": "5133aafdfc6ce6a1559a168d24bd0589dc2efc44d67b1d6d889fa18def11c335"
+        }
+      }
+    },
+    {
+      "id": "d4edf1bca84d6631d3439eb75e4601b67b8179b9ae4ffa0ecf6af0c0318f7d3f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB378",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-378-2018",
+      "act": "nay",
+      "motion": "Senate: House substitute agreed to by Senate (32-Y 8-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: House substitute agreed to by Senate (32-Y 8-N), 2018-02-28: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "Amends and reenacts the coalfield employment enhancement tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-378-2018.comm-sub.txt",
+          "sha256": "5133aafdfc6ce6a1559a168d24bd0589dc2efc44d67b1d6d889fa18def11c335"
+        }
+      }
+    },
+    {
+      "id": "ae78d4e57d65c15772bf4216be1d81695d671956ff5601245aaaef80805fc3a9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB1879",
+      "date": "2015-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1879-2015",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (69-Y 29-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (69-Y 29-N 1-A), 2015-02-10: nay (tally 69–29); census gate: none.",
+      "subjects": [
+        "Extends the period for earning redeemable coal tax credits from July 2016 to January 2019"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-1879-2015.enrolled.txt",
+          "sha256": "63df99593589b34be9468be479b674a566eecc6e25eeee11826c5fd27178426f"
+        }
+      }
+    },
+    {
+      "id": "83d4085ea1edfffed3f48e64773e24c2b6ab2ccac3ba5d405fd543e69db87df0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB1879",
+      "date": "2015-02-18",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1879-2015",
+      "act": "nay",
+      "motion": "House: VOTE: ADOPTION (62-Y 30-N 2-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: ADOPTION (62-Y 30-N 2-A), 2015-02-18: nay (tally 62–30); census gate: none.",
+      "subjects": [
+        "Extends the period for earning redeemable coal tax credits from July 2016 to January 2019"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-1879-2015.enrolled.txt",
+          "sha256": "63df99593589b34be9468be479b674a566eecc6e25eeee11826c5fd27178426f"
+        }
+      }
+    },
+    {
+      "id": "744d766bc11b2ee6ad492f22c5c1098ce64b0061c2b26eb2a352876b245e9a1e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB1879",
+      "date": "2015-04-15",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1879-2015",
+      "act": "nay",
+      "motion": "House: VOTE: ENROLLED FORM (67-Y 31-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: ENROLLED FORM (67-Y 31-N 1-A), 2015-04-15: nay (tally 67–31); census gate: none.",
+      "subjects": [
+        "Extends the period for earning redeemable coal tax credits from July 2016 to January 2019"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-1879-2015.enrolled.txt",
+          "sha256": "63df99593589b34be9468be479b674a566eecc6e25eeee11826c5fd27178426f"
+        }
+      }
+    },
+    {
+      "id": "ee589010fe92329b9dd953831186f7a1dc6cdce9b592b38c3146d5be63475c1e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+SB44",
+      "date": "2016-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-44-2016",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (74-Y 25-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (74-Y 25-N 1-A), 2016-02-24: nay (tally 74–25); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-44-2016.enrolled.txt",
+          "sha256": "91fc4e07299b20bf207c42bef0f4e5a6b86fc89bfeb0adcc2b8321fc18138c74"
+        }
+      }
+    },
+    {
+      "id": "21f8f825a784f3106e65e6a1156a5ed3c71fee5ff3e363ce9e42f2ba67abc6c9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE #2 (74-Y 23-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE #2 (74-Y 23-N 1-A), 2016-02-19: nay (tally 74–23); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "6742fbc09b58cea3c0af1c4adfc77441500f25d4a47a383b1d1457d588027ea0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: ADOPTION (70-Y 24-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: ADOPTION (70-Y 24-N 1-A), 2016-03-02: nay (tally 70–24); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "bceb131cd6ce63ac0170975879348b884ebc184d96cff5355f13960c7bba908d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?161+sum+HB298",
+      "date": "2016-04-20",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-298-2016",
+      "act": "nay",
+      "motion": "House: VOTE: OVERRIDE GOVERNOR'S VETO (68-Y 30-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: OVERRIDE GOVERNOR'S VETO (68-Y 30-N 1-A), 2016-04-20: nay (tally 68–30); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-HB-298-2016.enrolled.txt",
+          "sha256": "ee0a5063d495f6663dcb9511016d1af7cbdc7c2b91faefcb6eab7b347c17361d"
+        }
+      }
+    },
+    {
+      "id": "ac28c291504c547a9f22c7600b99cedd61b1cefd123a022ddcfba9ce3e18fb59",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-08/html/CREC-2026-06-08-pt1-PgH3982.htm",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "to recognize the backlash to progress that always includes propaganda, whether it is the lie of white supremacy or the lie of stolen elections; violence, whether it is racial terror, lynchings, or insurrectionists showing up trying to stop for the second time in American history the results of an election they didn't like, or voter suppression, like a modern-day poll tax that we see in the SAVE Act.",
+      "note": "On the House floor (Congressional Record). On Juneteenth.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:20.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7c1ef5347a67317379489642eb5253e57f6f0b1583fb7f9b7f038e520223ca82",
+          "sha256": "7c1ef5347a67317379489642eb5253e57f6f0b1583fb7f9b7f038e520223ca82"
+        }
+      }
+    },
+    {
+      "id": "a8263d00d2dbb31bdef2e63922720b661106033705643567eba2d7a0bc03db52",
+      "kind": "record",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-huffman-pallone-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "Halt any steps toward new offshore oil and gas leasing in the Atlantic, Pacific, off the coast of the Arctic and Bering Sea coasts of Alaska, and the Eastern Gulf",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the President and the Secretary of the Interior on new offshore oil and gas leases",
+      "note": "Signed as a member of Congress, one of more than 100 named in the release. It asks the government to halt steps toward new offshore oil and gas leasing in the Atlantic, the Pacific, the Arctic and Bering Sea coasts of Alaska and the Eastern Gulf.",
+      "subjects": [
+        "no new offshore leases",
+        "keep closed coasts closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb",
+          "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
+        }
+      }
+    },
+    {
+      "id": "2df7738df029923cc2ff271a08ab43c55ad38e4a2ce1ee2727f49c3b503315a5",
+      "kind": "record",
+      "url": "https://www.booker.senate.gov/imo/media/doc/2025-06-16_moc_letter_to_doi_re_ocs_oil_and_gas_leasing_program1_1arf9z2vbg31z.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We, the undersigned Members of Congress, strongly oppose new leasing in the OCS, and remind you that leasing in the Atlantic, Pacific, Eastern Gulf of Mexico, or the Beaufort or Chukchi Seas would not be in accordance with the law.",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the Secretary of the Interior on the offshore oil and gas leasing program",
+      "note": "Signed as a member of Congress. It opposes new oil and gas leasing on the outer continental shelf and says leasing in the Atlantic, the Pacific, the Eastern Gulf and the Beaufort and Chukchi Seas would break the law.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd",
+          "sha256": "1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd"
+        }
+      }
+    },
+    {
+      "id": "b3f46074078245dc753a50dd2b34189db6d8fddf4bb750533fe467e7da757547",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "I can assure you, they have a seat at the table in the school room, and they are not concerned with banning books, censoring our curriculum, or dictating what bathrooms students use.",
+      "note": "House floor remarks in the Congressional Record opposing H.R. 5, about parents and book bans.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34c5a2dd4fe43c0b98e106f9789a95f602f1afedc83bce98b6eb3ad05d6349bf",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/?p=2651",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "This legislation is a political stunt that would ban books, rewrite our history, and enable a vocal minority to impose their beliefs on all parents and students,",
+      "note": "Statement on mcclellan.house.gov about H.R. 5, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:07.897Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening by an officer",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "turning asylum seekers away at official crossings",
+        "border wall",
+        "general support for asylum"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned her June 25, 2026 press release on the Supreme Court rulings; the rest were other people or general asylum material",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing connecting her to the subject; only general policy material and hearings",
+        "search 3 (name + Title 42 border): nothing connecting her to the subject",
+        "search 4 (name + border bill asylum 2024): only a House roll-call page and general material on the 2024 Senate border bill; no statement by her on asylum terms; led to her March 12, 2024 statement",
+        "search 5 (name + immigration issues border): returned several of her own press releases (2023, 2024, 2026), all opened",
+        "search 6 (official site only, asylum border): returned her May 11, 2023 and Nov 30, 2023 releases, both opened",
+        "On the Record (1 floor meeting, 2026-11-17): nothing on the subject (speech on prematurity awareness)",
+        "official House site, https://mcclellan.house.gov (press releases and immigration issue page): read, confirms she is the sitting member for VA-04",
+        "one extra news search on the 2026 Supreme Court metering ruling: only her own release again, no further quotes",
+        "congress.gov: not opened; sponsorship US-HR-6397-2025 already on file",
+        "not reviewed: https://ballotpedia.org/Jennifer_McClellan (page came back empty)"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:19.281Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jennifer McClellan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jennifer McClellan January 6 2021 state senator statement insurrection election Biden",
+        "search: Jennifer McClellan \"2020 election\" interview OR debate Biden legitimately won",
+        "no page about her opened; nothing found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jennifer McClellan\" Virginia Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jennifer McClellan\" Virginia Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

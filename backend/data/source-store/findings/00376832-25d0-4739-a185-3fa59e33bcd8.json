@@ -1,0 +1,219 @@
+{
+  "politician_id": "00376832-25d0-4739-a185-3fa59e33bcd8",
+  "findings": [
+    {
+      "id": "ca1b137a93622ba5cb140d773e4f9567ea956dac5a6d600b9682f5188a0827b0",
+      "kind": "own-words",
+      "url": "https://rightnoworegon.com/2026/01/08/longtime-legislative-and-congressional-staffer-claire-lynn-announces-house-district-9-campaign-receives-young-republicans-of-oregon-endorsement/",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "passage": "She has helped defend Oregon’s natural resource industries, worked to protect our second amendment rights, and pushed back against extreme first in-the-nation policies.",
+      "note": "campaign announcement text as republished by a news site, may not be her own release; about her work as legislative staffer",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6c9e000805555aeb9f78672fc1dc427c74ac115a4a3d1060acb40f2339c22c20",
+          "sha256": "6c9e000805555aeb9f78672fc1dc427c74ac115a4a3d1060acb40f2339c22c20"
+        }
+      }
+    },
+    {
+      "id": "ad07a1e4ea112a22e6a112be0a6fb7aff3e3c9e267e63c1a654897cbd9999fed",
+      "kind": "own-words",
+      "url": "https://www.clairefororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Pro-Life: Claire believes deeply in the sanctity and value of life.",
+      "note": "Her campaign website priorities page",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/225735eb76230e574164d985ced6814ea1e9cd41a508b3fef4b9758aea744a5e",
+          "sha256": "225735eb76230e574164d985ced6814ea1e9cd41a508b3fef4b9758aea744a5e"
+        }
+      }
+    },
+    {
+      "id": "97b9f3ef6c3e27390f92f4ad0a669f42a51293ea0981800891e521fd4958a25b",
+      "kind": "own-words",
+      "url": "https://static1.squarespace.com/static/612e5ce9a0a4c6733f4a0c7c/t/6ac94d3058cf2d5e49987623/1791577392080/OFC+VG+2026+GENERAL+STATEWIDE.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "R Claire Lynn (541) 999-6876 YES YES YES YES YES YES YES YES",
+      "note": "Own answer as a candidate for the Oregon House in 2026 to the printed questionnaire of an advocacy group's voter guide. The guide prints one YES or NO for each question. One star means that the candidate added a comment; two stars mean that the candidate did not answer and the group filled in a position. The first answer after the name, printed here without two stars, is to question 1: \"Life. Do you support a law in Oregon restricting abortion with exceptions only for rape, incest, and the life of the mother?\" The row was read on the page image.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e",
+          "sha256": "5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Claire Lynn\" Oregon state representative guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 6 pages listed, 5 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Claire Lynn\" Oregon state representative campaign website issues abortion life reproductive rights; \"Claire Lynn\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Claire Lynn\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 7 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 10 opened and read, 0 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Claire Lynn\" Oregon state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Claire Lynn\" Oregon house of representatives official campaign website issues priorities",
+        "search: \"Claire Lynn\" Oregon house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Claire Lynn\" Oregon house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ClaireForOregon.com",
+        "https://oregonvotes.gov/voters-guide-military/clairelynn.html",
+        "https://www.oregonvotes.gov/voters-guide/pdf/book14.pdf",
+        "https://www.ballotready.org/people/claire-lynn",
+        "https://clairefororegon.com/",
+        "https://clairefororegon.com/about",
+        "https://clairefororegon.com/priorities"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.195Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Claire Lynn\" Oregon state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
+}

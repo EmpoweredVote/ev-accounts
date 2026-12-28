@@ -49,6 +49,462 @@
         "fetched_at": "2026-12-03T00:25:47.180Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "03e2f9307e4f856f14f9a5ab04ae38895292998be5f1d8fb82d97a8d96c724e6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-25): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "f1a8df9147b744d3ac971b41f82d07d5e78348f76c174aaa81daa908c95adc27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-28",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-02-28): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "07573a912b3de6f35146c6e1e4f7488f472e8a751a4b1c5b98390ca4194be19d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-21",
+      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-21): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "e5daf3d648f9423b5aff9165856635bb1ae0c70d500feb2deabc14c549dda3bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4239-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-07",
+      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-07): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "subjects": [
+        "Requires approved offshore lease sales to be held",
+        "Drops BLM drilling permits for certain operations on non-federal surface",
+        "Limits the president's power to withdraw offshore areas from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
+          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+        }
+      }
+    },
+    {
+      "id": "2891590ee52f348af540f3c6ea7d5d26640e4da78135ea825651d972514a674a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/45",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-45-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-45-2017 (cosponsor 2017-01-30): HJRES 45 (115th Congress): Disapproving the rule submitted by the United States Fish and Wildlife Service of the Department of the Interior relating to management of non-Federal oil and gas rights.",
+      "subjects": [
+        "Cancels the Fish and Wildlife Service rule on managing non-Federal oil and gas rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-45-2017.introduced.txt",
+          "sha256": "7c28fccbf11c75fffbcd8698f4c9135c69acaeeac5375bdcaaff65d6481544db"
+        }
+      }
+    },
+    {
+      "id": "808543d9b04abe47489b112ad121b28df79bed3328766767c769faa6b88aa186",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/46",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-46-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-46-2017 (cosponsor 2017-01-30): HJRES 46 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the National Park Service relating to \"General Provisions and Non-Federal Oil and Gas Rights\".",
+      "subjects": [
+        "Cancels the National Park Service rule on non-federal oil and gas rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-46-2017.introduced.txt",
+          "sha256": "65faca9cda683ce39947d7ed87d30665d2aab695812e25cb344287a1a09a684f"
+        }
+      }
+    },
+    {
+      "id": "e8cc39702d69a7480845c5357beebfdb93c58954292d64c4266a32e47561b41b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/47",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-47-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-47-2017 (cosponsor 2017-01-30): HJRES 47 (115th Congress): Disapproving the rule submitted by the Department of the Interior regarding requirements for exploratory drilling on the Arctic Outer Continental Shelf.",
+      "subjects": [
+        "Cancels the rule setting requirements for Arctic offshore exploratory drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-47-2017.introduced.txt",
+          "sha256": "4c76ae3d3c3eebf637ef04aa8892927c3f81bac63959fedaa6fcf46cdc5d00ac"
+        }
+      }
+    },
+    {
+      "id": "d381fc20802733ec0495da38a21a3fbb0e2af92ac2b54135bf01110ec3390658",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/70",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-70-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-09",
+      "note": "co sponsor of US-HJRES-70-2017 (cosponsor 2017-02-09): HJRES 70 (115th Congress): Disapproving the rule submitted by the Department of the Interior regarding requirements for exploratory drilling on the Arctic Outer Continental Shelf.",
+      "subjects": [
+        "Cancels the rule setting requirements for Arctic offshore exploratory drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-70-2017.introduced.txt",
+          "sha256": "7864f97f1148daa32d6c7f10016ae920c5432d566428909f815463dc50732fc5"
+        }
+      }
+    },
+    {
+      "id": "5bceb3dd1a21cf68eaab581f569320062ddae47a04ac8eec45c511507a75f81e",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/amata-american-samoa-following-speaker-s-border-visit",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "The U.S. southern border presents serious issues across the board including national security, pressure on resources in federal and state assistance programs, and other ongoing challenges.",
+      "note": "Statement in her name after joining a House leadership visit to the Texas border. General concern about the southern border; says nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border security visit",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/077d542f527292ac1b1c0c6db38bef46ae4b4166e7d6227883bd20a47125ca98",
+          "sha256": "077d542f527292ac1b1c0c6db38bef46ae4b4166e7d6227883bd20a47125ca98"
+        }
+      }
+    },
+    {
+      "id": "7a7028726007db3bbc96300f2515c4c49436adb5f3e9792da10f87092659e6e0",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/congresswoman-amata-welcomes-president-trump-s-action-keep-families",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "I welcome President Trump's decision to sign an executive order ending family separations when adults are held longer in asylum cases. He is doing the right thing,",
+      "note": "Statement in her name welcoming an executive order on keeping families together during longer asylum cases. It concerns detention of families, not who may apply.",
+      "subjects": [
+        "family separation in asylum cases",
+        "asylum detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d236dfc4e454f462770f8211cb5c28a2d24b2974c645039b26162e3e3c1cbbfb",
+          "sha256": "d236dfc4e454f462770f8211cb5c28a2d24b2974c645039b26162e3e3c1cbbfb"
+        }
+      }
+    },
+    {
+      "id": "34434cba5e40cf8fccbfb539cd16bd0c1126efb8f7594682a114df002591067d",
+      "kind": "own-words",
+      "url": "https://www.rnz.co.nz/international/pacific-news/380075/american-samoa-s-aumua-backs-trump-s-wall-stance",
+      "date": "2019-01-14",
+      "date_precision": "day",
+      "passage": "In American Samoa, we control our own borders and our own immigration and so as an island we are blessed to have nice, clear borders. Our territory, our people prefer to control their own immigration, so why should the United States be any different from us?",
+      "note": "Direct quote in an RNZ news story, where she says the President is right to insist on border wall funding. About border control generally, not asylum procedure.",
+      "subjects": [
+        "border wall",
+        "control of immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c28371b1d44bf0a1dcfbb762f8e23207a8bf8a24d3f50bc5a8f9c32c6f962549",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The election is over, along with any meaningful election challenges.",
+      "note": "Statement on her official House site after the electoral count. No reason for any objection given; she does not describe fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8c3ad27cf26c62415e39f318eaa7b3338e8adc334b524645abd38eea7814ccf9",
+          "sha256": "8c3ad27cf26c62415e39f318eaa7b3338e8adc334b524645abd38eea7814ccf9"
+        }
+      }
+    },
+    {
+      "id": "8e972bfe6aed2ba1d98f5f04cd047065e483a37cb9494f2dd27d10a67c654080",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The transition to President-elect Biden will take place on schedule January 20th.",
+      "note": "Same official statement; calls Biden President-elect and says the transition goes ahead.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8c3ad27cf26c62415e39f318eaa7b3338e8adc334b524645abd38eea7814ccf9",
+          "sha256": "8c3ad27cf26c62415e39f318eaa7b3338e8adc334b524645abd38eea7814ccf9"
+        }
+      }
+    },
+    {
+      "id": "4e57ab44aff9858d8d9f5b169c47a4017dc17ab5579c3117b731644a958d93ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "nay",
+      "motion": "act",
+      "note": "Voted Yes on some and No on other floor amendments to the bill, for example No on the Raskin amendment (219-215).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf46af39b6b82337cc7d0318c698193b5456478234be3bd541d7ee1f34e65b43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/71",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-71-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-14",
+      "note": "co sponsor of US-HJRES-71-2017 (cosponsor 2017-02-14): HJRES 71 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Office of Natural Resources Revenue of the Department of the Interior relating to consolidated Federal oil and gas and Federal and Indian coal valuation reform.",
+      "subjects": [
+        "Cancels the federal rule on valuing oil, gas and coal for royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:55:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HJRES-71-2017.introduced.txt",
+          "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
+        }
+      }
+    },
+    {
+      "id": "ae9c8d49637889f9297763808ec8c13f633953475eb9b50cde44acc4df99a17c",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/supreme-court-ruling-affirms-states-and-territories-decide-themselves",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "passage": "The Supreme Court on Friday ruled the U.S. Constitution provides neither a right nor a barrier to an abortion. The Court did not ban abortion; it left the decisions regarding if, when, where, and how the procedure may or may not take place to individual state and territory legislatures, as they enact laws according to their community values. The decision clears the way for each state and territory to enact any parameters that it may choose within constitutional limits.",
+      "note": "Her press release statement as congresswoman on the Supreme Court abortion ruling and what it means for American Samoa.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0cfd9df38af79403e903f1c64680895a93ff072d59cdf0e07e31599deb6f656e",
+          "sha256": "0cfd9df38af79403e903f1c64680895a93ff072d59cdf0e07e31599deb6f656e"
+        }
+      }
+    },
+    {
+      "id": "8c46bccf307594af86c969b9e531e97cc16d44f07112f983c1aea38519e99f36",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/amata-cosponsors-american-energy-independence-russia-act",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "The U.S. has abundant energy sources, but has constricted our own supply, while current world events are an important reminder that energy independence is both a national security and an economic issue.",
+      "note": "Statement on their office site about the American Energy Independence from Russia Act, as Delegate.",
+      "subjects": [
+        "energy independence",
+        "domestic energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4506bd6d3e7cba9635ad7b512948576bd1355a7c21c7573503423b98bced5c1f",
+          "sha256": "4506bd6d3e7cba9635ad7b512948576bd1355a7c21c7573503423b98bced5c1f"
+        }
+      }
     }
   ],
   "searches": [
@@ -130,6 +586,115 @@
       "found": 1,
       "at": "2026-12-03T00:25:47.180Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "family separation in asylum detention"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only biography pages and a general asylum article; nothing on the subject",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general program reports; nothing naming her",
+        "search 3 (name + Title 42 border): returned only general coverage and hearing pages; nothing naming her",
+        "search 4 (name + border bill asylum 2024): returned only bill analyses and Congressional Record pages; nothing naming her",
+        "search 5 (name + immigration issues border): led to her official site's immigration page, a border-visit release, a 2018 family-separation statement, and a 2019 wall story",
+        "search 6 (site search on her official site for asylum border): the search tool returned no pages from her site, only general House documents; nothing on the subject",
+        "her official site https://radewagen.house.gov/issues/immigration: read; items are about citizenship for U.S. nationals, COFA migrants and REAL ID, plus one border-visit release",
+        "official site releases read: https://radewagen.house.gov/media-center/press-releases/amata-american-samoa-following-speaker-s-border-visit, https://radewagen.house.gov/media-center/press-releases/congresswoman-amata-welcomes-president-trump-s-action-keep-families, https://radewagen.house.gov/media-center/press-releases/amata-welcomes-senate-confirmation-homeland-security-secretary-kristi (nothing on asylum terms in the last)",
+        "news: RNZ story of 2019 read and quoted",
+        "congress.gov, Ballotpedia and the other URL-pattern pages: not reviewed (allowance used on her own site and the search list)",
+        "bill text US-HR-1690-2023 fetched from the saved store; already on file, not collected again"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:20.072Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aumua Amata Radewagen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Amata Radewagen January 6 2021 electoral votes statement objection",
+        "opened: https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+        "opened: https://samoanews.com/local-news/congresswoman-amata-acknowledges-biden-transition-rebukes-chaos",
+        "search: Amata Radewagen 2020 election Biden electoral votes statement objection",
+        "search: Radewagen American Samoa delegate Biden president-elect 2020 election certified statement",
+        "no new page opened: results were the already-read press release or non-statements"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Aumua Amata Coleman Radewagen \"voter ID\" OR \"photo ID\"",
+        "search: Aumua Amata Coleman Radewagen \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Aumua Amata Coleman Radewagen voter ID would support instead sworn statement utility bill interview",
+        "https://radewagen.house.gov/media-center/press-releases/amata-s-awareness-psa-reminding-us-nationals-not-vote-other",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aumua Amata Coleman Radewagen\" American Samoa Congress campaign website issues abortion life reproductive rights; \"Aumua Amata Coleman Radewagen\" American Samoa Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Aumua Amata Coleman Radewagen\" American Samoa Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aumua Amata Coleman Radewagen\" American Samoa Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aumua Amata Coleman Radewagen\" American Samoa Congress school library books book ban: finished",
+        "11 pages listed, 8 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

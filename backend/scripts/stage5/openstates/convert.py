@@ -34,6 +34,8 @@ What is different from a real LegiScan dataset (also written to .openstates.json
     surname + initial; any still unmatched get a "name only" person (listed in .openstates.json).
 """
 import argparse, collections, csv, datetime, glob, hashlib, json, os, re, shutil, sys, unicodedata
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import _door  # noqa: E402
 
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,6 +53,8 @@ ap.add_argument("--override-routes", default=None, metavar="FILE",
                      "folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
+if not os.path.exists(os.path.join(X, "extract.json")):
+    sys.exit(f"no extract.json in {X}. Our private copy may hold this state; bring it back (from backend/): python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>")
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
 WORK = os.path.abspath(a.work) if a.work else os.path.dirname(os.path.dirname(os.path.dirname(X)))
 if not os.path.exists(os.path.join(WORK, "id_registry.json")) and not os.environ.get("OPENSTATES_NEW_REGISTRY"):
@@ -1042,7 +1046,7 @@ def mi_bill_key(number):
 def mi_dataset(ident):
     if ident in MI_DS:
         return MI_DS[ident]
-    dirs = sorted(glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", ST, f"{ident}_*")))
+    dirs = sorted(_door.files(a.legiscan_root, ST, ST, f"{ident}_*", real=True))
     if len(dirs) > 1:
         sys.exit(f"two LegiScan datasets on disk for {ident}: {', '.join(dirs)}")
     MI_DS[ident] = None
@@ -1859,7 +1863,7 @@ def roster_kind(sid, ch, name):
 # ---------------- LegiScan people bridge (read-only) ----------------
 PHOTO = re.compile(r"(?:memberphoto/|[?&]m=)(\d+)")
 ls_photo, ls_name = {}, collections.defaultdict(set)
-for f in glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", "*", "*", "people", "*.json")):
+for f in _door.files(a.legiscan_root, ST, "*", "*", "people", "*.json"):
     try:
         p = json.load(open(f))["person"]
     except Exception:

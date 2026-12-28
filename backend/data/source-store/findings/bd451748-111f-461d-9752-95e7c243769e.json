@@ -182,6 +182,594 @@
         "fetched_at": "2026-11-01T01:46:22.093Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cafab3d22df5897f3fb810acb4209c899b5e47266f2d96832fe9e131bcd5812d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2328-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, filed 2025-01-08, petitioner list printed on the bill",
+      "note": "prime sponsor of MA-S-2328-2025 (filed 2025-01-08, petitioner list printed on the bill): S 2328 (2025-2026 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:25.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2328-2025",
+          "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
+        }
+      }
+    },
+    {
+      "id": "fc50993f56fdddcdcccefa6328d915e13d7bbd46f7193a3b1c394dbf299539c2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2528",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2528-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, filed 2023-06-30, petitioner list printed on the bill",
+      "note": "prime sponsor of MA-S-2528-2023 (filed 2023-06-30, petitioner list printed on the bill): S 2528 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.250Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-S-2528-2023.introduced.txt",
+          "sha256": "bc8b1723a7cc80149f709b32d8f48866fb405115f8d68cdc8ee31edb538b6fa4"
+        }
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill H685 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd07b21f3c4b3df10c580dd4aeaac8a1ce7fc6ec76c9f7a01e424b3bccee878a",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H685/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-685-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill H685 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c1d1742fd6c9c9c7302cd8dcf38bdcf217e07372ff780bacb02a8f69db58cf85",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H2852",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2852-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-2852-2019 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore drilling and oil and gas leasing in state waters",
+        "Bars renewing or extending existing oil and gas permits and leases in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:10:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-2852-2019.introduced.txt",
+          "sha256": "9ff1be6a20b8038e28f7a91496a7b9bbafdd9f39d3cc4336a41d1962abc7947d"
+        }
+      }
+    },
+    {
+      "id": "b218702c181c4eb63e006f02c956e6befccc891117c12a1f6b1c9fdf8ef73b25",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S448",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-448-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-S-448-2019 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore oil and gas drilling and leasing in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-448-2019.introduced.txt",
+          "sha256": "6aed59a35826681e9ceb97ee93b50ea391dfbc58d5412d2946953be4cd61a720"
+        }
+      }
+    },
+    {
+      "id": "9753fa14307fcbb14c02f5e812c3317200e4f13fd0f268d19a65f7cab9e0189d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S455",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-455-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-455-2019 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, treating or disposing of fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-455-2019.introduced.txt",
+          "sha256": "6294c523d35042b40d6a57e80ae63869a307334fef7f7900984a2a3ff590d85a"
+        }
+      }
+    },
+    {
+      "id": "7b530329e853cfe2fbb5c6d68b05fc85d844874bb50744cb582b77f2908caeda",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S456",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-456-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-456-2019 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-456-2019.introduced.txt",
+          "sha256": "7cdcdec309c14c7fc11157f301fd925a930a643dbb538fcdf13da1b84d4e9499"
+        }
+      }
+    },
+    {
+      "id": "86cdb007bf8efe2d007e744553a67efa18e63e43c7e8690885b03bb4b2c1b963",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/S514",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-S-514-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-S-514-2021 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore oil and gas drilling and leasing in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:16:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-514-2021.introduced.txt",
+          "sha256": "a00d9fe6d5fc8e94555caca673ce00e2c2083ab5b00051595c5d2ef8b7be11e9"
+        }
+      }
+    },
+    {
+      "id": "e03931ad7621263776f9d07f69b7deae5f5cc11d703dffa53573d2ac8a74d2be",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S464",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-464-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-S-464-2023 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore drilling and oil and gas leasing in state waters",
+        "Bars new oil and gas approvals in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-464-2023.introduced.txt",
+          "sha256": "31740b0f428a1b101c402b537f6917f09db5ca97eea2cb8d894a12c15a672b0b"
+        }
+      }
+    },
+    {
+      "id": "0eaa592585c32859b30f692d9aa20a8e5959d701450673593ddb211e6764dc62",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S569",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-569-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-S-569-2025 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore oil and gas drilling and leasing in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:17:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-569-2025.introduced.txt",
+          "sha256": "6116d61ed568076b51ff66ad2875f1e59a1e1c954f0eabc694dc74862b6169da"
+        }
+      }
+    },
+    {
+      "id": "ca9a25e5a36fcca558c9027b16948ae7b044c9e9712ac8e1bcdb4bbaa8a644a1",
+      "kind": "own-words",
+      "url": "https://bdc2020-php8.o0bc.com/news/local-news/2022/09/23/marthas-vineyard-migrants-dylan-fernandes-julian-cyr",
+      "date": "2022-09-23",
+      "date_precision": "day",
+      "passage": "We must ensure the safety of asylum seekers who come to this country seeking security and a better life.",
+      "note": "Statement after migrants were flown to Martha's Vineyard.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/094c0fd11e64cc935c42666986fed5a00cd0948f30af7d45a22e3094838c84bd",
+          "sha256": "094c0fd11e64cc935c42666986fed5a00cd0948f30af7d45a22e3094838c84bd"
+        }
+      }
+    },
+    {
+      "id": "2c290ce4c8fcb24bdd8765a0842ad58943f5e38c0b9d5a33b160127a7fa02e49",
+      "kind": "own-words",
+      "url": "https://www.senatorcyr.com/climate-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Cyr filed legislation that takes the necessary steps to preserve our marine ecosystem by banning offshore drilling, expansion, exploration, and development within the limits of state waters and prohibits Massachusetts ports from assisting in drilling activities.",
+      "note": "Their Senate office site, Environment & Climate page, on banning offshore drilling in state waters.",
+      "subjects": [
+        "offshore drilling",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2265bff7b98dcad5781716685043f154a0f5e1aeeda03c2e6e837f29f29f7d39",
+          "sha256": "2265bff7b98dcad5781716685043f154a0f5e1aeeda03c2e6e837f29f29f7d39"
+        }
+      }
+    },
+    {
+      "id": "add0beed398d48ea53452c87cd05fd38da4ae09803d5ee7f25d249a05f3a927e",
+      "kind": "own-words",
+      "url": "https://www.senatorcyr.com/climate-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Offshore drilling would pose a severe threat to our ocean ecosystems and coastal economies, and further set us back in solving the climate crisis.",
+      "note": "Their Senate office site, Environment & Climate page, on offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2265bff7b98dcad5781716685043f154a0f5e1aeeda03c2e6e837f29f29f7d39",
+          "sha256": "2265bff7b98dcad5781716685043f154a0f5e1aeeda03c2e6e837f29f29f7d39"
+        }
+      }
+    },
+    {
+      "id": "f1e8ee2a8274dae0df3d67f74c8437b92636070e12153c0e496036292ce2f946",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354",
+          "sha256": "52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354"
+        }
+      }
+    },
+    {
+      "id": "c22e59a4a52d230f3da535814a1c55f96e21a8b075e14f366a5fe82c8dc43b49",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2025/06/2025-Offshore-Oil-RFI-Letter-NCEL-Final.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We therefore respectfully request that no new lease sales in the 27 OCS Planning Areas are included in the 11th National OCS Program.",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Bureau of Ocean Energy Management on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 107 named in the letter. It asks that the next federal offshore program hold no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f",
+          "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "1bed546adfd9dadf601ccf22d19b760abe7c2ebc85fe544356b3ba648ba4c694",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "The bill we send to the Governor’s desk today is a bold statement against the dystopian attempts to ban books in our schools and public libraries",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about banning books in schools and public libraries.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9ca7a00ce5e160b7405a9eef644e08ebec8feb3f54b0ffe1b46a617259ad25d",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Massachusetts is not immune from politically motivated attempts at censorship, and violent threats against librarians have brought real harm to our communities. With this legislation, we safeguard everyone’s right to intellectual discovery, while protecting the people who make our libraries and schools such vibrant places of curiosity and possibility.",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about censorship and librarians.",
+      "subjects": [
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae44e0dcace2d8d894f4624c5c260e9780f58f7ad076013d57f979a9e55fb635",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Today's action sends a clear message — in Massachusetts, we don’t ban books, we champion them.",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about banning books.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b656c187608858ce479f44b553ffdce6d45353ab6b3243ffa1180439a077b02",
+      "kind": "own-words",
+      "url": "https://www.senatorcyr.com/press",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We Must Fight Back Against Book Bans",
+      "note": "Title of a commentary listed under Ideas & Commentary on Julian Cyr's Senate site; only the title shown, as official.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:36.343Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1bcaf903ca3444f7a701977e3720870013ed7061bca554e6fab69ab778f2c066",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S3241",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-S-3241-2026",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -267,6 +855,63 @@
       "found": 2,
       "at": "2026-11-01T01:46:22.093Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Julian Cyr\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Julian A. Cyr Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:29:52.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julian Cyr\" Massachusetts state senator oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Julian Cyr\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/cyr-seeks-guarantee-school-library-101152365.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

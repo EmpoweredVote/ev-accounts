@@ -130,7 +130,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T17:54:00.696Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/80388d11b66980f033afe45080aae015b51c1cc46514616a43806c2b0087e182",
+          "sha256": "80388d11b66980f033afe45080aae015b51c1cc46514616a43806c2b0087e182"
+        }
       }
     },
     {
@@ -151,7 +155,63 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T17:54:00.696Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/80388d11b66980f033afe45080aae015b51c1cc46514616a43806c2b0087e182",
+          "sha256": "80388d11b66980f033afe45080aae015b51c1cc46514616a43806c2b0087e182"
+        }
+      }
+    },
+    {
+      "id": "2d0e9461947e0d9a2ded23afd2a96d4a25656a540ffe1467b87470f405c62f4e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1095&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1095-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1095-2025 (LegiScan sponsor list): Prohibit Abortions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-1095-2025/SC-S-1095-2025.introduced.txt",
+          "sha256": "fcf075c2e86d6738752564ecd42b7e0bf8f3fb027a3361810b391d3c7c545736"
+        }
+      }
+    },
+    {
+      "id": "985816e3d94325b4a9835a1a41e313b6513212b09c9ae2a421c70f8ac09bce9a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0783&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-783-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-783-2025 (LegiScan sponsor list): South Carolina Prenatal Equal Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-783-2025/SC-S-783-2025.introduced.txt",
+          "sha256": "b741927454d93b105480540dd32baeedee4b0484de517aaa7059c471eb624333"
+        }
       }
     }
   ],
@@ -223,6 +283,137 @@
       "found": 2,
       "at": "2026-11-14T17:54:00.696Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: South Carolina Vote411 League of Women Voters candidate questionnaire voter ID House",
+        "search: South Carolina legislator SAVE Act proof of citizenship statement state senator",
+        "search: South Carolina voter guide 2024 candidates photo ID voting question answers",
+        "search: South Carolina bill proof of citizenship register to vote sponsor Rep. 2025 H.",
+        "search: South Carolina absentee ballot ID number bill senator says",
+        "search: SC Daily Gazette voter ID proof of citizenship lawmakers Kimbrell Hembree Rutherford",
+        "search: South Carolina lieutenant governor governor candidates 2026 voter ID proof of citizenship Guffey Kimbrell",
+        "search: South Carolina House Freedom Caucus election integrity citizenship voting bill",
+        "search: South Carolina Democrats legislators oppose SAVE Act voter suppression statement Bamberg Matthews Hutto",
+        "search: scstatehouse.gov voter identification photo ID bill 2025-2026 session",
+        "search: SC Republican candidate campaign website election integrity voter ID state house",
+        "search: South Carolina candidate forum debate voter ID interview state senate 2024 Post and Courier",
+        "search: ACLU of South Carolina Statehouse Dispatch questions for every SC House candidate 2026 voter",
+        "search: SC Senate S.128 proof of citizenship registration Senate subcommittee hearing senators said",
+        "search: Brandon Guffey voter ID citizenship voting South Carolina",
+        "search: Mike Reichenbach lieutenant governor candidate voter ID election integrity",
+        "search: Adam Morgan South Carolina Freedom Caucus voter registration noncitizens citizens only amendment quoted",
+        "search: South Carolina reasonable impediment affidavit repeal bill House lawmakers voter ID",
+        "search: Wendell Gilliard OR Justin Bamberg OR Todd Rutherford voter ID South Carolina",
+        "search: Josh Kimbrell proof of citizenship voter registration bill senator statement",
+        "search: South Carolina voter ID photo ID bill legislators said Senate debate",
+        "search: South Carolina proof of citizenship to vote bill House vote lawmakers quoted",
+        "search: South Carolina absentee ballot ID number bill Senator Massey Hembree Kimbrell Bright Matthews",
+        "search: SC House Republicans SAVE Act resolution South Carolina legislators citizenship voter registration",
+        "search: South Carolina 2011 voter ID law H.3003 debate Senate Democrats Republicans quotes",
+        "search: scstatehouse.gov voter ID bill 2025 2026 citizenship verification election bill subcommittee",
+        "search: South Carolina Daily Gazette voter citizenship proof bill Rep. testimony hearing",
+        "search: South Carolina constitutional amendment citizens only vote ballot measure 2024 legislators",
+        "search: South Carolina Black Caucus voter ID bill opposition Rutherford Govan Gilliard",
+        "search: South Carolina Election Commission Howard Knapp legislators voter ID mail ballot proof citizenship hearing",
+        "search: SC Senate Judiciary subcommittee elections bill ID mail ballots Sen. Hutto Sutton Kimbrell",
+        "search: South Carolina lawmakers voter ID 2026 election bill Post and Courier The State",
+        "search: South Carolina House Journal voter ID H.3003 2011 Rep. Rutherford Govan debate",
+        "search: SC senators 2011 voter ID filibuster Sen. Hutto Sen. Ford Sen. Malloy photo ID quoted",
+        "search: South Carolina Senate S.128 citizenship register to vote Sen. Johnson subcommittee vote Democrats said",
+        "search: SC lawmaker absentee ballot photo ID mail ballots bill Rep. quoted South Carolina Daily Gazette elections bills",
+        "search: Not rocket science SC Black lawmaker activists election protections",
+        "search: SC Republicans give expanding voting a brief hearing",
+        "search: South Carolina S.582 voter qualifications citizens amendment ratification Senate House vote 2026",
+        "search: South Carolina state senator statement SAVE America Act voter ID state lawmakers react",
+        "search: South Carolina legislators voter ID mail ballots bill statement senator representative",
+        "search: South Carolina SAVE Act proof of citizenship letter state legislators signed",
+        "search: SC Freedom Caucus voter ID proof of citizenship press release",
+        "search: South Carolina House Democratic Caucus voter ID SAVE Act statement",
+        "search: South Carolina Senate bill proof of citizenship register to vote Kimbrell Climer Massey",
+        "search: Brandon Guffey voter ID citizenship voting bill",
+        "search: South Carolina absentee ballot ID number sworn statement lawmakers 2026",
+        "search: scstatehouse.gov voter registration citizenship verification bill 2025 2026 sponsors",
+        "search: South Carolina Democrats legislators oppose SAVE America Act voter suppression Rutherford Hutto Matthews",
+        "search: South Carolina Election Commission voter ID legislators op-ed",
+        "search: SC lawmaker newsletter election integrity citizenship voter rolls noncitizen voting bill",
+        "search: South Carolina state senators letter Congress pass SAVE Act",
+        "search: Jordan Pace Freedom Caucus SAVE Act letter Congress South Carolina",
+        "search: South Carolina Freedom Caucus substack election integrity voter ID",
+        "search: SC Daily Gazette Freedom Caucus posts noncitizens voter registration forms lawmakers quoted",
+        "search: H.4295 Gold Standard Elections Act South Carolina sponsors",
+        "search: SC election law 2022 easier to vote harder to cheat lawmakers voter ID absentee",
+        "search: South Carolina lawmakers constitutional amendment only citizens vote 2024 Kimbrell Hembree statement",
+        "search: Washington Stand state lawmakers urge passage SAVE America Act signers South Carolina",
+        "search: South Carolina Black Caucus legislators photo ID SAVE America Act oppose Gilliard Garvin Bamberg"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tom Fernandez\" South Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tom Fernandez Senator South Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:55:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Fernandez\" South Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tom Fernandez\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53451/race/21260/election/1229 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

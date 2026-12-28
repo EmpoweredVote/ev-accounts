@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:36:57.449Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c8d3b7a5dc622bac359a82dab22ca2d9a8ec2d46c2683e9511be189fff222b0",
+          "sha256": "9c8d3b7a5dc622bac359a82dab22ca2d9a8ec2d46c2683e9511be189fff222b0"
+        }
       }
     },
     {
@@ -142,7 +146,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:01.988Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c8d3b7a5dc622bac359a82dab22ca2d9a8ec2d46c2683e9511be189fff222b0",
+          "sha256": "9c8d3b7a5dc622bac359a82dab22ca2d9a8ec2d46c2683e9511be189fff222b0"
+        }
       }
     },
     {
@@ -203,6 +211,30 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-204-2025.enrolled.pdf",
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
+        }
+      }
+    },
+    {
+      "id": "e5599c25f7ea471317d5ee871349ce2fa3df9f10cfca26963727a6f91b1f118b",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Derrick-McCollum-Candidate-Survey-2022.pdf",
+      "date": "2022-03-22",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2022 election, filled in and signed by the candidate. Office sought: Georgia House District 30. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/175af525d940c63f2d0181365c8d58b5b777a9c75c296f78f986189ae9a3d570",
+          "sha256": "175af525d940c63f2d0181365c8d58b5b777a9c75c296f78f986189ae9a3d570"
         }
       }
     }
@@ -277,6 +309,152 @@
       "found": 1,
       "at": "2026-11-12T01:42:01.988Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Derrick McCollum\" Georgia state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Derrick McCollum\" Georgia state representative campaign website issues abortion life reproductive rights; \"Derrick McCollum\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Derrick McCollum\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 1 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Derrick McCollum Representative Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:18:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derrick McCollum\" Georgia state representative oil gas drilling energy production: finished",
+        "4 pages listed, 0 opened, 4 would not open",
+        "blocked: https://ivoterguide.com/candidate/53051/race/11805/election/884",
+        "blocked: https://ivoterguide.com/candidate/53051/race/11805/election/961",
+        "blocked: https://ivoterguide.com/candidate/53051/race/18168/election/939",
+        "blocked: https://ivoterguide.com/candidate/53051/race/20001/election/1226"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Derrick McCollum\" Georgia state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/20001/election/1226 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/20001/election/1103 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/11805/election/961 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/11773/election/681 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/18168/election/939 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53051/race/11805/election/884 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

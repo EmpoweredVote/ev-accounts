@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T20:33:45.790Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3bf2e9df255262d1c6037af06164bddb2ceaf54e3132e399a54d007b78691eff",
+          "sha256": "3bf2e9df255262d1c6037af06164bddb2ceaf54e3132e399a54d007b78691eff"
+        }
       }
     },
     {
@@ -383,7 +387,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:02.228Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fbd5b14425867e0d574fae9127bb1bb3795ab3eea9b65e843ba977d7f931b877",
+          "sha256": "fbd5b14425867e0d574fae9127bb1bb3795ab3eea9b65e843ba977d7f931b877"
+        }
       }
     },
     {
@@ -403,7 +411,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:02.228Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fbd5b14425867e0d574fae9127bb1bb3795ab3eea9b65e843ba977d7f931b877",
+          "sha256": "fbd5b14425867e0d574fae9127bb1bb3795ab3eea9b65e843ba977d7f931b877"
+        }
       }
     },
     {
@@ -565,6 +577,259 @@
           "sha256": "3d00179c8d764ab42677db348f717baa8c6a669f6b7537f0b083c7a30918eab9"
         }
       }
+    },
+    {
+      "id": "1d716b71ca74d5ff45d71e0c38cc22f53d0df9f638cb88aec78332eed42dc6df",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "nay",
+      "motion": "Passage: House Vote #772",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Passage: House Vote #772, 2022-03-25: nay (tally 97–61); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "5c861695c840f61c1788b888e1584d2a33f967b124fed4a5c0e274e8c38ecc62",
+      "kind": "record",
+      "url": "http://www.legis.ga.gov/Legislation/20232024/220877.pdf",
+      "date": "2024-01-08",
+      "date_precision": "day",
+      "passage": "WHEREAS, on January 6, 2021, domestic terrorists attacked the United States capitol to overturn the results of the 2020 presidential election and stop the peaceful transfer of power;",
+      "act": "sponsor",
+      "motion": "Sponsor of GA HR767 (2024): Free and fair elections are foundational to our democratic republic; recognize; commemorate all who died or were injured on January 6th 2021",
+      "note": "The measure they sponsored, dated 2024-01-08; the same text was read once for every signer. It also says: WHEREAS, the Georgia House of Representatives denounces the domestic terrorists for attacking our nation's capitol on January 6, 2021, in an attempt to overturn the 2020 presidential election and stop the peaceful transfer of power; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c0751897dd1fe8296f714b6335f526de1c6e27e33a315679331a8b0e10b534e",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2021/06/07/lawsuit-challenges-local-democrats-state-house-election-in-echo-of-trump-claims/",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "passage": "“She could stop this if she simply acknowledged that she lost this race,” replied Roberts. “I’m not sure what truth she’s looking for, but it sounds like she’s listening to Trump and not the facts.”",
+      "note": "About a lawsuit over this member's own 2020 state House race.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5508c8dfe9dc465617f43e3a95cfe25b45a87246e17b05c2bdb8fa4245a32ce4",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2021/06/07/lawsuit-challenges-local-democrats-state-house-election-in-echo-of-trump-claims/",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "passage": "“And I believe this is part of the national movement by these Trump allies, whatever you want to call them — ‘Big Lie’ bullies is my latest word for them,” she said. “…I feel like we’ve gone down this rabbit hole and we just can’t get out and everything just gets more bizarre. And the really scary part to me is there just is no respect for the rule of law anymore among lawyers, among politicians.”",
+      "note": "Same interview.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22f0ec80f39f961f116bd63ba5c89d8df26a8526a5f567f721f296d87e84ab0c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "nay",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: nay (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
+    },
+    {
+      "id": "d7e58eaba401fd3336fd331d38a216f04515d636bacf8d572c6263407df39c6d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70719",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-598-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-598-2025 (LegiScan sponsor list): Reproductive Freedom Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-598-2025/GA-HB-598-2025.introduced.txt",
+          "sha256": "90bf30844a12b9c6ac2b7f1361f998a80363ce614a57c6b66d294048b30f5590"
+        }
+      }
+    },
+    {
+      "id": "5ad8ea25a96eb6bc6307d0e1b971865089c3d6ddcd59eb8d80a906bb42310688",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63636",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-75-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-75-2023 (LegiScan sponsor list): Reproductive Freedom Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-75-2023/GA-HB-75-2023.introduced.txt",
+          "sha256": "e7694361e7d4e6a7cf311245b2e1c3c5f45f09ebe515e99dd9a3b0ad7f0b787d"
+        }
+      }
+    },
+    {
+      "id": "b5e7b5be99dc7a501908349966c0cd04f2b5352eab5c5030275635949dc714d4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/65481",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-795-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-795-2023 (LegiScan sponsor list): Crimes and offenses; criminal abortion; immaculate conception clause; enact.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-795-2023/GA-HB-795-2023.introduced.txt",
+          "sha256": "6937364286e58926c3c64513576e0ea4422375df4269ddd576d44e3c556c08b1"
+        }
+      }
+    },
+    {
+      "id": "2eb2e4a0a5873687d25e4eefa0a572895567cfc2b5d10a938d3d24210aa4fcbc",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/66207",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HR-836-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HR-836-2023 (LegiScan sponsor list): Reproductive freedom; provide that every individual has the right and such right shall not be denied by a state interest - CA.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HR-836-2023/GA-HR-836-2023.introduced.txt",
+          "sha256": "54d724d75316bda5207685216d0ec21e081f82497b13fb503ab9dcfdae919592"
+        }
+      }
+    },
+    {
+      "id": "4ae0d93b96c1238beffab93a1a7d168994b6a694ec7203c6c989b4404e5f82d3",
+      "kind": "record",
+      "url": "https://s3.documentcloud.org/documents/23808781/final_-call-for-special-legislative-session-to-consider-gun-safety-legislation-284-1.pdf",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "We request a special legislative session to consider the following bills: 1) HB 44 - Universal Background Check Act - Requires that everyone who acquires a gun, including through private gun sales and transfers, undergoes a background check. 2) HB 135 and 161 - Safe Storage - HB 135 establishes that failure to secure a firearm that is subsequently accessed by a minor and publicly displayed or used for a threat of violence, or accessed by anyone and used for a crime, or to cause injury or death shall be a misdemeanor. HB 161 requires that any firearm that might be accessed by a minor be safely secured. 3) HB 584 - Georgia Red Flag Protective Order Act - Permits state courts to order the temporary removal of firearms from a person they believe may present an imminent danger to themselves or others. ... These common sense measures are proven policy solutions to curb gun violence.",
+      "act": "signed",
+      "motion": "Signed: letter of 71 Georgia House members to the governor, the House speaker and the lieutenant governor, May 10, 2023, \"Call for special legislative session to address gun safety legislation\"",
+      "note": "Letter printed in full with the names of 71 House members on page 4; this person is listed there as \"Rep. Shea Roberts, HD 52\". The letter asks for a special session and a special committee that would hear testimony \"and vote on these proposals\"; the three dots in the passage stand for footnotes between two pages. The same letter is stored for every signer on file. Opened by Claude in a browser with a person present on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "background checks for every gun buyer, private sales included",
+        "safe storage of guns",
+        "red flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 54",
+        "fetched_at": "2026-12-26T22:52:22Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/03-georgia-letter.pdf",
+          "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
+        }
+      }
     }
   ],
   "searches": [
@@ -630,6 +895,145 @@
       "found": 6,
       "at": "2026-11-12T01:42:02.228Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.222Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://roughdraftatlanta.com/2021/06/07/lawsuit-challenges-local-democrats-state-house-election-in-echo-of-trump-claims/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:39:12.301Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shea Roberts\" Georgia state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shea Roberts\" Georgia state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/55289/race/11817/election/961"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shea Roberts\" Georgia state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/55289/race/20023/election/1226 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55289/race/11817/election/796 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55289/race/11817/election/961 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

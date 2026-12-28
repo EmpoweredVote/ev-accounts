@@ -2,7 +2,9 @@
  * stage5Roster.ts — who Stage 5 researches for one topic (season-topic-prep, design §4 and §5 step 1).
  *
  * Everyone in scope, one row per person: sitting officials at the levels the topic is asked at
- * (`inform.compass_topic_roles`), plus active candidates in upcoming races at those levels. A person who
+ * (`inform.compass_topic_roles`), plus active candidates in upcoming races at those levels, plus the winners of
+ * the last general election who do not sit yet: after election day they are no longer live candidates, and until they
+ * take office they hold no seat, so both lists missed them (333 people on border-security, 2026-12-27). A person who
  * holds two offices, or who sits and also runs, is ONE row (office_current_holder is politician-rooted
  * here and fans out, so the highest-level office is chosen in code). Nothing is dropped silently: an
  * active candidate with no politician record, an office whose level is unknown, and a level the topic is
@@ -15,7 +17,7 @@
  * candidates loaded, says nothing. `unknown` gets the full search, so the error falls on the safe side.
  * Read-only.
  */
-import { levelForDistrict, type Level } from '../../src/lib/topicApplicability.js';
+import { levelForDistrict, type Level, rolesForSeason, type TopicRoleRow } from '../../src/lib/topicApplicability.js';
 
 type Query = (sql: string, params?: unknown[]) => Promise<{ rows: any[] }>;
 
@@ -33,7 +35,7 @@ export type RosterRow = {
   office?: string;
 };
 
-export type RosterGap = { kind: 'candidate-no-politician' | 'no-level' | 'level-out-of-scope'; id: string; note: string };
+export type RosterGap = { kind: 'candidate-no-politician' | 'winner-no-politician' | 'winner-inactive' | 'no-level' | 'level-out-of-scope'; id: string; note: string };
 
 const LEVEL_RANK: Record<Level, number> = { federal: 5, state: 4, judicial: 3, local: 2, school: 1 };
 const LEVELS: Level[] = ['federal', 'state', 'judicial', 'local', 'school'];
@@ -62,7 +64,8 @@ export async function loadRoster(
       WHERE t.topic_key = $1`,
     [topicKey],
   );
-  const asked = new Set<string>(roles.rows.map((r) => r.role_scope));
+  // Stage 5 prepares the draft season, so a level that joins when it opens is researched now.
+  const asked = new Set<string>(rolesForSeason(topicKey, roles.rows as TopicRoleRow[], 'draft').map((r) => r.role_scope));
 
   const officeCols = `o.id::text AS office_id, o.chamber_id::text AS chamber_id, d.district_type, d.is_judicial,
             d.label AS district_label, ARRAY[o.title, c.name] AS office_labels, upper(d.state) AS state`;
@@ -90,6 +93,22 @@ export async function loadRoster(
       WHERE rc.candidate_status = 'active' AND essentials.is_live_candidate(rc.candidate_status, rc.result)
         AND e.election_date >= $1::date AND e.election_date < $2::date`,
     [asOf, before],
+  );
+  // Winners not seated yet. 120 days covers a November election until the last January and February oaths; a primary
+  // win is not a seat.
+  const winners = await q(
+    `-- stage5:winners
+     SELECT rc.id::text AS candidate_id, rc.politician_id::text AS politician_id, coalesce(p.full_name, rc.full_name) AS full_name,
+            p.is_active AS active, r.id::text AS race_id, ${officeCols}
+       FROM essentials.race_candidates rc
+       JOIN essentials.races r ON r.id = rc.race_id
+       JOIN essentials.elections e ON e.id = r.election_id
+       LEFT JOIN essentials.politicians p ON p.id = rc.politician_id
+       LEFT JOIN essentials.offices o ON o.id = r.office_id
+       ${officeJoins}
+      WHERE rc.result = 'won' AND e.election_type <> 'primary'
+        AND e.election_date < $1::date AND e.election_date >= $1::date - 120`,
+    [asOf],
   );
   const upcoming = await q(
     `-- stage5:upcoming
@@ -145,10 +164,31 @@ export async function loadRoster(
     });
   }
 
+  const won = new Map<string, Set<string>>();
+  for (const r of winners.rows) {
+    if (!r.politician_id) {
+      onGap({ kind: 'winner-no-politician', id: r.candidate_id, note: `${r.full_name}: won race ${r.race_id}, no politician record (a re-elected official may be here under the same name)` });
+      continue;
+    }
+    if (won.has(r.politician_id)) { won.get(r.politician_id)!.add(r.race_id); continue; }
+    if (byPerson.has(r.politician_id)) continue;
+    if (r.active === false) {
+      onGap({ kind: 'winner-inactive', id: r.politician_id, note: `${r.full_name}: won race ${r.race_id}, but the record is inactive; look for a second record of the same person` });
+      continue;
+    }
+    const level = place(r.politician_id, r.full_name, r);
+    if (!level) continue;
+    won.set(r.politician_id, new Set([r.race_id]));
+    byPerson.set(r.politician_id, {
+      politician_id: r.politician_id, full_name: r.full_name, office_id: r.office_id, level, state: r.state || null,
+      scope: 'candidate', leaving: 'no', race_ids: [], office: titleOf(r), _rank: LEVEL_RANK[level],
+    });
+  }
+
   const out: RosterRow[] = [];
   for (const row of byPerson.values()) {
     const runs = candidacies.get(row.politician_id) ?? [];
-    row.race_ids = [...new Set(runs.map((c) => c.race_id))].sort();
+    row.race_ids = [...new Set([...runs.map((c) => c.race_id), ...(won.get(row.politician_id) ?? [])])].sort();
     if (row.scope === 'sitting') {
       if (runs.length) row.scope = 'both';
       if (runs.length) row.leaving = 'no';
@@ -190,6 +230,31 @@ export function parseRosterTsv(text: string): RosterRow[] {
       ...(withOffice ? { office: office ?? '' } : {}),
     };
   });
+}
+
+/** Fill blank `office` titles from the offices table by office_id (title, else chamber name), for a roster built before
+ *  the column existed or one whose titles were added by hand. Nothing else changes: same rows, same order. Returns the
+ *  new text, how many it filled, and how many stay blank (no office_id, or an office with no title or chamber). */
+export async function fillOfficeTitles(q: Query, text: string): Promise<{ text: string; filled: number; blank: number }> {
+  const rows = parseRosterTsv(text);
+  const want = [...new Set(rows.filter((r) => !r.office?.trim() && r.office_id).map((r) => r.office_id!))];
+  if (!want.length && rows.every((r) => r.office?.trim())) return { text, filled: 0, blank: 0 };
+  const titles = new Map<string, string>();
+  if (want.length) {
+    const res = await q(`-- stage5:office-titles
+      SELECT o.id::text AS office_id, ARRAY[o.title, c.name] AS office_labels
+        FROM essentials.offices o LEFT JOIN essentials.chambers c ON c.id = o.chamber_id
+       WHERE o.id = ANY($1::uuid[])`, [want]);
+    for (const r of res.rows) titles.set(r.office_id, titleOf(r));
+  }
+  let filled = 0;
+  for (const r of rows) {
+    if (r.office?.trim()) continue;
+    const t = r.office_id ? titles.get(r.office_id) ?? '' : '';
+    r.office = t;
+    if (t) filled += 1;
+  }
+  return { text: formatRosterTsv(rows), filled, blank: rows.filter((r) => !r.office?.trim()).length };
 }
 
 export function rosterCounts(rows: RosterRow[]) {

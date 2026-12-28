@@ -198,6 +198,137 @@
           "sha256": "41b0d81a8aceeffd3d45f4c047675629a13bd0bf639014307bdf0a372f278044"
         }
       }
+    },
+    {
+      "id": "dabb77560f56e906d7b76f399cd9190a4073b0fe3fd4940c9d00b4861ed427d6",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB3005&year=2026&code=R&style=new",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-3005-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-15, sponsor list on file",
+      "note": "prime sponsor of MO-HB-3005-2026 (introduced 2026-01-15, sponsor list on file): HB 3005 (2026 Missouri Regular Session): Establishes provisions relating to the reconsideration of materials in a public library or public school library.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:43.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-HB3005-2026",
+          "sha256": "8fa442bc6d9319f23ffa096ab53cbe2632aa6f5e24eee46aaa162fa5d4df3e2e"
+        }
+      }
+    },
+    {
+      "id": "198dce7d5f0d90c271ac732e3ba32928a2604e4ab2c933e1cf31f456ff7324c3",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1146&year=2025&code=R&style=new",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1146-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-30, sponsor list on file",
+      "note": "prime sponsor of MO-HB-1146-2025 (introduced 2025-01-30, sponsor list on file): HB 1146 (2025 Missouri Regular Session): Establishes provisions relating to the reconsideration of materials in a public library or public school library.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:28.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-HB1146-2025",
+          "sha256": "31fc7633c0dd597695797401af42ec73e6c9cde82d698d22b0db663782757837"
+        }
+      }
+    },
+    {
+      "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: yea (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bd363778a4a71935e69ff7706cd3ee2e63b18ef31aec8e03b85cc10eeb2c542",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: yea (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -251,6 +382,79 @@
       "found": 1,
       "at": "2026-11-04T14:14:55.224Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Doyle Justus\" Missouri state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Doyle Justus\" Missouri state representative campaign website issues abortion life reproductive rights; \"Doyle Justus\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Doyle Justus\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 1 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Doyle Justus Representative Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:49:12.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Doyle Justus\" Missouri state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/69760/race/12020/election/977"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Doyle Justus\" Missouri state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/69760/race/12020/election/977 (closed to us)",
+        "blocked: https://www.ky3.com/2026/09/25/show-me-state-politics-missouri-voters-deciding-new-ballot-issues-judge-hears-case-over-book-bans-schools/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/69760/race/12020/election/900 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

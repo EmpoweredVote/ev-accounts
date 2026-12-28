@@ -1,0 +1,133 @@
+{
+  "politician_id": "b8d4f904-23c8-4baa-8426-fbc44aafdf88",
+  "findings": [
+    {
+      "id": "37d43a9226b59f308ced5d9e49df7acf809b2d45fb23ffdf11d34209190a83fc",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-03-29/meet-the-democrats-running-for-monroe-county-sheriff",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "“We have a tremendous issue with the mentally ill,” he said. “There’s no way that now we could know if a person who has a weapon is mentally ill or not, and that’s serious for us.”",
+      "note": "Sheriff candidate forum remarks on HEA 1296 removing handgun permit checks",
+      "subjects": [
+        "permitless carry",
+        "carry permits",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/33ed2e08342dc6e335b1dd3d74c6b9c0b28e213138855f06beed0b5a4d996a1f",
+          "sha256": "33ed2e08342dc6e335b1dd3d74c6b9c0b28e213138855f06beed0b5a4d996a1f"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Monroe County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commissioners",
+        "search: Monroe County Indiana election board Senate Bill 10 student ID lawsuit Julie Thomas Jody Madeira Ruben Marte statement"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ruben Marte\" Monroe County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ruben Marte\" Monroe County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ruben Marte\" Monroe County Sheriff Indiana campaign website issues abortion life reproductive rights; \"Ruben Marte\" Monroe County Sheriff Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Ruben Marte\" Monroe County Sheriff Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 14 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ruben D Marte Sheriff Monroe County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T15:07:48.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ruben Marte\" Monroe County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ruben Marte\" Monroe County Indiana candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

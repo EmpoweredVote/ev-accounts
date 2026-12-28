@@ -1,0 +1,19 @@
+# OR-HB-4145-2026 | prior law | sections 10 and 13, chapter 1, Oregon Laws 2023 (Ballot Measure 114 (2022)), as amended by sections 6 and 7, chapter 594, Oregon Laws 2025 | as of 2026-02-25 (first counted act, House passage)
+# source 1: Oregon Laws 2025, chapter 594 (SB 243), sections 6 and 7; Approved by the Governor July 24, 2025; Filed in the office of Secretary of State July 28, 2025; Effective date September 26, 2025 (official session law, Oregon Legislative Counsel) | official https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0594.pdf | saved copy .planning/research/s3-prep-gun-policy/stage5/prior-law/raw/or-laws2025-ch594.pdf | sha256 d974565465bf6aeaad72348df23c5a4266530ecab5f03518283af7058089cbb2 | fetched 2026-12-18 with curl
+# dating: the bill itself amends these two sections "as amended by section 6 [and 7], chapter 594, Oregon Laws 2025", so chapter 594 holds the words in force when the 2026 session met.
+# check: the resulting words (below) compared word for word (script, token comparison) with the words the bill shows as existing law (the plain-text copy of its official PDF, .planning/research/s3-prep-gun-policy/stage5/legiscan/texts/OR-HB-4145-2026.enrolled.txt, with the [- deleted -] words kept): section 10 1.000 (tamper "amendments" -> 0.974), section 13 1.000 (tamper "large-capacity" -> 0.966). A one-word change lowered both scores (asserted).
+# saved 2026-12-18 under ruling gun-policy.s5-unshown-change-prior-law (bill-readers chunk W1-C3 round 2). Official sources only (owner rule 2026-12-18). Chapter 594 prints the words it deleted in [brackets] and its new words in bold, which the text layer does not keep; the resulting words drop the bracketed words and keep the rest. Line-end hyphens joined where the text layer joins them.
+
+Oregon Laws 2025, chapter 594, sections 6 and 7, as printed ([brackets] = words deleted in 2025):
+
+SECTION 6. Section 10, chapter 1, Oregon Laws 2023, is amended to read: Sec. 10. ORS 166.503, 166.505 and 166.508 and the amendments to ORS 166.412, 166.435, 166.436 and 166.438 by sections [3] 6 to 9, [of this 2022 Act] chapter 1, Oregon Laws 2023, apply to firearm transfers conducted on or after [the effective date of this 2022 Act] March 15, 2026.
+
+SECTION 7. Section 13, chapter 1, Oregon Laws 2023, is amended to read: Sec. 13. The provisions of [this 2022 Act] ORS 166.355 apply to [all actions taken on or after the effective date of this 2022 Act, unless expressly stated otherwise herein. This 2022 Act may be known and cited as the Reduction of Gun Violence Act] the manufacture, importation, possession, use, purchase, sale or transfer of a large-capacity magazine occurring on or after March 15, 2026.
+
+The resulting words in force before the bill (section 10 and section 13, chapter 1, Oregon Laws 2023, as amended in 2025):
+
+Sec. 10. ORS 166.503, 166.505 and 166.508 and the amendments to ORS 166.412, 166.435, 166.436 and 166.438 by sections 6 to 9, chapter 1, Oregon Laws 2023, apply to firearm transfers conducted on or after March 15, 2026.
+
+Sec. 13. The provisions of ORS 166.355 apply to the manufacture, importation, possession, use, purchase, sale or transfer of a large-capacity magazine occurring on or after March 15, 2026.
+
+What the bill changes: sections 1 and 2 replace "March 15, 2026" in each of these two sections with "January 1, 2028", so the permit-to-purchase rules (ORS 166.503, 166.505, 166.508 and the Ballot Measure 114 amendments to ORS 166.412, 166.435, 166.436 and 166.438) and the large-capacity magazine rule (ORS 166.355) start on the later date.

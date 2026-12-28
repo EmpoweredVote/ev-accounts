@@ -155,6 +155,456 @@
         "fetched_at": "2026-12-03T00:27:04.952Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "1dc88d69588713d3e5abe2cc6f88adf18c630e9e4ca24d82a8134e7d8d8ad338",
+      "kind": "own-words",
+      "url": "https://www.factcheck.org/2026/10/alaska-ad-missing-context-in-attacking-peltolas-border-votes/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "Currently, fentanyl flows across it and all the way up to Alaska, where it continues to tear families and communities apart. We must take real action to address our ongoing border crisis – that’s why I voted to pass this measure and stop cartels in their tracks.",
+      "note": "Press release on her 2024 vote for the End the Border Catastrophe Act, as quoted by the page.",
+      "subjects": [
+        "border security",
+        "H.R. 2"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bedc02165b65e1eb26814f9d06c3b28220b35a8b6618d0e105aaffaefbebaf57",
+          "sha256": "bedc02165b65e1eb26814f9d06c3b28220b35a8b6618d0e105aaffaefbebaf57"
+        }
+      }
+    },
+    {
+      "id": "e9713ca1c130582fe71c17653a1a711ed51d34a0098280342a8ac9ef5440d6f3",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-golden-peltola-gonzalez-davis-call-on-biden-and-congress-to-take-immediate-action-on-border-security",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "passage": "Our national security interests don’t stop at our physical borders. That is why we voted to send more weapons to Ukraine for its fight against Russia. The lesson of Pearl Harbor must not be forgotten: appeasement invites aggression against us. As Speaker Johnson stated last week, we would rather send ‘bullets than American boys.’ Beyond defending our allies, we strongly agree with the National Border Patrol Council that Congress and the President must act and bring order to the Southern border. That is why we also voted for H.R. 3602 on Saturday, and why we all voted last month for $19.6 billion for Border Patrol so that it could ramp up its efforts to secure the border. We are also calling today on President Biden to use the authority given the executive by Congress to immediately reimplement 8 U.S.C. § 1225(b)(2)(C) and we are calling today on leaders in both the House and Senate to pass legislation to give Border Patrol back the expulsion authority that expired last year.”",
+      "note": "Joint statement of five members. Fact on the law named: 8 U.S.C. 1225(b)(2)(C) lets officers send people who arrive by land back to Mexico or Canada until their hearing.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/84d39200f3dd7e4bbfa34043bb261f56bc834cf9241e11f619e17ee0a308568c",
+          "sha256": "84d39200f3dd7e4bbfa34043bb261f56bc834cf9241e11f619e17ee0a308568c"
+        }
+      }
+    },
+    {
+      "id": "9e6077a4a584d722cac0ba7224cff41e1a93e052de0652f9e6b75a05ca0d399d",
+      "kind": "own-words",
+      "url": "https://dondavis.house.gov/media/press-releases/representatives-don-davis-gluesenkamp-perez-golden-peltola-bidens-overdue",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "This order is an overdue step, but our Southern Border is still not secure. We’ve long demanded President Biden change course and empower the Border Patrol, and he’s finally acting and listening to the law enforcement agents in the field, like we’ve been telling him to do. But make no mistake: this job is far from over for the President and Congress. To that end, in addition to his action today, President Biden needs to use the authority given to the executive by Congress to immediately reimplement 8 U.S.C. § 1225(b)(2)(C), and we are again calling on leaders in both the House and Senate to pass legislation to give the Border Patrol back the expulsion authority that expired last year. Border security must be the top national security priority for President Biden. The President needs to do all he can to restore operational control of our Southern Border, and stop drug cartels from trafficking fentanyl into communities across America.”",
+      "note": "Joint statement of four members. Fact on the law named: 8 U.S.C. 1225(b)(2)(C) lets officers send people who arrive by land back to Mexico or Canada until their hearing.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/58348c676018e27b7715fcf19289278fead3b847af153df4cd9dcc26a352ac64",
+          "sha256": "58348c676018e27b7715fcf19289278fead3b847af153df4cd9dcc26a352ac64"
+        }
+      }
+    },
+    {
+      "id": "f8925096e41f93b6f6d2493de6dd0f785daff0e58515fe809f7b100809847956",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-05",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-05-05): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "95074704fcd57b1a79f253d9320d3b43cf2d7e9e642cad6126075f6fccef22e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3599",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3599-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-08",
+      "note": "co sponsor of US-HR-3599-2023 (cosponsor 2024-05-08): HR 3599 (118th Congress): DIGNIDAD (Dignity) Act of 2023.",
+      "subjects": [
+        "Has asylum officers decide claims, with only complex or uncertain cases going to a judge",
+        "Sends people denied by officers to fast-track removal",
+        "Sets up asylum pre-screening centers in the Western Hemisphere"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3599ih.xml",
+          "sha256": "1f9f71b5cbf6a4b9866d75100c4a357d7c9abc33fdd0a7da246e69391d0da14e"
+        }
+      }
+    },
+    {
+      "id": "af8ea43d42edc51d22b5dc8ae04b26158f975e46c23bd4fcbdd674a43a9e725f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 (Secure the Border Act of 2023)",
+      "note": "She voted no on House passage of H.R. 2, a border bill that included asylum limits; the clerk's roll call lists Lee (PA) as Nay. The bill's asylum provisions were not re-read by me.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "asylum bar for illegal crossing or transit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:23:19.939Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2c2576e46403cae6c3b11b4b5a4f521ad70406a9e3088d9b52fffa90234486b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "motion": "On Motion to Suspend the Rules and Pass, as Amended, End the Border Catastrophe Act",
+      "note": "Voted yes on the End the Border Catastrophe Act as amended. The amended text (Congressional Record, April 19, 2024) has a border wall and staffing division and an asylum title with a safe third country rule, credible fear interview changes, and asylum fees.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T23:30:20.085Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "39d938b6dcfe0a23aece45e774e8248d8fb7d063c3755262bc926a9bb32cfaf0",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/dem-senate-hopeful-vows-unleash-alaska-oil-her-record-tells-different-story",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support oil and gas development. Alaska needs energy, and we have a wealth of resources that could be developed. However, the unintended consequences of this bill are too significant to allow it to pass.",
+      "note": "Her letter to House Democrats quoted by Fox News, as U.S. representative, on Alaska's Right to Produce Act. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "Alaska drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eed2197628df9bf3875d91a52f3c9712025997ca406a83a07685acf1278e7e67",
+          "sha256": "eed2197628df9bf3875d91a52f3c9712025997ca406a83a07685acf1278e7e67"
+        }
+      }
+    },
+    {
+      "id": "f12249f8a5e9c8e02cf8d83a20720c8c107da2b66ed733ae930bbf6817a9c980",
+      "kind": "own-words",
+      "url": "https://www.adn.com/alaska-journal/news/2026/05/22/in-alaskas-us-senate-race-peltola-and-sullivan-support-most-big-resource-development-projects/",
+      "date": "2026-05-22",
+      "date_precision": "day",
+      "passage": "That’s why I took on my own party to secure the Willow project after years of delays and why I was proud to introduce legislation to open ANWR and NPRA for oil development, with input from Alaska’s fishermen,”",
+      "note": "Her statement quoted by Alaska Journal of Commerce, as Senate candidate, on Willow, ANWR and NPR-A.",
+      "subjects": [
+        "Willow project",
+        "ANWR",
+        "NPR-A"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/43d489bf92d27904bab3122eb6c91b7aa5b08e77b6f460886107516ed7c920db",
+          "sha256": "43d489bf92d27904bab3122eb6c91b7aa5b08e77b6f460886107516ed7c920db"
+        }
+      }
+    },
+    {
+      "id": "447c4cbdf847d76122a5029496742d3458f4706ccfc02ed6b0eb9a6f68a97b7f",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/2024-05-02/peltola-reverts-to-pro-fish-stance-with-a-new-anti-pebble-mine-bill-and-a-surprise-vote-on-alaska-drilling",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "I still support the bill's intent,",
+      "note": "Alaska Public Media, as U.S. representative, said before voting present on Alaska's Right to Produce Act.",
+      "subjects": [
+        "Alaska drilling",
+        "ANWR"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/36a89aebd121370d7ec9eb0b7c3f0a65fc2639fea4c03cf2abcb317b39212585",
+          "sha256": "36a89aebd121370d7ec9eb0b7c3f0a65fc2639fea4c03cf2abcb317b39212585"
+        }
+      }
+    },
+    {
+      "id": "4ab19e0c5c791e6683c11019ccb0c1eb2c4ec70d84915b0d41a38351c26b32e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/14/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-14-2023",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62ae19fb21da16ecdd5c21986a68bfb1d905bfcdef4e3cca942393c15b3bf38d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-08",
+      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-08): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "5197f1af823c41d815167b864df35226cc915b937aea46224ece1cdd68c9f85b",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/2022/07/07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "There is no question that Joe Biden won the 2020 presidential election fair and square.",
+      "note": "Written answer as a candidate for the U.S. House to Alaska Public Media, which asked every candidate: Did Joe Biden win the 2020 presidential election fair and square?",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.332Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/56c7da3321b1cc018f2fff6602b443bdcc8be240ac69efc783b04ba06f97fddb",
+          "sha256": "56c7da3321b1cc018f2fff6602b443bdcc8be240ac69efc783b04ba06f97fddb"
+        }
+      }
+    },
+    {
+      "id": "158d0ed50dd797aeda12b0ec1e0b1c4c49860d7533955ed79f57b79095f1c7ed",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/sessiondaily/Story/17826",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "passage": "In our state, our ranked-choice system allowed me to run a positive campaign and focus on issues that voters care about. In order to win, I could not afford to alienate or ignore supporters of my opponents, as their second- and third-choice votes were critical in deciding who won.",
+      "note": "Testimony as a member of the U.S. House to a Minnesota House committee, for a bill (HF 2486) to let more local governments adopt ranked-choice voting, printed by Session Daily of the Minnesota House. \"Our state\" is Alaska, which uses it in general elections for state and federal offices.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ff0fb6a5b528f1825ec1ddd06e73079fd5fcbb311e4c54cf884f0d0924dcdf53",
+          "sha256": "ff0fb6a5b528f1825ec1ddd06e73079fd5fcbb311e4c54cf884f0d0924dcdf53"
+        }
+      }
+    },
+    {
+      "id": "537726171d6334482d2fc8280f3abc9188f1c265329261d810f5742d2472640e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/sessiondaily/Story/17826",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "passage": "Ranked-choice voting rewards candidates that can build broad coalitions of voters and bring people together,",
+      "note": "Same testimony.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ff0fb6a5b528f1825ec1ddd06e73079fd5fcbb311e4c54cf884f0d0924dcdf53",
+          "sha256": "ff0fb6a5b528f1825ec1ddd06e73079fd5fcbb311e4c54cf884f0d0924dcdf53"
+        }
+      }
+    },
+    {
+      "id": "ec8498428b3350ae3ea382fd0c3a6c9eb6cfae03eb59b82b2fee3589aae1506a",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/news/3-house-candidates-debate-in-juneau",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I think that’s because I’m not a very partisan person, and I think what the primaries do is get people on the very far ends of the political spectrum and what we end up with is a group of legislators that cannot come together at the table,",
+      "note": "Candidate debate in Juneau for the U.S. House. The paper says the candidate was \"very hopeful about the outcome of ranked choice voting\" and then prints these words as the reason.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f34e43aff9f1ec36068bdb32ef6483a65530736c8a2f4547071654ce4b5be5e7",
+          "sha256": "f34e43aff9f1ec36068bdb32ef6483a65530736c8a2f4547071654ce4b5be5e7"
+        }
+      }
+    },
+    {
+      "id": "ba31d534ea722c0a5aa57d39f583daa235ef85b479763bce1ac9c349f6e9ca04",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/news/3-house-candidates-debate-in-juneau",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "very hopeful about the outcome of ranked choice voting.",
+      "note": "Same debate, just before those words, as the paper quotes them.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f34e43aff9f1ec36068bdb32ef6483a65530736c8a2f4547071654ce4b5be5e7",
+          "sha256": "f34e43aff9f1ec36068bdb32ef6483a65530736c8a2f4547071654ce4b5be5e7"
+        }
+      }
     }
   ],
   "searches": [
@@ -183,6 +633,151 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:27:04.952Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 30 pages listed, 17 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 7 passages kept"
+      ],
+      "found": 7,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mary Peltola\" Alaska U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mary Peltola\" Alaska U.S. Senate official campaign website issues priorities",
+        "search: \"Mary Peltola\" Alaska U.S. Senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mary Peltola\" Alaska U.S. Senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://marypeltola.com",
+        "https://alaskabeacon.com/voter-guides/contests/2026-u-s-senate/",
+        "https://elections.alaska.gov/doc/oep/2026/PELTOLA,%20MARY_US%20Sen_Eng_06.29.26-PWeb",
+        "https://elections.alaska.gov/doc/oep/2026/PELTOLA,MARY_US%20Sen_Eng_v1.pdf",
+        "https://political.org/2026/10/31/dozens-of-democrats-who-endorsed-mary-peltola-decline-to-address-alleged-second-dan-sullivan-ballot-effort-in-alaska-senate-race/",
+        "https://pbs.org/newshour/politics/peltola-denies-knowing-about-alaska-spoiler-candidate-as-justice-department-escalates-investigation",
+        "https://ballotpedia.org/Mary_Peltola",
+        "https://emilyslist.org/candidate/mary-peltola/",
+        "https://www.pbs.org/newshour/politics/democrat-mary-peltola-barrier-breaking-ex-alaska-congresswoman-is-challenging-republican-dan-sullivan",
+        "https://www.yahoo.com/news/articles/ex-alaska-democratic-representative-launches-165703137.html",
+        "https://alaskabeacon.com/?p=30694",
+        "https://www.pbs.org/newshour/politics/dan-sullivan-another-dan-sullivan-and-an-ex-congresswoman-face-off-in-alaskas-u-s-senate-primary",
+        "https://marypeltola.com/",
+        "https://marypeltola.com/priorities/",
+        "https://marypeltola.com/priorities/affordability/",
+        "https://marypeltola.com/priorities/fixing-the-rigged-system/",
+        "https://marypeltola.com/priorities/fisheries/",
+        "https://marypeltola.com/priorities/energy/",
+        "https://marypeltola.com/priorities/veterans/",
+        "https://marypeltola.com/newsletter/",
+        "https://marypeltola.com/press/",
+        "https://marypeltola.com/press/releases/",
+        "https://marypeltola.com/press/peltola-campaign-statement-on-recent-ballot-drop-marys-continued-path-to-victory/",
+        "https://marypeltola.com/press/photos-mary-peltola-casts-her-ballot-joins-get-out-the-vote-efforts-in-anchorage/",
+        "https://marypeltola.com/press/mary-peltola-heads-into-election-day-with-grassroots-momentum-powering-alaska-first-campaign/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.332Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.858Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Peltola\" Alaska U.S. Senate school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.adn.com/politics/2023/03/20/peltola-travels-to-minnesota-to-advocate-for-ranked-choice-voting/ Peltola testifies on behalf of Oregon and Minnesota ranked choice voting initiatives (the site asks our tools to stay out)",
+        "blocked: https://thehill.com/homenews/campaign/3624697-peltola-defends-ranked-choice-voting-after-defeating-palin-in-alaska/ Peltola defends ranked choice voting after defeating Palin in Alaska (the site asks our tools to stay out)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.191Z",
       "by": "source-collector"
     }
   ]

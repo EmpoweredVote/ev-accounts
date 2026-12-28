@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:14:33.868Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4",
+          "sha256": "e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4"
+        }
       }
     },
     {
@@ -39,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:14:33.868Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4",
+          "sha256": "e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4"
+        }
       }
     },
     {
@@ -60,7 +68,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:14:33.868Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4",
+          "sha256": "e890e90cb797c6042700836a2d133a174bc8cae58c7d2af0440407e0802756d4"
+        }
       }
     },
     {
@@ -269,6 +281,113 @@
           "sha256": "65a5f4847629a43127721168bc31890a6fd60f0aefae6ac528a3cd698d73d35e"
         }
       }
+    },
+    {
+      "id": "92bc64dde28ae50f7fed56840f0f41ca6867472d1597bdf642bc0325c6a87b1e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "nay",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: nay (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "c46c67d697ba3ddc6eef4fe39e3d0cd8a6cbf91d9308b38200b02d83d0d781a9",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb347",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-347-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-347-2025 (LegiScan sponsor list): Providing for the leasing of subsurface rights on State forest and park property for oil and natural gas development; establishing a restricted account within the Oil and Gas Lease Fund; making an appropriation; and abrogating an executive order and other orders and administrative policies..",
+      "subjects": [
+        "Cancels the executive order and other policies that conflict with leasing under state forests and parks",
+        "Creates a program to lease oil and gas rights under state forest and park land, drilled from outside sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:50:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-347-2025.introduced.txt",
+          "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
+        }
+      }
+    },
+    {
+      "id": "b13975df2815f4230d1807e924190269458fd67718db41d0cd6559ab0eff3b16",
+      "kind": "own-words",
+      "url": "https://www.repbanta.com/News/31697/Latest-News/Banta-Takes-Oath-to-Serve-the-People-of-the-4th-Legislative-District-",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In addition to eliminating the overbearing restrictions and regulations that make it essentially impossible to do business or create jobs here, we must effectively maximize energy independence and safely ramp up domestic energy production across the Commonwealth to fuel our economy like never before.",
+      "note": "Quoted in their office's news release on taking the oath, about energy production in Pennsylvania, as state representative.",
+      "subjects": [
+        "energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/79fc44d3c123109345ecbb392e5f536fb8a51541eb1128ef77bce8a51caaf98b",
+          "sha256": "79fc44d3c123109345ecbb392e5f536fb8a51541eb1128ef77bce8a51caaf98b"
+        }
+      }
+    },
+    {
+      "id": "82a9e7db4c00a3dc756bd34d8fe26bd586a5bc0a1d133027bd7fce9782ca9b63",
+      "kind": "record",
+      "url": "http://www.pahousegopnews.com/AttachedFiles/Letter%20to%20Governor%20Shapiro..pdf",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "We write to urge you to join several other governors in offering vital support to the efforts undertaken by the state of Texas to secure the southern border of the United States. […] Consequently, we urge you to send much-needed personnel and resources to combat the historic rise in illegal immigration in Texas.",
+      "act": "signed",
+      "motion": "Letter of Pennsylvania state House members to the governor on Texas and the southern border",
+      "note": "ACT: signed. Printed among the signers, with the same House district. The letter has no printed date: the date is the day the file was made, and a news report of 2024-02-05 describes the letter. A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5b4f50162bf1f1499e2db63b8478a55f88e12d7c836fa495b01ab4e707532543",
+          "sha256": "5b4f50162bf1f1499e2db63b8478a55f88e12d7c836fa495b01ab4e707532543"
+        }
+      }
     }
   ],
   "searches": [
@@ -341,6 +460,92 @@
       "found": 1,
       "at": "2026-10-31T18:07:00.899Z",
       "by": "identity-pa-2026-10-31-raw-votes"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jacob Banta\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jacob Banta\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Jacob Banta\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jacob Banta\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jacob D. Banta Representative Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:53:55.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jacob Banta\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/jacob-banta-18468/pa/legislatures/2025/2025-r/legislation/page/4"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "letter of Pennsylvania state House members"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jacob Banta\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66421/race/1768/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66421/race/1768/election/948 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

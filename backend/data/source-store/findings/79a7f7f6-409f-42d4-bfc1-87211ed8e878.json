@@ -1,0 +1,453 @@
+{
+  "politician_id": "79a7f7f6-409f-42d4-bfc1-87211ed8e878",
+  "findings": [
+    {
+      "id": "e5e0c6653d38872bea8e7d0b970599fe96f93491356839355b5ad6262b4e517b",
+      "kind": "record",
+      "url": "https://legiscan.com/ID/rollcall/S1322/id/1651398",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1322-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (33-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35116329770fbdd561d0d28b52ef465c1e2be4b5f093ad54dd3dfae68d9cfbb6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 35 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 35 nays 0, 2025-03-06: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "dff7432fcc268d95592a3d6818dd89bfac739cc7af3eae4538f1bb9571ff34a9",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0573/",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "ID-H-573-2026",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 33 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 33 nays 0, 2026-03-23: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-573-2026.introduced.txt",
+          "sha256": "d5c9b5a734c63d256b00b8e7b9d53cfd79f376f44c4a8479912d917495e8df28"
+        }
+      }
+    },
+    {
+      "id": "48014c3a89c1f2efc00e797e47ee11b258cb8cd4d747b83855c9eb1edf1fe68f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1430/",
+      "date": "2026-03-30",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1430-2026",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 31 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 31 nays 3, 2026-03-30: yea (tally 31–3); census gate: near-unanimous.",
+      "subjects": [
+        "penalties for local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1430-2026.introduced.txt",
+          "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
+        }
+      }
+    },
+    {
+      "id": "37803d85b03aeb0e4f82a999200981bac2408f83ff47a4251c377fbaed13f289",
+      "kind": "own-words",
+      "url": "https://cdapress.com/news/2025/feb/06/proposed-bill-would-eliminate-rape-incest-exemptions-from-idaho-abortion-ban/",
+      "date": "2025-02",
+      "date_precision": "unknown",
+      "passage": "A baby conceived in rape is still a human being equal to you and me.",
+      "note": "Answer to a senator's question at the committee hearing on his bill, about requiring rape and incest victims to carry a pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/851551e23d287957e9f2b945892a220567c829b44aa20892d2574cc0e297e9ee",
+          "sha256": "851551e23d287957e9f2b945892a220567c829b44aa20892d2574cc0e297e9ee"
+        }
+      }
+    },
+    {
+      "id": "8f29a43bb3a2f302a398a0d7d7a3752f5f2d1d506b60212422d7fe86c7569b9d",
+      "kind": "own-words",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/standingcommittees/250205_ssta_0800AM-Minutes.pdf",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "passage": "Eliminate provisions in Idaho law that allow for intentional killing of preborn life or coercion against pregnant mothers.",
+      "note": "Official minutes of the Idaho Senate State Affairs Committee: Senator Shippy presenting Shippy's own proposal (RS 31837). Asked whether pregnancies from rape or incest must be carried to term under it, Shippy answered as quoted. The proposal defines a person as beginning at fertilization, protects preborn children equally to born people under criminal law, and protects doctors who act in good faith to save both mother and child.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/54f8344c0bf2de662514853965d608db7c2621716805f47398df440fff42f352",
+          "sha256": "54f8344c0bf2de662514853965d608db7c2621716805f47398df440fff42f352"
+        }
+      }
+    },
+    {
+      "id": "d41eb61f89f55983326d5ccd65d0b1ea90a6136b1c826f7e08eaa6269f69f0ff",
+      "kind": "own-words",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/standingcommittees/250205_ssta_0800AM-Minutes.pdf",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "passage": "Senator Shippy stated the legislation intended to recognize that all life, regardless of inception details, deserves equal protection.",
+      "note": "Same minutes, the answer to the question whether pregnancies through rape or incest must be carried to term.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/54f8344c0bf2de662514853965d608db7c2621716805f47398df440fff42f352",
+          "sha256": "54f8344c0bf2de662514853965d608db7c2621716805f47398df440fff42f352"
+        }
+      }
+    },
+    {
+      "id": "d5f20ccb8a08b87dc38d063f03a71a255aa8521f09cc3f13d96a9d950e279829",
+      "kind": "own-words",
+      "url": "https://cdapress.com/news/2025/feb/06/proposed-bill-would-eliminate-rape-incest-exemptions-from-idaho-abortion-ban/",
+      "date": "2025-02",
+      "date_precision": "unknown",
+      "passage": "Sen. Brandon Shippy, R-New Plymouth, presented the bill, called the “Idaho Prenatal Equal Protection Act,” which would amend several sec",
+      "note": "presented the bill in Senate State Affairs Committee, Feb 2025; page says it would remove rape and incest exemptions from the abortion ban (no bill number printed).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/851551e23d287957e9f2b945892a220567c829b44aa20892d2574cc0e297e9ee",
+          "sha256": "851551e23d287957e9f2b945892a220567c829b44aa20892d2574cc0e297e9ee"
+        }
+      }
+    },
+    {
+      "id": "aa87f54cff2b3b79a52db12bfd35840e90432d03e240ad40016baed914a3c244",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0083/",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho House Bill 83 (2025), a bill to make it a state crime to enter Idaho illegally, \"at any location other than a lawful port of entry or through another manner of lawful entry\"",
+      "note": "ACT: voted Yes in the Senate on Idaho House Bill 83 (2025), passed 29 to 6. The text (https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/H0083E1.pdf): \"at any location other than a lawful port of entry or through another manner of lawful entry […] The federal government has granted the defendant […] Asylum under 8 U.S.C. 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99c0be6e5cd92bb182af61ec5d1fb184084d0c14d95928e7f94654d95b08ce19",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "yea",
+      "motion": "Senate Rules Suspended (2/3 Vote Read in full as required)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID Senate, Senate Rules Suspended (2/3 Vote Read in full as required), 2026-04-01: yea (tally 28–6); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Idaho legislative candidates voter ID questionnaire",
+        "search: Idaho legislature SAVE Act proof of citizenship voting legislators statement",
+        "search: Idaho candidate voter guide photo ID polls Idaho Statesman candidate questionnaire legislature",
+        "search: Idaho Capital Sun voter ID bill 2025 legislator said student ID",
+        "search: Idaho legislators proof of citizenship register to vote bill 2026 Idaho Capital Sun",
+        "search: Idaho Education News candidate voter guide election integrity voter ID legislative candidates",
+        "search: Idaho Reports debate legislative district voter ID candidates",
+        "search: Idaho Democrats Ilana Rubel Melissa Wintrow voter ID student ID bill statement",
+        "search: Idaho Freedom Foundation voter ID absentee ballot ID number legislators",
+        "search: Idaho Republican candidate campaign website election integrity voter ID Representative Idaho House",
+        "search: Idaho personal identification affidavit voting bill legislature 2025 2026 House State Affairs",
+        "search: Idaho legislators letter Congress SAVE America Act Idaho delegation state lawmakers",
+        "search: Jaron Crane House Bill 94 citizenship voter rolls House vote Idaho debate",
+        "search: Idaho House voter ID bill 2025 H0377 voter ID House floor debate Gannon Rubel Idaho free ID",
+        "search: Idaho Senate S1322 affidavit voter ID Senate floor debate Semmelroth Wintrow Ruchti",
+        "search: Idaho Freedom Caucus legislators signed SAVE America Act letter Thune Idaho Representatives Senators",
+        "search: Idaho lawmakers sue lawsuit student ID voting law HB 124 legislators intervene Idaho legislature",
+        "search: Idaho legislative candidate forum voter ID election integrity candidates answered East Idaho News 2026",
+        "search: Idaho legislators voter ID bill House State Affairs hearing",
+        "search: Idaho proof of citizenship to vote bill legislators debate",
+        "search: Idaho Senate student ID voting bill floor debate Ward-Engelking Wintrow",
+        "search: Idaho Capital Sun voter ID personal identification affidavit bill Rubel",
+        "search: Idaho absentee ballot ID number requirement bill legislators",
+        "search: Idaho SAVE Act Congress Idaho legislators resolution proof of citizenship",
+        "search: Idaho Reports voter ID student ID concealed carry license voting bill",
+        "search: Idaho legislature 2025 voter registration citizenship verification bill",
+        "search: Idaho 2026 bill remove affidavit voting without ID Idaho legislature",
+        "search: legislature.idaho.gov voter identification bill statement of purpose",
+        "search: Idaho citizen-only voting constitutional amendment legislators voter ID Phil McGrane testimony",
+        "search: Idaho Republican representative says voter ID bill Mathias OR Semmelroth OR Gannon election bill",
+        "search: Idaho House voter ID bill 2025 Star Card REAL ID voting committee Boise State Public Radio",
+        "search: Idaho SB 1322 voter affidavit Senate State Affairs testimony senators",
+        "search: Idaho HB 126 2025 proof of residency identification register to vote House vote debate",
+        "search: Idaho Senate Lenney affidavit bill S1237 hearing senators debate 2026",
+        "search: Idaho legislators SAVE Act proof of citizenship letter signed Idaho representatives",
+        "search: Idaho voter ID photo ID polls legislator op-ed",
+        "search: Idaho House Republican caucus press release voter ID proof of citizenship election bill",
+        "search: Idaho Democrats caucus statement voter ID student ID ban photo ID bill Rubel Wintrow",
+        "search: Idaho Capital Sun proof of citizenship voter registration bill 2025 legislators quoted",
+        "search: Idaho personal identification affidavit voting no ID legislator Ward-Engelking Semmelroth",
+        "search: Idaho legislator newsletter voter ID election integrity Zito Marmon Crane Shippy",
+        "search: Idaho mail ballot ID number absentee bill legislature 2026 voter ID",
+        "search: Idaho lawmakers SAVE America Act support state legislators letter Congress",
+        "search: Idaho Secretary of State McGrane legislators proof of citizenship voter rolls bill testimony",
+        "search: Idaho Reports voter ID bill House State Affairs debate Representative quoted",
+        "search: Idaho Freedom Foundation voter ID citizenship legislators election bills 2026",
+        "search: State Freedom Caucus Network letter Thune SAVE America Act signers Idaho Freedom Caucus legislators",
+        "search: Idaho Capital Sun SB 1322 affidavit date of birth driver's license number Senate debate senators",
+        "search: Idaho House 33-36 affidavit repeal Alfieri vote representatives debate",
+        "search: Brian Lenney affidavit bill 2026 Senate State Affairs Idaho senators testimony voter ID",
+        "search: Idaho House committee proof of citizenship register to vote 2026 bill Idaho representative introduces",
+        "search: Idaho lawmaker voter ID guest opinion Idaho Capital Sun senator representative",
+        "search: Babe Vote v. McGrane legislators Mitchell statements student ID appeals court Idaho lawmakers",
+        "search: Idaho Capital Sun voting rights groups 2023 laws hurdles register vote proof of residence legislators",
+        "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/260225_ssta_0800AM-Minutes.pdf",
+        "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/260218_ssta_0800AM-Minutes.pdf",
+        "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1237/",
+        "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/journals/sday78.pdf",
+        "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/journals/sday80.pdf",
+        "https://idahocapitalsun.com/2026/02/25/under-idaho-bill-poll-workers-would-try-to-verify-more-voter-identities/",
+        "https://spokesman.com/stories/2025/mar/08/election-integrity-has-been-a-big-issue-in-past-id",
+        "https://www.boisestatepublicradio.org/2026-03-19/the-save-act-faces-long-odds-in-the-senate-gop-led-states-are-picking-up-the-cause",
+        "https://washingtonstand.com/article/state-lawmakers-urge-passage-of-save-america-act",
+        "https://thepostmillennial.com/news/state-freedom-caucus-legislators-demand-get-the-save-america-act-to-president-trumps-desk",
+        "https://www.foxnews.com/politics/state-conservatives-demand-action-noncitizen-voting-time-congress-listen.amp",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2025/01/freedom-caucus-letter-on-save-act.pdf",
+        "https://dailysignal.com/2026/09/20/state-advance-save-laws",
+        "https://cdapress.com/news/2026/sep/10/idaho-election-officials-worry-about-proposed-mail/",
+        "https://brianlenney.substack.com/p/you-can-vote-in-idaho-with-no-id",
+        "https://www.acluidaho.org/?p=5830",
+        "https://news.ballotpedia.org/2026/04/29/idaho-amends-voter-id-affidavit-process-enacts-14-other-election-bills-in-2026/",
+        "https://idahofreedom.org/?p=24130",
+        "https://eolson47.substack.com/i/182136224/resources",
+        "https://cdapress.com/news/2025/apr/10/mcgrane-talks-idaho-election-security"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brandon Shippy\" Idaho state senator asylum seekers border immigration: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brandon Shippy\" Idaho state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brandon Shippy\" Idaho state senator campaign website issues abortion life reproductive rights; \"Brandon Shippy\" Idaho state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brandon Shippy\" Idaho state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 7 opened, 7 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brandon Shippy Senator Idaho 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 1 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:24:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brandon Shippy\" Idaho state senator oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/79071/race/13372/election/1209",
+        "blocked: https://ivoterguide.com/candidate/79071/race/26472/election/1401"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brandon Shippy\" Idaho state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79071/race/13372/election/1106 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79071/race/32882/election/1476 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79071/race/13372/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79071/race/26472/election/1401 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

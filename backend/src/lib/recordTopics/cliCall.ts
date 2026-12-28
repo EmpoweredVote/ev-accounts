@@ -26,6 +26,19 @@ export class UsageLimitError extends Error {}
 /** Running totals for this process, printed by scripts/record-topics/run.ts so a run's cost to the plan is visible. */
 export const cliUsage = { calls: 0, inputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0, outputTokens: 0, listPriceUsd: 0 };
 
+/**
+ * The running token count for the job's "page done" line, so a long run shows its cost while it runs and not only at
+ * the end (a stopped or crashed run never prints its final usage line). Empty when no CLI call has run (the Render
+ * run, or a page with nothing for the model).
+ */
+export function cliUsageSoFar(u: typeof cliUsage = cliUsage): string {
+  if (!u.calls) return '';
+  const m = (n: number) => `${(n / 1e6).toFixed(1)}M`;
+  const total = u.inputTokens + u.cacheReadTokens + u.cacheWriteTokens + u.outputTokens;
+  return `; tokens so far ${m(total)} (cache read ${m(u.cacheReadTokens)}, cache write ${m(u.cacheWriteTokens)}, ` +
+    `output ${m(u.outputTokens)}, fresh ${m(u.inputTokens)}) in ${u.calls} calls`;
+}
+
 export function batchSchema(schema: Record<string, unknown>): Record<string, unknown> {
   const one = schema as { properties: Record<string, unknown>; required: string[] };
   return {

@@ -26,6 +26,166 @@
       "found": 0,
       "at": "2026-11-13T20:45:49.838Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and spills",
+        "severance taxes",
+        "moving to clean energy"
+      ],
+      "places": [
+        "office check: the person is the Washington State Auditor (an audit office, no role in setting drilling or mining policy), so searches 1 and 4 were the required minimum; searches 2 and 3 were not run for that reason",
+        "On the Record: 0 appearances on file",
+        "search 1 (name + oil gas drilling): returned only Texas lease records and unrelated people sharing the surname; nothing on the subject",
+        "search 4 (name + Washington State Auditor energy issues): returned audit reports on climate-resilient electricity infrastructure and clean-energy-law compliance audits; nothing on drilling or mining",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement): returned other people and advocacy pages; nothing on the subject",
+        "search 6 (the auditor's own site, drilling oil gas energy): returned only state natural-resources agency and statute pages; nothing from the auditor's site on the subject",
+        "official site, member page https://sao.wa.gov/about-sao/state-auditor-pat-mccarthy: read; no mention of oil, gas, coal, drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: appeared in results as a profile page, not opened; no drilling or mining content expected"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:30:02.881Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pat McCarthy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pat McCarthy Washington State Auditor 2020 presidential election results certified statement",
+        "search: Pat McCarthy state auditor \"2020 election\" interview OR debate",
+        "search: Pat McCarthy auditor Washington election Trump OR Biden OR January 6 OR stolen"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Pat McCarthy Washington State Auditor voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Pat McCarthy\" Washington State Auditor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 9 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pat McCarthy\" Washington State Auditor campaign website issues abortion life reproductive rights; \"Pat McCarthy\" Washington State Auditor candidate questionnaire voter guide answers abortion exceptions weeks; \"Pat McCarthy\" Washington State Auditor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 7 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Pat McCarthy\" Washington State Auditor official campaign website issues priorities",
+        "search: \"Pat McCarthy\" Washington State Auditor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Pat McCarthy\" Washington State Auditor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://sao.wa.gov/about-sao/state-auditor-pat-mccarthy",
+        "https://columbian.com/news/2024/oct/09/in-our-view-auditor-mccarthys-experience-skills-warrant-reelection",
+        "https://spokesman.com/elections/2024/washington-general-election-nov-5/candidates/pat-patrice-mccarthy",
+        "https://spokesman.com/elections/2020/washington-general-election-nov-3/candidates/pat-patrice-mccarthy",
+        "https://spokesman.com/elections/2016/washington-general-election-nov-8/candidates/pat-patrice-mccarthy",
+        "https://www.heraldnet.com/opinion/editorial-return-mccarthy-to-watchdog-work-as-auditor/",
+        "https://ballotpedia.org/Pat_McCarthy",
+        "https://spokesman.com/elections/2020/washington-primary-election-aug-4/candidates/pat-patrice-mccarthy",
+        "https://www.spokesman.com/elections/2016/washington-primary-aug-2/candidates/pat-patrice-mccarthy/",
+        "https://www.ballotready.org/people/patrice-mccarthy"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Pat McCarthy Washington State Auditor campaign website issues abortion; Pat McCarthy Washington candidate questionnaire forum abortion Roe v. Wade; What has State Auditor Pat McCarthy of Washington said about abortion?); 11 pages listed or crawled, 6 opened, 2 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pat McCarthy\" Washington State Auditor candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/31732/race/5089/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31732/race/5089/election/1118 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31732/race/5089/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31732/race/5089/election/802 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

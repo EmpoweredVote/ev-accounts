@@ -1,0 +1,199 @@
+{
+  "politician_id": "d7169049-314d-4545-ad82-e7d2817bbab2",
+  "findings": [
+    {
+      "id": "5c25311b79cedf2b8538fa607548b1dbf4ea499a0758e75ffa5221de04451113",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50663903/how-utah-adopted-the-most-inclusive-in-state-tuition-policy-in-the-nation-for-refugees",
+      "date": "2023-01",
+      "date_precision": "month",
+      "passage": "I had to apply for political asylum here. I was lucky because my political asylum process took four months. That was very, very, very unusual because that process takes 10 years, seven years, eight years, 12 years. During that time, you are from nowhere. You are in a legal limbo. You are here, but at the same time, you are not here,",
+      "note": "To a newspaper, on the speaker's own asylum case.",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c79ce648e15d5c0f774686bacc6717ca0b28fca8b5f650a789ddf24edfff1bf",
+          "sha256": "3c79ce648e15d5c0f774686bacc6717ca0b28fca8b5f650a789ddf24edfff1bf"
+        }
+      }
+    },
+    {
+      "id": "dbfd4cff8ed05d2f24fdc89746b4b76f51879cb56df6d9a7db1740becab38472",
+      "kind": "own-words",
+      "url": "https://CSMonitor.com/USA/2024/0307/How-one-Utah-city-bucks-the-divide-over-immigration",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "I want to see the border secure",
+      "note": "To a newspaper, on newcomers.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b4c4ee5ff056af92574a60911e1f235aa37303608e26f53bc789ab58f8607d30",
+          "sha256": "b4c4ee5ff056af92574a60911e1f235aa37303608e26f53bc789ab58f8607d30"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Salt Lake County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council mayor Wilson clerk Chapman"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carlos Moreno\" Salt Lake County Utah asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Carlos Moreno\" Salt Lake County Utah guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carlos Moreno\" Salt Lake County Council Utah campaign website issues abortion life reproductive rights; \"Carlos Moreno\" Salt Lake County Council Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Carlos Moreno\" Salt Lake County Council Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 3 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Carlos A. Moreno Council Salt Lake County Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:50:26.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 4 pages listed, 3 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 4 pages listed, 3 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 4 pages listed, 3 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carlos Moreno\" Salt Lake County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carlos Moreno\" Salt Lake County Utah candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

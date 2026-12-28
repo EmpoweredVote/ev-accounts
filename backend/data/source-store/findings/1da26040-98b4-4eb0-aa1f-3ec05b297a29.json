@@ -726,7 +726,463 @@
           "sha256": "d185d90de0a42af4c3ff8c668ddf003cdc494320695417615dc66dd9464612df"
         }
       }
+    },
+    {
+      "id": "e24583e5de41dc91e8a8ced9a34421c771d86c8466f78741321923b608e652a9",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg/Amend)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg/Amend), 2024-04-04: yea (tally 101–38); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
+    },
+    {
+      "id": "d9a9705adc737c90ab306bc45650cd9761a09db0236785f23207a5b0d042472a",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg), 2024-03-15: yea (tally 98–37); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "c217b3b62f7756452b54d9909c3eb7b029f1e19db54dc803a054cea41f5555db",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading and Final Passage (Hse concurred)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading and Final Passage (Hse concurred), 2024-04-02: yea (tally 100–36); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "0c1c0e227b84459d8af7999a2d17c4d429f1f452f5c6de0e9ee3faffc1efda35",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-03: yea (tally 98–37); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5764af1d732c8aadf40ddcbaa46916f24096f1838af8057ab7c1362b91d5d41c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2026-03-17: yea (tally 96–37); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8bbc1eb76f406f9ff89ff61e99624e94235df53c3fbceb8a46066d4b38a78a72",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-14: yea (tally 98–33); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe24394e5af28a7cac3c39481bee75276d53fa8b9d933137fadd95981560bdcb",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Amend)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading (Amend), 2024-03-29: yea (tally 100–35); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c944647a807e9af0a2616f51e5ce9b2b669a856a22bb50fd867abc05f069d4c5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0705?ys=2023RS&search=True",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-705-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-705-2023 (Open States sponsor list): HB 705 (Chapter 245 of 2023); cross-filed SB 798 (Chapter 244 of 2023) (2023 Regular) — Declaration of Rights, Right to Reproductive Freedom: proposes new Article 48 declaring a fundamental right to reproductive freedom.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72af5d1147df9ca0c5f9636522b0038377edf596440226a3fd9d8f43714ac8e2",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-930-2025 (Open States sponsor list): Public Health Abortion Grant Program - Establishment.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2432288f3ff9b7a575f27e7f7e69eff16504c9e25e3d9a1076239739f73bda41",
+      "kind": "own-words",
+      "url": "https://www.adrianboafo.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fix the asylum system by expanding immigration courts and case officers to clear the backlog, resolve claims efficiently, and prevent abuse of the system",
+      "note": "Issues page of the own campaign site for Congress; state delegate.",
+      "subjects": [
+        "asylum backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T15:04:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b",
+          "sha256": "cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b"
+        }
+      }
+    },
+    {
+      "id": "2878de0187cc6871fd86d47f051b6dba1415c4f270560a3649635c293c24ea06",
+      "kind": "own-words",
+      "url": "https://www.adrianboafo.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Sponsor legislation to create a Climate Superfund, requiring major fossil fuel polluters to pay into a fund that helps communities address climate damage and resilience costs.",
+      "note": "His campaign site issues page, as Maryland delegate running for Congress, on payments by fossil fuel polluters.",
+      "subjects": [
+        "fossil fuel polluters",
+        "climate superfund"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b",
+          "sha256": "cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b"
+        }
+      }
+    },
+    {
+      "id": "4af22aff254d0409e08deba32b60a9142eb8c10e2a0ea523b23bc539743dc030",
+      "kind": "own-words",
+      "url": "https://www.adrianboafo.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Introduced legislation to reduce energy costs and accelerate the transition to clean energy in buildings, including: The Better Buildings Act, to cut fossil fuel dependence in new construction.",
+      "note": "His campaign site issues page, as Maryland delegate running for Congress, on fossil fuel use in buildings.",
+      "subjects": [
+        "fossil fuel dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b",
+          "sha256": "cd66cc71e20051e491e74328ae42757e1df3bf8760eb29e4a41caf21ba78c64b"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Maryland candidate questionnaire voter ID Vote411 LWV General Assembly",
+        "search: Maryland legislators SAVE Act proof of citizenship statement",
+        "search: Maryland photo ID voting bill hearing Delegate Mark Fisher",
+        "search: Maryland Matters voter ID Republican legislators Democrats mail ballot ID number",
+        "search: Maryland Matters SAVE America Act Maryland Democrats respond",
+        "search: Maryland 2022 candidate voter guide voter ID Baltimore Sun",
+        "search: Ferguson Adrienne Jones statement SAVE Act voter ID Trump executive order",
+        "search: Maryland Delegate campaign issues page election integrity voter ID",
+        "search: WYPR Maryland voter ID legislators 2026 session",
+        "search: Kagan voter ID mail-in ballot ID number",
+        "search: Maryland Senate Republican voter ID bill Hershey Hough Jennings",
+        "search: Cardin Bartlett voter ID testimony",
+        "search: Democrats oppose voter ID Trump executive order mail ballots Maryland officials",
+        "search: Senate floor vote HB 462 SB 567",
+        "search: Conservatives rally Annapolis SAVE Act Fisher Rogers",
+        "search: Maryland Matters 2026 voter guide House of Delegates voter ID",
+        "search: Maryland lawmakers DOJ voter roll request SAVE database",
+        "search: Maryland state senator op-ed voter ID suppression voting rights act",
+        "search: Mark N. Fisher election integrity voter ID",
+        "search: Maryland Voting Rights Act 2026 signed statements SAVE Act voter ID",
+        "search: Maryland voter ID bill hearing delegates testimony House Bill photo ID polls",
+        "search: Maryland Senate Republicans voter ID constitutional amendment bill Democrats vote down",
+        "search: Maryland General Assembly SAVE Act proof of citizenship resolution delegates",
+        "search: Maryland mail-in ballot ID number bill hearing Ways and Means Committee",
+        "search: Maryland Matters voter ID bill Republicans Del. Senator quoted",
+        "search: Maryland noncitizen voting proof of citizenship bill 2025 Del. Ways and Means hearing",
+        "search: Maryland Senate EEE Committee Ferguson Kagan voter ID bill election law hearing",
+        "search: Maryland SAVE America Act Maryland Democrats delegates statement voter ID 2026",
+        "search: mgaleg voter identification photo ID bill fiscal and policy note",
+        "search: Maryland Trump executive order elections proof of citizenship legislators respond",
+        "search: Maryland voter ID Baltimore Sun Republicans amendment hearing Democrats",
+        "search: Maryland Counties voter ID legislators Wivell Buckel Cox Otto",
+        "search: Maryland Democrats delegates senators SAVE America Act letter",
+        "search: Maryland Mark Fisher voter ID delegate Calvert County bill",
+        "search: Maryland Democrats voter ID Kagan Hettleman Feldman Ferguson quote",
+        "search: Maryland Voting Rights Act 2026 mail ballot identification",
+        "search: Maryland Democratic legislators statement SAVE Act voter ID proof of citizenship",
+        "search: Maryland Republican delegates voter ID bill press release Fisher Rogers Hinebaugh",
+        "search: Maryland Senate Republican Caucus photo ID to vote press release",
+        "search: Maryland legislative black caucus letter SAVE America Act",
+        "search: Maryland lawmakers op-ed voter ID Maryland Matters",
+        "search: Maryland mail-in ballot ID number driver's license last four social security Maryland delegate says",
+        "search: Maryland Senator Cheryl Kagan voter ID SAVE Act election law",
+        "search: Maryland Trump executive order elections proof of citizenship Maryland legislators respond lawsuit",
+        "search: Maryland Matters voter ID hearing House Ways and Means testimony delegate",
+        "search: Maryland House Republican Caucus voter ID constitutional amendment citizenship voting",
+        "search: Maryland Delegate newsletter SAVE Act voter ID constituents",
+        "search: Maryland voter ID 2026 session bill delegates quoted Baltimore Banner",
+        "search: Maryland Democrats SB 567 HB 462 voter ID hearing 2026",
+        "search: GOP bill requiring proof of citizenship for voting passes House Maryland delegates debate",
+        "search: Maryland Freedom Caucus letter Congress SAVE Act delegates signed Hinebaugh",
+        "search: Maryland state senator voter ID disenfranchise Democrat senators statement SAVE America Act",
+        "search: Maryland legislators Annapolis rally SAVE Act citizenship 2025 delegates speak"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adrian Boafo\" Maryland state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Adrian Boafo\" Maryland Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adrian Boafo\" Maryland state delegate campaign website issues abortion life reproductive rights; \"Adrian Boafo\" Maryland state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Adrian Boafo\" Maryland state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adrian Boafo Delegate Maryland 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:12:00.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adrian Boafo\" Maryland state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adrian Boafo\" Maryland Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

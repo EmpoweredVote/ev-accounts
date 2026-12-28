@@ -44,6 +44,30 @@
         "fetched_at": "2026-10-30T15:14:59.182Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dae7e3ce99027327ec55235e289b4b945c20752738892d3ca98aacf9ce38ae97",
+      "kind": "own-words",
+      "url": "https://comptroller.texas.gov/economy/fiscal-notes/infrastructure/2024/energy-oped/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "It is very evident that fossil fuels will and must remain a crucial part of our energy portfolio for the foreseeable future.",
+      "note": "Op-ed by the Comptroller on energy infrastructure and fossil fuels in Texas.",
+      "subjects": [
+        "fossil fuel production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6e920fa95469a13a337a628e6df1b80fbc57dfe703ef80aac237edc5b0906ba",
+          "sha256": "b6e920fa95469a13a337a628e6df1b80fbc57dfe703ef80aac237edc5b0906ba"
+        }
+      }
     }
   ],
   "searches": [
@@ -89,6 +113,120 @@
       "found": 2,
       "at": "2026-10-30T15:14:59.182Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Glenn Hegar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Glenn Hegar Texas 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Glenn Hegar \"2020 election\" interview OR debate",
+        "search: Glenn Hegar comptroller Trump stolen OR legitimate OR Biden won Texas A&M chancellor 2020 election",
+        "search (extended): Glenn Hegar OR Dawn Buckingham OR Christi Craddick statement Trump election fraud claims Texas officials 2020",
+        "opened: https://www.texastribune.org/2020/11/04/texas-republicans-trump/ (does not quote him; api.texastribune.org version redirected and was not followed)",
+        "most results were about MJ Hegar, a different person"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Glenn Hegar Texas Comptroller voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Glenn Hegar\" Texas Texas Comptroller asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Glenn Hegar\" Texas Comptroller oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 11 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Glenn Hegar\" Texas Comptroller official campaign website issues priorities",
+        "search: \"Glenn Hegar\" Texas Comptroller candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Glenn Hegar\" Texas Comptroller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://glennhegar.com",
+        "https://www.texastribune.org/2022/09/06/glenn-hegar-comptroller-texas-election",
+        "https://voterguide.dallasnews.com/2022-primary/candidates/2306",
+        "https://www.amarillopioneer.com/voterguide18/2018/10/20/profile-glenn-hegar-republican-for-comptroller-of-public-accounts",
+        "https://www.texastribune.org/2022/11/08/glenn-hegar-janet-dudding-texas-comptroller/",
+        "https://ballotpedia.org/Texas_Comptroller_election,_2026",
+        "https://glennhegar.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

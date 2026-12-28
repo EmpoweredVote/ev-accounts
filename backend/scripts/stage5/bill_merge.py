@@ -15,7 +15,7 @@ the store: copying the staged files in, and validating, is the session's next st
 - A bill the fill marks off the topic (--flag false: the fill brief's on-topic key, as check_fill_quotes.py takes it) is
   dropped and listed with the fill's reason (`<flag less _policy>_reason`).
 - A gate row per chamber, on its last floor vote (a conference or concurrence vote outranks a passage vote of the same
-  day): `multi-subject` when the fill says so, else `near-unanimous` when the No votes are under 1 in 10. A bill with
+  day, and a repassage outranks both: Colorado votes CONCUR, then REPASS, and HB19-1177 was 43-20 and 38-25): `multi-subject` when the fill says so, else `near-unanimous` when the No votes are under 1 in 10. A bill with
   no floor vote gets a "sponsors only" row, so the pre-fill reads its sponsors.
 - --seats: the size of the lower and of the upper chamber, written on each gate row.
 - A bill whose text cannot be read (the site forbids the file, or no version has a text layer): save the legislature's
@@ -48,7 +48,12 @@ def stop(msg):
     print(f'bill merge: {msg}'); sys.exit(2)
 
 
-def rank(v): return 4 if re.search(r'conference|concur', v['motion'], re.I) else 3
+def rank(v):
+    """Which of one chamber's votes on one day is its final vote on the bill."""
+    m = v['motion']
+    # the vote on the bill that follows the vote to accept the other chamber's changes, a conference report or a substitute
+    if re.search(r'\brepass|\b(?:HCS|SCS|CCS)\b.*\bread the (?:3rd|third) time and passed', m, re.I): return 5
+    return 4 if re.search(r'conference|concur', m, re.I) else 3
 
 
 def original(tf):

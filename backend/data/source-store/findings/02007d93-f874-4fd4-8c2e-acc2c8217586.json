@@ -38,7 +38,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:28:47.380Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb",
+          "sha256": "52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb"
+        }
       }
     },
     {
@@ -58,7 +62,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T17:11:02.409Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c8b68ada8348b5284f6b19355883d91624c3ddd43901f916a2fa426bdcb1242d",
+          "sha256": "c8b68ada8348b5284f6b19355883d91624c3ddd43901f916a2fa426bdcb1242d"
+        }
       }
     },
     {
@@ -78,7 +86,60 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T17:11:02.409Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb",
+          "sha256": "52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb"
+        }
+      }
+    },
+    {
+      "id": "8c37011f6d593f943df0ccf1c4f8c22d90c38f8dee61a856fe8280430a8a56fb",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Chris_Gober",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Our nation’s border crisis fuels crime, drug trafficking, and violence. I will work with President Trump to secure our border and crush the cartels on Day One by fully enforcing immigration laws, empowering Texas law enforcement, and supporting President Trump’s strategy to stop the flow of illegal drugs and criminal activity. A secure border is essential to the safety of our families and the sovereignty of our nation.",
+      "note": "Answer to candidate survey on campaign messages, about securing the border",
+      "subjects": [
+        "border security",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ef813d3012de2cb98784f334d28ff7228b6a6fe22d657fb33d69e1b0ef351a7f",
+          "sha256": "ef813d3012de2cb98784f334d28ff7228b6a6fe22d657fb33d69e1b0ef351a7f"
+        }
+      }
+    },
+    {
+      "id": "c521d726db2608ceeffd8cff95db07ee7c6fed4f05f5661e7ee48fbbf2d4a59b",
+      "kind": "own-words",
+      "url": "https://chrisgober.com/#:~:text=Crush%20the%20cartels%20by%20helping%20President",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Crush the cartels by helping President Trump secure our border and empowering Texas law enforcement to halt the invasion of drugs, violence, and gangs into our community.",
+      "note": "Campaign website text on securing the border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb",
+          "sha256": "52bb9a09db41b2b6299d9ee989923b66fc48063dc67c2efe41253058f3a3eadb"
+        }
       }
     }
   ],
@@ -134,6 +195,135 @@
       "found": 2,
       "at": "2026-10-27T17:11:02.409Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chris Gober\" Texas Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 1 opened and read, 9 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Gober\" Texas Congress campaign website issues abortion life reproductive rights; \"Chris Gober\" Texas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Gober\" Texas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 1 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 6 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Gober\" Texas Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Chris Gober Texas U.S. representative campaign website issues abortion; Chris Gober Texas candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Chris Gober of Texas said about abortion?); 19 pages listed or crawled, 14 opened, 3 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.853Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Gober\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.208Z",
+      "by": "source-collector"
     }
   ]
 }

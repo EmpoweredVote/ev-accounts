@@ -130,7 +130,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T22:29:04.714Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0c829fe63b5f78ea3b0b1d2b0a294c2ba037e814d960a9255738be2b93432bd2",
+          "sha256": "0c829fe63b5f78ea3b0b1d2b0a294c2ba037e814d960a9255738be2b93432bd2"
+        }
       }
     },
     {
@@ -198,6 +202,118 @@
         "fetched_at": "2026-12-03T23:42:49.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader; signed by name.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "e02b13fb48da96406a0b468d79827defc2c9fffb2de257737c111e8b332ab70e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/24/versions/0/",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "passage": "A born alive infant as a result of an abortion shall be fully recognized as a human person [...] All reasonable measures consistent with good medical practice, including the compilation of appropriate medical records, shall be taken by the responsible medical personnel to preserve the life and health of the born alive infant",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House File 24 in the House, 67 to 66",
+      "note": "Voted yes on House File 24 in the House on 2025-03-13 (67 to 66), which would require medical care to save an infant born alive after an abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f4c188bc2d5cac567c6a0ca8fa164ccacb6becdb81d5fa6a162396c2840b2ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/25/versions/2/",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "passage": "The commissioner shall administer a program to provide grants to maternity homes and women's pregnancy centers [...] An organization is not eligible for a grant under this section if the organization: (1) provides abortions, promotes abortions, or directly refers women to an abortion provider",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House File 25 in the House, 67 to 65",
+      "note": "Voted yes on House File 25 in the House on 2025-03-13 (67 to 65), which would fund pregnancy centers that do not provide or promote abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3e94611d1899db7bad6968b3d56afadb0b39d12a6159490aedd3f8120b4789e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1580/versions/0/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "A born alive infant as a result of an abortion shall be fully recognized as a human person [...] All reasonable measures consistent with good medical practice, including the compilation of appropriate medical records, shall be taken by the responsible medical personnel to preserve the life and health of the born alive infant",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of House File 1580 of 2025",
+      "note": "Sponsor or co-sponsor of House File 1580 of 2025, which would require medical care to save an infant born alive after an abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d221096c934f35a19ca016c797156b2cc029ebbc89f9460997a679a1980ba157",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5064/versions/0/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "prohibiting coercing a pregnant minor female into seeking or obtaining an abortion [...] shall have a cause of action for wrongful death of the unborn child against the person who forced or coerced her to have an abortion.",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of House File 5064 of 2026",
+      "note": "Sponsor or co-sponsor of House File 5064 of 2026, which would ban forcing a pregnant minor to have an abortion and allow lawsuits over it.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -251,6 +367,76 @@
       "found": 2,
       "at": "2026-12-03T23:42:49.253Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Erica Schwartz\" Minnesota state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erica Schwartz\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Erica Schwartz\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Erica Schwartz\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 11 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Erica Schwartz Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:25:23.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Erica Schwartz\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erica Schwartz\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82387/race/12135/election/1249 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

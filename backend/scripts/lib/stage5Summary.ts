@@ -26,6 +26,8 @@ export const SummaryDraftSchema = z.object({
     cites: z.array(z.string()).optional(),
     parts: z.array(z.object({ text: z.string(), cites: z.array(z.string()) })).optional(),
     lead: z.boolean().optional(),
+    /** doesnt-fit only: the last sentence, saying in plain words why the evidence does not place the person. No marker. */
+    why: z.boolean().optional(),
   })),
 });
 export type SummaryDraft = z.infer<typeof SummaryDraftSchema>;
@@ -62,10 +64,13 @@ function splitClosing(text: string): { body: string; close: string } {
 
 type DraftSentence = SummaryDraft['sentences'][number];
 
+/** The opening line and the closing "why no position" line carry no marker: each rests on every cited finding. */
+const unmarked = (sn: DraftSentence): boolean => !!(sn.lead || sn.why);
+
 /** The sentence's parts, whatever shape it was written in. The lead is one part with no cites. */
 function partsOf(sn: DraftSentence): { text: string; cites: string[] }[] {
   if (sn.parts) return sn.parts;
-  return [{ text: sn.text ?? '', cites: sn.lead ? [] : (sn.cites ?? []) }];
+  return [{ text: sn.text ?? '', cites: unmarked(sn) ? [] : (sn.cites ?? []) }];
 }
 
 /** Every finding id a sentence cites, in order, duplicates removed. */
@@ -94,7 +99,7 @@ export function buildSummary(draft: SummaryDraft, findings: Finding[]): { text: 
   };
   const sentences: string[] = [];
   for (const sn of draft.sentences) {
-    if (sn.lead) { const { body, close } = splitClosing(sn.text ?? ''); sentences.push(`${body}${close}`); continue; }
+    if (unmarked(sn)) { const { body, close } = splitClosing(sn.text ?? ''); sentences.push(`${body}${close}`); continue; }
     const ps = partsOf(sn);
     const out: string[] = [];
     ps.forEach((p, i) => {
@@ -106,8 +111,8 @@ export function buildSummary(draft: SummaryDraft, findings: Finding[]): { text: 
     });
     sentences.push(out.join(' ').replace(/ ([,;:])/g, '$1'));
   }
-  const all = [...new Set(draft.sentences.filter((x) => !x.lead).flatMap(citesOf))];
-  const cites = draft.sentences.map((x) => (x.lead ? all : citesOf(x)));
+  const all = [...new Set(draft.sentences.filter((x) => !unmarked(x)).flatMap(citesOf))];
+  const cites = draft.sentences.map((x) => (unmarked(x) ? all : citesOf(x)));
   const text = sentences.join(' ');
   return { text, sources, sha256: shownSha256(text), sentences, cites };
 }
@@ -119,7 +124,7 @@ function splitJoin(text: string): { body: string; close: string } {
   return m ? { body: t.slice(0, m.index).trimEnd(), close: m[1] } : { body: t, close: '' };
 }
 
-const ABBREVIATIONS = new Set(['u.s.', 'sen.', 'rep.', 'gov.', 'mr.', 'mrs.', 'ms.', 'dr.', 'st.', 'jr.', 'no.', 'e.g.', 'i.e.']);
+const ABBREVIATIONS = new Set(['u.s.', 'sen.', 'rep.', 'gov.', 'mr.', 'mrs.', 'ms.', 'dr.', 'st.', 'jr.', 'sr.', 'wm.', 'chas.', 'geo.', 'no.', 'e.g.', 'i.e.', 'v.', 'vs.']);
 
 /** True when the text holds a sentence break inside it: [.!?] then whitespace then a capital, not after an abbreviation. */
 function holdsMoreThanOneSentence(text: string): boolean {
@@ -127,7 +132,7 @@ function holdsMoreThanOneSentence(text: string): boolean {
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {
     const raw = /(\S+)$/.exec(text.slice(0, m.index + m[0].length))?.[1] ?? '';
-    if (/^[A-Z]\.$/.test(raw)) continue; // a middle initial ("Danica A. Roem"), not a sentence end
+    if (/^(?:[A-Z]\.)+$/.test(raw)) continue; // initials ("Danica A. Roem", "J.D. Diggs"), not a sentence end
     if (!ABBREVIATIONS.has(raw.toLowerCase())) return true;
   }
   return false;
@@ -181,7 +186,7 @@ export function actClaimProblems(draft: SummaryDraft, findings: Finding[]): stri
   const byId = new Map(findings.map((f) => [f.id, f]));
   const problems: string[] = [];
   draft.sentences.forEach((s, i) => {
-    if (s.lead) return;
+    if (unmarked(s)) return;
     const ps = partsOf(s);
     let inherited: ActClaim | null = null;
     ps.forEach((p, j) => {
@@ -225,7 +230,12 @@ const SUBJECT_ONLY = [
  */
 const POSITION_WORDS = /\b(?:in (?:support|favou?r) of|(?:his|her|their) (?:support|backing|opposition|position|stance)|(?:support(?:s|ed)?|back(?:s|ed)?|favou?r(?:s|ed)?|champion(?:s|ed)?|opposed) (?:the|a|an|this|that|bills?|measures?|legislation)\b)/i;
 const OTHER_VOTERS = /\b(?:everyone|everybody|nearly|almost|all|unanimous(?:ly)?|members|senators|representatives|legislators|lawmakers|colleagues)\b[^.;]{0,30}$/i;
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
+/**
+ * The gates a finding carries. `pre-seating` gates only a judicial topic: since codebook 0.7 (V5, 2026-12-24) an act
+ * from an earlier office counts for everyone else, so a finding saved under the older rule must not void the lean.
+ */
+export const gatesOf = (f: Finding) => [...new Set(Object.entries(f.gate_by_topic ?? {})
+  .filter(([topic, g]) => g && g !== 'none' && (g !== 'pre-seating' || topic.startsWith('judicial-'))).map(([, g]) => g))];
 
 /**
  * Two of the checker's rules that need no judgement (checker rules 8 and 10), refused by code:
@@ -238,7 +248,7 @@ export function gateAndSubjectProblems(draft: SummaryDraft, findings: Finding[])
   const byId = new Map(findings.map((f) => [f.id, f]));
   const problems: string[] = [];
   draft.sentences.forEach((s, i) => {
-    if (s.lead) return;
+    if (unmarked(s)) return;
     const ps = partsOf(s);
     ps.forEach((p, j) => {
       const where = ps.length > 1 ? `sentence ${i + 1}, part ${j + 1}` : `sentence ${i + 1}`;
@@ -279,7 +289,7 @@ export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasTe
   const byId = new Map(findings.map((f) => [f.id, f]));
   const problems: string[] = [];
   draft.sentences.forEach((s, i) => {
-    if (s.lead) return;
+    if (unmarked(s)) return;
     const ps = partsOf(s);
     ps.forEach((p, j) => {
       const cited = p.cites.map((id) => byId.get(id)).filter((f): f is Finding => !!f);
@@ -293,16 +303,35 @@ export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasTe
   return problems;
 }
 
+/**
+ * He, she, his or her outside a quotation. Nobody's pronouns are on file, so a draft uses the surname or "they".
+ * Kept out of lintSummary: summary-assemble calls it before any check is paid for (360 saved summaries, 2026-12-23).
+ * `name` lets a surname through: a mayor named Kaohly Her was refused for "Her sponsored a bill" (2026-12-24). Only the
+ * capitalised surname itself passes; "her" and every other pronoun are still refused.
+ */
+export function pronounProblems(draft: SummaryDraft, name = ''): string[] {
+  const surname = name.replace(/,?\s+(?:jr|sr|ii|iii|iv)\.?$/i, '').trim().split(/\s+/).pop() ?? '';
+  return draft.sentences.flatMap((s, i) => {
+    const text = partsOf(s).map((p) => p.text.trim()).join(' ').replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, ' ');
+    const m = [...text.matchAll(/\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/g)].find((x) => x[0] !== surname);
+    return m ? [`sentence ${i + 1}: uses the pronoun "${m[0]}"; write the surname or "they" (a quotation may keep it)`] : [];
+  });
+}
+
 /** Mechanical problems with a draft, in plain words; empty = clean. */
 export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string; hasBillText?: (instrumentId: string) => boolean }): string[] {
   const problems: string[] = [];
   const ids = new Set(ctx.findings.map((f) => f.id));
-  const n = draft.sentences.length;
-  if (n < 1 || n > 5) problems.push(`a summary has 1-5 sentences; this has ${n}`);
+  const whys = draft.sentences.filter((s) => s.why).length;
+  const n = draft.sentences.length - whys;
+  // Chris Andrews, 2026-12-22: a person whose evidence fits no position is told so, with the reason.
+  if (ctx.code.outcome === 'doesnt-fit' && whys !== 1) problems.push(`a doesnt-fit summary ends with one "why" sentence saying why the evidence does not place the person; this has ${whys}`);
+  if (ctx.code.outcome !== 'doesnt-fit' && whys) problems.push('only a doesnt-fit summary has a "why" sentence');
+  if (n < 1 || n > 5) problems.push(`a summary has 1-5 sentences; this has ${n}${whys ? ' besides the "why" sentence' : ''}`);
   if (n >= 2 && !draft.sentences[0].lead) {
     problems.push('a summary of two or more sentences opens with a plain-direction line ("lead": true): which way the person leans, or that the record is mixed');
   }
-  const everyCite = new Set(draft.sentences.filter((x) => !x.lead).flatMap(citesOf));
+  const everyCite = new Set(draft.sentences.filter((x) => !unmarked(x)).flatMap(citesOf));
   draft.sentences.forEach((s, i) => {
     const at = `sentence ${i + 1}`;
     if (s.parts && (s.text !== undefined || s.cites !== undefined)) problems.push(`${at}: give either text or parts, not both`);
@@ -311,23 +340,30 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
       if (n < 2) problems.push(`${at}: the opening line needs at least one cited sentence after it`);
       if (s.cites?.length || s.parts) problems.push(`${at}: the opening line carries no cites and no parts; it rests on every sentence after it`);
     }
+    if (s.why) {
+      if (i !== draft.sentences.length - 1) problems.push(`${at}: the "why" sentence must be the last sentence`);
+      if (s.lead || s.cites?.length || s.parts) problems.push(`${at}: the "why" sentence carries no cites and no parts, and is not the opening line`);
+    }
     const ps = partsOf(s);
     const text = ps.map((p) => p.text.trim()).join(' ');
     if (!text) problems.push(`${at}: empty`);
     if (holdsMoreThanOneSentence(text)) problems.push(`${at}: holds more than one sentence; make each sentence its own entry`);
     if (/\[\d[\d,\s]*\]/.test(text)) problems.push(`${at}: write no citation markers in the text; list finding ids in cites`);
-    if (!s.lead) {
+    if (!unmarked(s)) {
       ps.forEach((p, j) => {
         const where = ps.length > 1 ? `${at}, part ${j + 1}` : at;
         if (!p.text.trim() && ps.length > 1) problems.push(`${where}: empty`);
         if (p.cites.length === 0) problems.push(`${where}: no citation`);
+        // The page puts the marker and its own full stop after the text, so `border."` prints as `border." [1].`
+        // (border-security steps 36 and 37). A quotation that ends in an abbreviation ("D.C.") keeps its point.
+        if (/(?<!\b[A-Z])\.["”]\s*$/.test(p.text)) problems.push(`${where}: ends in a full stop inside the quotation mark; the page would print two ("border." [1].). End the quotation without it: "border".`);
         for (const id of p.cites) if (!ids.has(id)) problems.push(`${where}: cites ${id}, which is not one of this person's findings`);
       });
     }
     const m = LADDER_WORDS.exec(text) ?? RUNG_NUMBER.exec(text);
     if (m) problems.push(`${at}: uses ladder wording ("${m[0]}")`);
     if (namesParty(text)) problems.push(`${at}: names a party`);
-    const distinct = s.lead ? everyCite.size : new Set(citesOf(s)).size;
+    const distinct = unmarked(s) ? everyCite.size : new Set(citesOf(s)).size;
     for (const r of REPEAT_WORDS) {
       if (r.re.test(text) && distinct < r.min) {
         problems.push(`${at}: says "${r.label}" with ${distinct} distinct cited finding${distinct === 1 ? '' : 's'}; needs ${r.min}`);

@@ -193,8 +193,32 @@
 // 🔴 The year is required ON PURPOSE. A bare "Proposal No. 30" is a committee paper, an RFP response
 //    or an agenda line as often as it is a council instrument, and admitting it would make passing
 //    this gate mean less. Refused: `Proposal No. 30` with no year, and a bare `Proposal`.
+// ⚠ FIFTEENTH WIDENING (2026-12-23, fossil-fuels Stage 5 Washington). A legislature's joint or concurrent MEMORIAL is
+// its sponsors' stated position and can seat a chair when its resolved clauses state one (codebook V4), and Washington
+// numbers it `HJM 4003`. 20 seats that rest on that sponsorship failed record-no-instrument. One addition, a number required:
+//   · `HJM` / `SJM` / `HCM` / `SCM` + number. Refused: "the HJM passed". stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes it too.
+// ⚠ SIXTEENTH WIDENING (2026-12-23, border-security signed papers). A filing or a rulemaking comment an attorney general
+// signed is a record (codebook V3, Q8), and none of its numbers was read here: 29 seats failed record-no-instrument while
+// each named its paper. Three additions, each the number the paper itself prints; a bare "No. 26-239" stays refused:
+//   · `No. 26-239, U.S. Supreme Court` · `No. 1:23-cv-00106` (a federal district court) · `88 Fed. Reg. 11,704`.
+// stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes all three, so the snippet must show the number too.
+// "No. 155, Original": a case on the U.S. Supreme Court's original docket, as the filing prints it (2020-election).
+// ⚠ SEVENTEENTH WIDENING (2026-12-24, abortion Stage 5). Nebraska's one-chamber legislature numbers every bill `LB 574`, and
+// a governor's signature on it was refused as naming no bill. One addition, capitals and a number required:
+//   · `LB` + 1-4 digits. Refused: "lb 574", "the LB passed", "150 lb 5". stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes it too.
+// ⚠ EIGHTEENTH WIDENING (2026-12-27, fossil-fuels step 30). A letter or an order an official signed is a record (codebook V3,
+// Q8), and three numbers such a paper prints were not read here: 6 of 10 seats failed record-no-instrument while the paper
+// each rests on names its order, docket or rule. Three additions, a number required in each:
+//   · `Executive Order 14008` (the President's; five digits) · `BOEM-2025-0483` (the federal offshore leasing docket)
+//   · `89 Fed. Reg. 38712` (as the White House prints it, without the comma).
+// Refused: "an executive order", "Executive Order 14" and a bare "2025-0483". A letter that prints no number stays refused:
+// write it as `statement`. stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes all three, so the snippet must show the number.
+// ⚠ NINETEENTH WIDENING (2026-12-27, abortion step 40). Wisconsin, Nevada, New Jersey and California number a lower-house
+// joint resolution `AJR 10`; only `SJR` / `HJR` were read, so 18 seats resting on one sponsorship failed record-no-instrument.
+// One addition, capitals and a number required: `AJR` + 1-4 digits. Refused: "the AJR passed", "ajr 10". stanceGate's
+// INSTRUMENT_IDENTIFIER_PATTERNS takes it too.
 export const NAMES_INSTRUMENT =
-  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bSJR\s?\d|\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b|\bHR\s?\d|\b[HS]\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d|\b[HS]\.?\s?(?:Con\.?\s?|CON\.?\s?)?(?:Res|RES)\.?\s?\d|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b|\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b)/;
+  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Docket No\.\s?\d{1,5}\b|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bLB\s?\d{1,4}\b|\bSJR\s?\d|\bAJR\s?\d{1,4}\b|\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b|\bHR\s?\d|\b[HS]\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d|\b[HS]\.?\s?(?:Con\.?\s?|CON\.?\s?)?(?:Res|RES)\.?\s?\d|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b|\b[HS][JC]M\s?\d{1,4}\b|\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b|\bNo\.\s?\d{1,3}, Original\b|\bNo\. \d{2}-\d{1,5}, U\.S\. Supreme Court\b|\bNo\. \d:\d{2}-cv-\d{5}\b|\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,?\d{3})?\b|\bExecutive Order (?:No\.\s?)?1\d{4}\b|\bBOEM-20\d{2}-\d{4}\b)/;
 // A source that could carry such an instrument, as opposed to a bio or an aggregator profile.
 export const INSTRUMENT_SRC =
   /(legislature|mgaleg|leginfo|congress\.gov|govtrack|clerk\.house|senate\.gov\/legislative|\/bill|\/legislation|rollcall|roll_call|ordinance|agenda|minutes|\.pdf|capitol|legiscan)/i;

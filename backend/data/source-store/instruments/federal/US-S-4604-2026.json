@@ -1,0 +1,80 @@
+{
+  "id": "US-S-4604-2026",
+  "scope": "federal",
+  "title": "S 4604 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4604",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/2/s/BILLS-119s4604is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 S4604 IS: Protecting America’s Small Oil and Gas Producers and Rural Jobs Act U.S. Senate 2026-05-20 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II119th CONGRESS2d SessionS. 4604IN THE SENATE OF THE UNITED STATESMay 20, 2026Mr. Marshall (for himself, Mr. Cassidy, and Mr. Moran) introduced the following bill; which was read twice and referred to the Committee on FinanceA BILLTo amend the Internal Revenue Code of 1986 to modify certain percentage depletion rules with respect to oil and gas wells.1.Short titleThis Act may be cited as the Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.2.Modification of certain percentage depletion rules with respect to oil and gas wells(a)Percentage depletion rate calculation modified with respect to marginal propertiesSection 613A(c)(6)(C) of the Internal Revenue Code of 1986 is amended to read as follows:(C)Applicable percentage(i)In generalFor purposes of subparagraph (A), the term applicable percentage means the percentage (not greater than 25 percent) equal to the sum of— (I) 15 percent, plus (II)1 percentage point for each whole dollar by which $70 exceeds the reference price for crude oil for the calendar year preceding the calendar year in which the taxable year begins.For purposes of this paragraph, the term reference price means, with respect to any calendar year, the reference price determined for such calendar year under section 45K(d)(2)(C).(ii)PPI adjustment(I)In generalIn the case of any taxable year beginning in a calendar year after 2027, the $70 amount in clause (i)(II) shall be increased by an amount equal to— (aa) such dollar amount, multiplied by (bb)the PPI adjustment factor for such calendar year.(II)PPI adjustment factorFor purposes of subclause (I), the PPI adjustment factor for any calendar year is the percentage (if any) by which— (aa) the PPI for the preceding calendar year, exceeds (bb)the PPI for calendar year 2026.(III)PPI for any calendar yearFor purposes of subclause (II), the PPI for any calendar year is the average of the Producer Price Index for Drilling Oil and Gas Wells, as published by the Bureau of Labor Statistics of the Department of Labor, as of the close of the 12-month period ending on August 31 of such calendar year..(b)Nonapplication of taxable income limitation with respect to marginal propertiesSection 613A(c)(6) of such Code is amended by adding at the end the following new subparagraph:(H)Nonapplication of taxable income limitationWith respect to so much of the allowance for depletion as is determined under subparagraph (A)—(i)subsection (d)(1) shall not apply, and(ii)the second sentence of subsection (a) of section 613 shall not apply..(c)Depletable oil quantity calculation modifiedSection 613A(c)(3)(B) of such Code is amended by striking 1,000 barrels and inserting 2,000 barrels.(d)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2026.",
+  "sponsors": [
+    {
+      "name": "Roger Marshall",
+      "politician_id": "9df12eb2-bc9a-4083-8004-1af4167342ea",
+      "role": "prime",
+      "version": "introduced 2026-05-20"
+    },
+    {
+      "name": "Bill Cassidy",
+      "politician_id": "eff33c8a-38f6-421f-a8de-24518c52d650",
+      "role": "co",
+      "version": "cosponsor 2026-05-20"
+    },
+    {
+      "name": "Jerry Moran",
+      "politician_id": "2f52b4b6-f167-4452-be9b-d37a5b667e69",
+      "role": "co",
+      "version": "cosponsor 2026-05-20"
+    },
+    {
+      "name": "James Lankford",
+      "politician_id": "2b8d4b89-2d7c-4b67-a5a1-72bd7c766e1e",
+      "role": "co",
+      "version": "cosponsor 2026-06-08"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2026-06-16"
+    },
+    {
+      "name": "Bernie Moreno",
+      "politician_id": "2249e92f-8064-4c9e-b109-d56c0c5bb1b8",
+      "role": "co",
+      "version": "cosponsor 2026-06-16"
+    },
+    {
+      "name": "Pete Ricketts",
+      "politician_id": "d01ea902-317a-4a66-b346-8b29a91fcd25",
+      "role": "co",
+      "version": "cosponsor 2026-06-23"
+    },
+    {
+      "name": "Dave McCormick",
+      "politician_id": "4f411143-634b-4e11-ab61-78acaf22ddfb",
+      "role": "co",
+      "version": "cosponsor 2026-07-30"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:39:29.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4604-2026.introduced.txt",
+      "sha256": "427688c173709da763301c973a44b63ffb51d4fc0c66db5cf375e29d3fc0e550"
+    }
+  }
+}

@@ -595,6 +595,773 @@
         "fetched_at": "2026-12-03T00:26:23.980Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "03e2f9307e4f856f14f9a5ab04ae38895292998be5f1d8fb82d97a8d96c724e6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-25): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "b0aefbdfe49ab3fc567dd80b6dbe9aa80e151a189911a84f3181d0b2fcfecc15",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-02",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2021-07-02): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
+    },
+    {
+      "id": "4e23ef5c386f06a06e6ada82efa8549583ea5752f4a7b5b976ae915e5627b625",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-15",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-07-15): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "6d17dd5fdd67e1a3bfdd8a6b99d33f77582f4136aac4216a9d0f5d33c3224b32",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/opinion/biden-immigration-crisis-texas-border-trip-cartels-migrants-young-kim",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "passage": "I believe it is mutually beneficial and humane to let migrants pursue asylum claims in their home country rather than in the United States, when they are often released into communities through the Biden administration’s catch and release policy. By having migrants pursue asylum claims in their home country, we keep those coming here illegally from being released into communities and allow those with legitimate claims to come here without making a dangerous journey.",
+      "note": "Op-ed signed by the member. She favors having people pursue asylum claims from their home country, and ties it to ending release into communities.",
+      "subjects": [
+        "asylum claims from home country",
+        "ending catch and release",
+        "waiting outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d7b4675fde0e4b483c2892135f78702e7e7b005f6603b88619a1e87781dfaee",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/2021/11/08/immigrant-house-republicans-biden-border-handling-atrocity-undermines-legal",
+      "date": "2021-11-08",
+      "date_precision": "day",
+      "passage": "“We’ve got to have a system in place where we can control the number of people that are crossing the border,” Kim said. “We need to go back to the system that worked, and that is ‘Remain in Mexico.’ … If you’re applying for asylum, do so in the country where you’re familiar.”",
+      "note": "Quoted in a Washington Examiner story reposted on her official site. She calls for returning to Remain in Mexico and for applying for asylum in the country one is familiar with.",
+      "subjects": [
+        "waiting in Mexico",
+        "Remain in Mexico",
+        "asylum claims from home country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1bd6165a61cec640d2536bd2ae331a38a3b0116c3aea0a947280d9291e04ee10",
+          "sha256": "1bd6165a61cec640d2536bd2ae331a38a3b0116c3aea0a947280d9291e04ee10"
+        }
+      }
+    },
+    {
+      "id": "6cf23bdbe8bf5761c84db8e7842465c76fd0eb5e5c81eed6b8ec502d4055aefb",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/2022/05/23/stop-playing-politics-border-security-rep-young-kim-orange-county-register",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "In President Biden’s first 100 days in office, he took more than 94 executive actions on immigration, including halting construction of the border wall and ending successful policies like Title 42 and Migrant Protection Protocols, also known as the “Remain in Mexico” policy, that ensured migrants stay in Mexico as their asylum claims are processed.",
+      "note": "Op-ed in her name (Orange County Register, reposted on her site). She describes ending Title 42 and Remain in Mexico as a harmful change; the quoted line describes the policy as one that ensured migrants stay in Mexico during asylum processing.",
+      "subjects": [
+        "Remain in Mexico",
+        "Title 42",
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7804387350d31404bea6fca289b0ca0c36af06a2691c198939bb55acf91e92ed",
+          "sha256": "7804387350d31404bea6fca289b0ca0c36af06a2691c198939bb55acf91e92ed"
+        }
+      }
+    },
+    {
+      "id": "2886abd006b8d6a21d557e2f209cfd62dda55b761579f7af36a74aa655cbd8ee",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/2023/05/12/young-kim-supports-hr-2-help-secure-border-support-border-patrol/",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "Congress cannot sit idly by as the Biden administration revokes Title 42 without a clear plan to prepare for record crossings at our Southern border. This was predictable and preventable,” said Rep. Young Kim. “H.R. 2 takes concrete steps to secure our border, equip our border patrol with the resources they need on the front lines, increase support for law enforcement to states along the U.S.-Mexico border, reduce the number of illegal crossings, and allow for legal immigration.",
+      "note": "Statement in her name as Title 42 ended, backing H.R. 2 and criticizing the end of Title 42 without a plan.",
+      "subjects": [
+        "Title 42",
+        "stopping asylum claims at the border",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/66688f8c9eb5c8d03cd10f94f082dc3b2a48e2fb2f6a9647c8902be948e195a3",
+          "sha256": "66688f8c9eb5c8d03cd10f94f082dc3b2a48e2fb2f6a9647c8902be948e195a3"
+        }
+      }
+    },
+    {
+      "id": "accf05784dbdb7ecc59d4fff30a5fb5167eed525f163445dcdb2c21357440428",
+      "kind": "record",
+      "url": "https://youngkim.house.gov/2023/05/12/young-kim-supports-hr-2-help-secure-border-support-border-patrol/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "Her office says she voted for H.R. 2, a border bill whose listed provisions include ending catch and release and strengthening and streamlining the asylum process. The release gives the week of May 12, 2023, not the exact vote date.",
+      "subjects": [
+        "streamlining asylum process",
+        "ending catch and release",
+        "border agents",
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e02ce0b46b9b5b232db6dd25112d7e7bfc0bdf1e350fc771d1acc4e66473a3c5",
+      "kind": "record",
+      "url": "https://youngkim.house.gov/2022/04/04/rep-young-kim-newsmax-biden-admin-misled-americans-southern-border/",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3508-2023",
+      "act": "sponsor",
+      "note": "Comprehensive Southern Border Strategy Act (H.R. 3508 in the 118th Congress, bipartisan): requires DHS to send a strategy to protect the southern border within 12 months of enactment. The 2022 page describes an earlier version; the 2023 number comes from her 2024 release. It does not set asylum terms.",
+      "subjects": [
+        "border strategy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:32.388Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "15255fa8eb65b2fe4d35f4fcb1bf329ef3407c9a6500155c3589cccd223f3af1",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/?p=2033",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "The constitution does not give Congress the authority to overturn elections.",
+      "note": "Her press release 'Young Kim Statement on Joint Session of Congress' on her House site, the day before the count. Reason given: Congress counts electors' votes and must respect state authority. Also says: 'The electoral college has voted and I will respect their vote.' Does not say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d34b71f91a828121cde3ed93622b183480ccb96a355b9615749b54cdcd1060c5",
+          "sha256": "d34b71f91a828121cde3ed93622b183480ccb96a355b9615749b54cdcd1060c5"
+        }
+      }
+    },
+    {
+      "id": "384883d1e772237c938cca857eae4d78b05b09ed7f76c21aac224bd81ab713d4",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/?p=2033",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "The electoral college has voted and I will respect their vote.",
+      "note": "Same press release, her own words on accepting the electoral vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d34b71f91a828121cde3ed93622b183480ccb96a355b9615749b54cdcd1060c5",
+          "sha256": "d34b71f91a828121cde3ed93622b183480ccb96a355b9615749b54cdcd1060c5"
+        }
+      }
+    },
+    {
+      "id": "68b50358e488e51051dfe05cf9ee96c03319c362aa1b6512a2d908bf85c4bf96",
+      "kind": "record",
+      "url": "https://abc7.com/post/congress-capitol-building-california-name/9444612/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Jay Obernolte (R-Big Bear Lake) all voted against confirming Biden's presidential win in both states.Only two Republicans from California voted with the majority to accept the results, Rep.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: ABC7 news report naming Kim as one of the two California members voting to accept. A separate search result said she did not vote on the Arizona objec",
+      "note": "ABC7 news report naming Kim as one of the two California members voting to accept. A separate search result said she did not vote on the Arizona objection and voted against the Pennsylvania objection; official roll call not opened (503), so treat exact per-state votes as unconfirmed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "efcbc92fce4b42a5cc514a5168355da649e12d8554e18c7230ef6ec3c507aa21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-concurrent-resolution/5/text",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "(3) affirms that Joseph R. Biden, Jr.— (A) was duly elected as the 46th President of the United States on November 3, 2020;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Con. Res. 5, 117th Congress: Censuring and condemning President Donald J. Trump for trying to unlawfully overturn the 2020 Presidential election and violating his oath of office on January 6, 2021.",
+      "note": "The measure they sponsored, dated 2021-01-12; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.254Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c2cd354b53e3beb5f4bdcad76011492acccfca1ae56993b091d4ce918ae7de25",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1631352",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87534157207da25a39999e64541a95798cb7326fbeae3447b7bd427da95987ff",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB22/id/1545643",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-22-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce5848b7cccd880dbed650b8b59404c5d28a0fbc5d214a40d985f852d74f84a2",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_356&sess=1516&house=A",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-356-2015",
+      "act": "nay",
+      "motion": "AB 356 WILLIAMS Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 356 WILLIAMS Assembly Third Reading, 2015-06-04: nay (tally 28–33); census gate: none.",
+      "subjects": [
+        "Lets the state require monitoring for leaks at underground tanks and at disposal and injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-356-2015.amended-assembly.txt",
+          "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
+        }
+      }
     }
   ],
   "searches": [
@@ -621,6 +1388,86 @@
       "found": 2,
       "at": "2026-12-03T00:26:23.980Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum claims in home country",
+        "Title 42",
+        "asylum process streamlining",
+        "border strategy",
+        "stricter asylum rules"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only stories about a different person, Kim Young-hoon, and unrelated papers; nothing on this member",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only general policy pages and a different Young; nothing directly, but the member's own site pages found by other searches carry the topic",
+        "search 3 (Title 42 border): returned the member's own site pages from 2022 and 2023, fetched and used",
+        "search 4 (border bill asylum 2024): returned general bill analyses; one roll call listing for H.R. 3602 on 2024-04-19 where a clerk page shows Kim (CA) voting aye, but I could not confirm the clerk page was that roll call, so not saved",
+        "search 5 (immigration issues border): returned the member's own site pages and a Fox News op-ed, fetched and used",
+        "search 6 (official site, asylum border): returned member site press pages on the border; no page focused on asylum itself beyond those used",
+        "official site youngkim.house.gov: read six press pages and one news story reposted there; the immigration category page gave no asylum lines",
+        "blocked: https://ballotpedia.org/Young_Kim (empty response)",
+        "not reviewed: congress.gov bill pages (not opened; the three sponsorships on file were not re-collected)",
+        "Fox News op-ed by the member, 2021-05-14, read"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:33:32.388Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Young Kim January 6 2021 electoral votes statement objection",
+        "search: Young Kim voted object Arizona Pennsylvania electors",
+        "search: Young Kim 2022 OR 2024 debate Biden won 2020",
+        "search: Young Kim voted to certify / did not vote Arizona Pennsylvania",
+        "opened: https://youngkim.house.gov/?p=2033",
+        "opened: https://abc7.com/post/congress-capitol-building-california-name/9444612/",
+        "opened: https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+        "blocked: https://clerk.house.gov/evs/2021/roll011.xml (503)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml (503)",
+        "blocked: https://localnewsmatters.org/... (403)",
+        "search: Young Kim 2020 election Biden won certified statement January 6 electoral college",
+        "search: Young Kim 2020 election Biden won Orange County congresswoman asked",
+        "search: Young Kim statement Capitol attack January 6 2021 Joe Biden electoral votes",
+        "opened: https://youngkim.house.gov/2021/01/06/young-kim-statement-violence-us-capitol (no words on the result)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.254Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Young Kim\" California Congress campaign website issues abortion life reproductive rights; \"Young Kim\" California Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Young Kim\" California Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

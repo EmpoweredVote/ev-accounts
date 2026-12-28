@@ -2,18 +2,18 @@
   "politician_id": "7a4a4418-f528-47d6-8714-b292d2d02496",
   "findings": [
     {
-      "id": "f495706e167fd96a350ddeba8670834e14d9ee4058fb0b1b59e813346181a054",
+      "id": "931331ac68a15b88a7dc5bcc96e490c66ddd3c61221ca79ad11daab2d35882e5",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb24-1122",
       "date": "2024-03-25",
       "date_precision": "day",
       "instrument_id": "CO-HB-1122-2024",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2024-03-25: yea (tally 59–3); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2024-03-25: yea (tally 58–4); census gate: multi-subject.",
       "subjects": [
         "firearm and ammunition ban applies under temporary protection orders",
         "protection order notice must tell respondent to give up guns"
@@ -185,18 +185,18 @@
       }
     },
     {
-      "id": "37371149801f21058fcd44281dad462c77c8cb4ae426321fde6527e05a8ba40c",
+      "id": "3e34b26a316b30cabff33d6da432459dda9374ad712139627e9daa167e33302c",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb24-1348",
       "date": "2024-05-08",
       "date_precision": "day",
       "instrument_id": "CO-HB-1348-2024",
-      "act": "yea",
-      "motion": "House Conference Committee Report - ADOPT",
+      "act": "nay",
+      "motion": "House Conference Committee Report - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Conference Committee Report - ADOPT, 2024-05-08: yea (tally 44–16); census gate: none.",
+      "note": "CO House, House Conference Committee Report - REPASS, 2024-05-08: nay (tally 40–20); census gate: none.",
       "subjects": [
         "lock firearms in a container when leaving a vehicle unattended",
         "civil infraction for unsafe vehicle storage"
@@ -215,18 +215,18 @@
       }
     },
     {
-      "id": "bfecf37165de0473678098abd9932ab32635a75353cc3c61046c98f73c33baed",
+      "id": "e3de67a1bcf12d82f43a05f222e691c34c6560605569e7d843137b136f7e099b",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb24-1349",
       "date": "2024-05-08",
       "date_precision": "day",
       "instrument_id": "CO-HB-1349-2024",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2024-05-08: yea (tally 49–11); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2024-05-08: yea (tally 42–18); census gate: multi-subject.",
       "subjects": [
         "6.5% excise tax on gun and ammunition sales",
         "vendor registration for gun and ammunition sellers",
@@ -462,7 +462,435 @@
           "sha256": "2586bc46d9de3c20a5b056e8f72fbc56b764e685b36a14fdd251012ee443652a"
         }
       }
+    },
+    {
+      "id": "e0a6fb2cec5f823ea1272702541278c5767a24d4050970972e4f5ab8fe841f96",
+      "kind": "own-words",
+      "url": "https://stephanievigil.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defend the right to reproductive care, including access to a safe and legal abortion",
+      "note": "Campaign site Issues page, civil liberties list.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913",
+          "sha256": "81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913"
+        }
+      }
+    },
+    {
+      "id": "9ff41c58feb868707ea42099b2540217592921f4cdd3d08bedfb74d6bfdc169d",
+      "kind": "own-words",
+      "url": "https://stephanievigil.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This means defending the will of Colorado voters in codifying the right to a safe and legal abortion, marriage equality, and equal legal protections for LGBTQ+ individuals and their families.",
+      "note": "Campaign site Issues page, on the Colorado voter-approved codification of abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913",
+          "sha256": "81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913"
+        }
+      }
+    },
+    {
+      "id": "be9d113035ffa38d4e95299ffc7b6e5c95ef7c0a160152c3e2e3978fd46b3217",
+      "kind": "own-words",
+      "url": "https://stephanievigil.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-choice, pro-LGBTQ+ rights, and will always defend the right to due process.",
+      "note": "Campaign site home page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c48fe6905e8d76c18888f6893eb0929044b6af6e05f401b0675c1bfe6b90aa8",
+          "sha256": "3c48fe6905e8d76c18888f6893eb0929044b6af6e05f401b0675c1bfe6b90aa8"
+        }
+      }
+    },
+    {
+      "id": "47f830467a6aee38d88db3c53418d89019130ba0afa15dd4ae6cbcbc51c0e1a9",
+      "kind": "own-words",
+      "url": "https://stephanievigil.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Droughts, heatwaves, and wildfires will continue to worsen as long as we burn fossil fuels for energy.",
+      "note": "Candidate site stephanievigil.com, Issues page, environment.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913",
+          "sha256": "81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913"
+        }
+      }
+    },
+    {
+      "id": "eb46f1d8d5ee03c0b1a4b1541434ef031315ec3edb6bfbda542602059f8bdf6b",
+      "kind": "own-words",
+      "url": "https://stephanievigil.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We still have a long way to go in reining in polluters like Suncor, and ensuring the successful decommission of our last coal plants, including Ray Nixon.",
+      "note": "Candidate site stephanievigil.com, Issues page, on coal plants in Colorado.",
+      "subjects": [
+        "coal plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913",
+          "sha256": "81b8a3336fa45515119ef2250c0ecb697ebce36278086dc38eae9582e79ec913"
+        }
+      }
+    },
+    {
+      "id": "80f144e4457f3f73bb13b43eb90b8f829e0096b48c2c540165c94c41898e25e1",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-276",
+      "date": "2023-04-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-276-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (44-19).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec6485886cc878a8497dd6d2798e7a509e6130e4c903a96afeed25b65a75c273",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-04-21",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2023-04-21: yea (tally 41–19); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "946876d177bf9dc15ceb6c42ccdbbab4f0144fb5d6628724f70c08899b28f006",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-07",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "yea",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2023-05-07: yea (tally 46–18); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "0cc57e59975ed0c6722f0428ede06a535021192335e3fe962a09f3bcb2582a18",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/12/11/colorado-rep-stephanie-vigil-wont-challenge-results-of-hd16-race-fb568c28-b7d2-11ef-8ed1-7b80270b6c96/",
+      "date": "2024-12-11",
+      "date_precision": "day",
+      "passage": "has made it very difficult to have a rational public dialogue about election procedures, even when legitimate concerns are present. This is a critical moment in which extremist politicians at the national and local level will stop at nothing to overrule the voters when it suits them.",
+      "note": "Statement as a state representative on the close result of their own race, quoted by Colorado Politics. The page says the first words are about the claim that the 2020 election was stolen.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae",
+          "sha256": "4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae"
+        }
+      }
+    },
+    {
+      "id": "576566ef12d566f62eda4fac67c30999352d70fbbc4364257bedcaab4db5ab30",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/12/11/colorado-rep-stephanie-vigil-wont-challenge-results-of-hd16-race-fb568c28-b7d2-11ef-8ed1-7b80270b6c96/",
+      "date": "2024-12-11",
+      "date_precision": "day",
+      "passage": "So, I want to be abundantly clear that I will not be accepting lectures from insurrectionists about how to respond to an extremely close election.",
+      "note": "Later part of the statement as a state representative on the close result of Vigil's own race in 2024. Quoted by Colorado Politics.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.856Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae",
+          "sha256": "4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae"
+        }
+      }
+    },
+    {
+      "id": "bead40a43413353b51f0a0444fcda1ad598b1a11bde07fe7974f1de3753c2d92",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/10/colorado-state-house-candidates-2024-voter-guide/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "It’s an interesting idea, and I do support the open primary system we already have in place. I’m concerned, however, that this policy has not been fully developed, and would come with unresolved implementation issues and a hefty price tag ($21 million in the first few years). This is a really big reform, and doing it poorly could have unintended consequences.",
+      "note": "Answer as a state representative and candidate to Colorado Politics, asked: Do you support Proposition 131, which changes Colorado's primary system to an open system? The 2024 measure would also have used ranked-choice voting in general elections for state and federal offices.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f87adfcf0a48bf585cbe7fc6910611f6548c7f17238bd41987a1fe5c2d752164",
+          "sha256": "f87adfcf0a48bf585cbe7fc6910611f6548c7f17238bd41987a1fe5c2d752164"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steph Vigil\" Colorado state representative campaign website issues abortion life reproductive rights; \"Steph Vigil\" Colorado state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Steph Vigil\" Colorado state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 12 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steph Vigil\" Colorado state representative oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Stephanie_Vigil"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Steph Vigil\" Colorado house of representatives official campaign website issues priorities",
+        "search: \"Steph Vigil\" Colorado house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Steph Vigil\" Colorado house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.stephanievigil.com/issues",
+        "https://stephanievigil.com/copy-of-home",
+        "https://www.stephanievigil.com/services-2",
+        "https://krdo.com/2026-state-representative-races/2026/06/11/steph-vigil/",
+        "https://ballotpedia.org/Stephanie_Vigil",
+        "https://www.dlcc.org/candidates/stephanie-vigil/",
+        "https://krdo.com/2020-voter-guide/2020/08/26/krdo-2020-voter-guide-stephanie-vigil/",
+        "https://denvergazette.com/politics/elections/colorado-state-house-candidates-2024-voter-guide/article_fc374f24-a614-5aae-a17d-65d98082aa44.html",
+        "https://www.coloradopolitics.com/2024/10/colorado-state-house-candidates-2024-voter-guide/",
+        "https://bluevoterguide.org/CO/candidate_Stephanie_Vigil/326594",
+        "https://www.ballotready.org/people/stephanie-vigil",
+        "https://victoryfund.org/candidate/steph-vigil",
+        "https://krdo.com/?p=1732638",
+        "https://www.billtrack50.com/public/scorecard/legislator/w9Fa-FKLoUWkfPe85g3RMw/28292",
+        "https://www.stephanievigil.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steph Vigil\" Colorado state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/55475/race/32812/election/1475 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55475/race/8637/election/1232 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55475/race/8637/election/783 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.206Z",
+      "by": "source-collector"
+    }
+  ]
 }

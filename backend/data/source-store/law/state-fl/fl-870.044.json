@@ -46,11 +46,34 @@
           "sha256": "f21e51966bc9d6009b1d978bbd2425a4342b33b75e7e17fdd99f8ddc80e0e5a0"
         }
       }
+    },
+    {
+      "as_of": "2025-02-20",
+      "covers_until": "2025-02-20",
+      "proof": {
+        "kind": "edition",
+        "from": "2024-06-28",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2024/870.044",
+        "detail": "no law: edition with cut-off 2024-06-28 alone; the laws enacted between 2024-06-28 and 2025-02-20 (LegiScan datasets on disk) name neither s. 870.044 nor its chapter: 2212 S0002 (2025-02-13, https://www.flsenate.gov/Session/Bill/2025C/2C/BillText/er/HTML, sha256 0266e0555df0); 2212 S0004 (2025-02-13, https://www.flsenate.gov/Session/Bill/2025C/4C/BillText/er/HTML, sha256 fe56bc8f2525); no edition N+1 located"
+      },
+      "text": "Automatic emergency measures.—Whenever the public official declares that a state of emergency exists, pursuant to s. 870.043, the following acts shall be prohibited during the period of said emergency throughout the jurisdiction:(1) The sale of, or offer to sell, with or without consideration, any ammunition or gun or other firearm of any size or description. (2) The intentional display, after the emergency is declared, by or in any store or shop of any ammunition or gun or other firearm of any size or description. (3) The intentional possession in a public place of a firearm by any person, except a duly authorized law enforcement official or person in military service acting in the official performance of her or his duty. Nothing contained in this chapter shall be construed to authorize the seizure, taking, or confiscation of firearms that are lawfully possessed, unless a person is engaged in a criminal act. History.—ss. 4, 5, ch. 70-990; s. 1401, ch. 97-102; s. 2, ch. 2006-100.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2024/870.044",
+      "provenance": {
+        "fetched_by": "cited_law.py prove",
+        "fetched_at": "2026-12-16T17:58:23Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "cited-law/raw/state-fl/fl-870.044@2024-06-28.080d8739.html",
+          "sha256": "080d87390218247f5a38402e001638530dd67caff5f21290b9b1b6b8cd7b342c"
+        }
+      }
     }
   ],
   "cited_by": [
     "FL-H-1615-2024",
     "FL-H-6095-2022",
-    "FL-S-1528-2022"
+    "FL-S-1528-2022",
+    "FL-H-6025-2025",
+    "FL-S-952-2025"
   ]
 }

@@ -590,6 +590,241 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "34497fc69d465e4df3f0526fa137ce45777d01093f0fbee4c524604bfc955151",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Pass, 2022-04-06: yea (tally 96–0); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "b927b35462858e2699a03e060f1d84e4b9dc0864ae29c963dde41e00a01cdcf6",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "nay",
+      "motion": "House Concurred in Senate amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Concurred in Senate amendments, 2022-12-13: nay (tally 59–33); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "5fdf6f0521ebc96599178584fe56c8e745ce63320e3026d779528b5a967abdcb",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-300",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-300-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-300-2021 (Open States sponsor list): HB300 (134th Legislature (2021-2022)): Ban oil or natural gas removal from and under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil or gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-300-2021.introduced.txt",
+          "sha256": "5a864f8ccd26b9c55fd43739a2d087c8b6156c58fcec2abc4531be8262d7f2bd"
+        }
+      }
+    },
+    {
+      "id": "50ebe5783d27096f8ab1f9fcc045166fd2c1a631e58da70ffbf3f702626f85c8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb43",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-43-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-43-2023 (Open States sponsor list): HB43 (135th Legislature (2023-2024)): Ban taking, removal of oil or natural gas from or under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil and gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-43-2023.introduced.txt",
+          "sha256": "5a8169cb6167c86748b2b660c8b54bbb74e7e6f132c2c5250b47c432661223c9"
+        }
+      }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ecbbe3697c406cd00a79a6c0e693c6cc5652eeb9fb716631e5a26039254dd34c",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "condemn the efforts of the insurrectionary mob on January 6, 2021, to threaten members of Congress and prevent the certification of the electors to declare Joseph R. Biden and Kamala D. Harris as President-Elect and Vice President-Elect of the United States",
+      "act": "sponsor",
+      "motion": "OH HR 14 (2021): condemns the January 6 attack on the U.S. Capitol",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86b3d80b8036af768182f606257a8ee9b0c2cf259600bafec9d97d2645846555",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/journals/journal_h_20211711/pdf/",
+      "date": "2021-11-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Ohio House Concurrent Resolution 22 (2021), which urged the federal government \"to secure its southern border\"",
+      "note": "ACT: voted No in the House on Ohio House Concurrent Resolution 22 (2021), 59 to 26. Title in the journal: \"To urge the United States government to secure its southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1e8ee2a8274dae0df3d67f74c8437b92636070e12153c0e496036292ce2f946",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354",
+          "sha256": "52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354"
+        }
+      }
     }
   ],
   "searches": [
@@ -657,6 +892,108 @@
       "found": 0,
       "at": "2026-11-06T16:40:10.940Z",
       "by": "research-oh-r2-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + asylum): only history pages on old state mental hospitals, plus his member page and a bill-tracker page; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him",
+        "search 3 (Title 42 border): nothing naming him; results were other Ohio officials",
+        "search 4 (border bill asylum 2024): his legislation list page and House Bill 302 turned up; no asylum or border bill by him found",
+        "search 5 (immigration issues border): nothing naming him",
+        "search 6 (his official House site, asylum border): no page on the subject; House Concurrent Resolution 12 (Ohio stands with Texas, open-border denunciation) checked at https://www.legislature.ohio.gov/legislation/135/hcr12 and he is not a sponsor or cosponsor",
+        "official member page https://www.ohiohouse.gov/members/daniel-p-troy read: confirms Ohio House District 23 member; news items on PFAS, dental insurance, Medicaid, utilities; nothing on immigration, asylum or border",
+        "blocked: https://www.ohiohouse.gov/members/daniel-p-troy/legislation (403 on direct fetch)",
+        "blocked: https://ballotpedia.org/Dan_Troy (page came back empty)",
+        "2026 ballot status not confirmed"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:33:40.966Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.623Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daniel Troy\" Ohio state representative campaign website issues abortion life reproductive rights; \"Daniel Troy\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Daniel Troy\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daniel Troy\" Ohio state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Daniel Troy\" Ohio state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/6582/race/17967/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/6582/race/17967/election/978 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/6582/race/2763/election/766 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/6582/race/30090/election/1452 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

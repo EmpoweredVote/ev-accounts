@@ -604,6 +604,863 @@
           "sha256": "6ac3412f9e51329fa293af248b4527bc8588c4c65705448fa8a2b6c5e1e46734"
         }
       }
+    },
+    {
+      "id": "a5bf8b1f5724b22d8777c1d0759a2814b3d12a60142df14d7c37dc83b2b1d679",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3591",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3591-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-29",
+      "note": "co sponsor of US-HR-3591-2023 (cosponsor 2024-03-29): HR 3591 (118th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3591ih.txt",
+          "sha256": "68ce9ed6c1fc0670fb4c1ec06bd7b6477a84dcb1113315b681c4204b8ad088e4"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "5448dba06c656afd37c144a606de3140e7162fdd4de51bb3ab387d522100b3e5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-02",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-02): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "5593750c7d775eb77392b9d7195d1393c8f2d8ed1facbe2d36ef8caeedc6091a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "803bd5b44ec7f4608e52ae9ef7fb167ad791eb1ec90758b4b1f7376154d5e04d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8176",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8176-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-06-22",
+      "note": "co sponsor of US-HR-8176-2022 (cosponsor 2022-06-22): HR 8176 (117th Congress): Unleash American Drilling Act.",
+      "subjects": [
+        "Sets a 90-day deadline for drilling permit decisions, with automatic approval if missed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8176-2022.introduced.txt",
+          "sha256": "eb479f5d5ff9220f2c5a00a54d48f3baacea49b555da34ee3581fd11479d0844"
+        }
+      }
+    },
+    {
+      "id": "979b254a0ba20fc9b5ec8c5e1a0031265002c4862d2da65e1d833d5dd621436a",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/gop-rep-booed-migrants",
+      "date": "2025-03-28",
+      "date_precision": "day",
+      "passage": "We have to make sure that we get that border under control. I've been to that border many times. It's insanity,\" Spartz said as the crowd booed. \"When you seek asylum, wait in the other country ... There is no due process if you come here illegally because you violated the law. Period! You violated the law, you are not entitled to due process.",
+      "note": "Quoted by a news outlet (Alternet) from her town hall in Westfield, Indiana. She says people seeking asylum should wait in another country, and that people who enter illegally get no due process.",
+      "subjects": [
+        "waiting outside the country",
+        "no due process for illegal crossing",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.882Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c5383d97356531403eb792537b0a050f1ddc45592f7792c5f800ff5ab3a9b159",
+          "sha256": "c5383d97356531403eb792537b0a050f1ddc45592f7792c5f800ff5ab3a9b159"
+        }
+      }
+    },
+    {
+      "id": "c1ecf2c77d1981890b99bc6170eaedcff446f70c83733665870edd4e1311a275",
+      "kind": "own-words",
+      "url": "https://wibc.com/106698/back-at-the-border-spartz-rides-with-border-patrol-seeks-solutions-to-mass-illegal-immigration/",
+      "date": "2021-04-07",
+      "date_precision": "day",
+      "passage": "The Biden administration terminated the MPP program (Migrant Protection Protocols), which, under Trump, would ask people to stay in Mexico before they get their day in court,",
+      "note": "Quoted by WIBC radio after her border visit. She criticizes the end of the Remain in Mexico program and says it was not replaced with anything.",
+      "subjects": [
+        "waiting in Mexico",
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.882Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/252f3e27e8e9d545b5d2e1bb021494728b5389888d0726cd5f334cddd9c00390",
+          "sha256": "252f3e27e8e9d545b5d2e1bb021494728b5389888d0726cd5f334cddd9c00390"
+        }
+      }
+    },
+    {
+      "id": "0d3549fcc86f341ae5e782caae495c38cdd2b158bdcb89f7c9ccd38341acf4e3",
+      "kind": "own-words",
+      "url": "https://spartz.house.gov/media/press-releases/congresswoman-spartz-submits-comment-dhs-doj-proposed-asylum-rule",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "passage": "This proposed rule will not only make matters worse, but it also violates the separation of powers and willfully misinterprets statute. Any material changes to immigration law should be done only by the legislative branch.",
+      "note": "Her statement on a joint comment she and House colleagues filed against a proposed DHS-DOJ asylum rule. The release says the rule would drop adversarial hearings before an immigration judge and disregard mandatory asylum bars, and that she is working on asylum process reform.",
+      "subjects": [
+        "asylum hearing before a judge",
+        "asylum rule comment",
+        "mandatory bars to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.882Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/41a8bac0dd843a21d8e540172f4454fbc5c548ffee9ca4cdafffd23752387720",
+          "sha256": "41a8bac0dd843a21d8e540172f4454fbc5c548ffee9ca4cdafffd23752387720"
+        }
+      }
+    },
+    {
+      "id": "61bbd961604b27797c4592674c370538fa43b32f7d516906327b25d5722e2d32",
+      "kind": "own-words",
+      "url": "https://spartz.house.gov/media/press-releases/spartz-joins-title-42-amicus-brief",
+      "date": "2022-04-22",
+      "date_precision": "day",
+      "passage": "Ending Title 42 restrictions without proper replacement mechanisms is a reckless disregard of his duties and the rule of law.",
+      "note": "Her statement on joining a court brief of 53 members of Congress backing a lawsuit to keep the Title 42 border restrictions in place.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.882Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "59ad3762b3603ad65322239a8cb6bba3cb5a534c35890d89ca7688272803008b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yes on passage of H.R. 2, the Secure the Border Act, which passed the House 219 to 213 (roll call 209). Per the bill summaries it includes asylum changes.",
+      "subjects": [
+        "border security bill",
+        "asylum restrictions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.882Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "827299f120e23ceb7e3b8e1c0c5c3f03df376a21379e1967146721c8463e1a51",
+      "kind": "own-words",
+      "url": "https://spartz.house.gov/media/press-releases/rep-spartz-makes-statement-inauguration-president-biden-and-vice-president",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "Spartz makes statement on the Inauguration of President Biden and Vice President Harris January 20, 2021 Press Release WASHINGTON, DC—Representative Victoria Spartz (IN-05) today made the following statement regarding today’s inauguration: “Congratulations to President Biden and Vice President Harris!",
+      "note": "Her House office's inauguration statement. It only calls Joe Biden the president; it says nothing about whether the election was fair. Her Jan 6 objection vote and any reason were not confirmed because the roll call pages were blocked.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f34e4f49bcb29e25f050f7c1c0627ce9d95acb4bd0cd4164a6003fc8f021fe93",
+          "sha256": "f34e4f49bcb29e25f050f7c1c0627ce9d95acb4bd0cd4164a6003fc8f021fe93"
+        }
+      }
+    },
+    {
+      "id": "7fc7465c6ac576997a34ba07ca413fa07ce1a73d871237a4090e677f0c4b08ea",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1643",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1643-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-27",
+      "note": "co sponsor of US-HR-1643-2025 (cosponsor 2025-02-27): HR 1643 (119th Congress): SAFER Voter Act.",
+      "subjects": [
+        "age to buy a handgun from a dealer lowered from 21 to 18"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-1643-2025.introduced.txt",
+          "sha256": "a85fa10e77578bbd6f16defaee463a04bd0ba3c0f6c1c216fb91264de2b4e740"
+        }
+      }
+    },
+    {
+      "id": "693e07dc57b0bd7546f410b9a7b9c5a1978a433d578a96180106293c525ab61f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-01-16): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "5dea78412fa4fe1c49173e4f5616636f194f808837d014ca6f8e4e1ab3a4a01f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-01-23): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "4fedd9c48d36514224de940984045945ac79b1fe6cec28962d16e7e95ab372b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9534",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9534-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-11",
+      "note": "co sponsor of US-HR-9534-2024 (cosponsor 2024-09-11): HR 9534 (118th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-9534-2024.introduced.txt",
+          "sha256": "28e4ca6990ec54c2e470df9b5da592f5af77cefb044afc2a11e61cb96ffb6ac2"
+        }
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea9320c9a4c413026b5571d6b3510cba1e66ffe3691c527a81c5d93d5f4b34f3",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-02: yea (tally 38–10); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f174ee06b41ad57b3368b85860acb73598fec658af5e1f9b62ba77c2318da9b6",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 40–9); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51daa96c0b9e0151e7968b39b29b4a71f086fc196de5b7d752c8e74a6ddb0296",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/175/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-175-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-175-2023 (LegiScan sponsor list): Heartbeat Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-175-2023/US-HR-175-2023.introduced.txt",
+          "sha256": "86df1e805d31266380e4988dca52ced39d1e4fc151631889607fe005d1669dc1"
+        }
+      }
+    },
+    {
+      "id": "c43e952dfec1d2dbf457e03d0d4ffbcbbf02d2a58ca6852b03afc3087c45fac7",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of IN-SB-299-2020 (LegiScan sponsor list): Fetal remains..",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93dd150ee485e6e64dfe1a561c32ff7e999e9b15c7450a954e64128e87810c21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/431/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-431-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-431-2023 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-431-2023/US-HR-431-2023.introduced.txt",
+          "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
+        }
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
     }
   ],
   "searches": [
@@ -634,6 +1491,57 @@
       "found": 0,
       "at": "2026-10-22T22:16:58.305Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before a judge",
+        "waiting outside the country",
+        "Remain in Mexico",
+        "Title 42 border expulsions",
+        "asylum rule comment",
+        "applying for asylum from another country",
+        "border security bill"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 (\"Victoria Spartz\" asylum): returned her 2021 asylum-rule comment release, a March 2025 town hall story, a GZERO interview page (video/transcript not readable by me) and biographical pages",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned a 2021 radio interview story with her words on the program's end, plus hearing documents that only list her name",
+        "search 3 (Title 42 border): returned her April 2022 amicus-brief release and a March 2022 release on the border visit",
+        "search 4 (border bill asylum 2024): returned Congressional Record pages and bill summaries; nothing from her own words",
+        "search 5 (immigration issues border): returned her border-visit press releases, radio stories and the town hall story",
+        "search 6 (site: her official site asylum border): the search engine ignored the site filter and returned other members' pages; I then read her own press-release pages directly",
+        "her official House site (press releases fetched directly)",
+        "clerk.house.gov roll call 209 (H.R. 2 passage), her vote read from the XML",
+        "congress.gov for sponsorships: not separately searched; H.R. 3591 already on file",
+        "not reviewed: https://gzeromedia.com/amp/discussing-the-us-border-crisis-viewpoints-from-gop-dem-lawmakers-2667228085 (video interview; the page carries no transcript)",
+        "blocked: https://ballotpedia.org/Victoria_Spartz (returned HTTP 202 with no content)",
+        "Ukraine-visit border release (readthereporter.com) read, but I could not confirm its date so I did not save it"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.882Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Victoria Spartz January 6 2021 electoral votes statement objection",
+        "search: Victoria Spartz statement electoral college vote Biden certification January 2021",
+        "search: Spartz Biden fair OR stolen OR legitimate 2020 election interview",
+        "opened: https://spartz.house.gov/media/press-releases/rep-spartz-makes-statement-inauguration-president-biden-and-vice-president",
+        "opened: https://archive.amarkfoundation.org/the2020election/?p=7752 (a group's list; page text cut off before her entry; not used as evidence)",
+        "blocked: https://readthereporter.com/?p=53873 (HTTP 404)",
+        "blocked: https://clerk.house.gov/Votes/202110 and /202111 (HTTP 503), so her objection votes are not confirmed",
+        "opened: ipm.org and wfyi.org delegation articles (no Spartz quote)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

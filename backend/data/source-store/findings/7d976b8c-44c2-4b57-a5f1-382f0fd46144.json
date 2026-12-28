@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "search-ks-2026-11-04",
         "fetched_at": "2026-11-04T16:56:50.068Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b0f8e9be21c01997533f95dbe479d8a5233f69f6eb8dc5555eb7a3b79371d528",
+          "sha256": "b0f8e9be21c01997533f95dbe479d8a5233f69f6eb8dc5555eb7a3b79371d528"
+        }
       }
     },
     {
@@ -354,6 +358,341 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "cf6014a45d94f3b981d6f4f9ae90e5450ae91052c09eca95bcd69f9bc1c32ff3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "yea",
+      "motion": "House Final Action - Adopted as amended",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS House, House Final Action - Adopted as amended, 2023-03-29: yea (tally 87–37); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "fbfb76a8f454b112864e0d28c5c6126ac7c80cfa1126b26ef64ed6d25a1d0485",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2440/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2440-2025",
+      "act": "yea",
+      "motion": "House Final Action - Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS House, House Final Action - Passed, 2026-02-12: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "Spares owners of tax-exempt oil leases from filing an exemption request"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-HB-2440-2025.enrolled.txt",
+          "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
+        }
+      }
+    },
+    {
+      "id": "015eea5bfcbf9a238419e7cbec9e11a1d4b9e7f6ce1419ecf5fd40caa192f9f9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed;, 2023-04-26: yea (tally 84–40); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc09a0ecbf8705f9958e5be8750a46e7a259ebd1469f64fad0ed9e1ce08c83e3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2439/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2439-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2023-03-29: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d26549656652c0e29d908c892bbc24cf96763906a506b8b8d422ee2695c6ff2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: yea (tally 87–35); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e0a1cbf6d8bf095884fea5003143420d4831a59e5612d172a89f129cd718186",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2009/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2009-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2009-2025 (Open States sponsor list): Prohibiting abortion procedures except when necessary to save the life of the pregnant woman and providing a private cause of action for civil enforcement of such prohibition..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KS-HB-2009-2025/KS-HB-2009-2025.introduced.txt",
+          "sha256": "ef277ae7966a085f674078ec78c876cff9e5634b3779ecfed0fee84bee99b2f8"
+        }
+      }
+    },
+    {
+      "id": "88eae33dab57b2c8105a96f3b251d3fdc8b89b6e886ee33a52d962d4d257b7aa",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2010/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2010-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2010-2025 (Open States sponsor list): Prohibiting abortion procedures and creating the crimes of unlawful performance of an abortion and unlawful destruction of a fertilized embryo..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KS-HB-2010-2025/KS-HB-2010-2025.introduced.txt",
+          "sha256": "0d82d0b2632b25fbb9c003e590711d2b90e09b9216b0c5eca1c7bcd3c29510bb"
+        }
+      }
+    },
+    {
+      "id": "353fe20fb91ccf6f31e14a9f0c3ef6566ad8c7cc0ff4976a99bf19d79a5cbbed",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2171/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2171-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2171-2025 (Open States sponsor list): Creating the abolish abortion Kansas act to make all abortions subject to criminal prosecution for violation of Alexa's law and to remove certain exceptions to the cause of action for the wrongful death of an unborn child when such death is caused by an abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KS-HB-2171-2025/KS-HB-2171-2025.introduced.txt",
+          "sha256": "579c8d0cab3de78b3e5938aad61b90aa9f42c169b0249c963a060b1ca69b020c"
+        }
+      }
+    },
+    {
+      "id": "66e77d4989cab5d15fa7408bfdb7bdbe35b8292a993fa92c022b40e501568a56",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2181/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2181-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2181-2023 (Open States sponsor list): Prohibiting abortion procedures and creating the crimes of unlawful performance of an abortion and unlawful destruction of a fertilized embryo..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KS-HB-2181-2023/KS-HB-2181-2023.introduced.txt",
+          "sha256": "a926160f7d1a9941c17b71ba093d5f6d4aec1edb28e5c1d22df675190245bccc"
+        }
+      }
+    },
+    {
+      "id": "73d9e6b2c8c6dded8f44ad207f23e31206c5921396a0c2db52353b7bd2ed50fd",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2492/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2492-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2492-2023 (Open States sponsor list): Prohibiting abortion procedures except when necessary to save the life of the pregnant woman and providing a private cause of action for civil enforcement of such prohibition..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KS-HB-2492-2023/KS-HB-2492-2023.introduced.txt",
+          "sha256": "65be84428f369997c7e8e06f5ebe26899163aa57fe7c502405e8cf4b82da0bd7"
+        }
+      }
+    },
+    {
+      "id": "34bc35c7b50a7bb3d28518dc8817a68d448eeccc1f0e092c656a4e2d25d6aa20",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/hr_6035/hr6035_enrolled.pdf",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "we offer the support of the state of Kansas to the state of Texas in defending its southern border from the invasion of illegal immigrants and from the refusal of the federal government to secure such border",
+      "act": "sponsor",
+      "motion": "Kansas House Resolution 6035 (2024), which offered the support of Kansas to Texas \"in defending its southern border\"",
+      "note": "ACT: sponsor of Kansas House Resolution 6035 (2024), as listed on https://www.kslegislature.gov/li_2024/b2023_24/measures/hr6035/ Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1c324ed3de709f50b1762b5752ee18bb7ec0ec0297d50fcd17bbb37a8842102",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "yea",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted;, 2022-04-01: yea (tally 67–46); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "303f91b292457fa4d48a7efb59e5f4ebe46ae4e10f56f4cc493a4e7328cf7d75",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "yea",
+      "motion": "Motion to override veto failed; Veto sustained;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Motion to override veto failed; Veto sustained;, 2022-04-28: yea (tally 72–50); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -398,6 +737,81 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.935Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brett Fairchild\" Kansas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brett Fairchild Representative Kansas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:56:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brett Fairchild\" Kansas state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/54867/race/11686/election/907"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brett Fairchild\" Kansas state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54867/race/11686/election/987 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54867/race/11686/election/797 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54867/race/11686/election/907 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54867/race/11686/election/685 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

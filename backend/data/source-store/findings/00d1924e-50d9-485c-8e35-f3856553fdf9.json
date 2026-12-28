@@ -219,6 +219,734 @@
         "fetched_at": "2026-12-03T00:25:48.319Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "560d8d60e07cb267c8809cd0ea4f78d5f8bb95fdb2e24772d5e45088f3f03089",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-16",
+      "note": "prime sponsor of US-HR-586-2019 (introduced 2019-01-16): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "601bb99b5e2b2a4148ec9e934ea36615d5e700c6327a442e4290404fe8e59d0a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3360",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3360-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-19",
+      "note": "co sponsor of US-HR-3360-2019 (cosponsor 2019-06-19): HR 3360 (116th Congress): Asylum Reform and Border Protection Act of 2019.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Lets people be sent to a safe third country without an agreement with that country",
+        "Ends the special asylum exemption for unaccompanied children",
+        "Bars asylum claims based on gang membership, gang recruitment or general crime"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3360ih.txt",
+          "sha256": "8f3fb175074bf644233dc6ecc4507012709091a853e33dcb37522b07478b002d"
+        }
+      }
+    },
+    {
+      "id": "133ec932e318383cf7cee307f56570b3e195e1bd33d09b23aeb06a32c92d6789",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-18",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-18): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
+    },
+    {
+      "id": "5a9f126edfa0f03f59dbb141ca25da849880e7f79d2f23feadaa864ae717a252",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-02-27",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2015-02-27): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "2a12acd743ebbd3a5052410947d4134295bf47a52783c9af23752f0f8d5383f5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-07",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-07): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "4ab11707f2f3533789244aecbe861edd6b3ded8da9e2e8bb30af46157be43f3e",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-administrations-third-country-asylum-rule",
+      "date": "2019-07-15",
+      "date_precision": "day",
+      "passage": "The Trump Administration is right to continue its efforts to solve the border crisis with a new rule that helps return integrity to the asylum system by focusing resources on those most at risk of persecution.",
+      "note": "Statement in his name, as ranking member of the House Judiciary Committee, welcoming the joint interim final rule that limits asylum for people who passed through another country.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "third-country asylum rule"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f9ddec680329629b43ea1b495a8888c16b21678f5e11c8f0c991393785b71b8",
+          "sha256": "4f9ddec680329629b43ea1b495a8888c16b21678f5e11c8f0c991393785b71b8"
+        }
+      }
+    },
+    {
+      "id": "700160cf1bd3fb87945fb4986701e59a936a03f1a5a00bb801efaa0aa897bf4b",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-immigration-oversight-hearing",
+      "date": "2019-07-25",
+      "date_precision": "day",
+      "passage": "They oppose the Migrant Protection Protocols and the Remain-In-Mexico policy. They oppose regulatory reforms to asylum to require individuals to apply in the first safe country through which they travel.",
+      "note": "Opening statement at a Border Protection oversight hearing, listing the Migrant Protection Protocols, waiting in Mexico and the first-safe-country asylum rule among the administration steps he supports.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5ea1e260f2f6f3e02d4d225c20143840282efc7022247482c221fe8663609cec",
+          "sha256": "5ea1e260f2f6f3e02d4d225c20143840282efc7022247482c221fe8663609cec"
+        }
+      }
+    },
+    {
+      "id": "c3045e5c7a6fe12554af15087c29ccee28a885701c415830f8c935ef38277b70",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-scotus-decision-to-uphold-trump-administrations-migrant",
+      "date": "2020-03-11",
+      "date_precision": "day",
+      "passage": "The Trump Administration's Migrant Protection Protocols (MPP) is a reasonable, lawful policy that is working to stop the flood of migrants at our southern border and ultimately helping keep Americans safe.",
+      "note": "Statement praising the Supreme Court's decision to let waiting in Mexico continue while asylum cases go through immigration court, and calling on Congress to make the changes permanent.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b6544ade2b87ff5827711cca8e2dff3ec6c1b5a3c317b6f8f17f05d7beff4ef8",
+          "sha256": "b6544ade2b87ff5827711cca8e2dff3ec6c1b5a3c317b6f8f17f05d7beff4ef8"
+        }
+      }
+    },
+    {
+      "id": "ae2af180f517cfddc5c7b1037cb89a34b9995fb5720e44d8fec5cbdd44db2907",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-views-border-crisis-firsthand",
+      "date": "2019-05-31",
+      "date_precision": "day",
+      "passage": "Unfortunately, because America's credible fear standard is extremely low, it incentivizes people to abuse the U.S. asylum system.",
+      "note": "Press release after his El Paso border visit says the first asylum screening standard is too low, that baseless claims slow the courts, and that reform would help those truly fleeing persecution. The sentence is in the release's narrative text, not in a quotation marked as his.",
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2386ba96071a75ba25c4b51662f430d12f293de896db7e742d7bf6ee00adec02",
+          "sha256": "2386ba96071a75ba25c4b51662f430d12f293de896db7e742d7bf6ee00adec02"
+        }
+      }
+    },
+    {
+      "id": "b41ab873130269b19735f8525b7911593888764b5223d29da24b12d230fdfa8d",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-views-border-crisis-firsthand",
+      "date": "2019-05-31",
+      "date_precision": "day",
+      "passage": "Many seeking asylum in America fear real persecution in their home countries, but the vast majority of people crossing our border and making asylum claims today are economic migrants and many of those are making frivolous asylum claims. This hurts people like some of the Cuban migrants I spoke with who are fleeing the communist Cuban regime. Reforming our asylum system would help those truly fleeing persecution,",
+      "note": "His quoted words after the border visit: says most asylum claimants are economic migrants making frivolous claims, while recognizing that some have real fears of persecution, and calls for reform.",
+      "subjects": [
+        "stricter asylum interview",
+        "frivolous asylum claims",
+        "general support for asylum for those fleeing persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2386ba96071a75ba25c4b51662f430d12f293de896db7e742d7bf6ee00adec02",
+          "sha256": "2386ba96071a75ba25c4b51662f430d12f293de896db7e742d7bf6ee00adec02"
+        }
+      }
+    },
+    {
+      "id": "923263bddf4347eaa7fb71fa4910bdcfdeb18a0f491179fbf377c96705b1bb36",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/icymi-collins-highlights-three-immigration-loopholes-that-must-be-closed",
+      "date": "2019-02-06",
+      "date_precision": "day",
+      "passage": "This January, the Trump administration asked lawmakers to correct Flores and address a similar abuse of the Trafficking Victims Protection Act, and we responded by introducing the Fix the Immigration Loopholes Act to accomplish these goals and fight fraud in the asylum system at the same time.",
+      "note": "Op-ed in his name describing his bill as aimed at family detention limits, a child trafficking law and asylum fraud; the same piece also says some lawmakers, himself included, think a physical barrier would curb drugs and crime.",
+      "subjects": [
+        "asylum fraud",
+        "border wall",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4b63e5ab4e7fcffb9343aa63ee1c9b4aab9705fbee2e8c2aa11dd730cf5c950",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-border-hearing",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "passage": "Fraud and abuse now characterize our asylum system, which is supposed to protect the vulnerable from persecution.",
+      "note": "Opening statement at a House Judiciary border hearing saying the asylum system is marked by fraud and abuse and that incentives to apply falsely for asylum remain too strong.",
+      "subjects": [
+        "asylum fraud",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f47c5d02bb2d1361b905a127b32be45c7cfeeeb10f842cbc05078344fac11d9d",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress113th/20141205232343/http://dougcollins.house.gov/energy/",
+      "date": "2014-12-06",
+      "date_precision": "day",
+      "passage": "We must stop depending on foreign dictators for our energy resources. To do so, America needs an all-encompassing energy policy that will drive down costs and increase competition. Because of this I strongly support domestic drilling, which will expand our own energy production and reduce out of control gas prices.",
+      "note": "Energy issue statement on his House member site, as archived on 6 Dec 2014 (date is the archive capture; the page itself is undated). He says he strongly supports more domestic drilling to expand production and lower gas prices.",
+      "subjects": [
+        "more domestic drilling",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:07.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f39bd15269e7e84373bfd0562f54b67985cc1fee98553568a69e0fe4029972eb",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2016/roll447.xml",
+      "date": "2016-07-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5538-2016",
+      "act": "nay",
+      "motion": "On Agreeing to the Amendment to H.R. 5538 (FY2017 Interior and Environment appropriations): bar funds to research, investigate or study offshore drilling in the Eastern Gulf of Mexico Planning Area",
+      "note": "Roll call 447. He voted No; the amendment failed 185 to 243. The amendment would have blocked federal work toward possible drilling and lease sales off the Eastern Gulf of Mexico.",
+      "subjects": [
+        "offshore drilling in the Eastern Gulf of Mexico",
+        "open coast to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:07.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "28b0b93f96b23acff2c22a8d78944494a5f561544f7d38316a3ed6e7b1306f4c",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/gop-rep-doug-collins-election-fight-not-over",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“It’s not over until every LEGAL vote is counted.”“This is America.",
+      "note": "Doug Collins tweet of Nov 7 2020, reported by Fox News, after the media called the race for Biden. Disputes that the result was settled; gives no fraud claim in this line. Nothing found from him since 2020 on who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5ff24803f1710a9c397f9bc4cbba0fdebe92845357a551a2fb294eda0c8e4c59",
+          "sha256": "5ff24803f1710a9c397f9bc4cbba0fdebe92845357a551a2fb294eda0c8e4c59"
+        }
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25",
+          "sha256": "bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25"
+        }
+      }
+    },
+    {
+      "id": "0f445d281e6681bd8a8dcc0d5e144b0fe95f956439034884393ca294c5c15a80",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/817615",
+      "date": "2019-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (234-193).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "73d277d4f37d845350c134eef10551ff6d49b6ba55a16f599821f5cafb702b79",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2017663",
+      "date": "2017-12-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-38-2017",
+      "act": "yea",
+      "motion": "On Passage (Roll 663)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "US House, On Passage (Roll 663), 2017-12-06: yea (tally 231–198); census gate: none. The clerk lists the member by the congressional id: Collins (GA), printed \"Collins (GA)\".",
+      "subjects": [
+        "carry permits honored in every state"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s98/journal/clerk663.xml",
+          "sha256": "c36c3959906c82189dc9b77b2b2ced8ec4222985a7a03751da99910993076185"
+        }
+      }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3122ba797ec9455617ebe1b78b3be68d0b1611efdbc564308dd60d237efccb4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: yea (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f6790dd1d6a197bc8423bc2048b7d7ce881a72e94d32fecf6cc353e84c540115",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-36-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-36-2017 (LegiScan sponsor list): H.R. 36 (Pain-Capable Unborn Child Protection Act) (115th Congress, 2017) — Federal criminal ban on abortion at 20 weeks post-fertilization or later, with exceptions for the mother's life (physical only), rape, and incest against a minor.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73c2d3c8241a770ca9823edb788549392ab2ccf50ed7d958dd6f53b3c303b842",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/490/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-490-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-490-2017 (LegiScan sponsor list): Heartbeat Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-490-2017/US-HR-490-2017.introduced.txt",
+          "sha256": "ad339fd5a139c7c9d49de8b5ab08a544c534479eb78ad4e8e859e3400ce7a6eb"
+        }
+      }
+    },
+    {
+      "id": "e80c18c8b52316d2da6f73a1495c509ab6f4fe5ea8dd8f6a38b81d2aea6bef15",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/784/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-784-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-784-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-784-2019/US-HR-784-2019.introduced.txt",
+          "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
+        }
+      }
+    },
+    {
+      "id": "83f08051cfe3cee312246f1e1bce814232eadbe18930ef9843533d514be37c66",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-7-2014 (LegiScan sponsor list): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2014.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "839501ba1f8d89ca88d8f1dd991c714d607a579ef4f6280f217dd70dc3e5da59",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/1613",
+      "date": "2013-06-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1613, on passage",
+      "note": "HR 1613 (Outer Continental Shelf Transboundary Hydrocarbon Agreements Authorization Act): yea, 256-171. From our vote records, compared with the House Clerk (roll call 293, 2013). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "lets the government carry out an oil agreement on the sea border with Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4ffd8cf1bd7f435104c6f3c0a5a9d64b5af2d56e5fae6e11ea26b452456a40c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2231",
+      "date": "2013-06-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 2231, on passage",
+      "note": "HR 2231 (Offshore Energy and Jobs Act): yea, 235-186. From our vote records, compared with the House Clerk (roll call 304, 2013). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "requires offshore lease sales off Virginia, South Carolina and Southern California that the federal plan left out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70f01704bb0bf466587a99f4b7cde83d9e332f25f6f004ac20853d8190831457",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/1965",
+      "date": "2013-11-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1965, on passage",
+      "note": "HR 1965 (Federal Lands Jobs and Energy Security Act): yea, 228-192. From our vote records, compared with the House Clerk (roll call 600, 2013). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "sets deadlines for drilling permits on federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f59fa0b92d3f8d200147d21412b98b6e8dff327bfac6568f4fedf65f72b9350",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2728",
+      "date": "2013-11-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 2728, on passage",
+      "note": "HR 2728 (Protecting States' Rights to Promote American Energy Security Act): yea, 235-187. From our vote records, compared with the House Clerk (roll call 604, 2013). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "keeps federal fracking rules out of states that have their own"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "371558e02c6fb951e4a23730765e905baa2b305b78b719f28f2026d84d60dff6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2824",
+      "date": "2014-03-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 2824, on passage",
+      "note": "HR 2824 (Preventing Government Waste and Protecting Coal Mining Jobs in America): yea, 229-192. From our vote records, compared with the House Clerk (roll call 141, 2014). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "puts an older, looser coal-mining stream rule in place of a newer one"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3fd72894015748a60602e5fd61ccec28fcc986e6a2a96fb68449097a9a481b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1644",
+      "date": "2016-01-12",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1644, on passage",
+      "note": "HR 1644 (STREAM Act): yea, 235-188. From our vote records, compared with the House Clerk (roll call 42, 2016). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "delays a stricter coal-mining stream rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -246,6 +974,143 @@
       "found": 5,
       "at": "2026-12-03T00:25:48.319Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "asylum fraud and frivolous claims",
+        "asylum for people who crossed illegally",
+        "border wall",
+        "asylum fee",
+        "pausing asylum claims",
+        "legal ways to apply"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person; nothing on the subject)",
+        "search 1 '\"Doug Collins\" asylum': returned his 2019-2020 House Judiciary Committee statements on the third-country asylum rule, a border visit and the Supreme Court Migrant Protection Protocols ruling; all three opened",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned the March 2020 Supreme Court statement (opened) and committee hearing transcripts (not opened)",
+        "search 3 'Title 42 border': nothing by him on Title 42; a Fox News clip on a later DHS Secretary was not opened (blocked page snippet only, no Title 42 text); the border hearing statements it surfaced were opened",
+        "search 4 'border bill asylum 2024': nothing by him; results were about a different member of Congress with the same surname and the 2024 Senate border bill; he was no longer in Congress then",
+        "search 5 'immigration issues border': returned his committee press releases (opened four more), a local news story quoting him (opened), an archived 2014 member issue page (opened, no asylum text) and ontheissues pages (lead only, not cited)",
+        "search 6 official site (va.gov) asylum border: no page on the official department site came up; results were news on his January 2025 confirmation hearing pledge not to give migrants VA health care (off the asylum subject, not saved); a direct fetch of the va.gov search page gave no usable text",
+        "the House Judiciary Committee press release pages (his official committee site as ranking member): read",
+        "Ballotpedia: fetched, no asylum content found",
+        "congress.gov sponsorships: the five bills already on file were not collected again; no bill text downloaded",
+        "not reviewed: https://www.foxnews.com/politics/rep-collins-democrats-migrants-pawns-bash-trump (video-style segment)",
+        "Scope: currently Secretary of Veterans Affairs; the office does not touch asylum policy, so the findings are from his time as a House member (2013-2020)"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:29:30.986Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more domestic drilling",
+        "offshore drilling in the Eastern Gulf of Mexico",
+        "open coast to drilling",
+        "pipelines (Keystone XL)",
+        "no limits on offshore leasing study"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Doug Collins\" oil gas drilling: returned his archived House energy page and a secondary issues-summary page; the rest were other people",
+        "search 2 offshore drilling OR public lands leasing: nothing about him; results were about the Interior Secretary's offshore leasing plan",
+        "search 3 fracking OR coal mining: nothing tied to him; a coal bill sponsor named Collins could not be confirmed as this person, so not used",
+        "search 4 energy issues: his 2012 campaign issue statements via a secondary summary site, plus other people named Collins",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing from him; results were about Interior Department actions",
+        "search 6 site:va.gov drilling oil gas energy: only VA news topic pages on his role as Secretary, nothing on the subject",
+        "his official site: the archived 2014 House member site energy page (https://www.webharvest.gov/congress113th/20141205232343/http://dougcollins.house.gov/energy/) read; current VA Secretary pages have nothing on the subject",
+        "campaign site (2012): the original collinsleads.com page could not be retrieved; cited only as quoted on https://ontheissues.org/GA/Doug_Collins_Energy_+_Oil.htm (a lead, not used as a finding)",
+        "House Clerk roll call 447 of 2016: read the official XML for his vote",
+        "blocked: https://ballotpedia.org/Doug_Collins (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/67851/doug-collins/30/environment (bot check)",
+        "not searched: congress.gov sponsorship pages; he now holds an executive office (Secretary of Veterans Affairs), which has little to do with drilling or mining"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:39:07.418Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Doug Collins\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Doug Collins\" January 6 2021 electoral votes statement objection Georgia (Collins left Congress Jan 3 2021; no objection by him found)",
+        "search: \"Doug Collins\" VA secretary \"2020 election\" interview Biden won",
+        "search: Doug Collins confirmation hearing Veterans Affairs 2020 election",
+        "search: Doug Collins statement Texas v. Pennsylvania amicus brief",
+        "search: Doug Collins VA secretary asked 2020 election (extended; results mostly about a namesake, Rep. Mike Collins, whose quotes were NOT used)",
+        "search: Doug Collins Veterans Affairs Biden 2020 stolen OR rigged OR legitimate",
+        "opened: https://www.foxnews.com/politics/gop-rep-doug-collins-election-fight-not-over",
+        "opened: https://www.wrdw.com/2020/11/09/rep-collins-will-lead-trumps-georgia-recount-team/ (AP, only a partial quote)",
+        "opened: https://rev.com/transcripts/doug-collins-confirmation-hearing (first 100000 characters; no 2020 remarks)",
+        "opened: https://www.foxnews.com/media/doug-collins-trump-will-ultimately-prevail-against-biden-and-leftist-takeover-bid (July 2020, before election; not used)",
+        "opened: SCOTUS and allen.house.gov PDFs of the 126-Representative amicus brief; text unreadable, so not saved",
+        "blocked: https://www.wabe.org/trump-campaign-rep-collins-will-lead-georgia-recount-team/ (403)",
+        "blocked: https://www.npr.org/transcripts/nx-s1-5269946 (timeout)",
+        "blocked: https://www.washingtonpost.com/graphics/2020/politics/congress-republicans-trump-election-claims/ (403)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Doug Collins Secretary of Veterans Affairs \"voter ID\" OR \"photo ID\"",
+        "search: Doug Collins \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Doug Collins voter ID would support sworn statement utility bill interview",
+        "https://judiciary.house.gov/media/press-releases/collins-opposes-hr-1",
+        "https://judiciary.house.gov/media/press-releases/collins-hr-1-opening-statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Doug Collins\" Secretary of Veterans Affairs school library books book ban: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -89,8 +89,62 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
   was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
   elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
-  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
-
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`.
+- **Retired for `ranked-choice-voting`** (2026-12-22, Chris Andrews: "go ahead and lift the hold"): blind check run 1
+  agreed on 66 of 67 seats that rest on own words, alone or with an act; the pass mark (64 of 67) was set before the
+  reading. 22 blanks were mixed in and none was given a rung. One fresh Opus reader. The one miss is held until the
+  state's own record shows who requested the bill. The reader was told that a law covering every office and every kind
+  of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
+  or signature still needs the official record of it. Record: the local planning folder
+  `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
+- **Retired for `homelessness-response`** (2026-12-22, under Chris Andrews' standing yes for this topic: "go with your
+  recommendations, don't involve me unless its about a change to the rung wording"): blind check run 1 agreed on 68 of
+  70 own-words seats; the pass mark (67 of 70) was set before the reading. 25 blanks were mixed in and none was given
+  a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
+  repeatability on clear cases. The two misses are held. Record: the local planning folder
+  `s3-prep-homelessness-response/stage5/blind-check/`.
+- **Retired for `border-security`** (2026-12-23, under Chris Andrews' standing yes for this topic: "blanket permission
+  on everything except rung wording changes"): blind check run 3 agreed on 34 of 34 own-words seats; the pass mark (33
+  of 34) was set before the reading. 21 blanks were mixed in and none was given a rung. Three fresh Opus readers, each
+  with part of the list. Runs 1 (30 of 33) and 2 (33 of 35) failed; their misses led to five coder readings in the
+  annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
+  all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
+  local planning folder `s3-prep-border-security/stage5/blind-check/`.
+- **Retired for `education-library-books`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to
+  have blanket permission on everything except when we need to decide on rung wording changes"): blind check run 1
+  agreed on 64 of 65 seats and on 89 of 90 people. The marks (62 of 65, 86 of 90, at most 1 blank given a rung) were
+  set by a rule fixed before the school board members were coded. 25 blanks were mixed in and none was given a rung.
+  Four fresh Opus readers read the bill texts and minutes themselves, with no bill table. The 65 are every school board
+  seat (33, of which 12 rest on a vote alone), the 2 federal seats on spoken words, and 30 drawn from the 142 federal
+  seats that rest on sponsored bills; the other 112 were not read again. The one miss is held. Record: the local
+  planning folder `s3-prep-education-library-books/stage5/blind-check/`.
+- **Retired for `2020-election`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to have
+  blanket permission on everything except when we need to decide on rung wording changes, otherwise try not to involve
+  me"): blind check run 4 agreed on 38 of 38 seats that rest on own words alone (mark 37) and gave a rung to 3 of 75
+  own-words blanks (limit 6); 60 of 60 seats that rest on a paper or measure agreed too (mark 57), and none of 25 such
+  blanks was given a rung. The marks were set before the reading. Runs 1 to 3 met the 95% mark on seats (162 of 165, 163
+  of 165, 34 of 34) but each gave a rung to one blank more than its limit (4 of 35, 8 of 92, 5 of 53), so none of them
+  released anything. Run 4 read other people: everyone coded who was in no earlier run and rests on own words, and a
+  random part of the rest. Its one change of setup, fixed before the people were found, is that the reader also gets the
+  coder's rulings sheet. 16 of the 38 seats came from newsroom lists that asked every candidate about 2020, so they are
+  clearer than average. One fresh Opus reader per packet. One of the 3 misses was read once more and moved to a rung.
+  Record: the local planning folder `s3-prep-2020-presidential-election/stage5/blind-check/`.
+- **Retired for `abortion`** (2026-12-24, under Chris Andrews' standing yes for this topic: "I want you to have blanket
+  permission on everything except when we need to decide on rung wording changes, otherwise try not to involve me"): blind
+  check run 1 agreed on 35 of 35 waiting seats (mark 34), of which 15 rest on own words alone (mark 15 of 15) and 20 are
+  local seats that rest on votes, bills or a signed court brief. 27 blanks with own words on file were mixed in and none
+  was given a rung (limit 1). The marks were set before the reading. Three fresh Opus readers, each with part of the list
+  and the bill texts, but no bill table. 13 of the 15 seats had already been agreed by two readers, so the check shows
+  repeatability on clear cases, and six local seats rest on the same brief. Record: the local planning folder
+  `s3-prep-abortion/stage5/blind-check/`.
+- **Retired for `fossil-fuels`** (2026-12-27, under Chris Andrews' standing yes for this topic: "you have a blanket yes for
+  basically everything except rung wording changes"): blind check run 6 agreed on 65 of 66 seats (mark 63), of which 44 of
+  45 rest on own words (mark 43) and 21 of 21 on signed papers, ordinances or a filed bill (mark 20); 13 of 13 people were in
+  no earlier run (mark 13), and 1 of 30 blanks was given a rung (limit 1). The marks were set before the reading. Two fresh
+  Opus readers, each with part of the list and the bill texts, but no bill table. Runs 1 to 5 failed; their misses led to
+  coder notes and corrected codes, not to a change of rung wording. No own-words seat was new to the checks, so run 6
+  shows repeatability after the corrections; the new people are letter signers. The one seat that missed is held.
+  Record: the local planning folder `s3-prep-fossil-fuel-policy/stage5/blind-check/run6/`.
 ### A vote on the record carries a joint seat (stage5.joint-seat)
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
@@ -100,3 +154,35 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   `planBatch`: `evidence_type = record` when any cited finding is a non-local record).
 - **Scope:** every topic.
 
+### A site the person runs is their own words, even in the third person (stage5.person-run-sites)
+- **Ruling:** text on a site the person runs (their campaign site, their official office page, or a press release put
+  out by their own office) counts as their own words, even when it is written in the third person ("Jane will fight
+  for..."). They put their name to it. It must still state a position that fits an answer; praise or a job history does
+  not.
+- **Does not count:** a voter-guide profile, a party or caucus page, a group's page, a list, an encyclopedia, or a
+  reporter's account. The person's own answers to a questionnaire still count.
+- **Date and source:** 2026-12-23, Chris Andrews, answer "yes" to: "Should a campaign or official site written in the
+  third person count as the person's own words? ... I would not count voter-guide profiles." It follows Chris's words of
+  2026-12-22: evidence is a person's "own words or words they have signed their name to (press releases, campaign sites,
+  etc.) or an actual action they took".
+- **Scope:** every topic, for coding done from this date. Nobody already coded changes until they are coded again.
+### A voter guide counts only where the person answered its questionnaire (stage5.guide-questionnaires)
+- **Ruling:** an answer the person gave to a voter guide's questionnaire is their own words, whoever runs the guide. It
+  is dated by the election the page is for, not by the day we read it. A tick ("Agree", "Strongly Disagree", "Yes")
+  counts only together with the full statement or question it answers.
+- **Never counts:** the guide's own rating, panel view, scorecard, summary, staff note or list of endorsements. Staff
+  notes can stand inside the questionnaire, under the answer ("iVoterGuide Notes:"), and may quote the campaign site:
+  cite the campaign site itself. "Did not answer" is evidence of nothing.
+- **Proof:** the saved page text shows the question and the exact answer. Wording that only a fetch tool returned is not
+  proof. Where a note says the answer was corrected at the candidate's request, use the corrected answer.
+- **A guide that bars our tools** (its robots.txt names ClaudeBot, Claude-User, Claude-Web or anthropic-ai; iVoterGuide
+  does): no unattended session, script or fetch tool opens it. Look for the same position elsewhere first: the person's
+  own site, another questionnaire, an interview, a vote. What is left goes on the topic's list (STAGE5.md section 9). With
+  the runner present the session opens those pages one at a time in the visible browser and saves the whole page; the
+  finding gets the method `hand-saved`, and its note says who was present and when. The store refuses any other new finding
+  on such a site.
+- **Date and source:** 2026-12-24, Chris Andrews: "I also worry that ivoterguide is not their own words. if its a
+  questionnaire that they filled out then its ok to use it". 2026-12-26, Chris Andrews, on opening the site together: "I
+  thought we could open ivoterguide, we just have to make sure the data is their own words, not just the site's rating on
+  a topic".
+- **Scope:** every topic.

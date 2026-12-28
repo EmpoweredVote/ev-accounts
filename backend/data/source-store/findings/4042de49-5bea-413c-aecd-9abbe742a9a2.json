@@ -580,7 +580,272 @@
           "sha256": "da656b648898af17ae7edc650443c93f8a38f7613af74f16685630a98fc0fad8"
         }
       }
+    },
+    {
+      "id": "5a8d61ee6008e28af15f6a330f4cb23896a6b77cc4b41c1ba93d47e18fce63e5",
+      "kind": "own-words",
+      "url": "https://senatedemocrats.wa.gov/kauffman/2024/01/26/full-steam-ahead/",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "The CCA affects major emitters like oil companies, potentially adding some costs to gas. However, gas prices fluctuate due to various factors, and despite concerns, they are currently at similar levels to when the CCA was implemented.",
+      "note": "Newsletter fact sheet on the Climate Commitment Act, a carbon emissions credit program. It speaks of oil companies' emissions costs and gas prices, not drilling or mining itself. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "gas prices",
+        "carbon emission credits on oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:05.967Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a1ccef826867c46701ffce5a3f5c5ec7b476da87a947846fcb56379dd4e5788",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (27-18).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5f723b68c0c11a82df27d99fe2809e67468e6ac90fc1e05bb0e4e06ce56e8abb",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-10: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8b852c5f8228401d9b497056be745406a8501b6de957f92817ae5365e756f84",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-28: yea (tally 29–19); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d081c64720731c8ecbef0e02b67fcadeac961654de0c9b9be0c98d5f0b6ea078",
+      "kind": "own-words",
+      "url": "https://senatedemocrats.wa.gov/kauffman/2025/10/20/progress-that-puts-people-first/",
+      "date": "2025-10-20",
+      "date_precision": "day",
+      "passage": "HB 2331 (2024): Preventing book bans based on race, gender, or identity.",
+      "note": "Own newsletter on the state senate site, in a list of state laws. After the list: \"These laws reflect what I believe\".",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T03:27:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/839aa5563151f3268cdf57ffa4d637e769d132085d2f9a22d575d09a34e6b6a9",
+          "sha256": "839aa5563151f3268cdf57ffa4d637e769d132085d2f9a22d575d09a34e6b6a9"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "carbon emission credits on oil companies",
+        "gas prices",
+        "no drilling or mining statement found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject (results about other people and a Colorado company)",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing on the subject (federal officials' letters only)",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: nothing on the subject (other people with similar names)",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing on drilling or mining; one 2025 release about Native communities, off subject",
+        "search 6 official site only: returned one newsletter, Jan 2024, with a Climate Commitment Act fact sheet; nothing on drilling or mining",
+        "her official Senate caucus site (https://senatedemocrats.wa.gov/kauffman/): read; newsletter pages mention no drilling or mining",
+        "scope check: sitting 47th District senator; a May 2026 local news story (https://www.covingtonreporter.com/?p=56797) shows her as an incumbent in the 2026 Senate race for the district; primary result not found",
+        "blocked: https://ballotpedia.org/Claudia_Kauffman (empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:03:05.967Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Claudia Kauffman\" Washington state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Claudia Kauffman\" Washington state senator campaign website issues abortion life reproductive rights; \"Claudia Kauffman\" Washington state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Claudia Kauffman\" Washington state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 15 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Claudia Kauffman State Senator Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:51:30.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Claudia Kauffman\" Washington state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:31:14.410Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d",
+          "sha256": "c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d"
+        }
       }
     },
     {
@@ -530,6 +534,375 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "c41ddd960dbe183f95d0b74bcfc960b288357d63d8ef6e59ac00d036d0451f6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4198",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4198-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-10, sponsor list on file",
+      "note": "co sponsor of TX-HB-4198-2025 (introduced 2025-03-10, sponsor list on file): HB 4198 (2025-2026 Texas Regular Session): Relating to the standards for a school district's library collection development policies; providing a civil penalty.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4198-2025",
+          "sha256": "eda8e15c12bbba1b192241389412549f1bebfe932f62c324b8a05d4e2bfb78e4"
+        }
+      }
+    },
+    {
+      "id": "21ab7015487089849f242f5fa4342914a57f7502fe39671d6d77fc14a50f545b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5021",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-5021-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-13, sponsor list on file",
+      "note": "co sponsor of TX-HB-5021-2025 (introduced 2025-03-13, sponsor list on file): HB 5021 (2025-2026 Texas Regular Session): Relating to the standards for public school library materials.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB5021-2025",
+          "sha256": "316d04457c2f18e68a6df451f265b8eb88cc50dbcf7760fadcde9a27577e26b9"
+        }
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d748811cacb5de1e777c270685b5b344b121f91b96f3dd8aa38aa3767bb1f5f8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2197",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2197-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-2197-2025 (LegiScan sponsor list): Relating to the protection of an unborn child's rights and criminal liability and justification for prohibited conduct..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-2197-2025/TX-HB-2197-2025.introduced.txt",
+          "sha256": "7796479f7b30892d71b14dfb5b5a3298649e680ed4659425cda207d0e65a9787"
+        }
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "990c63624e8b3b83e9b4aa55ef22d1794b3cb0496e124ac40d6f27a7cca478e7",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Joanne_Shofner",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Closing the illegal border crossings.",
+      "note": "Ballotpedia candidate questionnaire answer on the first bill she would introduce",
+      "subjects": [
+        "closing the border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d",
+          "sha256": "c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d"
+        }
+      }
+    },
+    {
+      "id": "10a043e3b9bc302c211179f6691c75aa9ca8eac7924f78242544a18fa663f0d2",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Joanne_Shofner",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Together we will fight to secure the southern border and make Biden pay back what Texas has spent. The border will be fully funded along with our incredible law enforcement to keep Texas and our country sovereign.",
+      "note": "Ballotpedia candidate questionnaire answer on border security and funding",
+      "subjects": [
+        "border security",
+        "state border spending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d",
+          "sha256": "c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d"
+        }
+      }
+    },
+    {
+      "id": "197d743257f8b1f923c2aa5111813e5d020c4dea45fac106a4d48e033d01417f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Joanne_Shofner",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Securing the border and stopping the illegal border jumping.",
+      "note": "Ballotpedia candidate questionnaire answer on the state's greatest challenges",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d",
+          "sha256": "c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d"
+        }
+      }
+    },
+    {
+      "id": "c33aed8b390a1057efb6047defaadbfb77a529ead5cfb3b9869d5b6673ff6fa0",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Joanne_Shofner",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure Texas’ Border!",
+      "note": "Ballotpedia candidate questionnaire, key campaign messages",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d",
+          "sha256": "c6cbea20fa53f9dca4342a58b03e62f0c9b1afd9165c3cc94563a588de5d7b8d"
+        }
+      }
+    },
+    {
+      "id": "6f6cd58c6a490f8b884d2a968c86168389a15fe6a5ac68c00221ebfc8128d94f",
+      "kind": "own-words",
+      "url": "https://joannefortexans.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect the Texas Border Support strong border security Stop illegal immigration Fight the flow of drugs and human trafficking into Texas Joanne will continue supporting the resources necessary to secure the Texas border, enforce our laws, and protect Texas communities from the consequences of an unsecured border.",
+      "note": "Campaign site priorities page on the Texas border",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9d163a6e998facc89d6bb867da1a286e577df9aea2a84eb9cb0046341d864c60",
+          "sha256": "9d163a6e998facc89d6bb867da1a286e577df9aea2a84eb9cb0046341d864c60"
+        }
+      }
+    },
+    {
+      "id": "be7fbc519a1fc1d4a27beab7ea0dfe379eeba4ca4c735a36f745ef95e53c5ab0",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session SB16: Joanne Shofner is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec406df0e0fa333280eae4e0254aab4a59c72ecc34fc7d313818df65acb26336",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB2332/2025",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2332-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session HB2332: Joanne Shofner is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -568,6 +941,78 @@
       "found": 7,
       "at": "2026-10-28T15:55:41.516Z",
       "by": "identity-step-sponsors"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joanne Shofner\" Texas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Joanne Shofner Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:42:48.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 5 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 5 passages kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joanne Shofner\" Texas state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Joanne_Shofner"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joanne Shofner\" Texas state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78086/race/6631/election/1079 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

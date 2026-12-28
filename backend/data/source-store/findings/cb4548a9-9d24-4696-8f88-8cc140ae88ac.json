@@ -1013,6 +1013,82 @@
           "sha256": "dc5a80edf2e29dc9ee256cb33396b36ac0780303660ce6c633f1b3bf585f8b3f"
         }
       }
+    },
+    {
+      "id": "7a4ca609a17ea52bfb01a25760d293c17c98891193cbe0328e82031db8737eca",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: yea (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "aa6010fdba2089b2c9b21c3a7519ab15f810f514906a34813c07b995df5142b8",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5079/2019",
+      "date": "2019-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5079-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (95-3). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c6ca1bed416af6eef85cf5b8970d3233ec02295ce74299a9fb9191dddb1da6e",
+      "kind": "record",
+      "url": "http://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/Senate%20Bills/6219-S.htm",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "passage": "provides coverage for maternity care or services, the health plan must also provide a covered person with substantially equivalent coverage to permit the abortion of a pregnancy.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of Senate Bill 6219 in the House, 50 to 48",
+      "note": "Voted yes on Senate Bill 6219 in the House on 2018-02-28 (50 to 48), which requires health plans that cover maternity care to cover abortion too.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1040,6 +1116,128 @@
       "found": 0,
       "at": "2026-11-13T20:44:34.050Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Mike Pellicciotti\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Pellicciotti state treasurer Trump election lie January 6 democracy statement",
+        "search: Pellicciotti Washington treasurer 2020 election OR January 6 OR election denier OR Trump",
+        "search: Mike Pellicciotti legislator January 2021 Capitol attack statement Trump",
+        "no page opened; nothing found"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Mike Pellicciotti Washington State Treasurer voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Pellicciotti\" Washington Treasurer asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Pellicciotti\" Washington Treasurer campaign website issues abortion life reproductive rights; \"Mike Pellicciotti\" Washington Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Pellicciotti\" Washington Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 9 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Pellicciotti\" Washington Treasurer oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike Pellicciotti\" Washington Treasurer official campaign website issues priorities",
+        "search: \"Mike Pellicciotti\" Washington Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mike Pellicciotti\" Washington Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://tre.wa.gov/about-us",
+        "https://tre.wa.gov/node/235",
+        "https://tre.wa.gov/about-us/media-center?page=6",
+        "https://tre.wa.gov/node/856",
+        "https://tre.wa.gov/node/820",
+        "https://stateside.com/sites/default/files/2024-10/Mike%20Pellicciotti%20Treasurer%20Profile.pdf",
+        "https://ballotpedia.org/Washington_Treasurer_election,_2024",
+        "https://spokesman.com/elections/2024/washington-general-election-nov-5/candidates/mike-pellicciotti",
+        "https://www.ballotready.org/people/mike-pellicciotti-d31b87c2-0190-41eb-ab54-0f3793f18ad7",
+        "https://www.spokesman.com/elections/2024/washington-general-election-nov-5/candidates/mike-pellicciotti",
+        "https://spokesman.com/elections/2020/washington-general-election-nov-3/candidates/mike-pellicciotti",
+        "https://spokesman.com/elections/2020/washington-primary-election-aug-4/candidates/mike-pellicciotti",
+        "https://erfc.wa.gov/node/811",
+        "https://www.heraldnet.com/opinion/editorial-pellicciotti-kuderer-best-for-state-posts/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Pellicciotti\" Washington Treasurer candidate questionnaire library book bans: finished",
+        "13 pages listed, 3 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/31541/race/5088/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31541/race/5088/election/1118 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31541/race/5088/election/802 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31541/race/5088/election/707 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

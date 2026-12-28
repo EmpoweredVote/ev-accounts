@@ -1559,6 +1559,138 @@
         "fetched_at": "2026-12-03T23:58:10.439Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "56d9b15efcb317514accb1fdbf239915fcaf1f4f5ae7c0fccfdad1161d2ed31a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4413&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4413-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2020-03-16, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MN-SF-4413-2020 (introduced 2020-03-16, sponsor list on file, which does not name a lead sponsor): SF 4413 (2019-2020 Minnesota Regular Session): Obscenity laws for public schools exemption removal; civil cause of action creation.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-4413-2020.txt",
+          "sha256": "b20ff6d2ec6d5e20c3694dc6c16b3b1e39496dbb4c0035006a38c5c5f534143f"
+        }
+      }
+    },
+    {
+      "id": "fe9f8cbbb51819da6c3b312fa60f2e50b466ab2ce38dad40a6cb0351735b4059",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0869&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-869-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-869-2019 (Open States sponsor list): Abortion prohibition upon heart beat detection; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-869-2019/MN-SF-869-2019.introduced.txt",
+          "sha256": "6c8d20d4e6a71b28513589e37640fa87aec038f839e944bb9ee02aa1c1378d38"
+        }
+      }
+    },
+    {
+      "id": "86ef15f1f9d0e82e9ec5c158d6847daf8caf3ef7306eb4486a3c1b7e916c9040",
+      "kind": "record",
+      "url": "http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Considering the totality of the circumstances, we believe that Minnesota Secretary of State Steve Simon knowingly and deliberately conducted an illegal election by virtue of his manipulation of the law.",
+      "act": "signed",
+      "motion": "Signed: letter of Minnesota legislators to the Attorney General of Texas, December 10, 2020",
+      "note": "Letter of 15 Minnesota legislators to the Attorney General of Texas, who had asked the Supreme Court to set aside four states' results. The live page is gone; this is a saved copy. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "70fde3e0f5443bcf28d73b3de51e92476dab1e5bb2d6d6b9062ebc6871e37432",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "nay",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: nay (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1585,6 +1717,64 @@
       "found": 5,
       "at": "2026-12-03T23:58:10.439Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mark Koran\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Koran\" Minnesota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Koran\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50491/race/34335/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50491/race/12106/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50491/race/12110/election/801 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

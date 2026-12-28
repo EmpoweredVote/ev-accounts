@@ -1,0 +1,54 @@
+{
+  "id": "US-S-975-2017",
+  "scope": "federal",
+  "title": "S 975 (115th Congress): A bill to amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/senate-bill/975",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/s/BILLS-115s975is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 S975 IS: To amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit. U.S. Senate 2017-04-27 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 115th CONGRESS 1st Session S. 975 IN THE SENATE OF THE UNITED STATES April 27, 2017 Mr. Daines (for himself, Ms. Heitkamp, Mr. Barrasso, and Mr. Tester) introduced the following bill; which was read twice and referred to the Committee on Finance A BILL To amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit. 1. Permanent extension of Indian coal production tax credit (a) In general Section 45(e)(10)(A) of the Internal Revenue Code of 1986 is amended by striking per ton of Indian coal— and all that follows and inserting the following: per ton of Indian coal—(i) produced by the taxpayer at an Indian coal production facility, and (ii) sold (either directly by the taxpayer or after sale or transfer to one or more related persons) to an unrelated person.. (b) Effective date The amendment made by this section shall apply to coal produced and sold after January 1, 2017.",
+  "sponsors": [
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "prime",
+      "version": "introduced 2017-04-27"
+    },
+    {
+      "name": "Heidi Heitkamp",
+      "role": "co",
+      "version": "cosponsor 2017-04-27"
+    },
+    {
+      "name": "John Barrasso",
+      "politician_id": "e4b27d5e-59de-4e71-a8a7-28e7b9a80807",
+      "role": "co",
+      "version": "cosponsor 2017-04-27"
+    },
+    {
+      "name": "Jon Tester",
+      "role": "co",
+      "version": "cosponsor 2017-04-27"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+    "fetched_at": "2026-12-24T14:54:25.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-975-2017.introduced.txt",
+      "sha256": "c652849a7f0aa6c9f58a3fb2bd18fa0226e6c2a17161cc4de77baa66ff179537"
+    }
+  }
+}

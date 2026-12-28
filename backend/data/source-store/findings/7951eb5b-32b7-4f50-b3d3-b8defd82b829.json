@@ -1,0 +1,232 @@
+{
+  "politician_id": "7951eb5b-32b7-4f50-b3d3-b8defd82b829",
+  "findings": [
+    {
+      "id": "89bebf79c0e1e62e63d9a57c3270ddf36f87a273a265a8bcd486ab669d199630",
+      "kind": "own-words",
+      "url": "https://101gold.com/?p=3657",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "Policies like that could disenfranchise a lot of eligible voters here.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "On the SAVE Act, as county clerk of Dona Ana County and a candidate: the article says Lopez Askin \"has officially entered the 2026 race for New Mexico Secretary of State\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0e32bdd6d1155a1f30b812a19930ca8f40d8c47088591dd21dc52a9930ebda01",
+          "sha256": "0e32bdd6d1155a1f30b812a19930ca8f40d8c47088591dd21dc52a9930ebda01"
+        }
+      }
+    },
+    {
+      "id": "0f2472bf11394ccaa40d5dad42b200d9bca8082260eea66a5d62bd107008d669",
+      "kind": "own-words",
+      "url": "https://www.kunm.org/local-news/2026-10-01/election-2026-secretary-of-state-candidates",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "And I have had some issue with some of the things that the Supreme Court has made decision on, specifically a woman's right to choose her own health care decisions.",
+      "note": "Said in a radio interview as a candidate for secretary of state in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/607fe773d342db03d7b028ad88d8bd4d75a5b69c821592edbfd6dc7cb1383416",
+          "sha256": "607fe773d342db03d7b028ad88d8bd4d75a5b69c821592edbfd6dc7cb1383416"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Amanda López Askin\" New Mexico Secretary of State guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 8 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amanda López Askin\" New Mexico Secretary of State campaign website issues abortion life reproductive rights; \"Amanda López Askin\" New Mexico Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Amanda López Askin\" New Mexico Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 6 opened, 10 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 23 pages listed, 8 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amanda López Askin\" New Mexico Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amanda López Askin\" New Mexico Secretary of State official campaign website issues priorities",
+        "search: \"Amanda López Askin\" New Mexico Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amanda López Askin\" New Mexico Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://AmandaforNM.com",
+        "https://101gold.com/?p=3657",
+        "https://www.abqjournal.com/election/secretary-of-state-amanda-lopez-askin/3031766",
+        "https://www.abqjournal.com/election/secretary-of-state-amanda-lopez-askin-d/3129093",
+        "https://sourcenm.com/voter-guides/contests/secretary-of-state/",
+        "https://sourcenm.com/2026/09/29/new-mexico-election-2026-secretary-of-state/",
+        "https://www.ballotready.org/people/amanda-lopez-askin",
+        "https://www.newsfromthestates.com/article/new-mexico-primary-2026-secretary-state",
+        "https://www.newsfromthestates.com/node/404793",
+        "https://capitolreleases.com/releases/b066b9ec-fd2f-4691-a997-2f3d250b0c26",
+        "https://amandafornm.com/",
+        "https://amandafornm.com/about/",
+        "https://amandafornm.com/media/",
+        "https://amandafornm.com/./news/",
+        "https://amandafornm.com/./press/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Amanda López Askin New Mexico Secretary of State campaign website issues abortion; Amanda López Askin New Mexico candidate questionnaire forum abortion Roe v. Wade; What has Secretary of State Amanda López Askin of New Mexico said about abortion?); 15 pages listed or crawled, 7 opened, 6 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.846Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amanda López Askin\" New Mexico Secretary of State candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/94202/race/32675/election/1474 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    }
+  ]
+}

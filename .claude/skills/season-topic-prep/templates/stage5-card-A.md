@@ -84,8 +84,8 @@ a check that proved blind):
   `{{S}}/{{xx}}/triage-note.md` before the step.
 - **5 texts.** The state's own text fetch, `{{S}}/legiscan/scripts/fetch_texts_{{xx}}.py`: write it if there is none
   (which version to read, and how new and struck words are marked, are this legislature's). Note both for the hand-over.
-- **6 fill.** `{{S}}/legiscan/FILL-BRIEF-{{xx}}.md`, in this legislature's own words. On a miss, fix the fetch or the
-  fill, never the check.
+- **6 fill.** `{{S}}/legiscan/FILL-BRIEF-{{xx}}.md`, in this legislature's own words. 🔴 It keeps the change marks in
+  `operative_text` as `[-struck-]` `{+added+}` (W1 2026-12-18). On a miss, fix the fetch or the fill, never the check.
 - **7 store.** 🔴 **A core bill with no readable text is settled here, not in session B** (Colorado: 66 people coded
   again). Where `robots.txt` allows the bill's page, save the legislature's own summary and merge it as
   `bill_merge.py`'s header says; `check` then wants its row flagged for A5.
@@ -103,8 +103,8 @@ python3 -I scripts/stage5/bill_table.py settle {{S}}/bill-table-{{xx}}.json <bil
 python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids {{S}}/batches/{{xx}}-ids.txt
 ```
 
-2. **Then, if the profile says `"bill_readers_calibrated": true`**, the law each flagged bill repeals (README "Cited
-   law"; spend without asking, no money cap, Chris 2026-12-15), then two blind Opus readers decide the rest:
+2. **Then** the law each flagged bill repeals (README "Cited law"; spend without asking, no money cap, Chris
+   2026-12-15), then two blind Opus readers and the decision checker decide the rest (say the token cost first):
 
 ```bash
 C={{S}}/{{xx}}/cited-law
@@ -124,12 +124,16 @@ python3 -I scripts/stage5/cited_law.py prove --needs $C/needs.tsv --located $C/l
 ```bash
 python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}} --ds {{S}}/legiscan/ds [--dates "$C/dates.tsv"]
 python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/readers/jobs.tsv --out {{S}}/waves/{{xx}}-readers --add-dir {{S}}/{{xx}}/readers
-python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers --research {{R}} --state {{xx}}
+python3 -I scripts/stage5/checker.py decide --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers
+python3 -I scripts/stage5/checker.py apply --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers
 ```
 
-   Agreement settles the bill. A split (`bill-split`), two "cannot read" (`fault`) and a bill left for the runner
-   (a `question` item you file) stay flagged. Not calibrated: write the rest, with the people each
-   affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
+   The checker (reference/decision-checker.md) settles a bill only when the readers agree, precedent and the impact
+   check allow it and a third model agrees; every other bill stays flagged with a list item (`bill-split`, `fault`,
+   `question`), never a stop. `apply` refuses while the profile lacks `"bill_readers_calibrated": true` (Chris's
+   switch): then run `checker.py spot seal --profile {{PROFILE}} --dir {{S}}/{{xx}}/readers` 🔴 before the sheet goes to
+   Chris, never show him the decisions, and write the bills, with the people each affects, in
+   `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
 3. A bill older than the data on disk holds its people (Oregon: 9 at step 7): a `fault` item (`--blocks none
    --bills <id>`), answered by `bill_table.py settle <id> --answer "<his words>" --by "<Chris …>"`.
 
@@ -140,7 +144,8 @@ and roll calls come from the legislature profile's hosts.
    One the reader cannot open is a `fault` item (`waiting.py add --kind fault --blocks step`).
 2. Does every core-bill vote of an in-scope person carry a chamber, a date and a tally? List any without.
 
-**A6. Hand-over, then stop 1 (only when not calibrated).** Write `{{S}}/{{xx}}/HANDOVER-A.md` (ten parts, below).
+**A6. Hand-over, then stop 1 (only when not calibrated).** Write `{{S}}/{{xx}}/HANDOVER-A.md`, one page in the ten
+parts of `{{SKILL}}/templates/stage5-handover-A.md`.
 🛑 **Stop 1:** show the questions. On the answers (or Chris's answer to a list item): write each one word for word under `## {{STATE}} notes {state:{{xx}}}`
 in `{{S}}/coder-notes.md` (never in `coder-rulings.md`: it is generated, and a hand edit there is refused), naming
 every person a ruling is about; then rebuild the sheet with `npm run rulings --prefix backend -- build --coder-sheet {{S}} --topic {{TOPIC}}`.
@@ -156,21 +161,3 @@ only: no topic, no rung, no person. Commit it with the store files, by pathspec.
 python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --leg A \
   $(python3 -I scripts/stage5/leg.py sessions --profile {{PROFILE}} --state {{xx}})
 ```
-
-## HANDOVER-A.md — ten parts, one page
-
-1. Header: state, topic, season id, revision id, codebook; start and end (UTC); lease and expiry; worktree, branch,
-   commits.
-2. Usage: this session's transcript path and every wave folder it ran.
-3. Roster: counts by scope, people leaving, close races, the two files of step A1.
-4. Bills, with counts: scanned, core, sponsor candidates, triage fill / stub / skip, re-file trim, final core,
-   texts filled and missing.
-5. Name fixes: each lead fixed (map row or name override) and each refused, from `idmap-leads-{{xx}}.tsv`.
-6. Bill table: path, `check` result, flagged, settled by earlier rulings, cited law (needs, proven, reused, not
-   found, and any `GUARD`), settled by the readers, list items filed,
-   the runner's answers word for word with the date, every `per_vote` entry.
-7. Legislature quirks: "see `{{LEG_PATH}}`", plus only what is new or changed since it was verified, and the result
-   of the two probes in A5b.
-8. Open items.
-9. Checks passed.
-10. Session B's card: `{{CARD_B}}`.

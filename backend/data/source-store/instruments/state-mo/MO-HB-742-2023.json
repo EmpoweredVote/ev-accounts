@@ -1,0 +1,33 @@
+{
+  "id": "MO-HB-742-2023",
+  "scope": "state:mo",
+  "title": "Prohibits state agencies and law enforcement agencies from using any reproductive health data in their investigations",
+  "urls": [
+    "https://house.mo.gov/Bill.aspx?bill=HB742&year=2023&code=R"
+  ],
+  "version": "other",
+  "operative_text": "in the course of any investigation of a potential violation of the laws of this state, a government entity shall not: [...] (1) Apply for a search warrant that seeks to obtain reproductive health data; [...] Reproductive-related and sexual-health-related surgeries or procedures, such as termination of a pregnancy;",
+  "sponsors": [
+    {
+      "name": "Eric Woods",
+      "politician_id": "3ed359ed-821f-4a77-acda-5edff145c314",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
+  }
+}

@@ -2,27 +2,6 @@
   "politician_id": "cc08909a-99b4-47fe-a252-248fbc9a015b",
   "findings": [
     {
-      "id": "f47fa0ff91387f1cc7afedaa8c91b189d777c0fe220b86594cbaaafd0578987a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/94081",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Absolutely none. Self defense is a right that shall not be infringed.",
-      "note": "His voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'",
-      "subjects": [
-        "no restrictions on gun ownership",
-        "general statement on gun rights / Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:02:32.048Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "2584f71d14e79dba399fba21a9b78c510d3b8a9ae98d5206b0d280c9217a7506",
       "kind": "own-words",
       "url": "https://jeremy-todd.com/issue-2",
@@ -83,6 +62,511 @@
         "fetched_at": "2026-10-30T15:02:32.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e3f64dfef24d58acee992628dd7f25ea5df6dafe9d1e2c5f3c53698016fef00",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/jeremy-todd",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I fully support the plain language of the Second Amendment: “shall not be infringed.” Our constitutional rights are not privileges handed out by bureaucrats, they are rights that belong to the people.",
+      "note": "First-person issue statement on the BallotReady profile; the page shows no date.",
+      "subjects": [
+        "general statement on the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/68a8ac13dc7e61c9e78114998cab12cb6491eb59fee378b3c384d9e3e8584898",
+          "sha256": "68a8ac13dc7e61c9e78114998cab12cb6491eb59fee378b3c384d9e3e8584898"
+        }
+      }
+    },
+    {
+      "id": "40a1be6787497a97333db547d2c89776edfe36bc64b42a37a2b7a9aeb425aab8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Human life deserves legal protection from conception until natural death.\nStrongly Agree\nThe Declaration of Independence states \"All men are CREATED equal, that they are endowed by their creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness\". Our rights exist from the moment we are created and are not granted once we grow to a certain development level.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "legal protection from conception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "45825d15076836193e5e5a83f24936012063657205c2dd20c35c4f5d240ca261",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The lives of human embryos created through artificial methods ought to be protected from purposeful destruction.\nAgree\nWhile I do not oppose the practice of IVF, I am a fan of life and babies, I would like to see much more care taken with embryos and that any that are created are attempted to be implanted.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of embryos"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "47418aa2542c0f3b210c5beba54780268a836eed4c402b179a77721abe7108d1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Under what circumstances should an elective abortion be allowed?\nOnly in cases where complications require protection of the life of the mother and life saving care should be delivered to the child in every attempt to save its life.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "81476970ca3a2b9b2516c2d2972a0935e8f304e55e53ce6d7bf878608f663da5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should receive taxpayer funds from federal, state, or local governments (including Title X grants).\nStrongly Disagree\nTaxpayers should never be forced to fund organizations that they do not support.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "c27e2552862438431d802d1b94930a7fb2488fc38671664a428ca2be62c60590",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People who can afford to pay more taxes should do so in order to provide relief for working families.\nDisagree\nWorking families need relief but wealthier people don't take a cut of working families paychecks. Taxes are the problem, not the solution. If you took every dollar of wealth from every billionaire it would fund the federal government for a few month. That's our problem. The taxes working families are forced to pay are the worst investment they can possibly make. They get a few good things and a lot of bad.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "higher taxes on those who can pay"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "2076ab74d0ded0785e32cc327d5e3c6880ce80f3c0820210167b2a57e3d0ca82",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The government should cut spending in order to reduce the national debt.\nStrongly Agree\nEndless money printing and crippling debt are making it nearly impossible for everyday people to get ahead. It feels like the American dream is being taken away from our children and grandchildren before they even have a chance to reach for it. I am standing up to fight this because we cannot let our future generations inherit a burden they did not create. If we do not bring down the debt we will not survive another century.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts and the debt"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "b0919b1e842fefd7958e63d55e0a57d527dc52b2ed47f9a08ce51a416396fb1c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "List your top 3-5 priorities to eliminate government waste.\nStop endless wars that benefit foreign countries at the expense of American people.\nAudit every corner of the federal government spending for waste.\nBan Omnibus bills and CR's where budgets remain untouched.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "cutting government waste"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "5c6fa7249c8213ffada6a31332f38c6b0110da48786e36d30d22e18d84718e3c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nStrongly Disagree\nWhat is it called when you force someone to do something they don't want to do. Voluntary association is a right. If you dislike a business's choices when it comes to who they are willing to serve boycotting and free speech are also rights.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "37500ffe0ee86e1bf12987ca8779c6b1bd11a5f1bd61de20199a5afddbc6088c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nThat government cannot encroach on the religious liberties of individuals.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "2ed349e9e0d6b20dbb608256c7a784f0ddb45e5b11855ed61380fe77477e9291",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nD) Ultimately I do not believe anyone is entitled to have someone else pay for their healthcare. This does not mean I oppose programs providing healthcare to those that cannot afford it, but it is better accomplished voluntarily not by force with taxation.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "55c5def54e1e698a13882ec57575f3856177b9dbd63fa5bae1f0a4695169a04b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "With regard to America's foreign policy, which view most closely resembles yours: A) The United States should intervene whenever freedom is threatened. B) The United States should selectively help countries trying to grow democracy and fight tyranny. C) The United States has become too involved in others' policies and should remain focused on issues regarding our own sovereignty unless in imminent danger. D) The United States should stay out of foreign conflicts completely.\nD) We are FORTY TRILLION DOLLARS IN DEBT. Americans are sick and tired of fighting wars for other countries. Close the bases, bring our troops home to their families, defend THIS country and only this country, and stop sinking Americans further and further into debt with these never ending wars that do not benefit us.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when to step in abroad"
+      ],
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "0f96228b71e465ca0b0a14fb1edea4d55945ac24894a3d5654265d8215f76c44",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Is the United States' relationship with Israel important, and if so why?\nIt's important that it end. Quickly. It has been a disaster for Americans constantly funding and defending them.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "relationship with Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "fe6a317ce1b5f3b5233fe2845198b4a54b48b0c1e3c74f95cd1c5b4df196c900",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Islamic terrorism is a threat to the United States' national security.\nNeutral\nAs Ron Paul pointed out, yes blowback is real. We've been bombing these people for decades, you don't think they're upset about that?\nThe solution is stop bombing them. Ask yourself what you'd be willing to do if they blew up your house and killed your family.\nWe can defend this country without going around the globe creating more terrorists with our bombs.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "intervention abroad"
+      ],
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "7a79f2357bbb4ed6904f57036569a2c9f3ed7993c55bb9685390376fc5875d79",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nIndividuals sponsored by American citizens. Those citizens must be willing to take full financial guardianship for a minimum of 10 years as the immigrant will not be eligible for any government programs or welfare.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "35c48400ed4d56ab050277eb3b8ac4db5ad221337061709fe4f874e670527832",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "I support the existence of sanctuary cities to protect undocumented persons.\nNeutral\nWhile I would oppose this in my city, if another wants to do that it should be the decision of the local community.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "3b36105ebdcc4a6d6b98bc79b71a07e4ec9ff06fc784dbb5c273ac3cf89565a0",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition.\nNeutral\nMarriage is a religious practice. Governments should not be involved in any way.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "2606fa51798dd35e620cd2814a21bdd4be15e202fe6781531d9b217b1ec9c1ed",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nNeutral\nI'm not a fan of forcing people to have a government photo ID. HOWEVER, you should have to prove you identity and citizenship in order to vote. If here are ways to get on a plane without a photo ID, you can do the same for voting.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "534a59fd52fa31de6c2112b1935a986da455fd2ed8bcf21c2baf602662bf8940",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nAgree\nIt's important to protect women from predators. On private property these decisions should be made by the private property owner(s). All individuals have been able to participate in co-ed sports as well as men's sports and that should remain. Women's sports should be for biological women only.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "5a211352d28a08fa734b38469c1ffddce4457ec59baa4fb1f561332380a6894d",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nNuclear. Thorium more specifically.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
+    },
+    {
+      "id": "884e6034a79c3dde1c1e26ddf41df72ab179a9401be5026c8baafdaeb317efd5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/94081",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nAbsolutely none. Self defense is a right that shall not be infringed.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, U.S. House, Kentucky District 4, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg28-94081.html",
+          "sha256": "50d8770d424fa7a716c4f9f3c071605640db195ce657af79385c095692eb0693"
+        }
+      }
     }
   ],
   "searches": [
@@ -107,6 +591,62 @@
       "found": 4,
       "at": "2026-10-30T15:02:32.048Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 1,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f47fa0ff91387f1cc7afedaa8c91b189d777c0fe220b86594cbaaafd0578987a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/94081",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Absolutely none. Self defense is a right that shall not be infringed.",
+        "note": "His voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "no restrictions on gun ownership",
+          "general statement on gun rights / Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:02:32.048Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

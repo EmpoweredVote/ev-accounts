@@ -1,6 +1,123 @@
 {
   "politician_id": "1a1a120c-c18f-4dad-8bbf-2df105d9dadd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7786f4183d70e2531f4fd236a340c905844e54ba27ab2943143ce8303f7ecd01",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "Do you believe the 2020 Presidential Election was absent of widespread fraud and fairly won by Joe Biden? Yes",
+      "note": "Written answer of Kathy Plomer to a candidate questionnaire of the Sentinel (Aurora, Colorado). The page prints the question and then the answer, \"Yes\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.571Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dfea5a7c6b6386d919f98f065bdd7f14ed963dc214c2cfc6f8a586cf5b651758",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I do not believe that the government should be in the business of rating books; that practice would immediately be at risk of politicization and ideological censorship.",
+      "note": "Written answer to a newspaper, as a candidate for the State Board of Education. The question: should the state review school library materials and create a ratings system?",
+      "subjects": [
+        "book ratings"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T08:53:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
+          "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
+      }
+    },
+    {
+      "id": "3230f328dede75aa655c8df7a9c0bc7c641f1a80a7f96b8f4417356dc5aed367",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Parents and students make choices every day about what to read and view and can use similar decision-making strategies to make sure the books they choose to read are in alignment with what they feel is appropriate.",
+      "note": "Same answer.",
+      "subjects": [
+        "parents' choice"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T08:53:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
+          "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
+      }
+    },
+    {
+      "id": "c6aa6222be37ec1402c45a082062b827a75f2be29a4a3957c7cf3776bd7e0f46",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "In regards to policy, school libraries consider age, social and emotional development, intellectual level, interest level, and reading level when determining what books are placed on shelves.",
+      "note": "Same answer.",
+      "subjects": [
+        "who picks library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T08:53:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
+          "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
+      }
+    },
+    {
+      "id": "63a869e9f23b885a40b7daa893108850bcf81176fc0e7ae6c0328d6f66705661",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Additionally, there are no standards upon which to base any kind of rating of LGBTQ or gender materials. There is no funding to develop ratings or a system to complete the time-consuming work of reviewing vast numbers of books. Who would be selected to determine a rating system and then rate books is problematic and could lead to censorship.",
+      "note": "Same answer.",
+      "subjects": [
+        "book ratings"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T08:53:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
+          "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +143,104 @@
       "found": 0,
       "at": "2026-11-19T03:12:00.294Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Kathy Plomer Colorado State Board of Education voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kathy Plomer\" Colorado State Board of Education Member, At-Large asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.571Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 5 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kathy Plomer\" Colorado State Board of Education Member campaign website issues abortion life reproductive rights; \"Kathy Plomer\" Colorado State Board of Education Member candidate questionnaire voter guide answers abortion exceptions weeks; \"Kathy Plomer\" Colorado State Board of Education Member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 8 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kathy Plomer Colorado State Board of Education Member campaign website issues abortion; Kathy Plomer Colorado candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education Member Kathy Plomer of Colorado said about abortion?); 19 pages listed or crawled, 5 opened, 7 barred by the site's robots file, 7 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kathy Plomer\" Colorado State Board of Education Member, At-Large candidate questionnaire library book bans: finished",
+        "9 pages listed, 2 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71455/race/17646/election/950 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "politician_id": "2875f76f-23f3-45bf-bfe3-9eeeca09c945",
+  "findings": [
+    {
+      "id": "6d770dba2d84b5db544ff1bfd49679f306866499ca7e5c6e7a7dfbdfeb6419ec",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/questions-raised-springfield-vote417-pacs-085015574.html",
+      "date": "2021",
+      "date_precision": "year",
+      "act": "nay",
+      "motion": "Decision to keep The Perks of Being a Wallflower as a choice in a high school class (board committee)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "A parent/grandparent appeal to remove 'The Perks of Being a Wallflower' reached a five-member board committee. The book stayed as a choice in a class for high school juniors and seniors. Meeting was closed to the public; votes reported by the News-Leader in March 2024. Tally: 4-1 to keep (yes = keep). Text on the page: A majority of the five-member committee, all but Mohammadkhani, agreed the book should remain an option in the district. Known from a news report; not checked against the minutes. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:20.256Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/mo-pac.txt",
+          "sha256": "1406dcec9fd116806ec94796f0faa4429b783babfd5b06ccf1a48a9ca60c9ca3"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.yahoo.com/news/questions-raised-springfield-vote417-pacs-085015574.html",
+        "search: \"Springfield Missouri R-XII school board library book challenge vote Board of Education remove book\"",
+        "search: \"Behind closed doors, Springfield school board rejected two book ban attempts in 2021\"",
+        "search: Springfield school board candidates library books question (names)",
+        "search: News-Leader candidates who should decide what books are in school libraries",
+        "search: \"Mohammadkhani Springfield school board book library\"",
+        "search: \"Gail Smart OR Sarah Hough school board books library 2025\""
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:27:30.513Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

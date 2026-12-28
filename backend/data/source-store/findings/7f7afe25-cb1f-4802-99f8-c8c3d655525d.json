@@ -1,0 +1,76 @@
+{
+  "politician_id": "7f7afe25-cb1f-4802-99f8-c8c3d655525d",
+  "findings": [
+    {
+      "id": "73cde409993c1a62d4c4cd529e241d6e0a9e1f4ca55d137d5f22081c7135a6a8",
+      "kind": "own-words",
+      "url": "https://www.upr.org/utah-news/2025-01-02/cache-county-school-board-votes-to-keep-controversial-books-on-shelves",
+      "date": "2024-12-19",
+      "date_precision": "day",
+      "passage": "\"I read the individual quotes from the books that were part of the challenge,\" she said. \"They were disturbing, I thought, but I wanted to read the context in which [they were] put.",
+      "note": "Board member Christiansen on why she did not find the challenged books pornographic. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:11.744Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/cache-upr.txt",
+          "sha256": "771098f437615fcb45b320b4472eac54cd35d7a7b5c6299ff7c4129abf7c9881"
+        }
+      }
+    },
+    {
+      "id": "d9e24f7967bdf27bcb6ede36733307131496581613b10287171ac6222992382f",
+      "kind": "own-words",
+      "url": "https://www.upr.org/utah-news/2025-01-02/cache-county-school-board-votes-to-keep-controversial-books-on-shelves",
+      "date": "2024-12-19",
+      "date_precision": "day",
+      "passage": "So I got the books, and when I read the sections, there wasn't anything erotic, there wasn't anything titillating, there wasn't anything sexually arousing. And so my viewpoint is that [this is] not pornography.",
+      "note": "Board member Christiansen on why she did not find the challenged books pornographic. The passage is part of a direct quotation on the page. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:11.744Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/cache-upr.txt",
+          "sha256": "771098f437615fcb45b320b4472eac54cd35d7a7b5c6299ff7c4129abf7c9881"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.upr.org/utah-news/2025-01-02/cache-county-school-board-votes-to-keep-controversial-books-on-shelves",
+        "search: Cache County School District board library books appeal vote December 2024"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

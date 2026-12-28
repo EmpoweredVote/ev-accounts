@@ -18,7 +18,80 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-15T21:11:26.412Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d81a4b734ad2a7d0d5428eb3cb846bbd5fb3e6706286a32a9989c813fd9c99f9",
+          "sha256": "d81a4b734ad2a7d0d5428eb3cb846bbd5fb3e6706286a32a9989c813fd9c99f9"
+        }
+      }
+    },
+    {
+      "id": "bd486d930262c03031954c1c175576858146cf10b7b216f3ecd31b8f140db2f4",
+      "kind": "own-words",
+      "url": "https://www.derekforutah.com/issues",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Protect Utah's access to our natural resources to restore American energy independence.",
+      "note": "Campaign issues page for the 2024 Attorney General race, under \"Fighting for Utah Lands and Utah Energy\". The line just before it opposes the 8.4 million-acre Red Rock Wilderness Act. Names no drilling, mining or fuel.",
+      "subjects": [
+        "public lands",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d81a4b734ad2a7d0d5428eb3cb846bbd5fb3e6706286a32a9989c813fd9c99f9",
+          "sha256": "d81a4b734ad2a7d0d5428eb3cb846bbd5fb3e6706286a32a9989c813fd9c99f9"
+        }
+      }
+    },
+    {
+      "id": "3f923980a47610806f2536fa052ba5a00bf01763bdc93250157b78ccb4c71df2",
+      "kind": "own-words",
+      "url": "https://www.kuer.org/politics-government/2024-05-31/2024-gop-primary-voter-guide-attorney-general-derek-brown-frank-mylar-rachel-terry",
+      "date": "2024-05-31",
+      "date_precision": "day",
+      "passage": "I am and always will be pro-life. Utah currently has laws in place that are representative of the public’s views on this subject, and as Attorney General, I will vigorously defend these laws.",
+      "note": "Own written answer as a candidate for Utah attorney general to the voter guide of a public radio station. The answer does not say what the laws hold; a note by the editor, not the candidate, describes them. Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ut-kuer-brown.txt",
+          "sha256": "cdb8307fec2bfc592f2d45c3e1c1b3eb40ba03dfd3db999aed71275ab7a6e702"
+        }
+      }
+    },
+    {
+      "id": "26111ced074ad8fba7e0b9213f0e0ca89203fafac7f64f56e3b18a66dc5c06b5",
+      "kind": "own-words",
+      "url": "https://www.alabamaag.gov/wp-content/uploads/2025/12/2025.12.18-Amicus-Br.-Penguin-Random-House-v.-Gibson-File-Stamped-Version.pdf",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "The Free Speech Clause has no application when States and their political subdivisions make editorial choices about what materials to include and what materials to omit from public-school libraries.",
+      "note": "Court brief of 21 state attorneys general for a Florida law that bars school libraries from having books that describe sex acts. The brief argues what the First Amendment allows. Signed paper, as attorney general. Signed paper.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:39.734Z",
+        "method": "curl"
       }
     }
   ],
@@ -74,6 +147,152 @@
       "found": 0,
       "at": "2026-11-24T16:19:04.619Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "limits on drilling or mining",
+        "more drilling or mining",
+        "opening closed public land",
+        "federal permitting",
+        "energy production",
+        "pipelines",
+        "clean energy"
+      ],
+      "places": [
+        "confirmed in office: Utah Attorney General (statewide office) per https://attorneygeneral.utah.gov/ag-brown-public-land-management/ ; term runs to 2029, so not a 2026 ballot candidate",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): only state oil and gas board orders, no page about him on the subject",
+        "search 2 (offshore drilling / oil and gas leasing Utah): his office site and news on his priorities; nothing on drilling or leasing positions",
+        "search 3 (fracking / coal mining): nothing on the subject",
+        "search 4 (energy issues): his office's schedule and his Senate testimony on federal land management; nothing on drilling or mining",
+        "search 5 (fossil fuels / natural gas / coal mine statement): nothing in his name on the subject",
+        "search 6 (his official site, drilling oil gas energy): the site-limited search returned mostly other agencies; nothing from him on drilling or mining",
+        "official site: read https://attorneygeneral.utah.gov/ag-brown-public-land-management/ (press release on Senate testimony; only federal land planning and permitting, no drilling or mining position)",
+        "Senate testimony text (https://www.energy.senate.gov/services/files/AF8CD67E-5F20-4968-8899-6567612545AB): read; about state role in federal land planning and permitting for infrastructure such as a transmission line; no oil, gas or coal position",
+        "news story https://www.ksl.com/article/51225899/derek-brown-outlines-his-priorities-as-utahs-new-attorney-general: read; the oil and gas leasing mention is the state's court filing, not his words",
+        "blocked: https://ballotpedia.org/Derek_Brown_(Utah) (fetch returned empty)",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: not found separately from the official site"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:25:44.222Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://www.derekforutah.com/issues"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derek Brown Utah attorney general \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Derek Brown Utah Party chairman 2020 election results statement Trump Biden",
+        "opened: https://attorneygeneral.utah.gov/attorney-general-derek-brown/",
+        "opened: https://www.sltrib.com/news/2020/11/19/utah-republican-party/",
+        "search: \"Derek Brown\" Utah \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Derek Brown\" Utah 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Derek Brown\" Utah attorney general \"2020 election\" interview OR debate",
+        "search: Derek Brown Utah Party chairman Trump election fraud allegations statement November 2020",
+        "search: \"Derek Brown\" Utah chairman Trump election Biden legitimate OR fraud OR won said interview 2021",
+        "search: Utah Attorney General Derek Brown asked 2020 election Biden won fair",
+        "opened: https://www.ksl.com/article/51040157/utah-gop-attorney-general-candidates-talk-social-media-litigation-trump- (2024 debate; no 2020 question)",
+        "opened: https://www.yahoo.com/news/utah-gop-ag-debate-candidates-014731075.html (Deseret News 2024 debate; no 2020 question)",
+        "opened: https://www.ksl.com/article/50127360/utah-gop-chair-says-he-wont-seek-another-term (nothing on 2020 result)",
+        "opened: https://kutv.com/newsletter-daily/outgoing-utah-gop-chair-warns-of-complacency-as-party-charts-its-next-steps (nothing on fraud or result)",
+        "opened: https://sltrib.com/news/politics/2021/03/16/utah-republican-party (nothing on 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Derek Brown\" Utah attorney general \"voter ID\" OR \"photo ID\"",
+        "search: \"Derek Brown\" Utah attorney general \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Derek Brown\" Utah attorney general voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://ksl.com/article/51615524/sen-john-curtis-weighs-in-on-the-future-of-the-save-america-act",
+        "https://attorneygeneral.utah.gov/attorney-general-opposes-dojs-intimidation-from-passing-election-integrity-laws/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Derek Brown\" Utah governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Derek Brown\" Utah attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Derek Brown Utah Attorney General campaign website issues abortion; Derek Brown Utah candidate questionnaire forum abortion Roe v. Wade; What has Attorney General Derek Brown of Utah said about abortion?); 16 pages listed or crawled, 3 opened, 8 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Derek Brown\" Utah Attorney General candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

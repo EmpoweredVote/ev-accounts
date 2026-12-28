@@ -1,6 +1,31 @@
 {
   "politician_id": "e2c26f7a-e7ff-4e77-bc22-0e66cd1e71ce",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e58237188d2b9808f9b75a714ddd26e7ac21f76613885c9adea4a4a1dc65cd11",
+      "kind": "own-words",
+      "url": "https://ballotready.org/people/sarah-reale-d77a512e-e07a-40eb-957b-0578ec3ceeb1",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Push back against battles over teaching history, race, sex education, and science and stop unnecessary book banning.",
+      "note": "Issue list on a voter site, taken from the campaign site.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-24T23:50:34Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0786236b8642ae8b8fe2cd61f703db84a3d85d5233b44d893cc8cc754365e75a",
+          "sha256": "0786236b8642ae8b8fe2cd61f703db84a3d85d5233b44d893cc8cc754365e75a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -48,6 +73,132 @@
       "found": 0,
       "at": "2026-11-23T21:49:39.873Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official page: https://schools.utah.gov/board/members/utah/sarahreale.php (she is a State Board of Education member, 1st term elected 2022; bio has nothing on energy)",
+        "search 1 'Sarah Reale oil gas drilling': returned other people and general industry pages; nothing on her",
+        "search 2 offshore drilling or oil and gas leasing Utah: only federal land-office lease-sale notices; nothing on her",
+        "search 3 fracking or coal mining: general Utah energy pages; nothing on her",
+        "search 4 energy issues: general Utah energy pages; nothing on her",
+        "search 5 fossil fuels or natural gas or coal mine statement Utah: nothing on her",
+        "search 6 official site only (schools.utah.gov) drilling oil gas energy: no page from the site; nothing on her",
+        "Ballotpedia https://ballotpedia.org/Sarah_Reale: not reviewed in full (page text did not yield energy content); search summary shows state school board seat, term ending January 2027",
+        "sponsor list: covered by bulk bill data (she holds no legislative seat; the office does not touch drilling or mining)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:38.060Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Sarah Reale Utah State Board of Education voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sarah Reale\" Utah State Board of Education District 5 asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 7 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sarah Reale\" Utah State Board of Education campaign website issues abortion life reproductive rights; \"Sarah Reale\" Utah State Board of Education candidate questionnaire voter guide answers abortion exceptions weeks; \"Sarah Reale\" Utah State Board of Education abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sarah Reale State Board of Education Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:28:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Sarah Reale Utah State Board of Education District 5 campaign website issues abortion; Sarah Reale Utah candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education District 5 Sarah Reale of Utah said about abortion?); 18 pages listed or crawled, 9 opened, 5 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sarah Reale\" Utah State Board of Education candidate questionnaire library book bans: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73846/race/16266/election/967 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

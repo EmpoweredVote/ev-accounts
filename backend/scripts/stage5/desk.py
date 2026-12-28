@@ -88,7 +88,8 @@ close   after leg B ended `DONE B`: runs close_state.py with every leg's transcr
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import auto_yes, waiting
+import _door
+import auto_yes, stale_text, waiting
 import glob, json, re, shlex, subprocess
 
 USAGE = ('desk.py start --profile <json> [--queue <md>] [--state xx] | write --profile <json> --state xx (--yes "<words>" [--approve-yes "<words>"] | --approve-yes "<words>" | --auto) '
@@ -231,11 +232,12 @@ def start():
         sys.exit(7)
     pf = os.path.join(BACKEND, 'data', 'legislatures', f'{xx}.json')
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
-    ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')
+    ds = [r['name'] for r in _door.held(XX, f'{S}/legiscan/ds', or_none=True)] if os.path.lexists(f'{S}/legiscan/ds') else []   # by the list: nothing is brought back here
+    conv = [int(n.split('-')[1]) >= _door.MADE_UP for n in ds]
     who = sh('npm run steward --silent -- who')[1]
     proof = reader_proof(S, xx)
     f = {'lease': next((' '.join(l.split()) for l in who.splitlines() if re.search(rf'\bstate:{xx}\b', l)), ''),
-         'openstates': any(os.path.exists(os.path.join(d, '.openstates.json')) for d in ds), 'legiscan': any(not os.path.exists(os.path.join(d, '.openstates.json')) for d in ds),
+         'openstates': any(conv), 'legiscan': not all(conv),
          'profile': not sh(f'git cat-file -e origin/master:backend/data/legislatures/{xx}.json', ROOT)[0], 'proved': bool(proof),
          'reader': name in read(os.path.join(BACKEND, 'src', 'lib', 'stateRollCallEvidence.ts'))}
     step, because = decide_step(f)
@@ -432,6 +434,9 @@ def write():
     if ayes is not None and not ayes.strip(): stop(2, '--approve-yes is empty: pass the runner\'s words')
     if not os.path.exists(f'{B}/PREVIEW.md') or not os.path.exists(f'{B}/recipe.json'): stop(2, f'{B} has no PREVIEW.md or recipe.json: leg B has not reached the write stop.')
     if written and not later and not dry: stop(2, f'{B}/PREVIEW.md already has a WRITTEN part: this batch was written. To approve it, pass only --approve-yes "<the runner\'s words>", or --auto.')
+    old, _ = ([], 0) if later or dry else stale_text.of_batch(B)   # the batch copies the codes: a code corrected since would be written with its old text
+    if old: stop(2, f'{len(old)} row(s) of {batch} hold a text or rung from before the code file was corrected: {", ".join(old)}. Nothing was written. '
+                    'Build the batch again from its first step (run_recipe.py --from 0), then write.')
     editor = opt('--editor-id') or (prof.get('auto_editor_id') if auto else prof.get('editor_id'))
     if not editor or not re.fullmatch(r'[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}', editor):
         stop(2, 'no editor id for --auto: set "auto_editor_id" in the topic profile (the automatic writer\'s own editor row), or pass --editor-id <uuid>. '
@@ -535,6 +540,12 @@ def write():
             fault('approve' if name == 'approve' else 'read-back-2', rc, 'The batch is written and verified; the approval may be part done or not checked.', cmd)
             stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
     a, r2 = read(f'{B}/approve.txt'), read(f'{B}/readback-2.txt')
+    m = re.search(r'approved (\d+), failed (\d+)', a); failed = int(m.group(2)) if m else 0
+    if failed and not auto:   # lesson 2026-12-16 gun-policy 5-5: "approved 0, failed 7" was printed as APPROVED
+        line = f"- APPROVAL LEFT {failed} PENDING (on the runner: {ayes.strip()!r}): {pick(r'.*approved \d+.*', a)}"
+        open(f'{B}/PREVIEW.md', 'a').write(line + '\n'); print(line)
+        stop(2, f'the batch is WRITTEN; approve-batch left {failed} row(s) still pending ({B}/approve.txt says why). A blank that replaces '
+                'a published seat needs approve-batch --unverifiable-blank on the owner\'s yes. Then run --approve-yes again.')
     lines = [f"- APPROVED ({f'auto: batch-approve {asha}' if auto else 'on the runner: ' + repr(ayes.strip())}): {pick(r'.*approved \d+.*', a)}",
              '- read-back again: ' + ' '.join(l.strip() for l in r2.splitlines() if re.match(r'(outcomes|passages|review) ', l))]
     open(f'{B}/PREVIEW.md', 'a').write('\n'.join(lines) + '\n'); print('\n'.join(lines))

@@ -327,6 +327,870 @@
         "fetched_at": "2026-12-03T00:28:37.986Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0429ca615dfecab56db1bee21853ffc3c68454ba1c69ad63697bb9b7ed2dd65b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/391",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-391-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-10",
+      "note": "co sponsor of US-HR-391-2017 (cosponsor 2017-01-10): HR 391 (115th Congress): Asylum Reform and Border Protection Act of 2017.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Makes it easier to find someone firmly resettled in another country, which bars asylum",
+        "Treats persecution over homeschooling and similar parental choices as grounds for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr391ih.txt",
+          "sha256": "632719e02e08b7cee5d58c168d5f89ce32cb54427c8e39733093f3d256c5907c"
+        }
+      }
+    },
+    {
+      "id": "92e538863129b5c5a16f269e5846b67e569a79a426a91816b63e58c747ceb964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-26",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-02-26): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: nay (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6f90324bcb4b4624f27ebe2964e0c9b603886b3db65eab48ade207ec7a47d7d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: yea (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "6a3b825659acf81f93e42b088eae25cb50ec95dc234786970125d404e112b81f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: nay (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "3fc323f3e77a10ef99064ff9d56f2b347650694e13dfcc76a49ea3c2b685269d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: nay (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "c563eb4fb4a17ce28c75d3734253c8077ef23effe94013354293910577b043bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: nay (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "2d4b57a56980abb9d208a2772d8864ffb2ac43b38db2b89c8c14db5bf2a9dea5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1149",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1149-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-12",
+      "note": "co sponsor of US-HR-1149-2019 (cosponsor 2019-03-12): HR 1149 (116th Congress): Atlantic Coastal Economies Protection Act.",
+      "subjects": [
+        "Blocks and voids five named companies' offshore geophysical exploration permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1149-2019.introduced.txt",
+          "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
+        }
+      }
+    },
+    {
+      "id": "45c89627af8d51540063281792b6a0f8312ffbfa6d0c2fc9ea290c924331eb30",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2016-01-12",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2016-01-12): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "4ebfcd98de4bfe27840377799d42ce8dd584db77ecb8331a0d69227dfc5d2c5c",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-zeldin-hochul-stop-incentivizing-illegal-migration-call-potus",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "passage": "The Biden Administration needs to finish construction of the border wall, end catch and release, enforce the Remain in Mexico policy, support our Customs and Border Protection officers, and stop encouraging and rewarding illegal entry.",
+      "note": "Quote attributed to him in a joint press release on another House member's site; calls for finishing the wall, ending catch and release and enforcing waiting in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "end catch and release",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:52.906Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/96941a5c55241b58f2d999ebee649aa1f34169569257a4b664a82c54ad0607e3",
+          "sha256": "96941a5c55241b58f2d999ebee649aa1f34169569257a4b664a82c54ad0607e3"
+        }
+      }
+    },
+    {
+      "id": "90c039d5ac6aa9af3937771eacca56b98e7767ce0facd990e3e53a04c2dd353d",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the President urging that Title 42 expulsions stay in place (co-signed)",
+      "note": "He is on the signer list of a House letter urging the President to reverse the planned end of Title 42, which lets DHS immediately expel migrants; the letter also criticizes ending Migrant Protection Protocols.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:52.906Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f3b104b7d6a9ac82079f0415bfc5e12222d8fb127e3d60cae48740a2846c56f2",
+      "kind": "own-words",
+      "url": "https://riverheadlocal.com/2018/01/26/dont-drill-oil-gas-off-long-island-coast-zeldin-local-officials-environmental-business-leaders-protest-fed-plan/",
+      "date": "2018-01-26",
+      "date_precision": "day",
+      "passage": "There’s bipartisan support up and down the East Coast to take the entire Atlantic coast off the proposal.",
+      "note": "As a House member, he called on the Interior Department to remove Long Island waters and the whole Atlantic coast from a plan to allow offshore oil and gas drilling. Quoted in a local news story.",
+      "subjects": [
+        "keep coast closed to drilling",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96fe57b11dfe6eff4a4945b5ed9a36489477fce5f1fe005f09f28d948a0c7de0",
+      "kind": "own-words",
+      "url": "https://riverheadlocal.com/2018/01/26/dont-drill-oil-gas-off-long-island-coast-zeldin-local-officials-environmental-business-leaders-protest-fed-plan/",
+      "date": "2018-01-26",
+      "date_precision": "day",
+      "passage": "Protecting our environment goes hand in hand with protecting our economy. The recent proposal by the Department of Interior would have negative consequences on the Long Island environment, the Long Island economy and our way of life.",
+      "note": "Explains his opposition to the federal offshore drilling plan off Long Island. Quoted in a local news story.",
+      "subjects": [
+        "keep coast closed to drilling",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5cd68d7dd940e49b2399a252209ea56af43c180a429226de0281f7895b71ce57",
+      "kind": "own-words",
+      "url": "https://spectrumlocalnews.com/nys/central-ny/ny-state-of-politics/2022/08/17/zeldin-seeks-reversal-of-new-york-s-ban-on-natural-gas-drilling",
+      "date": "2022-08-17",
+      "date_precision": "day",
+      "passage": "Jobs can be created, we can generate revenue, we can drive down taxes. There's a huge benefit for the state to reverse that safe extraction of natural gas ban that we have.",
+      "note": "As a candidate for New York governor, he said the state should reverse its ban on fracking (said at a July 2022 news conference, quoted by a news outlet).",
+      "subjects": [
+        "end fracking ban",
+        "more gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "699450cfa20a1250a1664ab9a460a5fd6e11e78963991d83829113dc67b12761",
+      "kind": "own-words",
+      "url": "https://wskg.org/regional-news/2026-06-09/epa-administrator-lee-zeldin-visits-binghamton-to-push-for-new-fracking-pipeline",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "I believe stronger now than I ever have in the past that New York should be reversing its ban on the extraction of natural gas,",
+      "note": "As EPA Administrator, in Binghamton, he said New York should lift its fracking ban; he also backed the Constitution pipeline. Quoted by a public radio outlet. The story also says he called fracking technology safer than ever.",
+      "subjects": [
+        "end fracking ban",
+        "more gas drilling",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd0e951fb98fa9f30eca01fd4444fb9a44dd77dd7b90ba1bebd4f437a46d4cd6",
+          "sha256": "dd0e951fb98fa9f30eca01fd4444fb9a44dd77dd7b90ba1bebd4f437a46d4cd6"
+        }
+      }
+    },
+    {
+      "id": "5b48a1a5b176ac2f479f00fd647d8ee10916dec30b413707293c38387bf96eb4",
+      "kind": "own-words",
+      "url": "https://epa.gov/newsreleases/epa-administrator-zeldin-meets-business-leaders-dallas-tours-oil-rig-senator-cruz",
+      "date": "2025-04",
+      "date_precision": "month",
+      "passage": "The oil and gas industry and its hard-working employees help power our nation and we must do more to produce right here in America to compete on the world stage. The Trump EPA does not believe in regulating this industry out of existence.",
+      "note": "In an EPA release after touring a Permian Basin oil site, he called for producing more oil and gas in the U.S. and for lighter regulation. Month is approximate.",
+      "subjects": [
+        "more drilling",
+        "looser drilling rules",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1078eb2609d41b2a7f19e737e552965ccf859f1deac0b59824d67d3650eb7135",
+          "sha256": "1078eb2609d41b2a7f19e737e552965ccf859f1deac0b59824d67d3650eb7135"
+        }
+      }
+    },
+    {
+      "id": "8f4035ce41dd78c75c1384d5f95b9a7af9103ad65ff9c08bc346c2859a12343f",
+      "kind": "own-words",
+      "url": "https://www.epa.gov/newsreleases/epa-proposes-major-new-revisions-burdensome-unworkable-biden-era-oil-and-natural-gas",
+      "date": "2026-10-27",
+      "date_precision": "day",
+      "passage": "President Trump promised to end the war on oil and natural gas, and I vowed to do my part, while protecting our environment. We have listened to Americans’ concerns and are taking our biggest step yet to fix it. When owners and operators can produce, America benefits with lower prices.",
+      "note": "In an EPA release, he announced a proposal to loosen Biden-era methane rules for oil and gas wells, with the stated aim of letting more wells produce and keep operating.",
+      "subjects": [
+        "looser drilling rules",
+        "methane rules",
+        "more drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:54.993Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "72958e17bfecf38b0091cdd1300a66dfc28929b2ada4996e7f9ee2859805ec19",
+      "kind": "record",
+      "url": "https://www.wshu.org/news/2021-01-06/long-islands-rep-zeldin-objects-to-congress-certifying-results-of-2020-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Zeldin said his objection is within his right, as Democrats took the same process against Trump in 2017 and Republican President George W.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Vote/act: objected to certifying electoral votes on Jan 6, 2021. This is the reporter's account (WSHU, J.D. Allen), not his direct words; it also repo",
+      "note": "Vote/act: objected to certifying electoral votes on Jan 6, 2021. This is the reporter's account (WSHU, J.D. Allen), not his direct words; it also reports he cited election irregularities and election officials changing rules without legislatures.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/40a28754b8f70adf91f44bf7c3d44a5c9289c0a2d444433c8e94a7e9dc8c61f4",
+          "sha256": "40a28754b8f70adf91f44bf7c3d44a5c9289c0a2d444433c8e94a7e9dc8c61f4"
+        }
+      }
+    },
+    {
+      "id": "c48a0164bf521cf1748721a0228863d409c41c905f8cc2c55fbb95ea29ac9d98",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2021-07-21/why-rep-zeldin-now-running-for-governor-says-he-voted-against-the-2020-election-results",
+      "date": "2021-07-21",
+      "date_precision": "day",
+      "passage": "The issue that I had with regards to what happened in 2020, was because we had a pandemic,” Zeldin said. “And in the name of the pandemic, you had non-state legislative actors making changes to how their elections were administered.”One example, Zeldin said, was the decision in Pennsylvania to allow voters to cure, or fix, mail-in absentee ballots that are determined to have potential signature errors.",
+      "note": "His stated reason for voting against certification (election rules changed by non-legislative actors). Published by WSHU/WMHT. He does not say who won in this piece.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2fa30c30532cfabb3d15796233b883a8e62b59722a2c47ff0f8465f3d217ba99",
+          "sha256": "2fa30c30532cfabb3d15796233b883a8e62b59722a2c47ff0f8465f3d217ba99"
+        }
+      }
+    },
+    {
+      "id": "d551221d445059d21c3328bd02f5bc6fcc4ffdc36e44eab1a1afa93aa04fe49d",
+      "kind": "own-words",
+      "url": "https://www.easthamptonstar.com/government/2021319/zeldin-bristles-when-pressed-2020-presidential-election",
+      "date": "2021-03-19",
+      "date_precision": "day",
+      "passage": "Zeldin answered, “and I’ve said yes twice.",
+      "note": "Asked in an interview whether Biden won the 2020 election; reply was 'Yes, and I went on to continue an answer.' Published by The East Hampton Star. Exact surrounding wording could not be copied in full.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/247d5148aeeb8771726397775d75c7f2cf4d0a13831d0d4c0a5a4b17a57a2c2d",
+          "sha256": "247d5148aeeb8771726397775d75c7f2cf4d0a13831d0d4c0a5a4b17a57a2c2d"
+        }
+      }
+    },
+    {
+      "id": "138bc76cad08aec1fa155b54151bdca444ea49df0086520f9fc9e5dc43b66c53",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/new-york-governors-debate-hochul-zeldin",
+      "date": "2022-10-25",
+      "date_precision": "day",
+      "passage": "6, 2021, shortly after the Capitol building was attacked by Trump's supporters.\"The vote was on two states, Pennsylvania and Arizona.",
+      "note": "At the 2022 NY governor debate he defended his vote against certifying; he did not say whether he would do it again. Published by CBS News.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/043e08e5bb15731a04a5e2c0ec98e63033c505d219d38690c8d24ccc8c07409c",
+          "sha256": "043e08e5bb15731a04a5e2c0ec98e63033c505d219d38690c8d24ccc8c07409c"
+        }
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25",
+          "sha256": "bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25"
+        }
+      }
+    },
+    {
+      "id": "512435283b4888e9a13325f97982b96a54ff7b38f557aa4e5ada803f70baa78c",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/pdf/CREC-2021-01-06.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "OBJECTION TO COUNTING THE ELECTORAL VOTES OF THE STATE OF ARIZONA We, a Member of the House of Representatives and a United States Senator, object to the counting of the electoral votes of the State of Arizona on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "signed",
+      "motion": "Signed: Objection to counting the electoral votes of the State of Arizona",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.238Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1199d507e7a7132c15cca9a93dc4d368d3f7793b7e10d3bf62844e2c36e210b1",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/pdf/CREC-2021-01-06.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We, a United States Senator and Members of the House of Representatives, object to the counting of the electoral votes of the State of Pennsylvania on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "signed",
+      "motion": "Signed: Objection to counting the electoral votes of the State of Pennsylvania",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.238Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "75989fa7cd7d5190fb810a7fbaa2625c7c0906f2676bfbfa68b5fecf7ea27775",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "992300077911497c287f179768c2a7d7e159cd7bd969b43adf31c59abdd204f4",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2021/dec/18/lee-zeldin/poll-shows-support-voter-id-details-unclear",
+      "date": "2021-12-18",
+      "date_precision": "day",
+      "passage": "Voter ID is supported by an overwhelming majority of NYers, from all across the state, walks of life, & political parties",
+      "note": "Own tweet says voter ID, no kind named.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b42bbaf5cd6bbd300a2c10680465aa96ab5ca3cd37247e70c0a278e569f8382c",
+          "sha256": "b42bbaf5cd6bbd300a2c10680465aa96ab5ca3cd37247e70c0a278e569f8382c"
+        }
+      }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bf9663e10f277231dd035506779d66336828ade6e0e3f502f8c5d72943e4415",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "f6790dd1d6a197bc8423bc2048b7d7ce881a72e94d32fecf6cc353e84c540115",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-36-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-36-2017 (LegiScan sponsor list): H.R. 36 (Pain-Capable Unborn Child Protection Act) (115th Congress, 2017) — Federal criminal ban on abortion at 20 weeks post-fertilization or later, with exceptions for the mother's life (physical only), rape, and incest against a minor.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e80c18c8b52316d2da6f73a1495c509ab6f4fe5ea8dd8f6a38b81d2aea6bef15",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/784/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-784-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-784-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-784-2019/US-HR-784-2019.introduced.txt",
+          "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
+        }
+      }
     }
   ],
   "searches": [
@@ -357,6 +1221,134 @@
       "found": 7,
       "at": "2026-12-03T00:28:37.986Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "ending catch and release",
+        "border wall",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "asylum hearing before a judge"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "Search 1 \"Lee Zeldin\" asylum: returned only broad immigration pages and aggregators, plus a joint press release; no asylum-specific statement by him",
+        "Search 2 Remain in Mexico / Migrant Protection Protocols: returned hearings and policy pages that do not name him; his Remain in Mexico words found via the 2022 joint press release from another House member's site",
+        "Search 3 Title 42 border: surfaced an April 2022 House letter he signed to keep Title 42",
+        "Search 4 border bill asylum 2024: nothing about him (results were about another person with the same first name)",
+        "Search 5 immigration issues border: returned a news interview, aggregator pages and the joint release; ontheissues.org used as a lead only",
+        "Search 6 site:epa.gov asylum border: only Tijuana River sewage and port-of-entry inspection releases; fetched one, no asylum or migrant content; his House site is archived and not reviewed",
+        "Ballotpedia fetched: no asylum content",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/110252/lee-zeldin/40/immigration",
+        "not reviewed: https://spectrumlocalnews.com/nys/central-ny/politics/2024/02/05/lee-zeldin-on-redistricting--southern-border-crisis (video interview)",
+        "Fox News interview page fetched: quote is about migrant flights, not asylum terms",
+        "Already-listed 2015-2018 cosponsorships not re-collected; no own-words or bill search done beyond that"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:39:52.906Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off Long Island coast",
+        "reversing New York fracking ban",
+        "more oil and gas production",
+        "looser oil and gas rules",
+        "pipelines",
+        "methane and flaring rules",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned EPA releases, 2018 Long Island offshore stories, ontheissues lead; opened EPA and riverheadlocal pages",
+        "search 2 offshore drilling or public lands leasing: Interior offshore program coverage; Zeldin only mentioned in passing, no statement from him",
+        "search 3 fracking or coal mining: found June 2026 Binghamton story and 2022 fracking-ban story; opened both",
+        "search 4 energy issues: general coverage of his energy agenda, wind, nuclear, state climate law; nothing new on drilling itself",
+        "search 5 drilling permits or lease sale or Arctic refuge: nothing from him on the subject",
+        "search 6 official site (epa.gov) drilling oil gas energy: found the Oct 2026 oil and gas rule release and the Texas oil rig release; opened both",
+        "Ballotpedia: appeared in search results, not opened",
+        "congress.gov: not reviewed, votes and cosponsorship already on file",
+        "official campaign site: none, office is EPA Administrator"
+      ],
+      "found": 6,
+      "at": "2026-12-22T20:50:54.993Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lee Zeldin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lee Zeldin January 6 2021 electoral votes statement objection",
+        "search: Lee Zeldin \"2020 election\" interview OR debate",
+        "opened: https://www.wshu.org/news/2021-01-06/long-islands-rep-zeldin-objects-to-congress-certifying-results-of-2020-election",
+        "opened: https://www.wshu.org/news/2021-07-21/why-rep-zeldin-now-running-for-governor-says-he-voted-against-the-2020-election-results",
+        "opened: https://www.cbsnews.com/news/new-york-governors-debate-hochul-zeldin",
+        "opened: https://www.easthamptonstar.com/government/2021319/zeldin-bristles-when-pressed-2020-presidential-election",
+        "blocked: https://justfacts.votesmart.org/public-statement/1493154/counting-electoral-votes-joint-session-of-the-house-and-senate-held-pursuant-to-the-provisions-of-senate-concurrent-resolution-1 (403)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.238Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Lee Zeldin \"voter ID\" OR \"photo ID\"",
+        "search: Lee Zeldin \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Lee Zeldin voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.breitbart.com/politics/2021/01/26/lee-zeldin-every-state-house-should-enact-voter-id-signature-verification",
+        "https://www.politifact.com/factchecks/2021/dec/18/lee-zeldin/poll-shows-support-voter-id-details-unclear",
+        "https://ontheissues.org/Governor/Lee_Zeldin_Government_Reform.htm",
+        "https://justfacts.votesmart.org/candidate/public-statements/110252/lee-zeldin/12/elections",
+        "https://www.wshu.org/news/2021-07-21/why-rep-zeldin-now-running-for-governor-says-he-voted-against-the-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lee Zeldin\" EPA Administrator school library books book ban: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

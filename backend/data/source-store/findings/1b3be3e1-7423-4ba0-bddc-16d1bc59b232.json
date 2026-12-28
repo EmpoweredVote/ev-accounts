@@ -1,0 +1,358 @@
+{
+  "politician_id": "1b3be3e1-7423-4ba0-bddc-16d1bc59b232",
+  "findings": [
+    {
+      "id": "85e79d6dc725464769b7b6ffcaea5dd64e90cee33b80a6bffa7605cc4d68629e",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/editorial-land-commissioners-petty-politics-will-hurt-states-pocketbook/561991",
+      "date": "2024-03-19",
+      "date_precision": "day",
+      "passage": "We’re not getting that market rate, and so we’re not going to lease them.",
+      "note": "Quoted on withholding top state trust tracts from a lease sale over royalty rate. The leases were held back over the royalty rate, not over whether to drill.",
+      "subjects": [
+        "oil and gas leasing",
+        "state trust land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c1a4bc8fa1a70b5ca26d29ee9772dcb8d798467c03c4f4409e0d8b9b8bb145e",
+          "sha256": "0c1a4bc8fa1a70b5ca26d29ee9772dcb8d798467c03c4f4409e0d8b9b8bb145e"
+        }
+      }
+    },
+    {
+      "id": "a16984ee467c666e01dd7f6ba0402af211fb4f34d94b3c0972cb974d9418b935",
+      "kind": "own-words",
+      "url": "https://www.stephaniegarciarichard.com/aboutstephanie",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A fearless advocate for New Mexico values, Stephanie has consistently stood up to federal overreach—most notably pushing back against Trump-era efforts to fast-track oil and gas drilling near culturally and environmentally sensitive areas like Chaco Canyon.",
+      "note": "Own campaign site, on work as Commissioner of Public Lands. The site is written in the third person.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T12:44:05Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52daad143f5a2ed6d9e498c7788ef2b01318f18441cc5ddc2934b68972a807a6",
+          "sha256": "52daad143f5a2ed6d9e498c7788ef2b01318f18441cc5ddc2934b68972a807a6"
+        }
+      }
+    },
+    {
+      "id": "2d2a9e6be6ea952af500140db3ac6aa533a85686626e12414916c027807037cf",
+      "kind": "record",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/votes/HB0390HVOTE.pdf",
+      "date": "2015-03-06",
+      "date_precision": "day",
+      "instrument_id": "NM-HB-390-2015",
+      "act": "nay",
+      "motion": "final passage, RCS# 4993",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NM House, final passage in the House, 2015-03-06: nay (tally 42–26); census gate: none. What the bill does: It bans abortion of a viable fetus of 20 or more weeks, except to preserve the woman's life or physical health, or when she says the pregnancy resulted from sexual abuse, rape or incest. It did not become law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bedf33dd743e595b87c5a1dc8e94a83894afb02a39abd1acae0daee4af7b3158",
+      "kind": "record",
+      "url": "https://www.nmstatelands.org/2023/12/14/commissioner-garcia-richard-extends-ban-on-oil-and-gas-drilling-on-state-lands-near-chaco/",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "she is extending her ban on new oil, gas and mineral leasing on 72,776 acres of state lands near Chaco Culture National Historical Park through December 31, 2043",
+      "act": "other",
+      "motion": "Extended the ban on new oil, gas and mineral leases on state land near Chaco through 2043",
+      "note": "Done as commissioner of public lands. A first ban of 2019 on the same land was to end in 2023. Official news release.",
+      "subjects": [
+        "oil and gas leases on state land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40, official page",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f719df1b293d8d92a96c6e043f19b4764a7c64d7b112ddc8a570536af3c70090",
+          "sha256": "f719df1b293d8d92a96c6e043f19b4764a7c64d7b112ddc8a570536af3c70090"
+        }
+      }
+    },
+    {
+      "id": "6682f4d2d73199897a54e30ad321e268c2e51c746375b5f483725ae8ce2d6ad2",
+      "kind": "record",
+      "url": "https://www.nmstatelands.org/2023/06/01/13315/",
+      "date": "2023-06-01",
+      "date_precision": "day",
+      "passage": "the state trust lands located within one mile of a school or other educational institution shall not be leased for new oil and gas purposes until further order",
+      "act": "signed",
+      "motion": "Signed Executive Order 2023-001: no new oil and gas leases on state land within one mile of schools",
+      "note": "Signed as commissioner of public lands. It closes state land near schools to new oil and gas leases. Text of the order on the official site.",
+      "subjects": [
+        "oil and gas leases on state land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40, official page",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4e6d60792483b10d74a708cf9761e754f9f7ce53e72c26001b5122acbabe389b",
+          "sha256": "4e6d60792483b10d74a708cf9761e754f9f7ce53e72c26001b5122acbabe389b"
+        }
+      }
+    },
+    {
+      "id": "fda6c8fe6ae4ed7d85ec537d3798b4f2c6aed42e10c4eccaebc2a1fa4868bc23",
+      "kind": "own-words",
+      "url": "https://www.nmstatelands.org/2020/06/26/commissioner-garcia-richard-declines-signature-of-programmatic-agreement-with-u-s-customs-and-border-protection-the-land-office-wont-give-cover-to-border-abuses/",
+      "date": "2020-06-26",
+      "date_precision": "day",
+      "passage": "we refuse to support CBP’s operations on the southern border or construction of the border wall.",
+      "note": "Statement as New Mexico commissioner of public lands on refusing to sign an agreement with U.S. Customs and Border Protection (CBP), on the site of the office.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3ff2a6e13e40e67e832ae2cdea4941049ce47cba57c4391120d4407723c6299e",
+          "sha256": "3ff2a6e13e40e67e832ae2cdea4941049ce47cba57c4391120d4407723c6299e"
+        }
+      }
+    },
+    {
+      "id": "d0ccee61952d1611306a4cbf938a21185e893fc7806ad0b9102fb9fa7e30b863",
+      "kind": "own-words",
+      "url": "https://www.nmstatelands.org/wp-content/uploads/2026/04/2021-1-17-Ltr-CPL-re-Trespass-on-State-Trust-Lands.pdf",
+      "date": "2021-01-17",
+      "date_precision": "day",
+      "passage": "hurt untold numbers of families coming to this country to escape persecution and violence",
+      "note": "From a letter as New Mexico commissioner of public lands to federal agencies on building the border wall on state land. The sentence is about the harms of the wall-building program.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fe9b905a5a745c1a3dab2f0b6cea8034de9e2a3339ec96c97ad8a3a75f40c4e8",
+          "sha256": "fe9b905a5a745c1a3dab2f0b6cea8034de9e2a3339ec96c97ad8a3a75f40c4e8"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Stephanie Garcia Richard \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Stephanie Garcia Richard New Mexico public lands commissioner 2020 election Trump statement January 6",
+        "no page opened; no statement on the 2020 result found",
+        "search: Stephanie Garcia Richard New Mexico 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Stephanie Garcia Richard \"2020 election\" interview OR debate",
+        "search: Stephanie Garcia Richard January 6 Capitol insurrection statement Trump election",
+        "search: Stephanie Garcia Richard land commissioner election integrity Trump 2020 Biden Capitol statement New Mexico"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.050Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Stephanie Garcia Richard\" Commissioner of Public Lands New Mexico \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 17 pages listed, 9 opened and read, 8 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephanie Garcia Richard\" New Mexico Lieutenant Governor campaign website issues abortion life reproductive rights; \"Stephanie Garcia Richard\" New Mexico Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephanie Garcia Richard\" New Mexico Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 2 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands official campaign website issues priorities",
+        "search: \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.nm.gov/elected-officials/commissioner-of-public-lands/",
+        "https://sourcenm.com/2026/05/27/nm-land-commissioner-says-laser-focus-on-new-housing-benefits-communities-and-state/",
+        "https://www.abqjournal.com/news/article_f9a5cf52-8351-4720-ae74-2d0bf8add885.html",
+        "https://www.krwg.org/krwg-news/2022-09-23/democratic-candidate-stephanie-garcia-richard-seeks-another-term-as-commissioner-of-public-lands",
+        "https://www.abqjournal.com/election/land-commissioner-candidates-vow-to-revitalize-rural-communities/3133163",
+        "https://sourcenm.com/tag/stephanie-garcia-richard/",
+        "https://ballotpedia.org/Stephanie_Garcia_Richard",
+        "https://www.ballotready.org/people/stephanie-garcia-richard",
+        "https://www.kob.com/news/top-news/land-commissioner-stephanie-garcia-richard-gets-key-endorsements-for-lieutenant-governor/",
+        "https://ladailypost.com/cvnm-action-fund-endorses-rep-stephanie-garcia-richard-for-commissioner-of-public-lands/",
+        "https://dailylobo.com/article/2022/11/stephanie-garcia-richard-to-continue-on-as-nm-public-lands-commissioner",
+        "https://nm.emergeamerica.org/?p=358",
+        "https://www.cibolacitizen.com/node/11611"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Lieutenant Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

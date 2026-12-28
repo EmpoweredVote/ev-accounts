@@ -1,0 +1,134 @@
+{
+  "id": "US-HR-6349-2025",
+  "scope": "federal",
+  "title": "HR 6349 (119th Congress): Migrant Due Process Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/6349",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr6349ih/html/BILLS-119hr6349ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Migrant Due Process Protection \nAct''.\nSEC. 2. RIGHT OF AN ALIEN TO REQUEST VIRTUAL REMOVAL PROCEEDING.\n Section 240(b)(2) of the Immigration and Nationality Act (8 U.S.C. \n1229a(b)(2)) is amended by adding at the end the following:\n ``(C) Right to request virtual proceeding.--For an \n alien (except in the case of an alien who is in the \n custody of the Secretary) who requests that the \n proceeding take place through video conference or \n through telephone conference, the immigration judge \n shall grant such request, and shall ensure that there \n is no prejudice to the alien during the proceeding.''.",
+  "sponsors": [
+    {
+      "name": "Suzanne Bonamici",
+      "politician_id": "6ffb9093-7489-4197-aebc-67065c239fc3",
+      "role": "prime",
+      "version": "introduced 2025-12-02"
+    },
+    {
+      "name": "Jamie Raskin",
+      "politician_id": "731c674f-8f44-4df3-8b04-3b70be39a1bd",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Eleanor Holmes Norton",
+      "politician_id": "4dbc8de1-9984-42a5-b2aa-5445bf0619b9",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Dina Titus",
+      "politician_id": "786af5d2-9502-401c-a3ed-61de88e589e9",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Rashida Tlaib",
+      "politician_id": "aa1d94a3-6336-405d-89da-c43146cf0421",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Ilhan Omar",
+      "politician_id": "2c67befa-c051-4f89-853e-8de6525e4e7a",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Andrea Salinas",
+      "politician_id": "5f6c498b-87dd-48fe-b744-62c8dced2ac3",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Mike Quigley",
+      "politician_id": "05e88b53-b6f4-4c5d-bcd2-f6b7b20f98d6",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Daniel S. Goldman",
+      "politician_id": "c7f357ce-2fa0-4760-921b-905ff6a63944",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Timothy M. Kennedy",
+      "politician_id": "7e37b0b1-d311-4cf3-8f19-f861626d5d98",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "politician_id": "efa0cb88-6ae0-47dc-abe1-b1388983addf",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Pramila Jayapal",
+      "politician_id": "ea144a3d-3a8c-4b88-b46a-171baacf0baa",
+      "role": "co",
+      "version": "cosponsor 2025-12-02"
+    },
+    {
+      "name": "Lateefah Simon",
+      "politician_id": "39db6eee-ccf5-4901-90a0-1c2580731b0e",
+      "role": "co",
+      "version": "cosponsor 2025-12-03"
+    },
+    {
+      "name": "Jesús G. \"Chuy\" García",
+      "politician_id": "2bc2ecee-9c21-47cd-ae0f-d712b1fa8b3e",
+      "role": "co",
+      "version": "cosponsor 2025-12-03"
+    },
+    {
+      "name": "Henry C. \"Hank\" Johnson, Jr.",
+      "politician_id": "135f4a8f-6e03-453f-a5b2-9a3b338f26c3",
+      "role": "co",
+      "version": "cosponsor 2025-12-09"
+    },
+    {
+      "name": "Salud Carbajal",
+      "politician_id": "565438e0-04f1-4d2d-87cf-44df42ac1173",
+      "role": "co",
+      "version": "cosponsor 2026-01-08"
+    },
+    {
+      "name": "John Garamendi",
+      "politician_id": "28eeeb86-5ec1-48dd-86a7-9cf6d7771949",
+      "role": "co",
+      "version": "cosponsor 2026-02-04"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:08.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6349ih.txt",
+      "sha256": "aaa487f9f9195097e1b26598d93a29818798bdb3f582d2c27c951d18f968ef03"
+    }
+  }
+}

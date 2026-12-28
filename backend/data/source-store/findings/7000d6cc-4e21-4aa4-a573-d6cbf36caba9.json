@@ -1,0 +1,135 @@
+{
+  "politician_id": "7000d6cc-4e21-4aa4-a573-d6cbf36caba9",
+  "findings": [
+    {
+      "id": "048f6a50fa8e1434bee6e380ec0fa352d0489024bc006411cca98ec18580b2e3",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dyana_Limon-Mercado#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What areas of public policy are you personally passionate about? Voting rights, fair and secure elections, open government, civic engagement, criminal justice reform, racial justice, reproductive rights, health care access, immigration, disability rights, LGBTQ+ equality, and public education.",
+      "note": "Candidate survey answer in a County Clerk race, listing reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:10:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5dab16203d23c0f1985ec549f93fdd76f2ef1f911ec4e965b6d8d09c20646431",
+          "sha256": "5dab16203d23c0f1985ec549f93fdd76f2ef1f911ec4e965b6d8d09c20646431"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Travis County Texas commissioners court \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk",
+        "https://www.democracydocket.com/wp-content/uploads/2025/10/2026-03-20-Brief-of-Travis-county-tax-assessor-collector-the-Travis-county-clerk-and-Travis-county-Texas-as-amici-curiae-in-support-of-plaintiffs-motion-for-summary-judgment.pdf",
+        "https://www.democracydocket.com/?p=56396",
+        "https://www.texastribune.org/2025/12/02/texas-voters-citizenship-check-secretary-of-state-department-of-public-safety/",
+        "https://www.fox7austin.com/news/travis-county-mail-in-ballot-rule-lawsuit.amp",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.285454/gov.uscourts.dcd.285454.67.1.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dyana Limon-Mercado\" Travis County Texas asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dyana Limon-Mercado\" Travis County Texas guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dyana Limon-Mercado\" Travis County County Clerk Texas campaign website issues abortion life reproductive rights; \"Dyana Limon-Mercado\" Travis County County Clerk Texas candidate questionnaire voter guide answers abortion exceptions weeks; \"Dyana Limon-Mercado\" Travis County County Clerk Texas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Dyana Limon-Mercado County Clerk Travis County Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:59:27.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dyana Limon-Mercado\" Travis County Texas oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dyana Limon-Mercado\" Travis County Texas candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

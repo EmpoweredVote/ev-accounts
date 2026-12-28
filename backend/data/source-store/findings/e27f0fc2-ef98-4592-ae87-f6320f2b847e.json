@@ -365,7 +365,699 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "ab5a624ea4dc11f0bae1bad332d7472cce648a92536cbcfc374e4a73f8da52ac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-05",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-02-05): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "c3a1b1f56b70d833f614d06f28f65bd73163c2175b42b738135d85b178dacfba",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4765ih/html/BILLS-119hr4765ih.htm",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4765-2025",
+      "act": "sponsor",
+      "note": "Moore introduced the Securing Our Border Act. It redirects unspent IRS enforcement money to border wall construction, inspection technology and Border Patrol bonuses. Section 6 amends INA 235(b)(2)(C) so that people arriving from a contiguous country must either be returned to that country or a safe third country while their immigration proceeding is pending, or be detained for further consideration of an asylum application, including a credible fear determination.",
+      "subjects": [
+        "waiting outside the country while case is decided",
+        "return to Mexico or safe third country",
+        "border wall",
+        "border agents funding",
+        "detention during asylum review"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fcac2945a408f036b6aad6a58acae2e090e16fdaaf64293f47fef6cd1e218104",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-introduces-legislation-redirect-unspent-irs-funds-border",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "passage": "Our southern border was left wide open under the previous administration, and Americans paid the price with more drugs and more crime in our communities,",
+      "note": "From his release on the Securing Our Border Act. The same release lists, in his office's words, that the bill would \"Explicitly end Biden's 'catch and release' policy by requiring that aliens arriving from contiguous territories are returned to such territory or a safe third country, pending completion of immigration proceedings.\"",
+      "subjects": [
+        "waiting outside the country while case is decided",
+        "border wall",
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4dd9b5bf8f9a53e58407b8c88ba0a55ed9b8f21b4cd186d662e9cd6a3290ce0a",
+          "sha256": "4dd9b5bf8f9a53e58407b8c88ba0a55ed9b8f21b4cd186d662e9cd6a3290ce0a"
+        }
+      }
+    },
+    {
+      "id": "f8f2ef1925df5b481720e84e0dc8d5942de9da82f89d8c737024ed38b21c4062",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/moore-votes-pass-laken-riley-act",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "This law sends a clear message: if you harm innocent people or our law enforcement, you will face real consequences.",
+      "note": "His statement after the House sent the Laken Riley Act to the President. It is about enforcement against noncitizens who harm people; it does not mention asylum.",
+      "subjects": [
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/059ff6669f776a20b13a125d2f3e408495acafa9c5cb8ba97a00b2faf4c70004",
+          "sha256": "059ff6669f776a20b13a125d2f3e408495acafa9c5cb8ba97a00b2faf4c70004"
+        }
+      }
+    },
+    {
+      "id": "93b93ab0955ec54c1e16992bd6b9fe73c29fe5c5b2d504ce0e2df91516e122e7",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-votes-pass-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "The Secure America Act helps lock in that progress by providing long term funding for CBP and ICE through the remainder of President Trump's term.",
+      "note": "His statement on voting for the Secure America Act (about $22 billion for CBP and $38 billion for ICE through FY2029, including detention, removal and 287(g) support). The release does not mention asylum.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement funding",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6236def0abc832a592b357869245c4de3dd19c1896cd84484cb12b33ee924bf3",
+          "sha256": "6236def0abc832a592b357869245c4de3dd19c1896cd84484cb12b33ee924bf3"
+        }
+      }
+    },
+    {
+      "id": "e7e863f08c485e4e7237f74d528b2a24b926f7cda4b3ecbceed0c97de008b445",
+      "kind": "record",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-votes-pass-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, funding for CBP and ICE through fiscal year 2029",
+      "note": "His office says he voted to pass the Secure America Act, which funds Border Patrol, immigration detention, transport and removal and sends the bill to the President. No asylum terms are described.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement funding",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "851506c7195ecde014d2094e1d7942d265e745b0176eac4d5de66c10ea60a5c3",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: yea (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "366882303e8075b4c9c256d55b5c5bc3612eee6729fb4d9d4b5d68122cf54ab5",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: yea (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c71d14ae912da767d50fe258d87aaa0a3230cc4f295256daf7b14a49acd4e2f4",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-28",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2014-05-28: yea (tally 63–52); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "dd50b3bce19e6b81563d37b5ebc1cb23ac463d7823645fd27a102c7c37bfc8ac",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2014-05-29: yea (tally 64–50); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "46d247729f7462a10db82e0c8ca867fe9c515c1f5eb1ca81be9894f43e9a0475",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2005/H/1789",
+      "date": "2006-07-26",
+      "date_precision": "day",
+      "instrument_id": "NC-H-1024-2005",
+      "act": "nay",
+      "motion": "Concur in the Senate version of House Bill 1024, final vote",
+      "gate_by_topic": {
+        "ranked-choice-voting": "multi-subject"
+      },
+      "note": "NC House, 2006-07-26, roll call 1789, as a state representative: No (59 to 52, passed). Also No on 2006-07-24 (roll call 1751) and in the first vote of 2006-07-26 (1782). The bill also changes campaign money rules, second primary dates and absentee voting, so the vote alone shows no position.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy step 66 (S124)",
+        "fetched_at": "2026-12-27T04:19:28.172Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-ranked-choice-voting/stage5/one-reason-s124/pages/v1789.html",
+          "sha256": "d6fe6d234214195f8a44b6d4f8779730453422025d9dc46638030df821016ab1"
+        }
+      }
+    },
+    {
+      "id": "0c5cda132c46bdc0714a0117bf1ce5105bd682198257b561c24f4d7d723a71f0",
+      "kind": "own-words",
+      "url": "https://www.theassemblync.com/news/politics/elections/ranked-choice-votingnorth-carolina-elections/",
+      "date": "2006",
+      "date_precision": "year",
+      "passage": "This thing’s like a vampire, it just won’t die,",
+      "instrument_id": "NC-H-1024-2005",
+      "note": "Said to the Associated Press as a state representative, about House Bill 1024 (instant runoff voting) when the Senate version was back in the North Carolina House; quoted in an article of 2024-05-13. The page gives no date for the remark: the year is that of the House votes.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy step 66 (S124)",
+        "fetched_at": "2026-12-27T04:19:28.172Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-ranked-choice-voting/stage5/one-reason-s124/pages/asm.html",
+          "sha256": "3da68226a85ea228796e25e76e9dff3c9c50318b2067c4b2b06cbf44863c0870"
+        }
+      }
+    },
+    {
+      "id": "4c290e43ef6f250d4eea93d63aefe6ded353497494d7c79cfbf0ef53a1f55537",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/2023-04-21/n-carolina-speaker-abortion-restriction-consensus-forming",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "passage": "“I think we’re really close to being on the same page,” Moore said. “I don’t want to get in all the details of it ... but kind of at a high level, that consensus position I think is what you’re going to see.”",
+      "note": "As speaker of the North Carolina House, to reporters. The story says a consensus was developing in which members would seek a ban after roughly 12 weeks, with exceptions for rape, incest, fetal abnormality and the life of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ada779b478b9a721e346fac9f5748f6678879c614b07971951b25e37934832d0",
+          "sha256": "ada779b478b9a721e346fac9f5748f6678879c614b07971951b25e37934832d0"
+        }
+      }
+    },
+    {
+      "id": "0be1fc3d2f8886005e5e8a267125fa7d0362353ad80273e89e93d48c2c078288",
+      "kind": "own-words",
+      "url": "https://www.wsoctv.com/news/local/political-beat-candidate-guide-congress-district-14/TNXGMNKSKNFMXP4VZOPHF3LZCE/?outputType=amp",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "If legislation were introduced in Congress, I would support a 15-week bill with exceptions.",
+      "note": "Own written answer as a candidate for the U.S. House in North Carolina in 2024 to the question of a local news station, \"What should the federal government’s role be in legislating abortion?\"",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4a5445a58fce771a752dd4ff7db39f4383e59e05d92c15bb05923dba2185b3d5",
+          "sha256": "4a5445a58fce771a752dd4ff7db39f4383e59e05d92c15bb05923dba2185b3d5"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "return to contiguous territory or safe third country",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "border agents funding",
+        "detention during asylum review"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-11-17): a tribute to a constituent and procedural floor talk only, nothing on the subject",
+        "Search 1, asylum: returned only pages on mental asylums and unrelated people; nothing on this person",
+        "Search 2, Remain in Mexico / Migrant Protection Protocols: general policy pages, nothing naming this person",
+        "Search 3, Title 42 border: pages about other members with the surname Moore; nothing on this person",
+        "Search 4, border bill asylum 2024: he was not in Congress in 2024; it led to his official-site releases on the Laken Riley Act and the Securing Our Border Act, which I opened",
+        "Search 5, immigration issues border: led to his official-site releases (opened) and older news on his state-legislature border visit and sheriff-cooperation bill (not reviewed in full; before his House service)",
+        "Search 6, official site only (timmoore.house.gov) asylum border: returned only the Secure America Act release (opened), nothing mentioning asylum",
+        "His official House site: read three press releases (Laken Riley Act, Securing Our Border Act, Secure America Act); none uses the word asylum in his own words",
+        "congress.gov: blocked (403) to curl; bill texts taken from the repo bill-text tool (H.R. 4765 and H.R. 273)",
+        "Ballotpedia: blocked/empty response, not reviewed: https://ballotpedia.org/Tim_Moore_(North_Carolina)",
+        "ontheissues.org: empty page, not reviewed: https://ontheissues.org/NC/Tim_Moore_Immigration.htm",
+        "Official site confirms he is the sitting member for NC-14 (Washington office, Longworth building); 2026 ballot status not separately confirmed"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:41:42.598Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Moore Congressman North Carolina \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Tim Moore\" Congress 2024 campaign \"2020 election\" interview OR debate",
+        "search: Tim Moore speaker election Pennsylvania Trump trip 2020 statement",
+        "search: Tim Moore Trump endorsement News & Observer 2020 election results",
+        "opened: https://www.aol.com/tim-moore-candidate-us-house-141041545.html",
+        "blocked/404: https://www.aol.com/news/nc-house-speaker-moore-may-194643287.html",
+        "opened: https://www.wunc.org/news/2022-05-16/nc-primary-big-lie-gop-candidates-saying-2020-election-jan-6-carolina (no Moore quote)",
+        "note: search ran Jan 6 statement query only via the general queries; no Jan 6 2021 federal vote exists (he was a state legislator then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.233Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tim Moore\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Tim Moore\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Tim Moore\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 12 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    }
+  ]
 }

@@ -1,0 +1,66 @@
+{
+  "id": "US-S-31-2017",
+  "scope": "federal",
+  "title": "S 31 (115th Congress): West Coast Ocean Protection Act of 2017",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/senate-bill/31",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/s/BILLS-115s31is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 S31 IS: West Coast Ocean Protection Act of 2017 U.S. Senate 2017-01-04 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II115th CONGRESS1st SessionS. 31IN THE SENATE OF THE UNITED STATESJanuary 4, 2017Mr. Wyden (for Mrs. Feinstein (for herself, Mr. Wyden, Ms. Cantwell, Mr. Merkley, Mrs. Murray, and Ms. Harris)) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo amend the Outer Continental Shelf Lands Act to permanently prohibit the conduct of offshore drilling on the outer Continental Shelf off the coast of California, Oregon, and Washington. 1.Short titleThis Act may be cited as the West Coast Ocean Protection Act of 2017. 2.Prohibition of oil and gas leasing on the outer Continental Shelf off the coast of California, Oregon, and WashingtonSection 8 of the Outer Continental Shelf Lands Act (43 U.S.C. 1337) is amended by adding at the end the following: (q)Prohibition of Oil and Gas Leasing in Certain Areas of the Outer Continental ShelfNotwithstanding any other provision of this section or any other law, the Secretary of the Interior shall not issue a lease for the exploration, development, or production of oil or natural gas in any area of the outer Continental Shelf off the coast of the State of California, Oregon, or Washington..",
+  "sponsors": [
+    {
+      "name": "Dianne Feinstein",
+      "role": "prime",
+      "version": "introduced 2017-01-04"
+    },
+    {
+      "name": "Ron Wyden",
+      "politician_id": "2147281e-e1b1-4416-a5d9-dae9d4f31be0",
+      "role": "co",
+      "version": "cosponsor 2017-01-04"
+    },
+    {
+      "name": "Maria Cantwell",
+      "politician_id": "750717e7-1f22-42a7-86fd-e065caf343de",
+      "role": "co",
+      "version": "cosponsor 2017-01-04"
+    },
+    {
+      "name": "Jeff Merkley",
+      "politician_id": "0eabc969-c1a1-47b7-8d34-6113b723a170",
+      "role": "co",
+      "version": "cosponsor 2017-01-04"
+    },
+    {
+      "name": "Patty Murray",
+      "politician_id": "0f06ced9-84c7-4020-98fd-82ac25d49027",
+      "role": "co",
+      "version": "cosponsor 2017-01-04"
+    },
+    {
+      "name": "Kamala Harris",
+      "role": "co",
+      "version": "cosponsor 2017-01-04"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:28:52.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-31-2017.introduced.txt",
+      "sha256": "b5614cd4e60c71bc075ad0f266284f96883649a6234fcea85273b4dd43cd95f3"
+    }
+  }
+}

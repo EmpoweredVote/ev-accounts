@@ -1,0 +1,50 @@
+{
+  "id": "KY-HB-784-2026",
+  "scope": "state:ky",
+  "title": "AN ACT relating to fetal homicide.",
+  "urls": [
+    "https://apps.legislature.ky.gov/record/26RS/hb784.html",
+    "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb784/orig_bill.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "UNOFFICIAL COPY 26 RS BR 2419 AN ACT relating to fetal homicide. Be it enacted by the General Assembly of the Commonwealth of Kentucky: Section 1. KRS 507A.010 is amended to read as follows: (1) As used in this chapter: (a) \"Abortion\" has the same meaning as in KRS 311.720; (b) \"Health care provider\" has the same meaning as in KRS 304.17A-005; and (c) \"Unborn child\" means a member of the species homo sapiens in utero from conception onward, without regard to age, health, or condition of dependency. (2) In a prosecution for the death of an unborn child, nothing in this chapter shall apply to acts performed by or at the direction of a health care provider that cause the death of an unborn child if those acts were committed[-[:-] [-(a) During any abortion for which the consent of the pregnant woman has been-] [-obtained or for which the consent is implied by law in a medical emergency;-] [-or-] [-(b) ]-] as part of or incident to diagnostic testing or therapeutic medical or fertility treatment, provided that the acts were performed with that degree of care and skill which an ordinarily careful, skilled, and prudent health care provider or a person acting under the provider's direction would exercise under the same or similar circumstances.[-[-] [-(3) Nothing in this chapter shall apply to any acts of a pregnant woman that caused the-] [-death of her unborn child.]-] Page 1 of 1 XXXX 2/27/2026 9:09 AM Jacketed",
+  "sponsors": [
+    {
+      "name": "Emily Callaway",
+      "politician_id": "2aa8687d-fc23-4801-a873-b2e2d8afbc72",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "T.J. Roberts",
+      "politician_id": "307fc639-dd7a-42af-8e22-abf26543c04b",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Mark Hart",
+      "politician_id": "2284cea5-d630-4abf-84db-9fcd5d53aa62",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-784-2026/KY-HB-784-2026.introduced.txt",
+      "sha256": "15e3ec0711cad328aafd6073e47ac62b9a2652e7545510b769f0c2bacdaaca46"
+    }
+  }
+}

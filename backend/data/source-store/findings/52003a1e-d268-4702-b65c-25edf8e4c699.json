@@ -1,0 +1,245 @@
+{
+  "politician_id": "52003a1e-d268-4702-b65c-25edf8e4c699",
+  "findings": [
+    {
+      "id": "848fc81d938c607142aba4cfc4dbda4ee499e1d5cf25dc18756f59bed5f0371d",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1071/",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1071-2017",
+      "act": "nay",
+      "motion": "floor vote, IN House: conference committee report, 74-26",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Indiana House: nay on IN-HB-1071-2017, 2017-04-21 (final vote, conference committee report, 74-26). IN-HB-1071-2017 lets a person protected by a civil protection order carry a handgun without a license for up to 60 days, and tells the state police to speed up that person's license application. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7bf2949164b02f644ffb6a0d1f0d1b6b6b1eba062d5b1b66bdea6b59b080d9e8",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "nay",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: nay (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "424c97bbe54bade396b41ff232795d2d1f733ba3d2d76458d79cf9e2d318b7a5",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0378.PDF.pdf",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "nay",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2011-03-30: nay (tally 72–23); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28314d870347520a8a91a1862ea9bd2e7486375582e61079f9b8ef77e6754090",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0684.PDF.pdf",
+      "date": "2011-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "nay",
+      "motion": "House concurred in Senate amendments",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House concurred in Senate amendments, 2011-04-27: nay (tally 66–32); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7fa5f5fffbbf1a0dff5fa9e3c24fe0a30650d6456d6bf680869f96dd5ed99216",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/PDF/Hrollcal/0389.PDF.pdf",
+      "date": "2013-04-02",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "As a state representative, voted No on Indiana Senate Bill 371 (2013), third reading in the House. The official roll call lists \"Brown, C\" among those voting No. The bill limited abortion-inducing drugs to nine weeks aft",
+      "note": "As a state representative, voted No on Indiana Senate Bill 371 (2013), third reading in the House. The official roll call lists \"Brown, C\" among those voting No. The bill limited abortion-inducing drugs to nine weeks after fertilization unless the federal drug agency approved later use, and set licence rules for clinics that give them. It does not limit abortion by other methods. The page says: Indiana House of Representatives 118th General Assembly First Regular Session MEETING DAY 39 04-02-13 Roll Call 389: PASSED SB 371 Negele Yeas: 70 Abortion inducing drugs and abortion Nays: 26 clinics. Excused: 4 3rd Reading N/Voting: 0",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Lake County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission clerk sheriff"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Charlie Brown\" Lake County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Charlie Brown\" Lake County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Charlie Brown\" Lake County Council Member Indiana campaign website issues abortion life reproductive rights; \"Charlie Brown\" Lake County Council Member Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Charlie Brown\" Lake County Council Member Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Charlie Brown Council Member Lake County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T15:03:59.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 6 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Charlie Brown\" Lake County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Charlie Brown\" Lake County Indiana candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

@@ -1,6 +1,33 @@
 {
   "politician_id": "ea49c7f6-50e8-4c7a-a7bd-b2f1fdbf64ef",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d1dcd3ce7cdbee288ff68da7a29cb0887375b66922578db1437e071e26f31dd0",
+      "kind": "own-words",
+      "url": "https://reedyberg.com/#issues",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "The CCA has driven up the cost of everything: fuel, food, farming inputs. Washington was already the 5th cleanest state in America before this law passed. It's an unneeded regulation that punishes working families and Valley farmers without measurable benefit. Reedy will fight to repeal it.",
+      "note": "Campaign issue item on repealing the state Climate Commitment Act (cap-and-invest law), citing fuel costs. It says nothing about drilling or mining itself; saved only because nothing closer exists. The page date is not shown; the 2026 campaign year is used.",
+      "subjects": [
+        "Climate Commitment Act repeal",
+        "fuel prices",
+        "clean energy rules (tangential, not about drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:41.545Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81",
+          "sha256": "2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +54,162 @@
       "found": 0,
       "at": "2026-11-13T20:46:33.804Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues page",
+        "fossil fuels statements",
+        "Climate Commitment Act (fuel costs)"
+      ],
+      "places": [
+        "scope: Reedy Berg, Yakima city council member, won the Aug 4 2026 primary for state House district 15 position 2 and won the Nov 3 2026 general (state results data on file)",
+        "On the Record (0 appearances, 0 sources)",
+        "search 1 \"Reedy Berg\" oil gas drilling: returned only unrelated well and lease records; nothing on the person",
+        "search 2 \"Reedy Berg\" offshore drilling OR oil and gas leasing Washington: nothing on the person, only general offshore leasing pages",
+        "search 3 \"Reedy Berg\" fracking OR coal mining: nothing on the person, only general Appalachian coal pages",
+        "search 4 \"Reedy Berg\" energy issues: nothing on the person; unrelated energy pages",
+        "search 5 \"Reedy Berg\" fossil fuels OR natural gas OR coal mine statement Washington: nothing on the person; returned a different legislator's co-sponsored resolution, not used",
+        "search 6 site:reedyberg.com drilling oil gas energy: returned no pages from the site",
+        "campaign site https://reedyberg.com/ (read): issues section has one item on repealing the Climate Commitment Act, citing fuel cost; no mention of drilling, mining, oil, gas or coal production",
+        "campaign site preview copy https://fp-candidate-berg-ld15.pages.dev/ (read): same issue list, nothing on drilling or mining",
+        "https://www.ballotready.org/people/reedy-berg (read via summary): same Climate Commitment Act repeal item, nothing on drilling or mining",
+        "blocked: https://www.yakimawa.gov/council/reedy-berg/ (404)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: no page found for this person in search results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:56:41.545Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 3 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Reedy Berg\" Washington state representative campaign website issues abortion life reproductive rights; \"Reedy Berg\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Reedy Berg\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 7 pages listed, 3 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Reedy Berg\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Reedy Berg\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Reedy Berg\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://fp-candidate-berg-ld15.pages.dev/",
+        "https://www.ballotready.org/people/reedy-berg",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_15/55612/721",
+        "https://www.ballotready.org/people/reedy-berg-342d6473-ed49-48fd-b029-1a0c49b143f0",
+        "https://fp-candidate-berg-ld15.pages.dev/sitemap.xml"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Reedy Berg Washington state representative campaign website issues abortion; Reedy Berg Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Reedy Berg of Washington said about abortion?); 12 pages listed or crawled, 7 opened, 3 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.200Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Reedy Berg\" Washington state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93036/race/28802/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93036/race/34960/election/1502 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

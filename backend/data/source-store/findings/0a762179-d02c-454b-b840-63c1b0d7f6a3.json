@@ -1,6 +1,104 @@
 {
   "politician_id": "0a762179-d02c-454b-b840-63c1b0d7f6a3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f3dc6a7ee8e42adadb98ee55331098b11ea00613571b1bd30df6cbcc17887d1a",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/georgia-secretary-state-nominees-split-voting-machines-access",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The SAVE Act would be detrimental to Georgians",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Said as a candidate for secretary of state. The line on existing photo ID rules is the reporter's.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c5a0429fd3cb9c8206e003c5b0a08683c3c09b5fe731d0ae805e67c0cbb54cd0",
+          "sha256": "c5a0429fd3cb9c8206e003c5b0a08683c3c09b5fe731d0ae805e67c0cbb54cd0"
+        }
+      }
+    },
+    {
+      "id": "4b4d8c5c17fa5ae40666ab4f7d9a47096358b07a6f86591e04c7b8777f9a2abf",
+      "kind": "own-words",
+      "url": "https://www.wsbtv.com/news/local/newly-elected-georgia-secretary-state-supports-changes-elections-law-passed-by-republicans/EAIBJKDNZ5FEBAEQECXUYJNIIE/",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "passage": "There’s a lot of misinformation that’s out there, and it often times goes uncalled. I will call it out,",
+      "note": "Said as the newly elected secretary of state, on election misinformation. Quoted by WSB-TV.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5d6dd59bd87658d9817b7f76a9679a0c21c6c4223e369310381f5610e41b8494",
+          "sha256": "5d6dd59bd87658d9817b7f76a9679a0c21c6c4223e369310381f5610e41b8494"
+        }
+      }
+    },
+    {
+      "id": "c4a6a9680167fa57d71d7af13df025713cf0893706947ad1bc374753c322ee38",
+      "kind": "own-words",
+      "url": "https://cobbcountycourier.com/2026/12/penny-brown-reynolds-vows-to-come-into-georgia-top-elections-chief-role-like-a-mighty-rushing-wind/",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "But the principles of which we will move forward will not be on unfounded conspiracy theories.",
+      "note": "Said as the incoming secretary of state, on work with the State Election Board. Quoted by the Cobb County Courier.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/704c28231f4189bfe70fddf94f65351f585ebacdaf027e71c8f2986545e6f53c",
+          "sha256": "704c28231f4189bfe70fddf94f65351f585ebacdaf027e71c8f2986545e6f53c"
+        }
+      }
+    },
+    {
+      "id": "55965905b0da95628d50baf6787288e9a28eced1a67bd05305d8007bedbe740a",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-secretary-of-state-democrats-atlanta-press-club-debate-wpzwkv/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'm in favor of ranked choice voting for the economics of it. I believe there's fairness in it",
+      "note": "Primary debate of the Atlanta Press Club as a candidate for secretary of state, from the transcript. The moderator, not Reynolds, asked: \"would you support, oppose or remain neutral on extending ranked choice voting to municipal or statewide elections?\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6c4198cb6e4746dcb7a5422905ceaad4160c91e94c9449e7fc027401b74278ff",
+          "sha256": "6c4198cb6e4746dcb7a5422905ceaad4160c91e94c9449e7fc027401b74278ff"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +122,163 @@
       ],
       "found": 0,
       "at": "2026-11-12T01:42:02.152Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 10 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Penny Brown Reynolds\" Georgia Secretary of State campaign website issues abortion life reproductive rights; \"Penny Brown Reynolds\" Georgia Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Penny Brown Reynolds\" Georgia Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 16 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Penny Brown Reynolds\" Georgia Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State official campaign website issues priorities",
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Penny_Brown_Reynolds",
+        "https://www.newsfromthestates.com/node/405582",
+        "https://www.newsfromthestates.com/node/434998",
+        "https://www.pbs.org/video/georgia-secretary-of-state-democrats-i-atlanta-press-club-debates-8ds261/",
+        "https://www.pbs.org/video/secretary-of-state-i-atlanta-press-club-debate-8yq70k/",
+        "https://branch.vote/races/2026-georgia-general-election-ga-state-secretary-state-ga/candidates/penny-brown-reynolds",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-candidates-brown-reynolds-fleming",
+        "https://www.ballotready.org/people/penny-brown-reynolds",
+        "https://www.wabe.org/georgias-next-secretary-of-state-announces-transition-team/",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-nominees-split-voting-machines-access",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-candidates-brown-reynolds-fleming.amp"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Penny Brown Reynolds Georgia Secretary of State campaign website issues abortion; Penny Brown Reynolds Georgia candidate questionnaire forum abortion Roe v. Wade; What has Secretary of State Penny Brown Reynolds of Georgia said about abortion?); 12 pages listed or crawled, 7 opened, 2 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.861Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Penny Brown Reynolds\" Georgia Secretary of State candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/94588/race/32030/election/1470 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.213Z",
       "by": "source-collector"
     }
   ]

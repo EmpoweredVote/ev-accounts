@@ -1,0 +1,157 @@
+{
+  "politician_id": "8241ccc9-a905-4655-ab46-7d7e87baae42",
+  "findings": [
+    {
+      "id": "7efe8253fe9a0f999ba33d5ddd559878928758ac84ef6c9dfb9bdf160c954af7",
+      "kind": "own-words",
+      "url": "https://kioncentralcoast.com/?p=1176777",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It's just another effort to disenfranchise people, to take the voice away from people here in our community",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes the SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/71179c65ccc65556afd7d7681be3dfc5e8bbf2a0c0e38bb292f4855ea41d19ac",
+          "sha256": "71179c65ccc65556afd7d7681be3dfc5e8bbf2a0c0e38bb292f4855ea41d19ac"
+        }
+      }
+    },
+    {
+      "id": "cca02cc741dc8ae71459b35ed0ec8bbc0831a787de7a3eaaacb55bfc5ce3fffb",
+      "kind": "record",
+      "url": "https://santacruzcountyca.primegov.com/Public/CompiledDocument?compileOutputType=1&meetingTemplateId=1188",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "pertaining to oil and gas and deep-sea mining onshore support facilities",
+      "act": "yea",
+      "motion": "Santa Cruz County Resolution 127-2026: puts a measure on onshore oil facilities before the voters",
+      "local_record": true,
+      "note": "Santa Cruz County Board of Supervisors, 2026-06-09: yea (5-0). The board sent the measure to the voters. It is about buildings on land that serve offshore drilling, not about drilling itself.",
+      "subjects": [
+        "letting voters decide on onshore support facilities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Cruz County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors OR sheriff Clark OR Rosell OR Tricia Webber",
+        "search: Santa Cruz County supervisors oppose SAVE America Act voter ID Manu Koenig OR Felipe Hernandez OR Justin Cummings OR Kimberly De Serpa",
+        "https://pajaronian.com/supervisors-oppose-federal-election-and-voter-id-laws/",
+        "https://pajaronian.com/?p=1405315"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Monica Martinez\" Santa Cruz County California asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Monica Martinez\" Santa Cruz County California guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Monica Martinez\" Santa Cruz County Supervisor California campaign website issues abortion life reproductive rights; \"Monica Martinez\" Santa Cruz County Supervisor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Monica Martinez\" Santa Cruz County Supervisor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Monica Martinez Supervisor Santa Cruz County California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:17:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Monica Martinez\" Santa Cruz County California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Monica Martinez\" Santa Cruz County California candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

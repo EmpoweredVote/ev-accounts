@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:10:26.490Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0270ae9268eb67aa5a10f49ac7382f16d4f13012d418b13aaee0a7059b7d8b80",
+          "sha256": "0270ae9268eb67aa5a10f49ac7382f16d4f13012d418b13aaee0a7059b7d8b80"
+        }
       }
     },
     {
@@ -38,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:10:26.490Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4cec3038c3f44a4b54d5b54fcad6d6d30c01b4348665a694f3a394fd726d50cb",
+          "sha256": "4cec3038c3f44a4b54d5b54fcad6d6d30c01b4348665a694f3a394fd726d50cb"
+        }
       }
     },
     {
@@ -58,7 +66,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:10:26.490Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4cec3038c3f44a4b54d5b54fcad6d6d30c01b4348665a694f3a394fd726d50cb",
+          "sha256": "4cec3038c3f44a4b54d5b54fcad6d6d30c01b4348665a694f3a394fd726d50cb"
+        }
       }
     },
     {
@@ -99,6 +111,102 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T17:23:45.656Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "c61617168e900de7d541ee6a8b038ed43003437f48589a7e2fbe8fdda8fb16e5",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/dave-sunday-pennsylvania-attorney-general-primary-election-2024",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "When asked about lingering doubts about election integrity, Sunday said that in York County he assigned detectives to investigate criminal election complaints. “And as a result of that, we were able to see … that there was not material fraud in the county of York to have changed the York County election,” he said. “I can’t speak to any other place.”",
+      "note": "Dave Sunday, quoted from a March 2024 debate. WHYY profile (2024-04-11). Sunday, as York County District Attorney, answered a question on lingering doubts about election integrity by saying there was no material fraud in York County that would have changed its election; 'I can't speak to any other place.' This covers the county, not the presidential result. Quote is a fragment; the full sentence was not returned by the fetch.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b62ce50bd6b91d247bc60be279de51b39f0670d3633965fc249def8fdbe28d77",
+          "sha256": "b62ce50bd6b91d247bc60be279de51b39f0670d3633965fc249def8fdbe28d77"
+        }
+      }
+    },
+    {
+      "id": "32a23c60da4bb925e57ab5f73d7b4730ef6c9cda2f9b4b1bf06b38f1c74b831f",
+      "kind": "own-words",
+      "url": "https://www.spotlightpa.org/news/2024/04/dave-sunday-pennsylvania-attorney-general-primary-election-2024/",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "I will follow the law, whatever that law is, as determined by the legislature.",
+      "note": "Said at a March 2024 attorney general debate, on abortion access and the legislature's role.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-10-31T16:08:25Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0270ae9268eb67aa5a10f49ac7382f16d4f13012d418b13aaee0a7059b7d8b80",
+          "sha256": "0270ae9268eb67aa5a10f49ac7382f16d4f13012d418b13aaee0a7059b7d8b80"
+        }
+      }
+    },
+    {
+      "id": "d1a7351535c5ce3a3fefd20826f5dec1f50cdf1416f92acb3abea6b603e60b35",
+      "kind": "own-words",
+      "url": "https://www.post-gazette.com/news/health/2026/07/18/dave-sunday-pennsylvania-medicaid-abortion/stories/202607180006",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I have irritated the entire political spectrum, because I am defending statutes whether you like them or not. That’s literally my job,",
+      "note": "Said about defending the state's Medicaid abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3827cc0aa3122b03b2cb0c7f84605d1875d663df14071cc62bce223026c986e7",
+          "sha256": "3827cc0aa3122b03b2cb0c7f84605d1875d663df14071cc62bce223026c986e7"
+        }
+      }
+    },
+    {
+      "id": "2431c860323ef700b2dc343641742fea3e9ac6d6384555d0dbafaf5286b9de29",
+      "kind": "own-words",
+      "url": "https://www.post-gazette.com/news/health/2026/07/18/dave-sunday-pennsylvania-medicaid-abortion/stories/202607180006",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "follow the law regardless",
+      "note": "Pledge from his campaign, reported by a newspaper, about acting regardless of his personal feelings on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3827cc0aa3122b03b2cb0c7f84605d1875d663df14071cc62bce223026c986e7",
+          "sha256": "3827cc0aa3122b03b2cb0c7f84605d1875d663df14071cc62bce223026c986e7"
+        }
       }
     }
   ],
@@ -150,6 +258,99 @@
       "found": 2,
       "at": "2026-10-31T17:23:45.656Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Dave Sunday\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Dave Sunday\" Pennsylvania 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Dave Sunday\" \"2020 election\" interview OR debate",
+        "search: Dave Sunday Pennsylvania attorney general candidate asked whether Biden won 2020 election",
+        "opened: https://www.spotlightpa.org/news/2024/10/pennsylvania-election-2024-attorney-general-candidates-voting-laws/",
+        "opened: https://www.inquirer.com/opinion/editorials/attorney-general-republican-primary-2024-dave-sunday-20240418.html",
+        "opened: https://whyy.org/articles/dave-sunday-pennsylvania-attorney-general-primary-election-2024"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Dave Sunday \"voter ID\" OR \"photo ID\"",
+        "search: Dave Sunday \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Dave Sunday voter ID would support sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dave Sunday\" Pennsylvania governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dave Sunday\" Pennsylvania Attorney General oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Dave Sunday\" Pennsylvania attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 6 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dave Sunday\" Pennsylvania Attorney General candidate questionnaire library book bans: finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/77484/race/19408/election/1092 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/77484/race/19408/election/1228 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

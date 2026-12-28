@@ -263,6 +263,121 @@
           "sha256": "6d089108620592801f50b209f20b361fb9a3c5e87a5f8243957c44092e2874a2"
         }
       }
+    },
+    {
+      "id": "baab31dc4c8f627c08ff4063ebea4ac0043def73e2b1e4cc251d422450eacecb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "nay",
+      "motion": "Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary), 2024-01-25: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5abdfc981f91c0c55fbf5a13cb4be32bc9dc0c4040aac62a95d34ba0c8f4fe03",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-343-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-343-2023 (LegiScan sponsor list): The definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d30e716ecdc6d62199a2b1dc26f3625e36eae3c4a3563107eb43ba87b4877704",
+      "kind": "own-words",
+      "url": "https://www.lawofficer.com/wisconsin-sexual-assault-case-demonstrates-failure-bidens-open-border-policy/",
+      "date": "2024-05-28",
+      "date_precision": "day",
+      "passage": "“He was detained by the U.S. Border Patrol in 2021 only to be released under Biden’s ‘catch-and-release’ open borders policy. Until this administration gets serious about upholding the law and securing our border, situations like this are likely to happen with increasing frequency.”",
+      "note": "Own statement after an arrest, printed by a news site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/8a8dc4b15eb86edf7b0d8ebc2a8d4ac2c19a0242cbc2f4d66ae18c4b6cf1baae",
+          "sha256": "8a8dc4b15eb86edf7b0d8ebc2a8d4ac2c19a0242cbc2f4d66ae18c4b6cf1baae"
+        }
+      }
+    },
+    {
+      "id": "9bc9ef6c4ad5aecdb95f92de39853c13f0fbc773d2193545e4a7e8e989d567f9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/proposals/sjr117.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "Resolved, That the Wisconsin State Legislature requests Governor Tony Evers to send aid and resources to the U.S.-Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally.",
+      "act": "sponsor",
+      "motion": "Senate Joint Resolution 117 (2023-2024), asking the governor to send aid and resources to the U.S.-Mexico border",
+      "note": "ACT: sponsor of Senate Joint Resolution 117 (2023-2024); text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -279,6 +394,61 @@
       "found": 8,
       "at": "2026-10-28T23:15:12.781Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jerry O'Connor\" Wisconsin assembly member asylum seekers border immigration: finished; 5 pages listed, 1 opened, 4 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jerry O'Connor\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Jerry O'Connor\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jerry O'Connor\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jerry O'Connor Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:41:12.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

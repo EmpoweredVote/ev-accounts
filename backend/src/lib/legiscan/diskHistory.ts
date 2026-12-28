@@ -34,6 +34,7 @@ import {
 } from './helpers.js';
 import { legiscanSubjectRows } from '../recordTopics/sourceSubjects.js';
 import type { BillPlan, SessionCounts, SessionPlan, UnmatchedPerson, VotePlan } from '../openstates/billHistory.js';
+import { sessionPath } from './sessionDoor.js';
 import { questionSansRc } from '../openstates/mergeHeld.js';
 import type { sessionCopies } from '../openstates/rollCallCopies.js';
 import { billInSeries } from '../openstates/crosswalk.js';
@@ -64,8 +65,8 @@ export interface DiskDataset {
  * Throws on any mismatch; never guesses.
  */
 export function openDiskDataset(root: string, state: string, sessionId: number): DiskDataset {
-  const dir = path.join(root, `${state}-${sessionId}`);
   if (sessionId >= MADE_UP_SESSION_FROM) throw new Error(`${state}-${sessionId}: session id is in the made-up range (convert.py), not LegiScan's`);
+  const dir = sessionPath(`${state}-${sessionId}`, root); // brought back from our storage when it is not here, or throws
   const notePath = path.join(dir, '.legiscan.json');
   if (!fs.existsSync(notePath)) throw new Error(`${dir}: no .legiscan.json (not a LegiScan dataset folder)`);
   const note = JSON.parse(fs.readFileSync(notePath, 'utf8'));

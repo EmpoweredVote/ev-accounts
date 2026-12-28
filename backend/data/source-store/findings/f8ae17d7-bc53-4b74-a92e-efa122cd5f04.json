@@ -318,6 +318,317 @@
         "fetched_at": "2026-11-01T01:37:16.806Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d7980bbcbf1fd0b7288ee4c6a320a528db49b10b3b50a39b9fe7392271d3eff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H2423",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2423-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2423-2021, An Act relative to firearm licensing: licences and cards stay valid unless revoked or suspended. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "360511bc53d012f1f5ef833e1ede755a87aed2abb304e537dfe656040d36bd86",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H851",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-851-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-851-2019 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-851-2019.introduced.txt",
+          "sha256": "ece7139fe937179a96325129a2c07ccd739285400110882a4cfd823a99159350"
+        }
+      }
+    },
+    {
+      "id": "107b4780371101842e3e471c9bcb94c188ceb015b7e2c67b0ba77912b503cc64",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "While I personally am not a proponent of abortion, I understand the need for it due to medical reasons threatening the mother or child, as well as in the case of rape.",
+      "note": "His answer in a 2018 voter guide as a state representative candidate, on when abortion should be legal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be",
+          "sha256": "accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be"
+        }
+      }
+    },
+    {
+      "id": "25e1a3873aa132306c1cc4e247ab2ae49786daf107867c0bca3c405852b56011",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "To ban it would put entire families in jeopardy of losing both mother and child, and would place the state at risk for legal action.",
+      "note": "Same 2018 voter guide answer, on a ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be",
+          "sha256": "accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be"
+        }
+      }
+    },
+    {
+      "id": "92d06ff0b9dd4328c00c70bfe9108150095ae22744ad8da623a9658a6017c681",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "Unless Roe v. Wade is overturned, I do not see this returning to the floor of the Massachusetts legislature in any degree.",
+      "note": "Same 2018 voter guide answer, on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be",
+          "sha256": "accfab6aa75a6214866afc0b0876d164c2b9108e9b67982e013209b15981d4be"
+        }
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f06cec8d806c0edaea41ef5f06fbe23d1fa45f22e7faa380e4200a151bc7bb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H792/2021",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-792-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 192nd General Court H792: David Robertson is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec5f7a2eaa0ba2b4c0d46ee8abdeb612e66aa285c2a2d692df6ddf5a960f5c61",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H658/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-658-2019",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 191st General Court H658: David Robertson is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -368,6 +679,75 @@
       "found": 3,
       "at": "2026-11-01T01:37:16.806Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Robertson\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Robertson\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"David Robertson\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"David Robertson\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 14 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"David Robertson Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:55.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Robertson\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Robertson\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

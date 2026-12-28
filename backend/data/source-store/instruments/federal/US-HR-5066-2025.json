@@ -1,0 +1,115 @@
+{
+  "id": "US-HR-5066-2025",
+  "scope": "federal",
+  "title": "HR 5066 (119th Congress): Safe Students Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/5066",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr5066ih/xml/BILLS-119hr5066ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To repeal the Gun-Free School Zones Act of 1990 and amendments to that Act.\n2. Repeal of the gun-free school zones act of 1990 and amendments to that act (a) In general Section 922 of title 18, United States Code, is amended by striking subsection (q). (b) Related amendments (1) Section 921(a) of such title is amended by striking paragraphs (25) through (27) and redesignating paragraphs (28), (29), and (32) through (37) as paragraphs (25) through (32), respectively. (2) Section 924(a) of such title is amended— (A) in paragraph (1)(B), by striking (k), or (q) and inserting or (k); and (B) by striking paragraph (4) and redesignating paragraphs (5) through (8) as paragraphs (4) through (7), respectively. (3) The Gun-Free School Zones Act of 1990 (18 U.S.C. 921 note, 922 note; section 1702 of Public Law 101–647; 104 Stat. 4844–4845) is repealed.",
+  "sponsors": [
+    {
+      "name": "Thomas Massie",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "4d92b909-6add-4486-b0cf-f317b4e10e9b"
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "role": "co",
+      "version": "cosponsor 2025-08-29"
+    },
+    {
+      "name": "Lauren Boebert",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "58c25b43-0ed1-4636-8213-b89a90f7f6a2"
+    },
+    {
+      "name": "Paul A. Gosar",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "efd863c6-df64-4b40-9b49-73ddd003dc5d"
+    },
+    {
+      "name": "Chip Roy",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "815bc4fa-a987-4245-9fa1-cb1026ca3ee5"
+    },
+    {
+      "name": "Scott Perry",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "7412719e-e468-4ce7-85fb-26516ca7610f"
+    },
+    {
+      "name": "Warren Davidson",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "d7f3b400-2d9f-4d23-bd02-9edea5274e92"
+    },
+    {
+      "name": "Eric Burlison",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "df39a562-e7e8-481f-a2ed-fa0d2f0c3a79"
+    },
+    {
+      "name": "Elijah Crane",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "8bb653bd-9cfb-4c1e-a2a0-76b5258c1e61"
+    },
+    {
+      "name": "Andrew S. Clyde",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "94d6a044-7a03-400d-8092-00aac9859c9b"
+    },
+    {
+      "name": "Mary E. Miller",
+      "role": "co",
+      "version": "cosponsor 2025-08-29",
+      "politician_id": "73816ba4-4235-400c-a0a1-00c67b762687"
+    },
+    {
+      "name": "Josh Brecheen",
+      "role": "co",
+      "version": "cosponsor 2025-09-02",
+      "politician_id": "5297cab2-3706-458e-85cb-a6146347cbfb"
+    },
+    {
+      "name": "Keith Self",
+      "role": "co",
+      "version": "cosponsor 2025-09-02",
+      "politician_id": "65013b5e-faf5-458a-abc7-24cd61e32bdb"
+    },
+    {
+      "name": "Anna Paulina Luna",
+      "role": "co",
+      "version": "cosponsor 2025-09-03",
+      "politician_id": "ef7d314c-bc47-4ed6-954c-77eb3d53eb69"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-5066-2025.introduced.txt",
+      "sha256": "8b5e231400ed7fb2169038884945337202d3b1cf687b31664466a47c94b9a7a6"
+    }
+  }
+}

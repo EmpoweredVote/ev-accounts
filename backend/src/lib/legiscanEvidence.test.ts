@@ -234,6 +234,15 @@ describe('verifyLegiscanLine', () => {
     expect(verifyLegiscanLine(lozano, BILL_URL, rec, { fullName: 'Jose Lozano', lastName: 'Lozano' }).verdict).toBe('name_not_present');
     expect(verifyLegiscanLine(lozano, BILL_URL, rec, { fullName: 'Juan Carlos Lozano', lastName: 'Lozano' }).verdict).toBe('name_not_present');
   });
+  it('matches our dotted initials to a record that prints the first name in full and the middle initial, and nothing looser', async () => {
+    // AZ records, 2026-12-24: our "J.D. Mesnard" is printed "Javan Mesnard", middle name "D.".
+    const rec = await record(BILL_URL);
+    const line = 'LegiScan TX 89th Legislature Regular Session HB5337: Ronnie Alting is listed as a cosponsor.'; // middle name "J."
+    const fit = (fullName: string) => verifyLegiscanLine(line, BILL_URL, rec, { fullName, lastName: 'Alting' }).verdict;
+    expect(fit('R.J. Alting')).toBe('verified');
+    expect(fit('R. J. Alting')).toBe('verified');
+    for (const no of ['J.R. Alting', 'R.D. Alting', 'R. Alting', 'T.J. Alting']) expect(fit(no)).toBe('name_not_present');
+  });
   it('matches Josh, Sal and Cynthia to the record\'s Joshua, Salvatore and Cindy', async () => {
     const rec = await record(BILL_URL);
     const line = (n: string) => `LegiScan TX 89th Legislature Regular Session HB5337: ${n} is listed as a cosponsor.`;
@@ -258,6 +267,46 @@ describe('verifyLegiscanLine', () => {
     expect(verifyLegiscanLine(tasha, BILL_URL, rec, { fullName: 'Tasha Boerner', lastName: 'Boerner' }).verdict).toBe('verified');
     expect(verifyLegiscanLine(tasha, BILL_URL, rec, { fullName: 'Mary Boerner', lastName: 'Boerner' }).verdict).toBe('name_not_present');
   });
+  it("fits a name LegiScan prints without its apostrophe or okina (Kaiali'i Kahele, 2026-12-24)", () => {
+    const sess = '89th Legislature Regular Session';
+    const rec = JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, signed: [],
+      sponsors: [{ ...person(1, 'Kaialii', 'Kahele'), sponsor_type_id: 2, sponsor_order: 1 }, { ...person(2, 'Pat', 'ONeill'), sponsor_type_id: 2, sponsor_order: 2 }] }] });
+    const line = (n: string) => `LegiScan TX ${sess} HB5337: ${n} is listed as a cosponsor.`;
+    for (const full of ["Kaiali'i Kahele", 'Kaiali\u2019i Kahele', 'Kaiali\u02BBi Kahele'])
+      expect(legiscanLinesFor(BILL_URL, rec, { fullName: full, lastName: 'Kahele' }), full).toEqual([line('Kaialii Kahele')]);
+    expect(verifyLegiscanLine(line('Pat ONeill'), BILL_URL, rec, { fullName: "Pat O'Neill", lastName: "O'Neill" }).verdict).toBe('verified');
+    expect(verifyLegiscanLine(line('Kaialii Kahele'), BILL_URL, rec, { fullName: "Gil Kahele", lastName: 'Kahele' }).verdict).toBe('name_not_present');
+  });
+  it('takes a checked former surname (Akilah Weber Pierson, printed "Akilah Weber" before 2025) and no other person of it', () => {
+    const sess = '89th Legislature Regular Session';
+    const sp = (id: number, first: string, last: string) => ({ ...person(id, first, last), sponsor_type_id: 2, sponsor_order: id });
+    const bill = (...sponsors: unknown[]) => JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, sponsors, signed: [] }] });
+    const fits = (rec: string, printed: string, fullName: string, lastName: string) =>
+      verifyLegiscanLine(`LegiScan TX ${sess} HB5337: ${printed} is listed as a cosponsor.`, BILL_URL, rec, { fullName, lastName }).verdict;
+    const rec = bill(sp(1, 'Akilah', 'Weber'), sp(2, 'Shirley', 'Weber'), sp(3, 'Mary', 'Pierson'));
+    expect(fits(rec, 'Akilah Weber', 'Akilah Weber Pierson', 'Pierson')).toBe('verified');
+    expect(fits(rec, 'Shirley Weber', 'Akilah Weber Pierson', 'Pierson')).toBe('name_not_present');
+    expect(fits(rec, 'Mary Pierson', 'Akilah Weber Pierson', 'Pierson')).toBe('name_not_present');
+    expect(fits(rec, 'Akilah Weber', 'Akilah Jones Pierson', 'Pierson')).toBe('name_not_present');
+  });
+
+  it('fits a first name the record splits in two, or prints after an initial, only when no one else of that surname fits (PA 2026-12-26)', () => {
+    const sess = '89th Legislature Regular Session';
+    const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>
+      ({ ...person(id, first, last, extra), sponsor_type_id: 2, sponsor_order: id });
+    const bill = (...sponsors: unknown[]) => JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, sponsors, signed: [] }] });
+    const line = (name: string) => `LegiScan TX ${sess} HB5337: ${name} is listed as a cosponsor.`;
+    const fits = (rec: string, printed: string, fullName: string, lastName: string) => verifyLegiscanLine(line(printed), BILL_URL, rec, { fullName, lastName }).verdict;
+    const rec = bill(sp(1, 'Mary', 'Isaacson', { middle_name: 'Louise' }), sp(2, 'H. Scott', 'Conklin', { name: 'Scott Conklin' }), sp(3, 'Ann', 'Lee'));
+    expect(fits(rec, 'Mary Isaacson', 'MaryLouise Isaacson', 'Isaacson')).toBe('verified');
+    expect(fits(rec, 'Scott Conklin', 'Scott Conklin', 'Conklin')).toBe('verified');
+    // Another second name, and a bare initial, still fit no one; a second Conklin who fits makes it a guess.
+    expect(fits(rec, 'Mary Isaacson', 'MaryAnn Isaacson', 'Isaacson')).toBe('name_not_present');
+    expect(fits(rec, 'Scott Conklin', 'Henry Conklin', 'Conklin')).toBe('name_not_present');
+    const two = bill(sp(2, 'H. Scott', 'Conklin', { name: 'Scott Conklin' }), sp(4, 'Scott', 'Conklin', { name: 'Scott A. Conklin' }));
+    expect(fits(two, 'Scott Conklin', 'Scott Conklin', 'Conklin')).toBe('name_not_present');
+  });
+
   it('fits a person who goes by a middle name, only when no one else of that surname in the record fits (SC 2026-11-14)', () => {
     const sess = '89th Legislature Regular Session';
     const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>
@@ -344,6 +393,24 @@ describe("a governor's signing line", () => {
   });
   it('keeps only the signing steps of the bill history', async () => {
     expect(JSON.parse(await record()).bills[0].signed).toEqual([{ date: '2025-06-22', action: 'Signed by the Governor' }]);
+  });
+  it("reads Utah's and Arizona's wording of the signing step, and no step that only mentions the governor", async () => {
+    // UT HB 209 of 2026 and Arizona's histories, 2026-12-23. "to Governor" is the bill's delivery, a veto is the opposite act.
+    const at = async (action: string) => {
+      const q = fakeApi().query;
+      const f = createLegiscanRecordFetcher(async (op, params) => {
+        const r = structuredClone(await q(op, params));
+        if (r.bill?.history) r.bill.history = [{ date: '2025-06-22', chamber: '', action }];
+        return r;
+      });
+      return JSON.parse(await f(BILL_URL)).bills[0].signed.length;
+    };
+    // Maryland (HB 785 of 2024) and Florida (HB 1467 of 2022) write "Approved by": 2026-12-24.
+    for (const yes of ["Governor Signed in Lieutenant Governor's office for filing", 'Governor Signed',
+      'Approved by the Governor - Chapter 129', 'Approved by Governor']) expect(await at(yes)).toBe(1);
+    for (const no of ['House/ to Governor in Executive Branch - Governor', "Governor Vetoed in Lieutenant Governor's office for filing",
+      'Governor Did Not Sign', 'Became Law w/o Governor Signature', 'Signed by Officers and presented to Governor',
+      'Vetoed by the Governor (Policy)', 'Approved by Governor; line item vetoes']) expect(await at(no)).toBe(0);
   });
   it('verifies when a dated term as governor of that state covers the day', async () => {
     expect(verifyLegiscanLine(SIGNED, BILL_URL, await record(), gov('2015-01-20')).verdict).toBe('verified');

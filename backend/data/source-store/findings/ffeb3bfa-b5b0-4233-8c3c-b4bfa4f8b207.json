@@ -1,0 +1,226 @@
+{
+  "politician_id": "ffeb3bfa-b5b0-4233-8c3c-b4bfa4f8b207",
+  "findings": [
+    {
+      "id": "66e616a42fc0da0c456964f76d6c396b68754643ddf037a2f550b2d2a548efc0",
+      "kind": "own-words",
+      "url": "https://www.murray4ma.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was a founding member of Freedom From Fear, a student-led coalition advocating to reduce gun violence in Massachusetts.",
+      "note": "campaign site about page; role as a student advocate in 2018 after a school shooting",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c2e84b94b9c6a003e84518a39a204bd7381745cfffa2a6356a473881e64af017",
+          "sha256": "c2e84b94b9c6a003e84518a39a204bd7381745cfffa2a6356a473881e64af017"
+        }
+      }
+    },
+    {
+      "id": "fa8b750157d4e959297d295b672854496d1c261480409a771203130b0e9175cb",
+      "kind": "record",
+      "url": "https://www.murray4ma.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "signed",
+      "motion": "campaign site about page; signed a 2024 op-ed on gun violence prevention as a college student",
+      "note": "campaign site about page; signed a 2024 op-ed on gun violence prevention as a college student The page says: In 2024, I was a main signatory on a nationally recognized op-ed on gun violence prevention that became the most widely published article across college newspapers in the country.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18ee3a659e928e1c24ddec879dbaeecf4e9dbd27423880dc5696d036ac8b0e1a",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/connor-murray-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer in a Progressive Massachusetts candidate questionnaire, as candidate for the legislature.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T12:15:15.061Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Connor Murray\" Massachusetts state representative guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 5 opened and read, 0 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Connor Murray\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Connor Murray\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Connor Murray\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 7 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Connor Murray\" Massachusetts state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Connor Murray\" Massachusetts house of representatives official campaign website issues priorities",
+        "search: \"Connor Murray\" Massachusetts house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Connor Murray\" Massachusetts house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://malegislature.gov/Bills/194/H802/Cosponsor",
+        "https://malegislature.gov/Bills/194/H833.pdf",
+        "https://greenvoterguidema.com/?p=2291",
+        "https://www.bostonglobe.com/2026/11/20/newsletters/legislature-gen-z-house-candidates-the-scrum/",
+        "https://electionstats.state.ma.us/candidates/view/Connor-A-Murray",
+        "https://bluevoterguide.org/fr/MA/candidate_Connor_Murray/712118",
+        "https://bluevoterguide.org/district/MA/Massachusetts_House_of_Representatives_18th_Essex_District/37270/612"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Connor Murray Massachusetts state representative campaign website issues abortion; Connor Murray Massachusetts candidate questionnaire forum abortion Roe v. Wade; What has state representative Connor Murray of Massachusetts said about abortion?); 17 pages listed or crawled, 9 opened, 6 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.847Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Connor Murray\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    }
+  ]
+}

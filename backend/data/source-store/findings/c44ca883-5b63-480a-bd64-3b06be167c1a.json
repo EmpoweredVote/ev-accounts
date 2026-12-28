@@ -320,6 +320,56 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -375,6 +425,147 @@
       "found": 2,
       "at": "2026-10-27T15:29:52.512Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 North Carolina General Assembly candidate voter ID photo ID answer",
+        "search: North Carolina House Democrats statement voter ID photo ID law representative says",
+        "search: NC legislators SAVE Act proof of citizenship state representative senator statement",
+        "search: NC candidate questionnaire voter ID General Assembly 2024 newspaper voter guide",
+        "search: Dan Blue voter ID statement",
+        "search: Pricey Harrison OR Deb Butler OR Robert Reives voter ID photo ID",
+        "search: Natalie Murdock OR Sydney Batch OR Lisa Grafstein voter ID",
+        "search: Mike Schietzelt OR Mark Hollo OR Jerry Tillett OR Brian Echevarria voter ID election integrity",
+        "search: NC Senate Democrats SAVE America Act proof of citizenship voter registration married women",
+        "search: NC photo ID veto override House vote 2018 Senate Bill 824",
+        "search: North Carolina candidate forum debate voter ID state house candidate 2024 2022",
+        "search: NC absentee ballot ID driver's license legislators 2025 SB 382 HB 958",
+        "search: NC Newsline voter ID constitutional amendment 2026 mail ballots House vote",
+        "search: PBS NC State Lines voter ID amendment legislators panel October 2026",
+        "search: Schietzelt candidate NC House District 35 answers our questions voter ID",
+        "search: Port City Daily 2024 voter guide candidate questionnaires General Assembly",
+        "search: Democracy NC voter guide 2024 NC House Senate candidates photo ID positions",
+        "search: Julie von Haefen OR Allen Buansi OR Vernetta Alston OR Marcia Morey voter ID amendment statement",
+        "search: Jay Chaudhuri OR Julie Mayfield OR Val Applewhite voter ID mail ballot amendment Senate debate",
+        "search: Ballotpedia Candidate Connection North Carolina House 2024 voter ID survey",
+        "search: North Carolina Senate Bill 82 voter ID legislators said",
+        "search: North Carolina photo voter ID constitutional amendment 2018 House Senate debate",
+        "search: North Carolina House Bill 589 voter ID 2013 debate legislators",
+        "search: North Carolina Senate Bill 824 voter ID 2018 House vote",
+        "search: NC Senate Bill 747 2023 voter ID absentee mail ballot debate",
+        "search: North Carolina legislators SAVE Act proof of citizenship statement",
+        "search: North Carolina General Assembly proof of citizenship voter registration bill 2025 House committee",
+        "search: NC legislators voter ID Griffin Supreme Court race missing ID numbers",
+        "search: NC Senate Bill 382 2025 voter ID registration quoted Democrats",
+        "search: North Carolina voter ID House Bill 1092 quoted",
+        "search: ncleg.gov voter ID bill House Elections Law committee testimony",
+        "search: NC Newsline voter ID bill Blue Murdock Mayfield",
+        "search: North Carolina 2026 ballot amendment photo ID mail voting legislature vote",
+        "search: NC House Bill 958 elections bill photo ID overseas voters June 2026",
+        "search: NC citizen-only voting amendment 2024 HB 1074 House vote",
+        "search: NC Senate Bill 88 / 326 / House Bill 1074 voter ID citizenship",
+        "search: Rep. Pricey Harrison / Butler / Reives voter ID bill said",
+        "search: Sen. Grafstein / Batch / Chaudhuri voter ID elections bill",
+        "search: NC House Democrats voter ID mail ballot bill quoted",
+        "search: NC legislature 2023 voter ID implementation bills quoted legislators",
+        "search: Citing security, Republicans push to exclude student ID cards North Carolina",
+        "search: NC House passes elections bill only GOP votes 2026",
+        "search: NC Democrats voter ID amendment lame duck Dec 2024 SB 921 floor debate",
+        "search: NC Democratic legislators statement voter ID photo ID Amendment lawsuit",
+        "search: NC House Democrats press release SAVE America Act proof of citizenship voting",
+        "search: Sen. Dan Blue voter ID statement North Carolina",
+        "search: Rep. Deb Butler voter ID op-ed",
+        "search: NC Senate Democrats Natalie Murdock voter ID photo ID quoted",
+        "search: Rep. Pricey Harrison voter ID newsletter",
+        "search: NC Republican legislators Schietzelt Campbell Scott voter ID bill statement",
+        "search: NC Legislative Black Caucus voter ID letter statement",
+        "search: NC lawmakers missing ID numbers HAVA statement legislators",
+        "search: NC legislator candidate questionnaire voter ID answer 2026",
+        "search: Mayfield OR Grafstein OR Batch voter ID proof of citizenship",
+        "search: NC General Assembly Democrats SAVE Act letter Congress",
+        "search: NC House voter ID mail ballots amendment 2026 Democrats debate floor",
+        "search: Voter ID NC Senate Dems ask What's the rush",
+        "search: NC HB 127 voter registration citizenship Democrats quoted",
+        "search: Leader Reives Leader Blue statement S747",
+        "search: NC voter ID amendment mail-in SB 921 Democrats quote",
+        "search: NC Republican lawmaker op-ed voter ID Hise Tillett Hollo Huneycutt",
+        "https://www.pbs.org/video/october-2-2026-3sjitf/",
+        "https://www.carolinajournal.com/amendments-protecting-hunting-and-fishing-requiring-voter-id-move-closer-to-full-house-vote/",
+        "https://ca.news.yahoo.com/nc-house-gop-push-constitutional-183859445.html",
+        "https://www.aol.com/news/republican-mike-schietzelt-candidate-nc-121033493.html",
+        "https://ncnewsline.com/voter-guides/contests/n-c-house-district-35/",
+        "https://ballotpedia.org/Mike_Schietzelt",
+        "https://lrs.sog.unc.edu/billsum/h-958-2025-2026-1",
+        "https://news.ballotpedia.org/2024/12/13/north-carolina-legislature-sends-constitutional-amendment-to-2026-ballot-requiring-photo-id-to-vote-including-by-mail/",
+        "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/H/809",
+        "https://www.wunc.org/politics/2026-09-22/explainer-nc-constitutional-amendments-2026-ballot-property-tax-voter-id"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Schietzelt\" North Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mike Schietzelt Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:49:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Schietzelt\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Schietzelt\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

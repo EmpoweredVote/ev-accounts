@@ -2,27 +2,6 @@
   "politician_id": "ac6a69c3-4321-41d9-8402-903cb7aca569",
   "findings": [
     {
-      "id": "36456e33943f401c0180d045796c1ac474e8face34002f1383f6eaa39c2b5ec9",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60294/race/31148/election/1461",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Ticked answer on the iVoterGuide candidate questionnaire for the 2026 Kentucky general election (Senate District 24). Statement: \"People should be able to vote without photo identification.\" Answer ticked: \"Strongly Disagree\". The page prints the answer on the line after the statement; the date the questionnaire was filled in is not shown. The page is the guide's own page; the answer is the candidate's, as printed there.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID required to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:39:55.266Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5dc5ff336a639ab5900ef167d3b3a549505deb4cea313cfb82eccf4bc309e626",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/24RS/sb80/vote_history.pdf",
@@ -470,6 +449,264 @@
           "sha256": "3ef2d05214fc2164abced541f1d7fc7ef0cf9aab93c159fe0259fc9fdf102ece"
         }
       }
+    },
+    {
+      "id": "5bb7a26fd54ff20b4ba6ea685aab9be8fb88a5c90e8ebfb8415c2ab6f9e2cad7",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading W/scs1 RSN# 2503",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY Senate, Third Reading W/scs1 RSN# 2503, 2023-02-23: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "dc6b8943c6f2802b98e68a2fca8264d1f6e18de9b2b49f6cfd21538dc7d54b78",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-07, sponsor list on file",
+      "note": "co sponsor of KY-SB-5-2023 (introduced 2023-02-07, sponsor list on file): SB 5 (2023 Kentucky Regular Session): AN ACT relating to education and declaring an emergency.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "1e8436bdc0c29df1fc815bfa6b653c96c0e473e079d9e648844b13aa3e32bab5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3487",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3487, 2025-03-12: yea (tally 30–7); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "2ce0519af99fdaa64912a1889af77c94c0bbea37793e36d8fc313dfe7392f7ff",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2553",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2553, 2023-03-07: yea (tally 30–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "3d24926865991fb4299dc2e2de1c84e5130d31905cb4fa6934bd44ca1d9533ce",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2736",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2736, 2023-03-29: yea (tally 31–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "f0b1ac8d6c565582b8698e7968787665e90539f052759adf78a1efa415aa8bbe",
+      "kind": "own-words",
+      "url": "https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/",
+      "date": "2022-10-14",
+      "date_precision": "day",
+      "passage": "I’m so focused on my own election. I’m for free and fair elections. I do believe information was withheld in that election.”",
+      "note": "Own answer about the 2020 presidential election. Asked what was withheld, this person named the effectiveness of a COVID-19 vaccine.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a052e769aa2bf9f5e26416896c3e16561417582e14611b94a428ee2503dca20d",
+          "sha256": "a052e769aa2bf9f5e26416896c3e16561417582e14611b94a428ee2503dca20d"
+        }
+      }
+    },
+    {
+      "id": "b857dd703689de55a61a42ea166a98c17670e5d43fed15dacbc6c41aa72fc245",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sr123/orig_bill.pdf",
+      "date": "2024-02-01",
+      "date_precision": "day",
+      "passage": "The Senate calls upon Governor Beshear to support Texas Governor […] Abbott in his valiant efforts to secure the Texas border and to provide any necessary resources to assist Governor Abbott in his pursuit",
+      "act": "sponsor",
+      "motion": "Kentucky Senate Resolution 123 (2024), which called on the governor of Kentucky to support the governor of Texas in \"efforts to secure the Texas border\"",
+      "note": "ACT: sponsor of Kentucky Senate Resolution 123 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/sr123.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18add190b123840ab96e83747fd6a8b6586a2df5406ffc01c7f9c044db42fa3f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0121.pdf",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] The cabinet shall establish licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 90 over the governor's veto in the Senate, 31 to 7",
+      "note": "Voted yes on House Bill 90 in the Senate on 2025-03-27 (31 to 7 over the governor's veto), which sets license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7f9f33c8712c27c3283180bf11c35c520907bb979e362374edd31364ab58f126",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sb103/orig_bill.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] establishing licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of Senate Bill 103 of 2024",
+      "note": "Sponsor or co-sponsor of Senate Bill 103 of 2024, which would set license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2501047ade9e2743ca2b855ccc5d9b7274401db9258b112f94e8e0f546dbcb99",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb102.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "KY-SB-102-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "material harmful to minors on school property"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -537,6 +774,116 @@
       "found": 0,
       "at": "2026-11-14T14:08:58.895Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.218Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shelley Funke Frommeyer\" Kentucky state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shelley Funke Frommeyer\" Kentucky state senator campaign website issues abortion life reproductive rights; \"Shelley Funke Frommeyer\" Kentucky state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Shelley Funke Frommeyer\" Kentucky state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 0 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shelley Funke Frommeyer\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/60294/race/31148/election/1461"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shelley Funke Frommeyer\" Kentucky state senator candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "36456e33943f401c0180d045796c1ac474e8face34002f1383f6eaa39c2b5ec9",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60294/race/31148/election/1461",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Ticked answer on the iVoterGuide candidate questionnaire for the 2026 Kentucky general election (Senate District 24). Statement: \"People should be able to vote without photo identification.\" Answer ticked: \"Strongly Disagree\". The page prints the answer on the line after the statement; the date the questionnaire was filled in is not shown. The page is the guide's own page; the answer is the candidate's, as printed there.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID required to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:39:55.266Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

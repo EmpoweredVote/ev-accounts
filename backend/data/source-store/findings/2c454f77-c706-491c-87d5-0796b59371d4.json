@@ -547,7 +547,267 @@
           "sha256": "948a3d05a00654f1eb000d8e5d7ebb3487fa448b3b2c1c45b50363f50b5a8daa"
         }
       }
+    },
+    {
+      "id": "2ad4408f7de484c81ff5a4b4db42104e2edd4d366f89a4ea1f36011e79295564",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1283&item=1&snum=128",
+      "date": "2018-02-27",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1846-2017",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maine LD 1846 (2017). Voters must show photo ID. A voter without it casts a provisional ballot, which is rejected unless the voter shows photo ID within 3 business days after the election. Signing the provisional affidavit does not make the ballot count, and the poll-worker vouching option ends in November 2018. The bill says: \"photographic identification acceptable to verify the person's identity within 3 ... subsection 4 to indicate the ballot was rejected.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "feabfc36ff2469116e3a4dede281df0a088636c57d40acba72a1e60746f975bd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=682&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-682-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-10: nay (tally 77–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ME-LD-682-2025/ME-LD-682-2025.amended.txt",
+          "sha256": "dbb5835e47d654e17824e7bb793a61fdfcce7dbb7ebd76a23705ab40f995c98f"
+        }
+      }
+    },
+    {
+      "id": "502dd7124052a417152f5ebdb74d06dbf3136b83ab7b39fa334ee6f3ee7b6f0f",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1007&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1007-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 77–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c965dd7dfae4b62249d486ae4ff6ba3038ec7bef0c3a9702c79a30d15d4969bd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1154&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1154-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 76–68); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent: perinatal hospice information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1fcc38efc37943c242d89981f91f62bacfec0da69f1aef02364c679e0ab37153",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=538&snum=132",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-538-2025",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2025-05-20: nay (tally 75–71); census gate: none.",
+      "subjects": [
+        "prescriber privacy for medication abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab629280d952d37975ead706efdb3526a3a63288571781fddc587d1c15e15155",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=886&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-886-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 78–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51e0cfb1db6799a5282b3c50f6474f6ff30dd8721a9151a632d0dea7a9206775",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280097862&chamber=House&serialnumber=532",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Accept the \"ought not to pass\" report (reject the bill): Maine Legislative Document 1318 (2025), a bill to have a state office collect data on immigration status and on \"the outcomes for individuals seeking asylum\"",
+      "note": "ACT: voted No in the House on the motion to accept the \"ought not to pass\" report on Maine Legislative Document 1318 (2025), 78 to 70. The motion carried, so the bill was rejected: a Yes vote was a vote to reject the bill. The text (https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0548&item=1&snum=132): \"analyzing data on the outcomes for individuals seeking asylum, including the status and resolution of asylum claims\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kenneth Fredette\" Maine state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kenneth Fredette\" Maine state representative campaign website issues abortion life reproductive rights; \"Kenneth Fredette\" Maine state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kenneth Fredette\" Maine state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kenneth Fredette Representative Maine 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:29:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kenneth Fredette\" Maine state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kenneth Fredette\" Maine state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

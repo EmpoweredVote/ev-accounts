@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:49:26.186Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0a99cd20ec630696f9282d7ed0379b6570f9e7346547dd6f9f521747c31e2439",
+          "sha256": "0a99cd20ec630696f9282d7ed0379b6570f9e7346547dd6f9f521747c31e2439"
+        }
       }
     },
     {
@@ -1138,6 +1142,233 @@
           "sha256": "48a67f03e9450426eb00ce5ba7bb15dba8388dd1527646d20cd38ec9ed96a0b1"
         }
       }
+    },
+    {
+      "id": "c35d8cc3915eef56dddb1a6f945b5ce2464a3d864fe2f2b7fb0a51715bb2d436",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2024-04-10: yea (tally 26–3); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6802075b6a47fd3506fe580a40fc060f4df363d37155147750e9efce01b892f8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: yea (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a331dc8c6808748c78ba583f28f333424653b717ddfba349299d7e2c72749b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fda93a013cf225a2c1c73a1425474261b257a54cc37a8ee0aea9cedb1264b17",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/us-house-candidate-brent-taylor-bcoqmv/",
+      "date": "2026-08-20",
+      "date_precision": "day",
+      "passage": "Look, I think there were irregularities.Particularly, in those states like Arizona.And, if you look, where there were issues were where they have those handmarked paper ballots in Pennsylvania and Arizona",
+      "note": "Behind the Headlines, WKNO television, transcript. The question was: 'But did he win in 2020?' (Donald Trump). Before that, asked whether Donald Trump lost the 2020 election, Taylor did not answer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d39c7991997e6f35fd654abfac661c660ffef53f837c60f3f44efb96134a2340",
+          "sha256": "d39c7991997e6f35fd654abfac661c660ffef53f837c60f3f44efb96134a2340"
+        }
+      }
+    },
+    {
+      "id": "e26af18a5c7fc4ded16857c114d5da9fe26ae4cb38b31d27d31db49e5ea31f5c",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/us-house-candidate-brent-taylor-bcoqmv/",
+      "date": "2026-08-20",
+      "date_precision": "day",
+      "passage": "Yeah, I think if you look where those 80 million votes that Joe Biden, we've never had that kind of turnout.And I think it's shady.",
+      "note": "Same interview. The words answer the interviewer's: 'So he maybe didn't win, from your point of view. Or maybe Joe Biden maybe did not win.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d39c7991997e6f35fd654abfac661c660ffef53f837c60f3f44efb96134a2340",
+          "sha256": "d39c7991997e6f35fd654abfac661c660ffef53f837c60f3f44efb96134a2340"
+        }
+      }
+    },
+    {
+      "id": "327c8971e85ee543a5d32364cebadc8736a0cdf3945938f6e5f5669d460719ee",
+      "kind": "own-words",
+      "url": "https://theconservativeledger.com/candidates/brent-taylor/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "expanding domestic oil, natural gas, and nuclear power",
+      "note": "Campaign words for a congressional race, as quoted by a candidate profile site; state senator at the time.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T10:29:50Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a157bfa06cde9b0cfc68d6a455518b605680faf4ab2894179b72ceb71bf6a877",
+          "sha256": "a157bfa06cde9b0cfc68d6a455518b605680faf4ab2894179b72ceb71bf6a877"
+        }
+      }
+    },
+    {
+      "id": "c45d95cae0be10c45e2e8e052c2f6507d8e984ed0d1e1d6bd6ccf700cf1c866a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2026-03-23: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
+    },
+    {
+      "id": "0feb4e74b1d1ab6b11139a675d332f83a5e60b85fa899f19bbc2b4f585978a32",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/SB1059.pdf",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1059-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: as Amended Third Consideration 4/10/2023",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: as Amended Third Consideration 4/10/2023, 2023-04-10: yea (tally 24–4); census gate: none.",
+      "subjects": [
+        "SB 1059 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, r"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e20107cc6345fc1584745ec051fa595a2f6bc0670422f7f814b25c6ee0f54e7",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1112.pdf",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1112-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed, 2025-03-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 1112 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1183,6 +1414,166 @@
       "found": 4,
       "at": "2026-11-12T15:13:42.083Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Tennessee candidate questionnaire voter ID photo ID",
+        "search: Tennessee legislator SAVE Act proof of citizenship statement",
+        "search: Tennessee Lookout voter ID bill lawmakers said photo ID",
+        "search: Tennessee proof of citizenship to vote bill 2025 Senate House sponsor",
+        "search: Tennessee absentee ballot ID number voter ID mail ballot legislator",
+        "search: Tennessee candidate voter guide election integrity photo ID Tennessean 2024 questionnaire",
+        "search: Tennessee college student ID voting bill Justin Pearson Justin Jones voter ID",
+        "search: Tennessee Democrats Gloria Johnson SAVE America Act voter ID statement",
+        "search: Tennessee Republican caucus voter ID citizenship verification legislation press release",
+        "search: Tennessee free voter photo ID Secretary of State legislators hearing testimony",
+        "search: Tennessee Aftyn Behn voter ID",
+        "search: Tennessee Senate Judiciary voter registration citizenship noncitizen voting bill Brent Taylor Bo Watson",
+        "search: Tennessee House passes citizenship verification voters 68-22 Lamberth Democrats said",
+        "search: Tennessee temporary driver's licenses election laws bill Republican leadership Lamberth voter ID",
+        "search: Tennessee digital driver's license voter ID bill prohibited HB 1316 SB 1297 sponsor",
+        "search: Tennessee State House candidate website election security voter ID photo ID campaign issues Representative",
+        "search: Tennessee Senate Democrats Akbari Yarbro Oliver Lamar voting rights photo ID citizenship statement",
+        "search: Tennessee lawmakers noncitizen voting constitutional amendment citizens only vote Tennessee legislators",
+        "search: Tennessee legislators voter ID bill proof of citizenship vote House Senate quoted",
+        "search: Tennessee proof of citizenship voter registration bill 2025 Lamberth Johnson Bulso debate",
+        "search: Tennessee photo ID voting law 2011 Senate debate Beavers Bowling Yarbro",
+        "search: Tennessee absentee ballot ID number bill Democrats Akbari Oliver Pearson Jones testimony",
+        "search: Tennessee student ID voting photo ID bill Justin Jones Pearson Behn Lamar",
+        "search: Tennessee SAVE Act Congress Tennessee lawmakers state resolution proof of citizenship",
+        "search: Tennessee Lookout voter ID citizenship bill lawmakers",
+        "search: Tennessee Senate State and Local Government Committee voter ID citizenship verification bill Hensley Taylor Bailey",
+        "search: Tennessee expired ID voting bill free voter ID Gloria Johnson Camper Love",
+        "search: Tennessee Journal House Floor voter ID noncitizen voting bill passes vote",
+        "search: Tennessee noncitizen voting constitutional amendment citizenship ballot measure lawmakers",
+        "search: Tennessee Tennessean voter ID bill lawmakers say Republican Democrat 2026",
+        "search: Tennessee Republicans belittle Congress voter rights resolution 2021 legislators",
+        "search: Tennessee Senate approves constitutional amendment US citizenship voter qualification floor debate senators",
+        "search: Tennessee Republican leadership file bill election laws temporary drivers licenses voter ID noncitizen",
+        "search: Tennessee House passes citizenship voter registration SAVE database bill HB 2185 debate Representatives",
+        "search: Tennessee voter ID law 2011 House debate Democrats Republicans photo ID quoted",
+        "search: Tennessee House subcommittee student ID voter ID bill rejected representatives said 2026",
+        "search: Tennessee Senate approves constitutional amendment citizenship voter Yarbrough Johnson Lamar Oliver Akbari",
+        "search: Tennessee legislators SAVE Act op-ed state representative senator voter ID proof of citizenship",
+        "search: Tennessee legislator statement SAVE Act proof of citizenship voter registration",
+        "search: Tennessee photo ID voting bill lawmaker said press release",
+        "search: Tennessee proof of citizenship voting bill Brent Taylor OR Lamberth OR Bulso",
+        "search: Tennessee Democratic caucus voter ID proof of citizenship statement Justin Pearson Jones Johnson",
+        "search: Tennessee absentee ballot ID number mail ballot bill legislator",
+        "search: Tennessee voter ID op-ed state representative OR senator",
+        "search: Tennessee college student ID voting bill legislators quoted",
+        "search: Tennessee noncitizen voting proof of citizenship Secretary of State Hargett legislators 2025",
+        "search: Tennessee Lookout voter ID legislation Republicans Democrats",
+        "search: Tennessee Senate Judiciary voter ID citizenship verification bill Akbari Yarbro Oliver",
+        "search: Tennessee House Republican Caucus election integrity voter ID newsletter",
+        "search: Tennessee legislators letter SAVE America Act Congress state lawmakers sign",
+        "search: Tennessee House passes SB 2204 HB 2185 citizenship verification voter rolls Rep. sponsor said",
+        "search: Jason Powell John Ray Clemmons voter citizenship letters Tennessee statement",
+        "search: Tennessee temporary driver's license voter ID bill Republican leadership Lamberth Johnson McNally",
+        "search: Tennessee Freedom Caucus state legislators proof of citizenship SAVE Act letter chair",
+        "search: Tennessee Republicans push for ballot security voter ID bill sponsor quoted",
+        "search: Tennessee bill voter ID expired license OR student ID OR tribal ID 2025 2026 House committee",
+        "search: Tennessee Senate Democratic Caucus press release SAVE Act voter suppression Akbari Lamar Campbell",
+        "search: Tennessee proof of citizenship bill 2026 House Elections subcommittee sponsor Rep.",
+        "https://fox17.com/features/nashville-in-focus/election-integrity-proof-of-citizenship-bill",
+        "https://tennesseelookout.com/?p=32596",
+        "https://legiscan.com/TN/bill/SB0348/2025",
+        "https://www.billtrack50.com/billdetail/1806488"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brent Taylor\" Tennessee state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brent Taylor\" Tennessee Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.pbs.org/video/us-house-candidate-brent-taylor-bcoqmv/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brent Taylor\" Tennessee state senator campaign website issues abortion life reproductive rights; \"Brent Taylor\" Tennessee state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brent Taylor\" Tennessee state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 3 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brent Taylor\" Tennessee state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://goodparty.org/candidate/brent-taylor/tennessee-state-senate-district-31"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brent Taylor\" Tennessee Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -220,7 +220,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:09:20.629Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8b379e9eaa653d37da562f18512a063eef02e5f40b6b3809994ac0efa2a46c9e",
+          "sha256": "8b379e9eaa653d37da562f18512a063eef02e5f40b6b3809994ac0efa2a46c9e"
+        }
       }
     },
     {
@@ -930,6 +934,1109 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "04421b409aeeda50a03ec7b9b8b03969615de6dd012070756a2dd19dfa44ed3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-03-19: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c466e862ca1ed0082a270237946536ffb52317b32331f753b8d2fbf0042a76c9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, adopts conference committee report, 2025-05-31: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "f345d3659f5b6eca49faf7e5a329d7302a6d33d3a48e3b628d36ac64db553376",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-23: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "f933fac4ed8319b2d49405f3f16fada53d20a4ebf34eed7482ceafd528c566a6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-12, sponsor list on file",
+      "note": "co sponsor of TX-SB-13-2025 (introduced 2025-02-12, sponsor list on file): SB 13 (2025-2026 Texas Regular Session): Relating to a school district's library materials and catalog, the establishment of local school library advisory councils, and parental rights regarding public school library catalogs and access by the parent's child to library materials.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "8fbaeec610d5083377ba0b39b633f36a72c0bd3388ef513bb43512b712537821",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "05a3945c1ab8fa113a4c514d67801f5a15fc01ea762f8ee5f109c4ec2adc5349",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=SB13",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-13-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-09, sponsor list on file",
+      "note": "co sponsor of TX-SB-13-2023 (introduced 2023-03-09, sponsor list on file): SB 13 (2023-2024 Texas Regular Session): Relating to a school district's library materials and catalog, the creation of local school library advisory councils, and parental rights regarding public school library catalogs and access by the parent's child to library materials.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2023",
+          "sha256": "11d36c1f4a16836958b96f4b17d2aeddb81450e586813d0c3d826a4283ea6e8f"
+        }
+      }
+    },
+    {
+      "id": "3b3d0714867b47339cbfe08a4ee719ab6716be0f81b03e3e46147077a539eb8a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=SB8",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-8-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-10, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TX-SB-8-2023 (introduced 2023-03-10, sponsor list on file, which does not name a lead sponsor): SB 8 (2023-2024 Texas Regular Session): Relating to public education, including parental rights and public school responsibilities regarding instructional materials and the establishment of an education savings account program.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB8-2023",
+          "sha256": "85b53dbe8a810aab24272790c072f4a8261afe2f74ef9a4951592d5cc6584363"
+        }
+      }
+    },
+    {
+      "id": "811b7a0aa2c2518fa0294628f439d0b023ba52d0b72353248b44544a48c73664",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "yea",
+      "motion": "passage on third reading, Record 793",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, passage on third reading, Record 793, 2021-05-06: yea (tally 81–61); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3dd7d1bd268d10e0e9917bf5df7848b443ccadb787afba38c34e87e80cadb12",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "yea",
+      "motion": "passage on third reading, Record 784 (House journal; passed with amendments)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, passage on third reading, Record 784 (House journal; passed with amendments), 2021-05-06: yea (tally 83–64); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4304e7944bd69b51ae71b30f25c118d27e3fda7dd70622a24508325aa8ba6866",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-03: yea (tally 17–8); census gate: none.",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34fedb4ca52bb981f4dcdf840bdbe094b9c9c0913142c6ef05d7662bfb81b0c0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1508",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#1508, 2019-05-17: yea (tally 146–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0800631e057a9afe8a51399d8646a81178a0b06a47fd556bfaee61955a9d5f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-05-21",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1531",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1531, 2019-05-21: yea (tally 88–54); census gate: none.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02d349812698fc083cdfd00876a68f73df63dcb7f66cdeee63bc85d554fa9f95",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: yea (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f86b2527c48430622cdf0973eef893eed01d0248867d4e5d365d8acee73eae1a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1165",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1165-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-1165-2021 (LegiScan sponsor list): Relating to prohibiting abortions after detection of an unborn child's heartbeat; authorizing an administrative penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1165-2021/TX-HB-1165-2021.introduced.txt",
+          "sha256": "901105525d56197bcbf05724d387f28c60edd4a4135940a1e3c9c68450809dea"
+        }
+      }
+    },
+    {
+      "id": "bbd6483dd98322aea84456abb1ea9189a93cca744927c0bbcd896885d9a7c653",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-1280-2021 (LegiScan sponsor list): HB 1280 (Human Life Protection Act of 2021, trigger ban) (87(R) 2021) — Total ban on abortion (trigger), felony and civil penalty; only exception is a licensed physician acting on a life-threatening physical condition..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ef0a024684174145c8cbe9ca2cea7a63a294293f1530b069d55e7b4eff259b5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB1500",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1500-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1500-2019 (LegiScan sponsor list): Relating to prohibiting abortions after detection of an unborn child's heartbeat and to requirements for performing or inducing an abortion; authorizing an administrative penalty; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1500-2019/TX-HB-1500-2019.introduced.txt",
+          "sha256": "a0131f67a50206af4b42f720f8800099553c9b56a2725febedc2325771f7dbf5"
+        }
+      }
+    },
+    {
+      "id": "8af2fddf7a16fb8216dcff69ee0a01806127d6310be1d10e558cad6244887b44",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1515",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1515-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-1515-2021 (LegiScan sponsor list): Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1515-2021/TX-HB-1515-2021.introduced.txt",
+          "sha256": "5f0cd2bf558c875b935815a41f9a8bb0a74d59980f117cae6364f6f873322d75"
+        }
+      }
+    },
+    {
+      "id": "51f7896179452ae6293573fd1476a31d60cd72adbc42f3173a894424770adaea",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3760",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3760-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-3760-2021 (LegiScan sponsor list): Relating to information regarding perinatal palliative care, regulation of abortion, and the availability of certain defenses to prosecution for homicide and assault offenses; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-3760-2021/TX-HB-3760-2021.introduced.txt",
+          "sha256": "92cbae49fc632a350df75b46ba6790c8d1cc6f331a9d96ff1a8e785d0a6d2cb3"
+        }
+      }
+    },
+    {
+      "id": "00afffd4f4f86542dadde228f0e2397621f3379ece566c90d1a5deefd14cc067",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1647",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-1647-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-1647-2021 (LegiScan sponsor list): Relating to information regarding perinatal palliative care, regulation of abortion, and the availability of certain defenses to prosecution for homicide and assault offenses; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-1647-2021/TX-SB-1647-2021.engrossed.txt",
+          "sha256": "a7fd27a41432f9f4b9ff028f8accccfdd6bc68a588e7b0e8f512deca61ea3668"
+        }
+      }
+    },
+    {
+      "id": "d4a114aa40d823161a9ad4dfae991b463a6c68603b8bbfa2cf6e9736e15c7013",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-8-2021 (LegiScan sponsor list): SB 8 (Texas Heartbeat Act) (87(R) 2021) — Bans abortion once a fetal heartbeat is detected (or no heartbeat test was done), enforced only by private civil suits; medical-emergency exception only..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18e3d78ce2fe971334180310e86304aff26453a9d98eb1a89b76ba9a797db667",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-22-2019 (LegiScan sponsor list): Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider..",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62d16c1354d7d148d30a4cd5ef096196c5d653a93af30ce413673847b9b52f1a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-31-2025 (LegiScan sponsor list): Relating to exceptions to otherwise prohibited abortions based on a physician's reasonable medical judgment..",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "597ce5751ab49bc3f0ccfa5a5c8bce7862c153ceb7e6d1177f506e6e0f283fe5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b33ebddc2ffd86493caf4032ebc19ee9c54501c53cacd4c988641b20ad75ab8",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/871/billtext/pdf/HB00241I.PDF",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The governor, lieutenant governor, and speaker of the house of representatives shall appoint an independent third party to conduct a forensic audit of the general election that took place on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "TX HB 241 (2021): forensic audit of 2020 election results in certain counties",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.007Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a27a390548dd0d474e4a5b5014db4ea43d43aaeff6d6e777fc91220665b10534",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/872/billtext/pdf/HB00026I.PDF",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The governor, lieutenant governor, and speaker of the house of representatives shall appoint an independent third party to conduct a forensic audit of the general election that took place on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "TX HB 26 (2021): forensic audit of 2020 election results in certain counties",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.007Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42d9dfee98b2919f5724e44e30d624b5e84d05eb54a21ad7136270d127a29134",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/873/billtext/pdf/HB00017I.PDF",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The governor, lieutenant governor, and speaker of the house of representatives shall appoint an independent third party to conduct a forensic audit of the general election that took place on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "TX HB 17 (2021): forensic audit of 2020 election results in certain counties",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.007Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6363123f0cb3d547cce552428cfcd45bb78b386f6ecaf7d2cc5453f75c1af219",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted RV#1769",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Adopted RV#1769, 2017-05-24: yea (tally 141–4); census gate: near-unanimous.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "428a4a453f1fdf066bf62737faa3e45bdd9d9fb1007bf7c17edb2b7b53a75742",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-367-2021",
+      "act": "nay",
+      "motion": "Read 3rd time RV#1398",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1398, 2021-05-24: nay (tally 92–51); census gate: none.",
+      "subjects": [
+        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
+          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
+        }
+      }
+    },
+    {
+      "id": "0852be9aa3640d02a8e8ca40de3ec48ccd263cdf8f880e9bdf65b4fa76b0dd92",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-10: yea (tally 26–4); census gate: none.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "6a274a6cdf38aa197c8dbf76e4246a86bf95d3ad820966e23cbb2ea447c76efa",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=SB757",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-757-2015",
+      "act": "yea",
+      "motion": "SB 757Third Reading House",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, SB 757Third Reading House, 2015-05-22: yea (tally 106–34); census gate: none.",
+      "subjects": [
+        "Repeals the production tax on crude petroleum"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-SB-757-2015.enrolled.txt",
+          "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
+        }
+      }
+    },
+    {
+      "id": "50aa8db645cbf08ecbf8a3f6529ce0b6ac6f1a01c9453035011cccd2d0e15386",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-3159-2025 (LegiScan sponsor list): Relating to a severance tax exemption for oil and gas produced from certain previously inactive restimulation wells; providing a civil penalty..",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "df51a5437684e70103425d704955536dd994abfa5b70f228a8fdc81190b0d576",
+      "kind": "own-words",
+      "url": "https://www.philking.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a former police officer, I understand the direct impact that a porous border has on our communities. The Biden/Harris Administration has shown a blatant disregard for the human and drug smuggling crisis at our border. The influx of illegal immigrants, human trafficking, and gang activity is at the highest levels we have ever seen. To counter this, Texas has deployed resources as never before, and we must continue to do so.",
+      "note": "Campaign site issues page, 'Securing The Border' section, on the border and illegal crossings",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e",
+          "sha256": "6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e"
+        }
+      }
+    },
+    {
+      "id": "296b9fb7f2d987818fc54bdf2d151fce2be632837f676e9a633d99840aeee958",
+      "kind": "own-words",
+      "url": "https://www.philking.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "My record in the State House and as the former Chair of Homeland Security and Public Safety demonstrates my dedication to securing our border. Most recently, I supported measures that allocated $3 billion to border security efforts, made a $250 million down payment to begin building the wall, supported ongoing efforts to deploy aircraft, boats, DPS troopers, Texas Rangers, the State Guard and National Guard, installed over 5,000 cameras, established the new Texas Task Force on Border & Homeland Security, and invoked the Emergency Management Assistance Compact to work collaboratively with neighboring states.",
+      "note": "ACT: campaign site says he supported state border security funding, a border wall down payment and a border task force",
+      "subjects": [
+        "border security",
+        "border wall",
+        "state border measures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e",
+          "sha256": "6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e"
+        }
+      }
+    },
+    {
+      "id": "a8a6d6bb95f7b3bc6be598965987e83e60386bebf5e7e3dc3c861e46cb6b5533",
+      "kind": "own-words",
+      "url": "https://www.philking.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Texas is by far doing more than any other state—arguably more than the federal government – to secure the border and combat drug and human trafficking.",
+      "note": "Campaign site issues page on Texas efforts to secure the border",
+      "subjects": [
+        "border security",
+        "state border measures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e",
+          "sha256": "6cf600f4306c5a96d1f6b235fdb3cb97988def56810f7c48b76c146e9fed2d5e"
+        }
+      }
+    },
+    {
+      "id": "c516d483714c5573e0389d27926b7ce98b09aab8480a12c9bde8d1e6a43c019e",
+      "kind": "own-words",
+      "url": "https://www.philking.com/2026/09/19/feds-to-repay-texas-for-border-security-improving-housing-affordability-pres-trump-visits-arlington-reflections-on-9-11-and-more/",
+      "date": "2026-09-19",
+      "date_precision": "day",
+      "passage": "When the federal government failed to secure our southern border, Texas stepped up. We launched Operation Lone Star to defend our communities, deter illegal crossings and combat the flow of deadly drugs and criminals into our state. Texas should never have had to shoulder the financial burden of securing the southern border, but we did what was necessary to keep Texans safe.",
+      "note": "Campaign newsletter on federal reimbursement for Operation Lone Star and deterring illegal crossings",
+      "subjects": [
+        "Operation Lone Star",
+        "illegal crossings",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/993fd3b643b13aeefbcb808c5c25f4f45e9ab1b65fd812212225db1d514b0a99",
+          "sha256": "993fd3b643b13aeefbcb808c5c25f4f45e9ab1b65fd812212225db1d514b0a99"
+        }
+      }
+    },
+    {
+      "id": "94244e01b8c72b2009e42fd2d45fbff60050c3bcfe958f58c18175ee8abb0216",
+      "kind": "own-words",
+      "url": "https://alec.org/article/every-state-is-a-border-state-legislators-share-experience-from-the-southern-border/",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "passage": "That’s twice the population of Colorado,",
+      "note": "Quoted at an ALEC meeting panel, on estimates of illegal border crossings",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/097f9ad979f9a6d6982849526a59fc310f1a80dd1e661c3bf23d9fefea7213d0",
+          "sha256": "097f9ad979f9a6d6982849526a59fc310f1a80dd1e661c3bf23d9fefea7213d0"
+        }
+      }
+    },
+    {
+      "id": "69527867c509cebefc2086257066dc4351d1de0339611087f7baed72e52eaf27",
+      "kind": "own-words",
+      "url": "https://alec.org/article/every-state-is-a-border-state-legislators-share-experience-from-the-southern-border/",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "passage": "You don’t have to be an intelligence expert to realize what that might lead to,",
+      "note": "Quoted at an ALEC meeting panel, on military-age men from China and Russia crossing the southern border",
+      "subjects": [
+        "illegal crossings",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/097f9ad979f9a6d6982849526a59fc310f1a80dd1e661c3bf23d9fefea7213d0",
+          "sha256": "097f9ad979f9a6d6982849526a59fc310f1a80dd1e661c3bf23d9fefea7213d0"
+        }
+      }
+    },
+    {
+      "id": "86b7f3c3b47d9f35dd2e650329e4aedac1eeebd9c107d655eb6dfab2a6e070d6",
+      "kind": "own-words",
+      "url": "https://www.philking.com/category/news/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have fought them in the Legislature as they promote open borders, transgender surgeries on kids, defunding the police, men in girls’ sports, and higher taxes.",
+      "note": "Campaign newsletter on the eve of the 2026 general election, describing opponents as promoting open borders",
+      "subjects": [
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b5e26b28d9fc8779f96c7c519fc8d3307f5373d01092117934997167f88b4593",
+          "sha256": "b5e26b28d9fc8779f96c7c519fc8d3307f5373d01092117934997167f88b4593"
+        }
+      }
+    },
+    {
+      "id": "a386e213b340ec76f63dcf9377f4005143879caa52095bf5b444c60dcd8d9081",
+      "kind": "own-words",
+      "url": "https://www.philking.com/category/news/",
+      "date": "2026-10-19",
+      "date_precision": "day",
+      "passage": "I have worked with those leading the Democrat ticket this year, and I can assure you that this is the radical agenda they have promoted and supported: Open borders, enabling cartels to poison our kids",
+      "note": "Campaign newsletter on early voting, listing open borders among opponents' positions",
+      "subjects": [
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b5e26b28d9fc8779f96c7c519fc8d3307f5373d01092117934997167f88b4593",
+          "sha256": "b5e26b28d9fc8779f96c7c519fc8d3307f5373d01092117934997167f88b4593"
+        }
+      }
+    },
+    {
+      "id": "f531985f75a8abf1e270f62689d1685045b9a7074f797347efa450d563e2cbc4",
+      "kind": "own-words",
+      "url": "https://www.philking.com/?p=550",
+      "date": "2016-03-28",
+      "date_precision": "day",
+      "passage": "Oil and gas deposits don’t stop at city limits. One of our largest natural-gas-producing counties has by itself over 30 municipalities. A patchwork of inconsistent municipal regulations would undermine Texas’ preeminent role in regulating oil and gas development. Furthermore, few cities, if any, have the in-house expertise [needed] to regulate drilling and production.",
+      "note": "Their interview answer on their Senate site (Heartland Institute Q&A), as state representative, about city bans on fracking.",
+      "subjects": [
+        "fracking",
+        "local bans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1d789876c73de54fc4c924e9d4e47282932a4c6875e99be1eedce8a7b73b6235",
+          "sha256": "1d789876c73de54fc4c924e9d4e47282932a4c6875e99be1eedce8a7b73b6235"
+        }
+      }
+    },
+    {
+      "id": "164454f14e725e30763e1f054b61c4e784b079bb2be5a059d9d15eb1820b35da",
+      "kind": "own-words",
+      "url": "https://www.philking.com/?p=550",
+      "date": "2016-03-28",
+      "date_precision": "day",
+      "passage": "Our legislation affirmed a municipality’s authority to regulate aboveground activity, including fire and emergency response, traffic, lights, noise, and reasonable setbacks.",
+      "note": "Their interview answer on their Senate site (Heartland Institute Q&A), as state representative, about city rules on drilling.",
+      "subjects": [
+        "setbacks",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1d789876c73de54fc4c924e9d4e47282932a4c6875e99be1eedce8a7b73b6235",
+          "sha256": "1d789876c73de54fc4c924e9d4e47282932a4c6875e99be1eedce8a7b73b6235"
+        }
+      }
+    },
+    {
+      "id": "8dc4d3c33e61201cab9355c9aa80f2a92e3e033a76665c64b53e477dfeac2ec0",
+      "kind": "own-words",
+      "url": "https://www.philking.com/category/news/",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "passage": "Books containing pornography and other offensive material have been found in many public school libraries. Many other books have been found to be simply adult material not suitable for children. Parents know their children best and should have the opportunity to determine whether a book’s content is appropriate for their child’s age, maturity and family values.",
+      "note": "Newsletter on King's own site (philking.com), as state senator, about school library books and parents' say.",
+      "subjects": [
+        "school library books",
+        "parental choice",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-24T06:51:23.150Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bb1765546381df606af8a99a9b4e7e3818b75eade59c1e856d9d0cc801eab501",
+      "kind": "own-words",
+      "url": "https://www.philking.com/about/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stopped the sexualization of Texas children by ensuring sexually explicit books aren’t in school libraries, outlawing digital child sexual abuse material, and ensuring public school employees will be held accountable for sexual misconduct with students.",
+      "note": "Record list on the 'Meet Phil' page of King's own site (philking.com), as state senator, about sexually explicit books in school libraries.",
+      "subjects": [
+        "school library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:39.465Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -983,6 +2090,77 @@
       "found": 6,
       "at": "2026-10-30T20:55:26.094Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phil King\" Texas state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://capitol.texas.gov/tlodocs/871/billtext/pdf/HB00241I.PDF",
+        "opened by script: http://capitol.texas.gov/tlodocs/872/billtext/pdf/HB00026I.PDF",
+        "opened by script: http://capitol.texas.gov/tlodocs/873/billtext/pdf/HB00017I.PDF"
+      ],
+      "found": 3,
+      "at": "2026-12-24T04:20:28.007Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 12 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 8 passages kept"
+      ],
+      "found": 8,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil King\" Texas state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phil King\" Texas state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

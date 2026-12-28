@@ -556,6 +556,326 @@
           "sha256": "b5bb9f9a63219fbc6e9dc562d20cd2ec6e872b30f5d10077e613f530f9d3ff97"
         }
       }
+    },
+    {
+      "id": "5f6806c62c365d7ce900c6e71bb971c9e47d1059c69ed5a94449558260df76ab",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "nay",
+      "motion": "Third Reading RCS# 275",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY House, Third Reading RCS# 275, 2023-03-15: nay (tally 80–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "f3d9a0913e3ac692bffc65c9dd8ea8355be0fb94b58aae4159f377f1557012da",
+      "kind": "record",
+      "url": "https://legiscan.com/KY/bill/HB923/2026",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-923-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Sponsored Kentucky House Bill 923 (2026). The county clerk must confirm each new applicant's citizenship with the Social Security Administration, and registers the applicant if that check verifies citizenship. A government record showing citizenship becomes a condition of registering. The bill says: \"Verify with the United States Social Security Administration that the applicant is a citizen of the United States ... If the applicant is verified as a United States citizen\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc4b8b672a695920afd97edd86415b7a9d017448c2b90e7d569c03988a3e27fb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 44",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 44, 2025-02-20: nay (tally 76–16); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "33c3b842b9d2ab69809b9bd05e161b2760b983403695c8a95616d682f7baca3e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb85.html",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-85-2024",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 260",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 260, 2024-03-11: nay (tally 75–18); census gate: none.",
+      "subjects": [
+        "lets coal mine shifts with ten or fewer workers have one emergency technician instead of two"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-85-2024.introduced.txt",
+          "sha256": "01fc5fba7ef50608d1f9aca62c37bcae0d507b94b8dc139e82a229ffbcb15a31"
+        }
+      }
+    },
+    {
+      "id": "2c4aa9278149c2415b7ec7377a46bd281e93f991aede05c4fd94b389fc87f754",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 223",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Third Reading RCS# 223, 2023-03-13: nay (tally 78–20); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "c5d2a043dec074b0ef197a2807a6f98163b11bf5387dc13e79e003be34533615",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "House: Veto Override RCS# 345",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Veto Override RCS# 345, 2023-03-29: nay (tally 79–18); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "08c079f7534c71c1d6f1b8b6b36a550c74d316334135bd03ce552f80c7d305f7",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb428.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-428-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-428-2024 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-428-2024/KY-HB-428-2024.introduced.txt",
+          "sha256": "8e45b5975ed6b6fb8385ed01ba61d1729f3d11ff76c50578aaff2432ef6e4bd2"
+        }
+      }
+    },
+    {
+      "id": "b3de4946aa704225f4bb7e911b3368b834e473ecf1fb5a13a5a4a05f69aaa52e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb476.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-476-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-476-2026 (LegiScan sponsor list): AN ACT proposing to create a new section of the Constitution of Kentucky relating to reproductive rights..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-476-2026/KY-HB-476-2026.introduced.txt",
+          "sha256": "51803184e92020003acc9b8d45a7cd66cb3b129289c83d178fb1019079b01f5a"
+        }
+      }
+    },
+    {
+      "id": "e3bcbb2ba789b7454159ad314060c4270abcef87f8bc0fbee6ddc58b33fa868e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/hb518.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-518-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-518-2023 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-518-2023/KY-HB-518-2023.introduced.txt",
+          "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
+        }
+      }
+    },
+    {
+      "id": "a73eccffd688c793244edc62c8b3c550fa016e66b65baad4f4f4119c702290c0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb751.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-751-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-751-2025 (LegiScan sponsor list): AN ACT proposing to create a new section of the Constitution of Kentucky related to reproductive rights..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-751-2025/KY-HB-751-2025.introduced.txt",
+          "sha256": "78be04b8de0d4d3184723a02630a1c444f035610f12a02a3bf324a1002961156"
+        }
+      }
+    },
+    {
+      "id": "8ff7beece4d3a11fa2538ae06b87bc14f583f9e14d64d89e19a4acd7edb25d61",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb759.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-759-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-759-2025 (LegiScan sponsor list): AN ACT relating to abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-759-2025/KY-HB-759-2025.introduced.txt",
+          "sha256": "12efe6d796d3b2a49349d3948d53dbf23597aca25b4196df86664ee5449cbb41"
+        }
+      }
+    },
+    {
+      "id": "cd754dff0ec3086a296da2a035cf9526e6bffd60a7483b4800c7f43a0fe2d1cb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hr57/vote_history.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Kentucky House Resolution 57 (2024), which urged the governor of Kentucky to express support for Texas in its efforts \"to secure the southern border\"",
+      "note": "ACT: voted No in the House on Kentucky House Resolution 57 (2024), 77 to 17. The text (https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hr57/orig_bill.pdf): \"strongly urges Governor Andy Beshear to express support for Governor Greg Abbott and the State of Texas in their efforts to secure the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -572,6 +892,76 @@
       "found": 3,
       "at": "2026-11-11T21:12:46.606Z",
       "by": "identity-ky-2026-11-11"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Daniel Grossberg\" Kentucky state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Daniel Grossberg Representative Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:54:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daniel Grossberg\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Daniel Grossberg\" Kentucky state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

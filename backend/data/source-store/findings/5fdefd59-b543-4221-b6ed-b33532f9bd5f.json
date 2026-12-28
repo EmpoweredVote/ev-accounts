@@ -309,6 +309,224 @@
         "fetched_at": "2026-10-29T23:15:37.091Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3752d61929fee8dc005b8ee56cd7078497139d8c3488f5669b32dfc8664950ed",
+      "kind": "record",
+      "url": "https://malegislature.gov/RollCall/194/HouseRollCall174.pdf",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5500-AMDT-1587-2026",
+      "act": "nay",
+      "motion": "H. 5500 (FY2027 budget), on adoption of amendment #1587, An Act relative to identification to vote (Lombardo), recorded for 'Mr. Speaker'",
+      "note": "Roll call No. 174 lists 'Mr. Speaker' (the Speaker of the House, Ronald Mariano) as N. The amendment would require a valid government-issued photo ID to receive a ballot at the polls, and would have the Secretary of the Commonwealth provide a free photo ID card to any registered voter without one who signs an affidavit. It was rejected 27 yeas to 131 nays. Amendment text: https://malegislature.gov/Bills/GetAmendmentContent/194/H5500/1587/House/Content ; report: https://recorder.com/2026/05/08/beacon-hill-roll-call-april-27-to-may-1-2026/ (a No vote is against requiring voters to present an ID).",
+      "subjects": [
+        "voter ID at the polls",
+        "free state photo ID for voting",
+        "sworn affidavit for free ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T11:49:38.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "953941d60668bda6f0f918b7d3eca2684999f8ca5f56a5ac23f18cc3f26df3be",
+      "kind": "record",
+      "url": "https://malegislature.gov/RollCall/194/HouseRollCall42.pdf",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-4000-AMDT-409-2025",
+      "act": "nay",
+      "motion": "H. 4000 (FY2026 budget), on adoption of amendment #409, An Act relative to identification to vote (Lombardo), recorded for 'Mr. Speaker'",
+      "note": "Roll call No. 42 lists 'Mr. Speaker' (Ronald Mariano) as N. Amendment #409 to H4000 has the same opening text as the 2026 amendment, rewriting G.L. c. 54 s. 76 on voter check-in at the polls to require photo identification. It was rejected 25 yeas to 131 nays. Amendment text: https://malegislature.gov/Bills/GetAmendmentContent/194/H4000/409/House/Content",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T11:49:38.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3e4d75c93f12c8d2839e4d6c2da9fc1a8e456a3e8c59e7342ae867623974cb0",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/boston/news/ronald-mariano-elected-speaker-of-massachusetts-house/",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "\"President-elect Joe Biden has said that his presidency will be focused on 'building back better.' Well I say, 'Look to Massachusetts, Mr. President!'\"",
+      "note": "From the first speech after the vote for Speaker of the Massachusetts House, quoted by a news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.326Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9a2f80723e4f2b544dddb31132b3fd51b8b3f033c3ff88b13439381c699d618a",
+          "sha256": "9a2f80723e4f2b544dddb31132b3fd51b8b3f033c3ff88b13439381c699d618a"
+        }
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6ca386a27050c3b4f4f6fd839d9af5cfe5389f432a1326f9f1352d1e346d3bf",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1476",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "This legislation is about ensuring that in Massachusetts, reproductive health care decisions are made exclusively by the patient and her doctor",
+      "note": "Quoted by name in the press release of the Massachusetts Legislature on the law that ended the 24-week limit (H.5595).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T01:47:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0f643c10cc6942f208b40a16c3c013267f17d35dabb3f516177b66b77af4bed3",
+          "sha256": "0f643c10cc6942f208b40a16c3c013267f17d35dabb3f516177b66b77af4bed3"
+        }
+      }
+    },
+    {
+      "id": "2399b6ffc2db01ad198cea97c4353474a06f5fdce792649ed0d5e01e016fba8a",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1476",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "These reforms will ensure that Massachusetts remains steadfast in our commitment to protecting a woman’s right to choose.",
+      "note": "Quoted by name in the press release of the Massachusetts Legislature on the law that ended the 24-week limit (H.5595).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T01:47:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0f643c10cc6942f208b40a16c3c013267f17d35dabb3f516177b66b77af4bed3",
+          "sha256": "0f643c10cc6942f208b40a16c3c013267f17d35dabb3f516177b66b77af4bed3"
+        }
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -386,6 +604,161 @@
       "found": 5,
       "at": "2026-11-01T01:42:41.538Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Massachusetts voter ID ballot question 2026 legislators statement",
+        "search: Massachusetts state representative candidate questionnaire voter ID Vote411",
+        "search: Massachusetts Legislature Election Laws Committee hearing voter ID bill testimony",
+        "search: Massachusetts state senator SAVE Act proof of citizenship statement Spilka OR Finegold OR Edwards",
+        "search: Massachusetts Republican legislators voter ID Tarr Ayers Tarsky Kilcoyne Donaghue",
+        "search: Massachusetts House Speaker Mariano voter ID comments",
+        "search: Massachusetts voter ID initiative petition 2026 Republicans signatures legislators",
+        "search: Massachusetts mail-in voting ID number Legislature VOTES Act Galvin legislators",
+        "search: Massachusetts House debate amendment voter ID roll call Republicans",
+        "search: Massachusetts lawmakers SAVE America Act oppose state legislators letter",
+        "search: Massachusetts candidate debate voter ID photo ID polls state senate race",
+        "search: Massachusetts League of Women Voters voter guide state representative voter ID answer",
+        "search: Ternullo condemns Michael Day vote against voter ID amendment 1587",
+        "search: Massachusetts politicians decry SAVE America Act voter ID February 2026",
+        "search: Jeff Roy Franklin Observer debate in print voter ID Question",
+        "search: House rejects voter ID amendment Lombardo budget 27-131 State House News",
+        "search: voter ID Massachusetts state rep op-ed OR newsletter OR my position Democrat representative",
+        "search: GOP push to require voter ID fizzles out Massachusetts",
+        "search: Massachusetts Senate budget amendment voter ID Senate vote Dooner OR Cronin OR Rodrigues OR Moore",
+        "search: Massachusetts Republican candidate state rep 2024 campaign website election integrity voter ID Question 5",
+        "search: Massachusetts voter ID ballot question 2026 legislators say",
+        "search: Massachusetts Joint Committee on Election Laws hearing voter ID bill testimony",
+        "search: Massachusetts House debate voter ID amendment Mariano Michlewitz",
+        "search: Massachusetts SAVE Act proof of citizenship Galvin Spilka Mariano statement",
+        "search: Massachusetts Senate Republicans voter ID Tarr Tarsky Dooner bill",
+        "search: Massachusetts voter ID initiative petition 2026 ballot Legislature Democrats respond",
+        "search: Massachusetts mail-in ballot ID number bill legislators",
+        "search: State House News Service voter ID Massachusetts Republicans amendment rejected",
+        "search: malegislature.gov voter identification bill H. S. photo ID polls",
+        "search: Massachusetts lawmakers SAVE America Act oppose Trump executive order elections citizenship",
+        "search: Massachusetts voter ID Question 2026 Keenan Cronin Rodrigues Michlewitz op-ed",
+        "search: Massachusetts voter ID poll lawmakers Ayers Cahill Ouellette Hamilton Reid",
+        "search: Massachusetts House rejects photo ID amendment FY2027 budget Lombardo Thurber",
+        "search: Massachusetts politicians decry SAVE America Act voter ID Boston Globe February 2026",
+        "search: GOP push to require voter ID fizzles out Massachusetts signatures",
+        "search: Massachusetts Senate budget amendment voter ID Fattman Dooner rejected roll call",
+        "search: Massachusetts House Democrats voter ID ballot question 2026 statement Mariano",
+        "search: Massachusetts legislators SAVE Act letter oppose state legislators sign",
+        "search: Massachusetts Republican legislators voter ID bill Tarr Ayers Cahill press release",
+        "search: Massachusetts voter ID ballot question 2026 Spilka Mariano op-ed",
+        "search: Massachusetts Senate Democrats statement Trump executive order elections proof of citizenship mail ballots",
+        "search: Massachusetts lawmakers testimony voter ID hearing Joint Committee on Election Laws",
+        "search: Massachusetts state representative op-ed voter ID photo ID polls",
+        "search: Massachusetts Senate Republican Caucus voter ID initiative petition legislature",
+        "search: Massachusetts Galvin SAVE Act voter rolls DOJ lawsuit legislators statement",
+        "search: Massachusetts legislators amicus brief mail ballot ID proof of citizenship executive order",
+        "search: Massachusetts voter ID question November 2026 ballot lawmakers quoted",
+        "search: Massachusetts state senator newsletter voter ID SAVE America Act",
+        "search: Massachusetts politicians decry SAVE America Act voter ID boston.com",
+        "search: Massachusetts House Republican Leader Brad Jones voter ID OR Andrew Tarr voter ID",
+        "search: Massachusetts legislature Election Laws committee voter ID hearing July 2025 Republicans testify Cataldo Cronin",
+        "search: Massachusetts lawmakers react Trump executive order mail-in voting state Rep Sen statement Election Laws",
+        "search: Massachusetts Democratic lawmakers letter Congress delegation SAVE Act state legislators",
+        "https://recorder.com/2026/05/08/beacon-hill-roll-call-april-27-to-may-1-2026/",
+        "https://recorder.com/2025/05/09/beacon-hill-roll-call-april-28-to-may-2-2025-61082890/?nb=1",
+        "https://gazettenet.com/2022/02/03/beacon-hill-roll-call-jan-24-to-jan-28-2022-44905014/",
+        "https://malegislature.gov/RollCall/194/HouseRollCall108.pdf",
+        "https://malegislature.gov/RollCall/194/HouseRollCall53.pdf",
+        "https://malegislature.gov/Journal/House/194/2026/RollCalls",
+        "https://malegislature.gov/Journal/House/194/2025/RollCalls",
+        "https://www.boston.com/news/politics/2026/02/20/readers-support-voter-id-save-america-act/",
+        "https://malegislature.gov/Bills/194/H802",
+        "https://malegislature.gov/Bills/194/H833",
+        "https://www.yahoo.com/now/gop-push-require-voter-id-122300580.html",
+        "https://commonwealthbeacon.org/politics/same-day-voter-registration-could-be-sticking-point/",
+        "https://commonwealthbeacon.org/newsletter/often-at-odds-mariano-and-spilka-united-by-ballot-question-frustration/",
+        "https://www.wgbh.org/news/politics/2025-11-26/voting-reforms-rent-control-among-ballot-initiatives-poised-to-move-on-to-mass-legislature",
+        "https://willbrownsberger.com/voting-rights-in-massachusetts/",
+        "https://malegislature.gov/Bills/GetAmendmentContent/194/H5500/1587/House/Content",
+        "https://fallriverreporter.com/?p=107482",
+        "https://malegislature.gov/RollCall/194/HouseRollCall158.pdf",
+        "https://malegislature.gov/Bills/GetAmendmentContent/192/H4000/294/House/Content",
+        "https://malegislature.gov/Journal/House/192/hj01272022.pdf",
+        "https://commonwealthbeacon.org/politics/house-stands-firm-against-same-day-voter-registration/",
+        "https://whdh.com/news/massachusetts-house-debates-voting-rights-legislation/",
+        "https://www.wgbh.org/news/politics/2022/01/26/same-day-voter-registration-left-out-of-house-election-bill",
+        "https://malegislature.gov/Journal/House/194/hj02112026.pdf",
+        "https://bdc2020-php8.o0bc.com/news/politics/2026/02/13/massachusetts-politicians-decry-save-america-act-voter-id",
+        "https://patch.com/massachusetts/across-ma/trump-signs-order-changing-election-rules-what-means-ma",
+        "https://www.wbur.org/news/2023/12/07/mass-voter-id-ballot-question-2024-signatures-newsletter",
+        "https://www.wgbh.org/news/politics/2021-07-06/ballot-campaign-taking-shape-for-voter-id-proposal",
+        "https://www.cbsnews.com/boston/news/proposed-2026-ballot-questions-massachusetts-voter-id-mbta",
+        "https://www.yahoo.com/news/articles/thousands-mass-voters-could-turned-094039467.html",
+        "https://www.bostonglobe.com/2026/07/10/opinion/ballot-questions-voters-massachusetts-fraud/",
+        "https://www.wbur.org/news/2026/10/28/massachusetts-ballot-questions-beacon-hill-voters-legislature",
+        "https://www.democracydocket.com/?p=32546"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ronald Mariano\" Massachusetts state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.cbsnews.com/boston/news/ronald-mariano-elected-speaker-of-massachusetts-house/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:48:55.326Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ronald Mariano\" Massachusetts state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ronald Mariano\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

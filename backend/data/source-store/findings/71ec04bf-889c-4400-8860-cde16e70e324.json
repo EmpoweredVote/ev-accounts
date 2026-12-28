@@ -1464,7 +1464,340 @@
           "sha256": "5a35802d555af790cdf52cc7c87685b11a8b60fff3d3269d5eaa552f5db12c95"
         }
       }
+    },
+    {
+      "id": "06a4cf82ca99c2133490ef8e1e5a264e7c2125abff486191e0feb0d623760ffe",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HR&billnumber=168&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-168-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-HR-168-2024 (introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor): HR 168 (2024 Hawaii Regular Session): URGING THE DEPARTMENT OF EDUCATION TO ENSURE THAT SCHOOL LIBRARIES AND SCHOOL LIBRARY MEDIA CENTERS ARE STAFFED WITH LICENSED SCHOOL LIBRARIANS AND LICENSED SCHOOL LIBRARY MEDIA SPECIALISTS.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/HI-HR168-2024",
+          "sha256": "3eba88ed718258d0ab650d08bb79010735982363c14e01ca139961f1df81aa13"
+        }
+      }
+    },
+    {
+      "id": "36a6763b89d53e1747df4fa4aca92e7aab485f7fef05cc0e0fa7e16f741ac56b",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HCR&billnumber=188&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-188-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-HCR-188-2024 (introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor): HCR 188 (2024 Hawaii Regular Session): URGING THE DEPARTMENT OF EDUCATION TO ENSURE THAT SCHOOL LIBRARIES AND SCHOOL LIBRARY MEDIA CENTERS ARE STAFFED WITH LICENSED SCHOOL LIBRARIANS AND LICENSED SCHOOL LIBRARY MEDIA SPECIALISTS.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/HI-HCR188-2024",
+          "sha256": "6bf2272aaf359b7e196e8e3c16838995a4a861dfc7d58c9ff3edc1223329b1f6"
+        }
+      }
+    },
+    {
+      "id": "95ffc58c7fb99336b7d6d3f8b4a7ffab33f24cf1e05cc42b2bc07c5f91d115fd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30ebd0feb61ba2dce1a17d00e4fe4d006232d7c7650d55b0f9794060c31f9f49",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ffc649dd75dbe2802e1cc6c0fb3990e263feb0dca52462891618476972b55fcf",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-24: yea (tally 42–8); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3777c4d35dfb44c680d6bc86ccc68e31a4b2063688f4d6857e5b978f06ebbcdc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-6-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c33ab1bacd186963a10e7ded9e2ff4e9efc538124d9e75153f823df367a47b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-5-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.612Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Hawaii voter ID legislators testimony SAVE Act",
+        "search: Vote411 Hawaii candidate questionnaire voter ID",
+        "search: Hawaii Civil Beat candidate survey photo ID polls legislature",
+        "search: Bob McDermott voter ID Hawaii bill",
+        "search: Hawaii Republican legislators SAVE America Act proof of citizenship statement",
+        "search: Hawaii vote by mail signature verification ID number Chris Lee Michael Lee Elefante statement",
+        "search: Brenton Awa voter ID election integrity Hawaii",
+        "search: Hawaii Tribune-Herald candidate questionnaire voter ID 2024",
+        "search: Hawaii Public Radio legislature election bill voter registration proof citizenship Trump executive order",
+        "search: Samantha DeCorte Diamond Garcia Elefante election integrity voter ID Hawaii",
+        "search: Hawaii lawmakers react Trump mail ballots voter ID order Hawaii all-mail elections",
+        "search: Hawaii Office of Elections voter ID legislature hearing measure testimony capitol.hawaii.gov",
+        "search: Jarrett Keohokalole SAVE America Act Ed Case primary voter ID attestation",
+        "search: HB2132 2026 Hawaii proof of citizenship voter registration introducers",
+        "search: Hawaii state senator OR representative voter ID Republican caucus statement mail-in voting 2026 Civil Beat",
+        "search: Civil Beat candidate Q&A state house Republican voter ID Hawaii 2026",
+        "search: Hawaii legislators letter Trump executive order elections citizenship mail ballots lawmakers sign",
+        "search: Hawaii legislature voter ID bill testimony senator representative",
+        "search: Hawaii SAVE Act proof of citizenship Hawaii lawmakers react",
+        "search: Hawaii mail ballot ID bill Bob McDermott voter ID",
+        "search: Hawaii Civil Beat voter ID legislators SAVE America Act mail voting",
+        "search: Brenton Awa voter ID bill Hawaii Senate",
+        "search: Diamond Garcia OR Elijah Pierick OR Kanani Souza voter ID Hawaii House bill",
+        "search: Hawaii Office of Elections Scott Nago voter ID legislature hearing Chris Lee Jarrett Keohokalole",
+        "search: capitol.hawaii.gov measure voter identification polling place photo ID HB SB",
+        "search: Hawaii Tribune-Herald OR Star-Advertiser voter ID Hawaii vote by mail lawmaker says",
+        "search: Hawaii Republican caucus voter ID citizenship proof legislation DeCorte Awa McDermott",
+        "search: Hawaii Public Radio Executive order Trump elections voter ID Hawaii legislators Tarnas Lee",
+        "search: Hawaii legislature proof of citizenship voter registration bill Hawaii noncitizen voting",
+        "search: Hawaii lawmakers say voting by mail is here to stay Elections Commission in-person voting legislators",
+        "search: Keohokalole Case spar over voting security SAVE America Act Garcia",
+        "search: Hawaii Capitol briefing election process Tarnas Nago Star-Advertiser lawmakers USPS ballots",
+        "search: Hawaii SB2239 automatic voter registration citizenship House floor debate Shimizu Hashem Garcia testimony",
+        "search: Hawaii legislators SAVE Act proof of citizenship voting statement",
+        "search: Hawaii voter ID bill legislature testimony photo ID polls",
+        "search: Hawaii Republican caucus voter ID press release",
+        "search: Hawaii Senator Brenton Awa voter ID",
+        "search: Bob McDermott voter ID citizenship elections Hawaii",
+        "search: Hawaii Democrats SAVE America Act vote by mail ID op-ed",
+        "search: Hawaii Civil Beat voter ID mail ballot legislators say",
+        "search: Hawaii Trump executive order elections citizenship proof Hawaii lawmakers react",
+        "search: capitol.hawaii.gov voter identification bill photo ID polling place",
+        "search: Hawaii Senator Chris Lee OR Mike Gabbard OR Samantha DeCorte election integrity ID",
+        "search: Hawaii state legislators letter Congress SAVE Act oppose voters disenfranchise",
+        "search: Hawaii Rep Diamond Garcia OR Elefante OR Kim Coco Iwamoto voter ID election",
+        "search: HB1761 Hawaii House Minority Caucus election reform voter ID 2026",
+        "search: Jarrett Keohokalole SAVE America Act Congress campaign statement",
+        "search: Hawaii lawmakers voting by mail here to stay Elections Commission legislators quoted",
+        "search: Hawaii HB322 SB2239 documentary proof of citizenship voter registration bill sponsor",
+        "search: Hawaii House Republicans Garcia Iwamoto election integrity bills press conference",
+        "search: Hawaii officials defend local election security legislators mail voting July 2026",
+        "search: Hawaii Senate Republican Awa DeCorte resolution voter ID mail-in ballots election",
+        "search: Hawaii state senator candidate questionnaire voter ID photo ID 2026 voter guide"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scot Matayoshi\" Hawaii state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.612Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scot Matayoshi\" Hawaii state representative campaign website issues abortion life reproductive rights; \"Scot Matayoshi\" Hawaii state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Scot Matayoshi\" Hawaii state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scot Matayoshi\" Hawaii state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scot Matayoshi\" Hawaii state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

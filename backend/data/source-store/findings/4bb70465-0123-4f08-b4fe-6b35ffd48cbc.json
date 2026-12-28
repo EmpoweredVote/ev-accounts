@@ -179,7 +179,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:58:32.768Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3d1079d969e2d736e011e3738d87b5822c47e5b6876b65c2d0b102a83e934fca",
+          "sha256": "3d1079d969e2d736e011e3738d87b5822c47e5b6876b65c2d0b102a83e934fca"
+        }
       }
     },
     {
@@ -199,7 +203,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:58:32.768Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3d1079d969e2d736e011e3738d87b5822c47e5b6876b65c2d0b102a83e934fca",
+          "sha256": "3d1079d969e2d736e011e3738d87b5822c47e5b6876b65c2d0b102a83e934fca"
+        }
       }
     },
     {
@@ -338,6 +346,308 @@
           "sha256": "abc26212fcdd2ced433b042efb2f17e7287787752032e5f4e6f1cba78f99f4e2"
         }
       }
+    },
+    {
+      "id": "9c805c38736c99a78d59ab45fce0f58b39f2eaabff1124c6d5e7332903dceba3",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "nay",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "10f22d2cdee9b2ce5d7e6f9ed97467c6f9092274d0a0d2e8cb12dd097aece424",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/sb926",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-926-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-10-03, sponsor list on file",
+      "note": "co sponsor of PA-SB-926-2023 (introduced 2023-10-03, sponsor list on file): SB 926 (2023-2024 Pennsylvania Regular Session): Providing for State aid requirement for libraries relating to book removal and for prohibited removal of instructional materials and voluntary inquiry materials in public school entities.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. PN1131); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-926-2023.txt",
+          "sha256": "be6dcddcfecb29f87cd9e481cf544b1a498e55d0e63e01fd7c66973dff0e9dfe"
+        }
+      }
+    },
+    {
+      "id": "1accd3b21957868b829a765444efab608b99aa5f72b6367e727f11f52ac15550",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163603/20201211152108731_Senate%20D%20Caucus%20Amicus%2012.11.20%20final_Texas%20v.%20Pennsylvania%20et%20al.pdf",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "Now, at the last possible moment, comes the State of Texas with a claim that outstrips the usual and customary false bravado of that state—to wit—undoing the lawful election and certification of the vote of four states of this Union— Pennsylvania, Georgia, Michigan and Wisconsin.",
+      "act": "signed",
+      "motion": "Signed: Motion and Amicus Brief of Members of the Caucus of the Senate of Pennsylvania in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-11; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.248Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e53732dc69ef8b3e57715e244ac3fc6bd6c2ba835864cdd8e4667ffe9f119af4",
+          "sha256": "e53732dc69ef8b3e57715e244ac3fc6bd6c2ba835864cdd8e4667ffe9f119af4"
+        }
+      }
+    },
+    {
+      "id": "7cfb6b8b2a29772acf29fbe03e8be5fae582c77e5db490af6b978c7a4f6bfd58",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB442/2025",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-442-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4eb631fb45c517f844645423bfa70454a8770753f6ca5ddf3c8cede860d31044",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB953/2023",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f311cfad9a83d12e74b1ea3aaf15ba4dc0cc64246f24ff642bb2f986c188bd45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb837",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-837-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-837-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-SB-837-2025/PA-SB-837-2025.introduced.txt",
+          "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
+        }
+      }
+    },
+    {
+      "id": "a4a74b37c2f2f9ee43da0ffafbf61cd6c084e28bb7d00e7323dbba23bda0f50b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=650",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-650-2021 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-650-2021.introduced.txt",
+          "sha256": "de4840dfe4fbc5b28370a629e2da39df02d1c2727cc745061ee866a48a45d068"
+        }
+      }
+    },
+    {
+      "id": "ab2a0cc8c4a78c8455de96a4c10086b32e980a0000cb2fd113bd0dcbc8a67e3e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=581",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-581-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-581-2023 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-581-2023.introduced.txt",
+          "sha256": "d129d41ccd9a49adf399b4870a2c1c3d8f7849d962672a58198c918d1fd4fe12"
+        }
+      }
+    },
+    {
+      "id": "0b264fdf519e1df6fc256ac85003a83364758f8bb0091a0fe34d384c7df105d8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1083",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1083-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1083-2025 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:51:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1083-2025.introduced.txt",
+          "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
+        }
+      }
+    },
+    {
+      "id": "d3209817331c45655b0b83ad264d8d89fd7a408ceee0eeeca5e79bb4e92fad8b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1358",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1358-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1358-2025 (LegiScan sponsor list): Further providing for drilling permits..",
+      "subjects": [
+        "Moves permits for deep Utica shale wells out of the Conservation Law's own permit subsections and into the regular well permit process"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:53:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1358-2025.introduced.txt",
+          "sha256": "b06c4b4745b10f821809d01dcba5b91ed5b2f882407a03f1cec97d0d8ebb45c4"
+        }
+      }
+    },
+    {
+      "id": "ec04e1a4d6a5b6c90487c3b3eb075fbb19bd50d073eab3e085e545a3b6e13728",
+      "kind": "record",
+      "url": "https://www.palegis.us/senate/roll-calls/summary?sessYr=2023&sessInd=0&rcNum=390",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Pennsylvania Senate Resolution 234 (2024), which urged the President \"to secure our border\" and encouraged the governor to support the actions of the governor of Texas",
+      "note": "ACT: voted No in the Senate on Pennsylvania Senate Resolution 234 (2024), 28 to 21. The text (https://www.palegis.us/legislation/bills/text/PDF/2023/0/SR0234/PN1354): \"urge the President of the United States to secure our border and provide the needed policies and resources to protect American citizens and communities throughout this country from the effects of illegal immigration […] encourage Governor Josh Shapiro to join with dozens of governors from across the country in support of Texas Governor Greg Abbott's actions to protect our citizens […] suspended new enrollments in Migrant Protection Protocols policy, also known as the \"remain in Mexico\"\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab4bda7e7726278819d644097ceaa07148417419f84cfbb7b8e05d537d7b4e80",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb910",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-910-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-910-2025 (LegiScan sponsor list): Providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-910-2025.introduced.txt",
+          "sha256": "34d34f6c7f65bdbad836d068fa5cc1258afdcbb919f001eafd19cf07acb314cf"
+        }
+      }
     }
   ],
   "searches": [
@@ -413,6 +723,80 @@
       "found": 4,
       "at": "2026-10-30T20:58:32.768Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.248Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Kane\" Pennsylvania state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Kane\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/john-kane-18315/pa/legislatures/2025/2025-r/legislation/page/22"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Kane\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.wesa.fm/politics-government/2023-09-25/democrats-stop-book-ban-pa-republican-senate (NOT OPENED bars Claude by name)",
+        "blocked: https://qburgh.com/state-senator-moves-to-protect-pa-libraries/ (REFUSED)",
+        "blocked: https://ivoterguide.com/candidate/23611/race/5001/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/23611/race/5001/election/778 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

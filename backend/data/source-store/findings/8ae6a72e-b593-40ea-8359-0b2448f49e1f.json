@@ -1,0 +1,368 @@
+{
+  "politician_id": "8ae6a72e-b593-40ea-8359-0b2448f49e1f",
+  "findings": [
+    {
+      "id": "8ba974f68c00dfeb75ed381376b9a3b3df8b5777fae20f75d43ec714b98f1300",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (23-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0e5fe4258b011bec953a0059ef9ffccc6f793af20ab1bfdf05f143c32cdb0d73",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB143",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-143-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-143-2025, AK House member, named on the official bill page as \"Schwanke\"; date the page shows the name added.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-HB143-A.html",
+          "sha256": "e6e0d774420edf2278d7304004a051b9fa38b4c09e5145e097d43df9f8f83687"
+        }
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "cb25a039c583c1e3c38d7d50dfa093962080557617908e3ae23108a8083356c0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-7-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-7-2025 (Open States sponsor list): Supporting and expressing gratitude to President Donald J. Trump for the Executive Order titled \"Unleashing Alaska's Extraordinary Resource Potential\" and for the president's recognition of the role of the federal government in revitalizing the state's economy, energy production, and resource development..",
+      "subjects": [
+        "Backs restoring cancelled leases and starting more leasing in the Arctic refuge",
+        "Urges federal agencies to carry out the order, including timely permitting and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-7-2025.openstates.txt",
+          "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
+        }
+      }
+    },
+    {
+      "id": "8536e99e6081d6e9ba4811b0516ed38a1d1440c7ea8892fc9154be83d0e4d3ca",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=SB%20%2064&Page=01931#1931",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-AMDT-11-2026",
+      "act": "yea",
+      "motion": "House amendment 11, roll call",
+      "note": "Voted Yes (18-21, not adopted).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/21-ak-journal-h2.txt",
+          "sha256": "d00567f3aeb1d32def039730abb61d120a558867b5e640155c61b04b31236ed1"
+        }
+      }
+    },
+    {
+      "id": "b3fa08b9447f82d7687b6bb9beeaf59c260beb0c0983ffa353cfa5f06017eab6",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/rebecca-schwanke/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72a471d285ebaf42df6819abe0d636f138fec22defa7e0696289d4c60332a362",
+          "sha256": "72a471d285ebaf42df6819abe0d636f138fec22defa7e0696289d4c60332a362"
+        }
+      }
+    },
+    {
+      "id": "28e58a3151095a101c60166d013e9982848f5f393388a96ca5b46dd157ae52d7",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/rebecca-schwanke/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72a471d285ebaf42df6819abe0d636f138fec22defa7e0696289d4c60332a362",
+          "sha256": "72a471d285ebaf42df6819abe0d636f138fec22defa7e0696289d4c60332a362"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alaska legislators candidates whether Joe Biden legitimately won 2020 election",
+        "search: Alaska lawmakers letter lawsuit resolution 2020 presidential election result",
+        "search: Alaska voter guide questionnaire legislative candidates 2020 election",
+        "search: Rebecca Schwanke Alaska \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rebecca Schwanke Alaska \"January 6\" OR \"electoral votes\" OR certified statement",
+        "search: Rebecca Schwanke Alaska legislature candidate questionnaire OR interview OR debate \"2020 election\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:16:35.624Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://alaskapublic.org/news/politics/alaska-legislature/2026-05-04/veto-override-vote-on-elections-bill-fails-as-two-southeast-alaska-lawmakers-flip",
+        "https://alaskabeacon.com/2026/05/04/alaska-legislature-declines-to-override-gov-dunleavys-veto-of-bipartisan-election-bill/",
+        "https://www.adn.com/politics/alaska-legislature/2026/05/04/alaska-lawmakers-fall-2-votes-short-of-overriding-dunleavys-veto-of-election-bill/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rebecca Schwanke\" Alaska state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rebecca Schwanke\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rebecca Schwanke\" Alaska state representative campaign website issues abortion life reproductive rights; \"Rebecca Schwanke\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Rebecca Schwanke\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 3 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rebecca Schwanke\" Alaska state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Rebecca Schwanke Alaska state representative campaign website issues abortion; Rebecca Schwanke Alaska candidate questionnaire forum abortion Roe v. Wade; What has state representative Rebecca Schwanke of Alaska said about abortion?); 20 pages listed or crawled, 8 opened, 9 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rebecca Schwanke\" Alaska state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82464/race/34150/election/1493 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82464/race/27480/election/1416 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82464/race/15051/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82464/race/15051/election/1255 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

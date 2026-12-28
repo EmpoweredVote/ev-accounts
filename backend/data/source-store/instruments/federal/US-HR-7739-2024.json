@@ -1,0 +1,113 @@
+{
+  "id": "US-HR-7739-2024",
+  "scope": "federal",
+  "title": "HR 7739 (118th Congress): Remain in Canada Act of 2024",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/7739",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr7739ih/xml/BILLS-118hr7739ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Remain in Canada Act of 2024 .\n2.\nImplementation of MPP at the northern border\nThe Secretary of Homeland Security shall, as of the date of enactment of this Act, begin implementation of the Migrant Protection Protocols in accordance with the memorandum of Secretary of Homeland Security Nielsen entitled Policy Guidance for Implementation of the Migrant Protection Protocols , dated January 25, 2019, except that such protocols shall be implemented with regard to the border between the United States and Canada.",
+  "sponsors": [
+    {
+      "name": "Brian Babin",
+      "politician_id": "c4ad307f-b38a-409c-8190-8dedad609d88",
+      "role": "prime",
+      "version": "introduced 2024-03-20"
+    },
+    {
+      "name": "Mary E. Miller",
+      "politician_id": "73816ba4-4235-400c-a0a1-00c67b762687",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Andy Biggs",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Andrew Ogles",
+      "politician_id": "1bc25880-660c-4254-b13d-729263e0d9e2",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Bill Posey",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Keith Self",
+      "politician_id": "65013b5e-faf5-458a-abc7-24cd61e32bdb",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Jim Baird",
+      "politician_id": "6b2cfe00-2c5a-47bf-a1ae-59a0a3ca8452",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Ben Cline",
+      "politician_id": "e4deeac3-b172-473d-9696-a07d874f4795",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Thomas P. Tiffany",
+      "politician_id": "a8f96324-50ac-4fa1-b57b-47a998306fe8",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Glenn Grothman",
+      "politician_id": "b1b79d5e-4e85-4348-ac57-65506c2dec60",
+      "role": "co",
+      "version": "cosponsor 2024-03-20"
+    },
+    {
+      "name": "Dan Bishop",
+      "role": "co",
+      "version": "cosponsor 2024-04-02"
+    },
+    {
+      "name": "Bob Good",
+      "role": "co",
+      "version": "cosponsor 2024-04-02"
+    },
+    {
+      "name": "Ralph Norman",
+      "politician_id": "1d7c7221-54de-4b0d-92df-6c4290fe39e1",
+      "role": "co",
+      "version": "cosponsor 2024-05-15"
+    },
+    {
+      "name": "Daniel Meuser",
+      "politician_id": "345511a8-3f1a-40a7-96a6-b87d6ec011b1",
+      "role": "co",
+      "version": "cosponsor 2024-05-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:18.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7739ih.xml",
+      "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
+    }
+  }
+}

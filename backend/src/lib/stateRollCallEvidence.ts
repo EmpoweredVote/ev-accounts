@@ -1648,8 +1648,8 @@ function readKansas(bodies: string[], r: KsVoteRef): KsVoteRecord | { refused: s
     const sub = [...html.matchAll(/<p class="list-hero-sub">([^<]*)<\/p>/g)];
     if (sub.length !== 1) return fail('the page prints no one question');
     question = htmlText(sub[0][1]).replace(/;$/, '');
-    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
-    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
     if (crumbs.length !== 1 || hero.length !== 1 || crumbs[0][1] !== r.prefix || hero[0][1] !== r.prefix || crumbs[0][2] !== hero[0][2]) return fail('the page does not name one bill of this session');
     const b = ksBill(crumbs[0][2]);
     if (!b || ksBill(crumbs[0][3]) !== b || ksBill(hero[0][3]) !== b) return fail(`a bill the reader cannot read: ${crumbs[0][2]}`);
@@ -2305,8 +2305,10 @@ function readNorthDakota(bodies: string[], r: NdVoteRef): NdVoteRecord | { refus
       if (labels[v].length !== want[v]) return fail(`the ${v} group lists ${labels[v].length} members and the question prints ${want[v]}`);
     }
     // the line after the last group: "Engrossed HB 1017 passed.", "HB 1326 failed.", "HCR 3021 was declared adopted ..."
+    // over a veto: "The Senate overrode the Governor's veto of SB 2360, as enrolled." (2023), "... sustained ..." (2025)
     const named = [...end.matchAll(/\b([HS][A-Z]{1,3}) (\d{4})\b/g)].map((x) => `${x[1]} ${Number(x[2])}`);
-    if (named.length !== 1 || named[0] !== bill || !/\b(passed|failed|adopted|lost)\b/.test(end)) return fail(`the roll call does not end on the bill's result: ${end}`);
+    const result = /over the Governor's veto$/i.test(q) ? /\b(?:passed|failed|overrode the Governor's veto of|sustained the Governor's veto of)\b/ : /\b(?:passed|failed|adopted|lost)\b/;
+    if (named.length !== 1 || named[0] !== bill || !result.test(end)) return fail(`the roll call does not end on the bill's result: ${end}`);
     const all = ND_VOTES.flatMap((v) => labels[v]);
     if (all.length > ND_SIZE[r.chamber]) return fail('more members than the chamber has');
     if (new Set(all.map(ndKey)).size !== all.length) return fail('a member is listed twice');

@@ -1,0 +1,85 @@
+{
+  "id": "US-HR-8382-2022",
+  "scope": "federal",
+  "title": "HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+    "https://www.govinfo.gov/content/pkg/BILLS-117hr8382ih/xml/BILLS-117hr8382ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Migrant Protection Protocols Act of 2022 .\n2.\nTreatment of aliens arriving from contiguous territory\nSection 235(b)(2)(C) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b)(2)(C) ) is amended by striking may return and inserting shall return .",
+  "sponsors": [
+    {
+      "name": "Carlos A. Gimenez",
+      "politician_id": "3030383b-2aaf-40fd-9dfb-8867d1d02f99",
+      "role": "prime",
+      "version": "introduced 2022-07-14"
+    },
+    {
+      "name": "Christopher H. Smith",
+      "politician_id": "99022a78-79ea-417c-8a7c-0bc5f773e329",
+      "role": "co",
+      "version": "cosponsor 2022-07-14"
+    },
+    {
+      "name": "Kat Cammack",
+      "politician_id": "c45b3872-ec1d-4758-bf9d-f12a0a5c2a3f",
+      "role": "co",
+      "version": "cosponsor 2022-07-14"
+    },
+    {
+      "name": "Ted Budd",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619",
+      "role": "co",
+      "version": "cosponsor 2022-07-14"
+    },
+    {
+      "name": "John H. Rutherford",
+      "politician_id": "8561df96-52fd-42de-b6ad-e15dfc748c52",
+      "role": "co",
+      "version": "cosponsor 2022-07-14"
+    },
+    {
+      "name": "Madison Cawthorn",
+      "role": "co",
+      "version": "cosponsor 2022-07-14"
+    },
+    {
+      "name": "W. Gregory Steube",
+      "politician_id": "9325e98f-db12-4214-bae0-9898e9438fac",
+      "role": "co",
+      "version": "cosponsor 2022-07-15"
+    },
+    {
+      "name": "John R. Moolenaar",
+      "politician_id": "55432c1f-2d1c-4848-8515-066bd1d3521a",
+      "role": "co",
+      "version": "cosponsor 2022-07-15"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2022-07-21"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:26:25.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+      "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+    }
+  }
+}

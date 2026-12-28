@@ -406,6 +406,176 @@
           "sha256": "340c166fe3fc1891d31da368cc2af33848661f748b1c6757143b7546a3ea5d47"
         }
       }
+    },
+    {
+      "id": "ed2cd48910706a568fcb11570411667f8306d54815a53972092e54a43e5022a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-06-12: nay (tally 16–11); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "34f85726dc0db1d1bd9d66e928ab22e5e0a7977cd8710683004334185326421b",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/1R/bills/SB1567P.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1567-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, printed on the bill",
+      "note": "co sponsor of AZ-SB-1567-2023, printed as \"Marsh\" among the senators on the bill. The only senator of that name in 2023.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8b37bbbd6194bd12200e06a95539e5cf9d31d96451a54b2537cadb74c6a03cd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: yea (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (votes) (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5f3fb9e0fb037e7d0d4f4feb14357e1f67695e6f0ee9abe68cac0b1a48a4c9e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: nay (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (votes) (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "04fb638b2b539b99f6fb317c0f13f463f4cbc092382a36c5d270aedd6ff16e40",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "This bill will not solve the fight against this crisis,",
+      "note": "Senate floor remarks on the border ballot measure that includes state arrest and self-deport provisions. The measure would let the state arrest people who cross the border illegally.",
+      "subjects": [
+        "state border measure"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545",
+          "sha256": "70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545"
+        }
+      }
+    },
+    {
+      "id": "bdb226f2e642ee2be0404c7e6dce7867ff7a63563b18dfcc58289e883ea58108",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "It makes it appear falsely that there’s already a solution to the crisis.",
+      "note": "Senate floor remarks on the border ballot measure, on fentanyl. The measure would let the state arrest people who cross the border illegally.",
+      "subjects": [
+        "state border measure"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545",
+          "sha256": "70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545"
+        }
+      }
+    },
+    {
+      "id": "999a20dc9e75fd54483c6a5e7a9f727e50ccb73629afae158cd3263c27ec3aaa",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/1R/bills/SB1698P.htm",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Senate Bill 1698 (2021), Arizona",
+      "note": "Cosponsor, as a state senator. The bill says: \"Notwithstanding any other law, the single-seat ranked choice voting method may be used in any city, town or county election contest\" with three or more choices.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -446,6 +616,148 @@
       ],
       "found": 0,
       "at": "2026-11-11T04:06:46.045Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christine Marsh\" Arizona state senator campaign website issues abortion life reproductive rights; \"Christine Marsh\" Arizona state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Christine Marsh\" Arizona state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 2 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 16 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Christine Marsh\" Arizona state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/55979/race/9828/election/980"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Christine Marsh\" Arizona state senate official campaign website issues priorities",
+        "search: \"Christine Marsh\" Arizona state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Christine Marsh\" Arizona state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.christineportermarsh.com/priorities",
+        "https://saltriver.aristotle.com/Shared%20Documents/2024PICVotersGuide_PrimaryElectionBooklet_FINAL.pdf",
+        "https://equalityarizona.org/eqaz-2024-voter-guide",
+        "https://ballotpedia.org/Christine_Marsh",
+        "https://www.ballotready.org/people/christine-porter-marsh",
+        "https://bluevoterguide.org/district/AZ/Arizona_State_Senate_District_4/8724/137",
+        "https://christineportermarsh.com",
+        "https://secure.actblue.com/donate/qtrustchristinemarsh",
+        "https://picso101.sci.pitt.edu/CivicWatch/who/2416068848",
+        "https://open.pluralpolicy.com/person/christine-marsh-2irqZjAC2ggdWW5W4g7y28",
+        "https://open.pluralpolicy.com/az/bills/56th-1st-regular/SB1266",
+        "https://adlcc.com/blog/press-release-maga-republicans-still-attack-the-freedom-to-vote-in-the-face-of-voting-rights-act-anniversary",
+        "https://fox10phoenix.com/news/arizona-senate-votes-to-require-id-with-mailed-ballot1",
+        "https://www.fox10phoenix.com/news/senate-oks-several-election-law-changes-but-3-fail1",
+        "https://fastdemocracy.com/bill-search/az/56th-1st-regular/bills/AZB00015662",
+        "https://www.christineportermarsh.com/",
+        "https://www.christineportermarsh.com/meet-christine",
+        "https://www.christineportermarsh.com/about-the-district",
+        "https://www.christineportermarsh.com/copy-of-meet-christine",
+        "https://www.christineportermarsh.com/copy-of-meet-christine-1",
+        "https://www.christineportermarsh.com/news"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Christine Marsh\" Arizona state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 8 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/55979/race/9828/election/1243 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55979/race/9828/election/980 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55979/race/9855/election/794 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.196Z",
       "by": "source-collector"
     }
   ]

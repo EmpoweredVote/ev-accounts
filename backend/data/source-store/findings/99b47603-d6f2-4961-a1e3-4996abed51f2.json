@@ -297,6 +297,219 @@
           "sha256": "02d9105d2e2c7d686f17ed88701084c80f8196b291240043b7423da39dbafa76"
         }
       }
+    },
+    {
+      "id": "020d567737681fca9b2dadf76b7b7acd23e96c48a4fb42176fa109d57c8c7ea1",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: yea (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "978e4a889085c5552a150e17ca359cebe3d6589bef06a660cc9cbe754b81bfab",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "yea",
+      "motion": "Third Reading RCS#473",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#473, 2026-02-11: yea (tally 84–28); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
+    },
+    {
+      "id": "ac213fcd5c9ed51342114009e0840115ffb83d53f013e9d909011a1bcdf25950",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-28, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of FL-H-1539-2025 (introduced 2025-02-28, sponsor list on file, which does not name a lead sponsor): H 1539 (2025 Florida Regular Session): Materials Harmful to Minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "7c23acfd1dfc0d2843fa69c3ad84c7b13cbc3ea99d14d3016f82de88b4091e0b",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2026-01-07, sponsor list on file",
+      "note": "co sponsor of FL-H-1119-2026 (introduced 2026-01-07, sponsor list on file): H 1119 (2026 Florida Regular Session): Materials Harmful to Minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
+    },
+    {
+      "id": "ce9f49b06ef40878c05a945fc2ca939e2b4c558f08b17008c722ecb9ee0e9c6b",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/bill/H0831/2025",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-H-831-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Florida House Bill 831 (2025). New registrants who use a driver license or state ID number must have it checked against state records that show they are a citizen. Most others must show a document such as a passport, birth certificate or naturalization papers before they first vote. The bill says: \"and is classified as that of a United States citizen in ... United states birth certificate, accompanied by an\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0baf878211b06d15f418348116f2311fccb2e861dbb22918923943d5f18fc98",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#101",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL House, House: Third Reading RCS#101, 2025-04-16: yea (tally 116–0); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "d81de85f84e6280ab373ca89cba6c5988a38a0f2176ceb8fc328accbcd61ebc1",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#365",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL House, House: Third Reading RCS#365, 2025-04-30: yea (tally 109–0); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "1e13701f6ed93f1ec9002354011dcc65894833324634f7f63ac4ab10e2b733a3",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025C/4C/Vote/HouseVote_s00004C__012.PDF",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Florida Senate Bill 4-C (2025 special session), a bill to make it a state crime for adults without legal status to enter Florida after coming into the country by \"eluding or avoiding examination or inspection by immigration officers\"",
+      "note": "ACT: voted Yes in the House on Florida Senate Bill 4-C (2025 special session), passed 85 to 29. The text (https://www.flsenate.gov/Session/Bill/2025C/4C/BillText/er/HTML): \"providing criminal penalties for adult unauthorized aliens who knowingly enter or attempt to enter this state after entering the United States by eluding or avoiding examination or inspection by immigration officers\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -329,6 +542,119 @@
       "found": 0,
       "at": "2026-11-15T02:14:33.396Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kim Kendall\" Florida state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kim Kendall\" Florida state representative campaign website issues abortion life reproductive rights; \"Kim Kendall\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kim Kendall\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kim Kendall Representative Florida 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:22:40.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 9 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kim Kendall\" Florida state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kim Kendall Florida state representative campaign website issues abortion; Kim Kendall Florida candidate questionnaire forum abortion Roe v. Wade; What has state representative Kim Kendall of Florida said about abortion?); 16 pages listed or crawled, 5 opened, 9 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kim Kendall\" Florida state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/76041/race/4484/election/1254 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/76041/race/4484/election/1170 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/76041/race/28558/election/1431 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

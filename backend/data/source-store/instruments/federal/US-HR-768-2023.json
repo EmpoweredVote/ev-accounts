@@ -1,0 +1,91 @@
+{
+  "id": "US-HR-768-2023",
+  "scope": "federal",
+  "title": "HR 768 (118th Congress): Extreme Risk Protection Order Expansion Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/768",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr768ih/xml/BILLS-118hr768ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To support State, Tribal, and local efforts to remove access to firearms from individuals who are a danger to themselves or others pursuant to court orders for this purpose.\n2. Extreme risk protection order grant program (a) Definitions In this section:(1) Eligible entity The term eligible entity means—(A) a State or Indian Tribe—(i) that enacts legislation described in subsection (c);(ii) with respect to which the Attorney General determines that the legislation described in clause (i) complies with the requirements under subsection (c)(1); and(iii) that certifies to the Attorney General that the State or Indian Tribe will, with respect to a grant received under subsection (b)—(I) use the grant for the purposes described in subsection (b)(2); and(II) allocate [...] (the rest of this section is in the saved copy)\n3. Federal firearms prohibition Section 922 of title 18, United States Code, is amended—(1) in subsection (d)—(A) by redesignating paragraphs (10) and (11) as paragraphs (11) and (12), respectively;(B) by inserting after paragraph (9) the following:(10) is subject to a court order that—(A) was issued after a hearing of which such person received actual notice, and at which such person had an opportunity to participate;(B) prevents such person from possessing or receiving firearms; and(C) includes a finding that such person poses a danger of harm to self or others.; and(C) in paragraph (12), as so redesignated, by striking (10) and inserting (11); and(2) in subsection (g)—(A) in paragraph (8)(C)(ii), by striking or at the end;(B) in paragraph (9), by striking the comma at the end and inserting ; or; and(C) by inserting after paragraph (9) the following:(10) is subject to a court order that—(A) was issued after a hearing of which such person received actual notice, and at which such person had an opportunity to participate;(B) prevents such person from possessing or receiving firearms; and(C) includes a finding that such person poses a danger of harm to self or others,.\n5. Conforming amendment Section 3(1) of the NICS Improvement Amendments Act of 2007 (34 U.S.C. 40903(1)) is amended by striking section 922(g)(8) and inserting paragraph (8) or (10) of section 922(g).\n[Section \"7. Severability If any provision of this Act or amendment ma...\" not copied: no rule on guns]",
+  "sponsors": [
+    {
+      "name": "Salud O. Carbajal",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "565438e0-04f1-4d2d-87cf-44df42ac1173"
+    },
+    {
+      "name": "Donald S. Beyer Jr.",
+      "role": "co",
+      "version": "cosponsor 2023-02-02",
+      "politician_id": "0c1eef2f-19be-440f-b3d9-bd99d44ec056"
+    },
+    {
+      "name": "Julia Brownley",
+      "role": "co",
+      "version": "cosponsor 2023-02-02",
+      "politician_id": "01147c2b-0f40-4255-b09e-b5a19a45fd31"
+    },
+    {
+      "name": "Morgan McGarvey",
+      "role": "co",
+      "version": "cosponsor 2023-04-28",
+      "politician_id": "9c8e165b-9079-4ed2-ad0a-0a9d98fd9931"
+    },
+    {
+      "name": "Mikie Sherrill",
+      "role": "co",
+      "version": "cosponsor 2023-04-28",
+      "politician_id": "6609f174-6c1e-4fe9-afe6-2ed20f5f2463"
+    },
+    {
+      "name": "Sharice Davids",
+      "role": "co",
+      "version": "cosponsor 2023-06-01",
+      "politician_id": "d6fbaae8-9a07-4a81-9dba-5c450548f14f"
+    },
+    {
+      "name": "Kathy E. Manning",
+      "role": "co",
+      "version": "cosponsor 2023-06-01"
+    },
+    {
+      "name": "Josh Gottheimer",
+      "role": "co",
+      "version": "cosponsor 2023-11-21",
+      "politician_id": "c4251d10-6fba-4a5a-b8a9-f4b2f4634f0d"
+    },
+    {
+      "name": "Emanuel Cleaver",
+      "role": "co",
+      "version": "cosponsor 2024-09-10",
+      "politician_id": "8a776315-0da0-43a9-9f35-0cc2408ec6e4"
+    },
+    {
+      "name": "Robert Menendez",
+      "role": "co",
+      "version": "cosponsor 2024-11-01",
+      "politician_id": "fc7a00d6-c552-4627-87f7-b0fc5cfe486c"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-768-2023.introduced.txt",
+      "sha256": "c9d242dcd95bd39345f756be2307e0a8684dc3dffd2e0d9ff2df8a1c848d30d2"
+    }
+  }
+}

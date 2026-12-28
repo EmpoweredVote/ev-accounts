@@ -1,0 +1,680 @@
+{
+  "politician_id": "11b4e18b-2b7a-4662-8e09-87bef0f902f9",
+  "findings": [
+    {
+      "id": "8ba974f68c00dfeb75ed381376b9a3b3df8b5777fae20f75d43ec714b98f1300",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (23-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97272db1c5d766276ef2da7014d49b31154c5b0354835a9ebe6315631798598d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB179",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-179-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-179-2021, AK House member, named on the official bill page as \"Prax\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HB179-A.html",
+          "sha256": "1cc32b5f2d21aa77471dca82340e3498514d83c908b0acbf766050472b9cb284"
+        }
+      }
+    },
+    {
+      "id": "f19ceb51686a45387bf13f6435fb31e5f66ee3a70918af61b6e6c857f89ffc1e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB331",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-331-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-331-2022, AK House member, named on the official bill page as \"Prax\"; date the page shows the name added.",
+      "subjects": [
+        "guns found in storage units"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HB331-A.html",
+          "sha256": "9d85fc5004d3c0cacef5a6aca376727a454c3aea518a92d92a4049c211ae98c4"
+        }
+      }
+    },
+    {
+      "id": "12bd87ee32b61aba183676c40ccec9b0ff9e8baca26ddbfa9526db2c4f97ff92",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-SB-136-2021, AK House member, named on the official bill page as \"Prax\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
+    },
+    {
+      "id": "fbb7dfa8cf813fe08b1c978033fd297a09a88c9876fbc8b9b4371d9516542c56",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-02-17",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-61-2023, AK House member, named on the official bill page as \"Prax\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "c4593bbaceb0e4aa655b72a710c965df4f9b0aacebafba4aabc48b8149d85fe0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=00982",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12, 2023-05-08: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "32e1de0a0705fa8930eb807a90f96487608d03e3ecc152ba47fb9ff927865006",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=01162",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 28 nays 12, 2023-05-17: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "fb7e25adb48fff67875a545ef34fc71f4e2210b6e56de33d46e11412e5a1dcc6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=00786",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage, passed, yeas 26 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage, passed, yeas 26 nays 12, 2023-04-19: yea (tally 26–12); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "fcccdca8c097d0e025df22e7beddde003a213269bd66ac444642f866255cd3ac",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=03136",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 32 nays 7",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 32 nays 7, 2024-05-13: yea (tally 32–7); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "8142e02ab2984b099f41a004d9997b0b621b3f5358cf4622ff910b78bae6ef0e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB349",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-349-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-349-2021 (Open States sponsor list): An Act relating to the establishment of oil and gas drilling units, spacing, and patterns; providing for the transfer of and addition of names to a personal use cabin permit for a cabin on state land; and providing for an effective date..",
+      "subjects": [
+        "Drops the notice and hearing requirement for exceptions to well spacing rules, and the hearing requirement for setting drilling units"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:12:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HB-349-2021.enrolled.txt",
+          "sha256": "6536e7dd925d3339832a15cae74538b8af731cfe09c9bed888d43f98e73431c3"
+        }
+      }
+    },
+    {
+      "id": "a0bbc66b610b714479c59bf57e5bf850e5ea4d061407fd5e35e42618b7e087fb",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HJR12",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-12-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-12-2021 (Open States sponsor list): Urging the United States Department of the Interior, Bureau of Land Management, to honor the recent lease sales and proceed with permitting in the Arctic National Wildlife Refuge; urging the President of the United States to defend the 2020 Record of Decision approving the Coastal Plain Oil and Gas Leasing Program in the Arctic National Wildlife Refuge; opposing designation of the Arctic National Wildlife Refuge as a National Monument; urging the Alaska delegation in Congress to work to repeal sec. 20001(b)(5) of the Tax Cuts and Jobs Act of 2017 to honor the Alaska Statehood Act with respect to the state's share of bonuses, royalties, and rentals from exploration and development in the coastal plain of the Arctic National Wildlife Refuge; and requesting that the Alaska delegation in Congress defeat any effort to alter or repeal other provisions of sec. 20001 of the Tax Cuts and Jobs Act of 2017 if the result would adversely affect oil and gas development efforts in the Arctic National Wildlife Refuge..",
+      "subjects": [
+        "Asks the president to rescind parts of an executive order affecting oil development in the Arctic refuge coastal plain",
+        "Asks the federal government to honor the Arctic refuge lease sales already held"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:12:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HJR-12-2021.enrolled.txt",
+          "sha256": "30fb464403261d8c6eeaaa463bfb0c598de645b8c645f3ed981197a38ddf8bf7"
+        }
+      }
+    },
+    {
+      "id": "a441d4b01eeee6a58c1b20c281acb5240b602fc23ff73a8f18894caf35ff5e01",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR6",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-6-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-6-2023 (Open States sponsor list): Supporting oil and gas leasing and development within the National Petroleum Reserve in Alaska; and urging President Biden and the United States Department of the Interior to approve the Willow Master Development Plan..",
+      "subjects": [
+        "Urges the federal government to make as much of the reserve as possible available for oil and gas leasing",
+        "Urges final approval of the Willow project"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-6-2023.openstates.txt",
+          "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
+        }
+      }
+    },
+    {
+      "id": "1bf87c3e9a75fae322e2a3afd982fe21fabe60872d694b2176e78ac37f251db2",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-15-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-15-2025 (Open States sponsor list): An Act relating to royalty rates and payments for certain oil and gas; and providing for an effective date..",
+      "subjects": [
+        "sets reduced royalty rates for qualifying new oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HB-15-2025.openstates.txt",
+          "sha256": "6fd4a507b945824f01416d3e1720b1bafe64675dbdf78c961e67bf54e831246b"
+        }
+      }
+    },
+    {
+      "id": "cb25a039c583c1e3c38d7d50dfa093962080557617908e3ae23108a8083356c0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-7-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-7-2025 (Open States sponsor list): Supporting and expressing gratitude to President Donald J. Trump for the Executive Order titled \"Unleashing Alaska's Extraordinary Resource Potential\" and for the president's recognition of the role of the federal government in revitalizing the state's economy, energy production, and resource development..",
+      "subjects": [
+        "Backs restoring cancelled leases and starting more leasing in the Arctic refuge",
+        "Urges federal agencies to carry out the order, including timely permitting and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-7-2025.openstates.txt",
+          "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
+        }
+      }
+    },
+    {
+      "id": "5f045ad5baf2930f869cb3082b7ab0091dc502c90df32e59cdeaaf0371516544",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/185121/20210728125120809_Dobbs%20Amici%20brief_State%20Legislators_07272021.pdf",
+      "date": "2021-07-28",
+      "date_precision": "day",
+      "passage": "this Court should make clear that abortionists are not immune from criminal and civil liability for actions taken before viability.",
+      "act": "signed",
+      "motion": "Brief of 396 State Legislators, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name among the signers (Rep Mike Prax, AK). It asks the Court to drop the viability rule and let states make their own abortion laws. It names no point in pregnancy at which abortion should be banned.",
+      "subjects": [
+        "abortion: who decides, states or courts"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8c1bbf3571b3b58801eb836480232d9348bab84b4d10d425650dd420617f70cc",
+      "kind": "own-words",
+      "url": "https://www.dermotcole.com/reportingfromalaska/2020/12/11/alaska-republicans-eagerly-join-effort-to-overthrow-us-government",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "will not fare as well under a Biden administration as we were doing in a Trump administration.",
+      "note": "The page gives it as the reason: because Alaska \"will not fare as well\" and so on. Quoted by a columnist from an interview with the Daily News-Miner, about support for the Texas suit against the results of four states.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-24T10:36:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/01dc0e9786ff0081207358db14eb5d1e7862718c6f7e7274b2d543fa87428289",
+          "sha256": "01dc0e9786ff0081207358db14eb5d1e7862718c6f7e7274b2d543fa87428289"
+        }
+      }
+    },
+    {
+      "id": "8536e99e6081d6e9ba4811b0516ed38a1d1440c7ea8892fc9154be83d0e4d3ca",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=SB%20%2064&Page=01931#1931",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-AMDT-11-2026",
+      "act": "yea",
+      "motion": "House amendment 11, roll call",
+      "note": "Voted Yes (18-21, not adopted).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/21-ak-journal-h2.txt",
+          "sha256": "d00567f3aeb1d32def039730abb61d120a558867b5e640155c61b04b31236ed1"
+        }
+      }
+    },
+    {
+      "id": "fbf5b0a0dab61e2368ed42c94b15d1c23ed02f91978d3a58076aab341a594473",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/2022/07/28/qa-with-alaska-house-district-33-candidate-mike-prax/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "the policy of the state must be that both the unborn child and the mother of that child are entitled to equal protection under the law [...] Amend Article I, Section 1 to clarify that our inherent rights extend from the moment of conception to death from natural causes.",
+      "note": "Own written answer as a candidate for the Alaska House in 2022 to a survey of a news site, which printed the answers unedited. The question: \"What policies and laws should Alaska follow with regard to abortion?\" Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 43 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-27T22:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27b/ak22-prax.txt",
+          "sha256": "b3d0a413df2919793374d04f200f0e3c10e9481127a16c2a2cd5c636a189e9dc"
+        }
+      }
+    },
+    {
+      "id": "e2b3ed3fa21b0a07b87a4716982956cf839d4de3d194b2176ef6e2ef5bd31f21",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-302-2020",
+      "act": "sponsor",
+      "note": "Co-sponsor of AK-HB-302-2020: the official page prints \"Prax\" in its list of sponsors. What the bill does: It bans abortion once a fetal heartbeat is detected, unless the abortion is medically necessary. It has no exception for rape or incest. It died in committee. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-hb302-bill.html",
+          "sha256": "742cecbfef60e2cbabf2a670cc727122ad3d258db665dc7d07d2b4c2cc45d2fb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://www.alaskasnewssource.com/2024/12/26/alaska-legislators-citing-some-citizen-complaints-probe-management-2024-election/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Prax\" Alaska state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mike Prax\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Prax\" Alaska state representative campaign website issues abortion life reproductive rights; \"Mike Prax\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Prax\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 3 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Prax\" Alaska state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Prax\" Alaska state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/61443/race/34147/election/1493 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/61443/race/27477/election/1416 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/61443/race/15048/election/914 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

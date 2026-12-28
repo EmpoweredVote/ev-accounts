@@ -20,6 +20,74 @@
         "fetched_at": "2026-11-17T22:57:17.783Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "17d241435cd734ba7f03f58d1862d41a478f5cd951c388fcde5ea3377d04aa1d",
+      "kind": "own-words",
+      "url": "https://www.donhaggar.com/#block-a13b86a9f9b97798aa51",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Don Haggar served in the South Dakota House of Representatives from 2013 to 2020, advancing to Speaker Pro Tem, with a focus on fiscal conservatism, pro-life policies, and Second Amendment rights.",
+      "note": "Campaign site biography, written in the third person on his own site. It names Second Amendment rights as a focus of his legislative service; no specific policy is given. [Same words as finding d5c52704bf, cited at the exact page or section.]",
+      "subjects": [
+        "general statement on Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 14 (2026-12-23)",
+        "fetched_at": "2026-12-23T17:33:35.917Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "80ee326dfd68354f5a636b8bcc86ce83ff8d94dc7e5abc26470190a4d72f3529",
+      "kind": "own-words",
+      "url": "https://daveroetman.substack.com/p/interview-don-haggar",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "Coal plants are amazingly, amazingly efficient these days. That’s a good source of power, and we know how to do it.",
+      "note": "Interview on Making Waves with Dave Roetman podcast; as candidate for Public Utilities Commission, about coal plants.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9749f622853a90e839144fa98d74c79c8d2347fad7cd9a016c25fc41af8ee9b",
+          "sha256": "e9749f622853a90e839144fa98d74c79c8d2347fad7cd9a016c25fc41af8ee9b"
+        }
+      }
+    },
+    {
+      "id": "161b2966fcb60bbc0676a69177797dcd3ce5ab829f59ed088bea8868435a0146",
+      "kind": "own-words",
+      "url": "https://daveroetman.substack.com/p/interview-don-haggar",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "There are significant increasing demands in the use of power because of AI and because of internet usage. And it’s very important that we have abundant power, that we have reliable power, and that that power is relatively inexpensive in our state for our citizens.",
+      "note": "Same interview; as candidate, about power supply and demand.",
+      "subjects": [
+        "power supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9749f622853a90e839144fa98d74c79c8d2347fad7cd9a016c25fc41af8ee9b",
+          "sha256": "e9749f622853a90e839144fa98d74c79c8d2347fad7cd9a016c25fc41af8ee9b"
+        }
+      }
     }
   ],
   "searches": [
@@ -47,6 +115,131 @@
       ],
       "found": 1,
       "at": "2026-11-17T22:57:17.783Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Don Haggar\" South Dakota Public Utilities Commissioner campaign website issues abortion life reproductive rights; \"Don Haggar\" South Dakota Public Utilities Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Don Haggar\" South Dakota Public Utilities Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 6 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Don Haggar\" South Dakota Public Utilities Commissioner oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://goodparty.org/people/don-haggar-0811c3f4"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Don Haggar\" South Dakota Public Utilities Commission official campaign website issues priorities",
+        "search: \"Don Haggar\" South Dakota Public Utilities Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Don Haggar\" South Dakota Public Utilities Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ballotready.org/people/don-haggar",
+        "https://ballotpedia.org/South_Dakota_Public_Utilities_Commission_election,_2026",
+        "https://www.dakotanewsnow.com/2026/10/27/government-involvement-key-difference-puc-race/",
+        "https://www.dakotanewsnow.com/2026/09/04/south-dakota-utility-regulator-candidates-clash-over-ai-data-center-pause/",
+        "https://www.newsfromthestates.com/article/south-dakota-utility-regulator-candidates-clash-over-ai-data-center-pause",
+        "https://www.thedakotascout.com/p/energy-pipelines-loom-over-gop-contest",
+        "https://goodparty.org/people/don-haggar-0811c3f4",
+        "https://ballotpedia.org/Don_Haggar"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Don Haggar South Dakota Public Utilities Commissioner campaign website issues abortion; Don Haggar South Dakota candidate questionnaire forum abortion Roe v. Wade; What has Public Utilities Commissioner Don Haggar of South Dakota said about abortion?); 17 pages listed or crawled, 5 opened, 9 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Don Haggar\" South Dakota Public Utilities Commissioner candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.190Z",
       "by": "source-collector"
     }
   ]

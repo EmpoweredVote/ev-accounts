@@ -32,10 +32,11 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pool } from '../src/lib/db.js';
 import {
-  appliesFromRoles, appliesToLevel, levelForDistrict, ownWordsLevels, type Level,
+  appliesFromRoles, appliesToLevel, levelForDistrict, ownWordsLevels, rolesForSeason, type Level,
 } from '../src/lib/topicApplicability.js';
 import { servedRevisionLateral } from '../src/lib/seasonService.js';
 import { resolveSeasonTarget, seasonSpecFromArgv, writeBundleSeason, SeasonTargetError } from './lib/seasonTarget.js';
+import { ladderSize } from './lib/ladderSize.js';
 
 const LEVELS: Level[] = ['federal', 'state', 'local', 'judicial', 'school'];
 function opts(name: string): string[] {
@@ -127,9 +128,12 @@ if (asked !== raw.length) {
   await pool.end();
   process.exit(1);
 }
-const topics = raw.map(({ roles, ...t }) => {
-  if (!Array.isArray(t.stances) || t.stances.length !== 5) {
-    console.error(`ERROR: ${t.topic_key} has ${t.stances?.length ?? 0} rungs, expected 5`);
+const topics = raw.map(({ roles: stored, ...t }) => {
+  const roles = rolesForSeason(t.topic_key, stored, season.status);
+  // A ruled four-rung topic still serves five until the season that pins its new ladder.
+  const sizes = [5, ladderSize(t.topic_key)];
+  if (!Array.isArray(t.stances) || !sizes.includes(t.stances.length)) {
+    console.error(`ERROR: ${t.topic_key} has ${t.stances?.length ?? 0} rungs, expected ${[...new Set(sizes)].join(' or ')}`);
     process.exit(1);
   }
   return { ...t, ...appliesFromRoles(roles), own_words_levels: ownWordsLevels(roles) };

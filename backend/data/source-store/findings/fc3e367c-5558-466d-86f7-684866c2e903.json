@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "search-oh-2026-11-06",
         "fetched_at": "2026-11-06T16:19:57.547Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1f93b270bf9eede7cb76cfebdddf2fc54554f85525d85b584c215cea063f9414",
+          "sha256": "1f93b270bf9eede7cb76cfebdddf2fc54554f85525d85b584c215cea063f9414"
+        }
       }
     },
     {
@@ -41,7 +45,11 @@
       "provenance": {
         "fetched_by": "search-oh-2026-11-06",
         "fetched_at": "2026-11-06T16:19:57.547Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1f93b270bf9eede7cb76cfebdddf2fc54554f85525d85b584c215cea063f9414",
+          "sha256": "1f93b270bf9eede7cb76cfebdddf2fc54554f85525d85b584c215cea063f9414"
+        }
       }
     },
     {
@@ -62,7 +70,11 @@
       "provenance": {
         "fetched_by": "search-oh-2026-11-06",
         "fetched_at": "2026-11-06T16:19:57.547Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ff03ddc085481f9c1a7797f72bd35dc40a00b72f495d6913249d187481d2b60f",
+          "sha256": "ff03ddc085481f9c1a7797f72bd35dc40a00b72f495d6913249d187481d2b60f"
+        }
       }
     },
     {
@@ -1201,7 +1213,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-16T03:45:31.689Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/808ff4ca0ce4c4f8e11321ac85e56e7886b4734c0b3e9bb6933e455a347b77ca",
+          "sha256": "808ff4ca0ce4c4f8e11321ac85e56e7886b4734c0b3e9bb6933e455a347b77ca"
+        }
       }
     },
     {
@@ -1223,7 +1239,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-16T03:45:31.689Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7b6b761905e317bf2f48a1fd5b7b88a53f99d852d30435043a32c6e0d5e5f760",
+          "sha256": "7b6b761905e317bf2f48a1fd5b7b88a53f99d852d30435043a32c6e0d5e5f760"
+        }
       }
     },
     {
@@ -1291,7 +1311,398 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-16T03:45:31.689Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fe7ade92c536979ebde799730744f09b19f4c7d6c2b4fbfaa0b4bf8ae9b7c4d1",
+          "sha256": "fe7ade92c536979ebde799730744f09b19f4c7d6c2b4fbfaa0b4bf8ae9b7c4d1"
+        }
+      }
+    },
+    {
+      "id": "34497fc69d465e4df3f0526fa137ce45777d01093f0fbee4c524604bfc955151",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Pass, 2022-04-06: yea (tally 96–0); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "b927b35462858e2699a03e060f1d84e4b9dc0864ae29c963dde41e00a01cdcf6",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "nay",
+      "motion": "House Concurred in Senate amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Concurred in Senate amendments, 2022-12-13: nay (tally 59–33); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "3af79f265c800a77b5a0584727f589e388ad387380cbda84f6756d267fef78dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb399",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-399-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-399-2025 (Open States sponsor list): HB399 (136th Legislature (2025-2026)): Prohibit oil and gas removal from under Lake Erie or a state park.",
+      "subjects": [
+        "Bans oil and gas permits and leases under Lake Erie",
+        "Bans oil and gas permits and leases under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-399-2025.introduced.txt",
+          "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
+        }
+      }
+    },
+    {
+      "id": "4299f6dd79bd5aa6410b11f136adf5fa8b7fb697097720de323cb53f6d416a3b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "nay",
+      "motion": "House passage of substitute bill (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House passage of substitute bill (final House vote), 2019-04-10: nay (tally 56–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aafaa2a6d6549ad62e2a4d3db61f52113205c9477370f37233cdb4a4e8ca43b1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "nay",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-17: nay (tally 54–30); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b1491baddf4bcc9d7d72b2e38e9a2f8656e9a42373c61c39dcc9cfa6f491804",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "nay",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: nay (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5aa7e889103da0f663280b6b00508f63a11e16aa0deda1d2e4490265ebb84e21",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HJR-5",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HJR-5-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HJR-5-2021 (Open States sponsor list): CA: Guarantee reproductive freedom.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HJR-5-2021/OH-HJR-5-2021.introduced.txt",
+          "sha256": "42fa400ba10179c901cdc0ce58ec1ce26b07fa285640ca47541be73b82746286"
+        }
+      }
+    },
+    {
+      "id": "7d8e121a46f53130ee266f12cfa49e37494e6f949cb648c23dc24b366ca7e176",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-343-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-343-2023 (Open States sponsor list): Enact the Reproductive Care Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-343-2023/OH-HB-343-2023.introduced.txt",
+          "sha256": "575d9d4c65845557b93d0bad7591bee9361435ae9b30ad1efc03121663f67746"
+        }
+      }
+    },
+    {
+      "id": "ecbbe3697c406cd00a79a6c0e693c6cc5652eeb9fb716631e5a26039254dd34c",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "condemn the efforts of the insurrectionary mob on January 6, 2021, to threaten members of Congress and prevent the certification of the electors to declare Joseph R. Biden and Kamala D. Harris as President-Elect and Vice President-Elect of the United States",
+      "act": "sponsor",
+      "motion": "OH HR 14 (2021): condemns the January 6 attack on the U.S. Capitol",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.622Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "86b3d80b8036af768182f606257a8ee9b0c2cf259600bafec9d97d2645846555",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/journals/journal_h_20211711/pdf/",
+      "date": "2021-11-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Ohio House Concurrent Resolution 22 (2021), which urged the federal government \"to secure its southern border\"",
+      "note": "ACT: voted No in the House on Ohio House Concurrent Resolution 22 (2021), 59 to 26. Title in the journal: \"To urge the United States government to secure its southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5f339f3e32531dc42124feaca4e7011007bdf027b6b7edfae65c405017483ce",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/116713/files/15096.pdf",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "Without a doubt, any process allowing or denying drilling and fracking in our pristine state parks is controversial, but these recent allegations suggest the process has been overrun by scammers and out-of-state groups trying to rig OGLMC’s approval process.",
+      "note": "Letter to the Ohio Attorney General about public comments on oil and gas leasing in state parks, as House Minority Leader. Signed paper.",
+      "subjects": [
+        "state parks drilling",
+        "fracking",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/092c3e6024cbe703622034d83cc2b84e7e475ecbaf8032cc14fe55accfd2c1c5",
+          "sha256": "092c3e6024cbe703622034d83cc2b84e7e475ecbaf8032cc14fe55accfd2c1c5"
+        }
+      }
+    },
+    {
+      "id": "2f1064e0c7026b9940a0a186a8f321996eb683251cebe0290f80c7282ea40619",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/116713/files/15096.pdf",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "To this end, I am also recommending to the ODNR Director and the OGLMC Clerk that they direct the commission to deny any pending leasing nominations currently being considered in regards to oil and gas exploration in our state parks until your investigation is complete.",
+      "note": "Letter to the Ohio Attorney General about pending oil and gas leasing nominations in state parks, as House Minority Leader. Signed paper.",
+      "subjects": [
+        "state parks drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/092c3e6024cbe703622034d83cc2b84e7e475ecbaf8032cc14fe55accfd2c1c5",
+          "sha256": "092c3e6024cbe703622034d83cc2b84e7e475ecbaf8032cc14fe55accfd2c1c5"
+        }
+      }
+    },
+    {
+      "id": "2e4f5a5fe472e72d07282fbf955946c20b2674458d93144c75d37445ed2ec95d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/c-allison-russo/news/leader-russo-calls-for-investigation-into-stolen-identities-used-for-fraudulent-letters-sent-to-ohio-department-of-natural-resources-116713",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "Without a doubt, any process allowing or denying drilling and fracking in our pristine state parks is controversial, but these recent allegations suggest that the process has been overrun by scammers and out-of-state groups trying to rig OGLMC’s approval process",
+      "note": "Quoted in Ohio House press release on oil and gas leasing in state parks, as House Minority Leader.",
+      "subjects": [
+        "state parks drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e06271f30a36b06d2aefe75a7edaac5851730b58ec860d63fd2e2f9a01643de1",
+          "sha256": "e06271f30a36b06d2aefe75a7edaac5851730b58ec860d63fd2e2f9a01643de1"
+        }
       }
     }
   ],
@@ -1366,6 +1777,76 @@
       "found": 5,
       "at": "2026-11-16T03:45:31.689Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"C. Allison Russo\" Ohio state representative asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.622Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"C. Allison Russo\" Ohio state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"C. Allison Russo\" Ohio state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/42854/race/2792/election/766 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

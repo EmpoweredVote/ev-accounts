@@ -1,0 +1,37 @@
+{
+  "id": "MS-SB-2743-2011",
+  "scope": "state:ms",
+  "title": "SB 2743 (2011): Prohibit abortions except in certain cases",
+  "urls": [
+    "https://billstatus.ls.state.ms.us/documents/2011/html/SB/2700-2799/SB2743IN.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "No person may knowingly use or employ any instrument or procedure upon a pregnant woman with the specific intent of causing or abetting the termination of the life of an unborn human being except in the case of a reported rape or incest; or the abortion is necessary to save the life of the pregnant woman; or if there exists the presence of a life-threatening medical condition in the mother that would be worsened by continuing the pregnancy.",
+  "sponsors": [
+    {
+      "name": "Yancey",
+      "role": "prime",
+      "version": "sponsor list on the official page",
+      "politician_id": "77d65924-61ed-4f15-8ae5-34000dcf8a45"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+    "fetched_at": "2026-12-26T23:55:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "src/ms2743.html",
+      "sha256": "12389006f27e942c97ace7ca5f472d8e1ecfbd907516731382294f37d11c254e"
+    }
+  }
+}

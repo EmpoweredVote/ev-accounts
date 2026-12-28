@@ -40,7 +40,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:17.668Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/393bd811f5fcbeaa4d43eade8d7584162a62f6c024b26e37471b2c2dcbb175bb",
+          "sha256": "393bd811f5fcbeaa4d43eade8d7584162a62f6c024b26e37471b2c2dcbb175bb"
+        }
       }
     },
     {
@@ -60,7 +64,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:17.668Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/393bd811f5fcbeaa4d43eade8d7584162a62f6c024b26e37471b2c2dcbb175bb",
+          "sha256": "393bd811f5fcbeaa4d43eade8d7584162a62f6c024b26e37471b2c2dcbb175bb"
+        }
       }
     },
     {
@@ -528,7 +536,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T22:09:50.953Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d4da6da1af2bcc90ba84e7af8faee73e1b1a258f4ecab65dbcfd3363694e605c",
+          "sha256": "d4da6da1af2bcc90ba84e7af8faee73e1b1a258f4ecab65dbcfd3363694e605c"
+        }
       }
     },
     {
@@ -548,7 +560,155 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T22:09:50.953Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d4da6da1af2bcc90ba84e7af8faee73e1b1a258f4ecab65dbcfd3363694e605c",
+          "sha256": "d4da6da1af2bcc90ba84e7af8faee73e1b1a258f4ecab65dbcfd3363694e605c"
+        }
+      }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b7589e888b44c55bbe32e0e697b9e5c9369cf754fd8026b7b02e56acd81885e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "270694f029cd1fd6ea74402e4cd61a650ebe6574d72768e6ff20943f71feaca5",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b4fb9a29942987eef11417fe51f0c97ce7ac00440cbf46ede9db1cbebc40f8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe97d9cd597a7b47167a39e0cb592353d74e4f06d6d67880dc9deda8ac27f034",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "907b35207a07a5bc9ff6e4c32533b1d751d3b5415b2faa47c6d2ed0aa31b2ea6",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0237.pdf",
+      "date": "2024-04-30",
+      "date_precision": "day",
+      "passage": "we urge the Governor to send members of the Michigan National Guard to the Texan southern border, where their support is desperately needed",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 237 (2024), which urged the governor to send members of the Michigan National Guard to the southern border in Texas",
+      "note": "ACT: sponsor of Michigan House Resolution 237 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -618,6 +778,92 @@
       "found": 4,
       "at": "2026-11-05T22:09:50.953Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"William Bruck\" Michigan state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"William Bruck\" Michigan state representative campaign website issues abortion life reproductive rights; \"William Bruck\" Michigan state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"William Bruck\" Michigan state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"William Bruck Representative Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:35:53.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William Bruck\" Michigan state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"William Bruck\" Michigan state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66019/race/8544/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66019/race/8544/election/898 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66019/race/8544/election/976 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

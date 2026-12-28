@@ -185,6 +185,99 @@
         "fetched_at": "2026-11-01T01:36:38.894Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "87abaddc8c394071f014c5a1b1a5aa6ace6c589b7253aafa6217c5c9ab522c36",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H636/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-636-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd07b21f3c4b3df10c580dd4aeaac8a1ce7fc6ec76c9f7a01e424b3bccee878a",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H685/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-685-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adf0ca2435cbf8d181f260a464ed499f99b82196bc132bab9cc10179821ca195",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f941f74538dd20015376ee440d58d2c781a3adbe1ffc39373a2c3428b3030c53",
+      "kind": "own-words",
+      "url": "https://mb.ntd.com/massachusetts-lawmakers-approve-9-month-shelter-cap-for-illegal-immigrants-republicans-call-the-measure-useless_981149.html",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "I think it's an absolute disgrace—an absolute disgrace, the relinquishing of their authority and watching their partners in government struggle with this and seeing the impact it's having on this Commonwealth and multiple other jurisdictions throughout the country.",
+      "note": "In the state Senate, after Congress rejected the 2024 Senate border bill.",
+      "subjects": [
+        "2024 Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1d828f86645fd4b6d1a6b3a2902f161912b9d265d38082e2aca3d162151bf609",
+          "sha256": "1d828f86645fd4b6d1a6b3a2902f161912b9d265d38082e2aca3d162151bf609"
+        }
+      }
     }
   ],
   "searches": [
@@ -258,6 +351,75 @@
       "found": 3,
       "at": "2026-11-01T01:36:38.894Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Velis\" Massachusetts state senator asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Velis\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"John Velis\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"John Velis\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John C. Velis Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:29:44.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Velis\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Velis\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

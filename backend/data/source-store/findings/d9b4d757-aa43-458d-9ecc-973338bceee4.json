@@ -1,0 +1,269 @@
+{
+  "politician_id": "d9b4d757-aa43-458d-9ecc-973338bceee4",
+  "findings": [
+    {
+      "id": "693c7c1adf926cd223467e33ac86adaf9062a637515b50a16a713cbb98bf0f0d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-vance-wont-say-trump-lost-2020-election-walz-says-thats-a-damning-non-answer",
+      "date": "2024-10-02",
+      "date_precision": "day",
+      "passage": "\"This was a threat to our democracy in a way that we had not seen, and it manifested itself because of Donald Trump's inability to say – he is still saying he didn't lose the election.\" Walz then turned to Vance. \"I would just ask that, did he lose the 2020 election?\"",
+      "note": "Gov. Tim Walz to JD Vance in the vice presidential debate. Walz, in the Oct. 1, 2024 vice presidential debate (PBS NewsHour), asking his opponent whether Trump lost 2020. After a non-answer he said it was a damning non-answer. This is a question he put, not a direct statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af",
+          "sha256": "7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af"
+        }
+      }
+    },
+    {
+      "id": "8e365dd3189ba3eb113a6c3ccf2bf75f628231f03573db3156672a1be68fa57c",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-vance-wont-say-trump-lost-2020-election-walz-says-thats-a-damning-non-answer",
+      "date": "2024-10-02",
+      "date_precision": "day",
+      "passage": "\"That is a damning non-answer,\" Walz said.",
+      "note": "Gov. Tim Walz to JD Vance in the vice presidential debate. Walz, in the Oct. 1, 2024 vice presidential debate (PBS NewsHour), asking his opponent whether Trump lost 2020. After a non-answer he said it was a damning non-answer. This is a question he put, not a direct statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af",
+          "sha256": "7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af"
+        }
+      }
+    },
+    {
+      "id": "ac7aa40520407b35c6659f050da8ebbeee84200e52e27196500e4923de09ca7f",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2020/02/27/voter-id-bill-clears-mn-senate-panel",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "passage": "It’s not going to go anywhere, and they know it",
+      "note": "Dismisses one pending voter ID bill",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ae4a5b5db1ff9d6a14f2654066da2a19c8874bea24db22c31eaa51af7a58d053",
+          "sha256": "ae4a5b5db1ff9d6a14f2654066da2a19c8874bea24db22c31eaa51af7a58d053"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2efe7ce9483be108408bdb2ce74c127c343310dc624283ce055f04cb290bb13",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: nay (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c620604077e795e8a212b8d7c9c8f7e7ee53dc24984b3b20586dd0e901e79a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1322/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1322-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1322-2017 (LegiScan sponsor list): Women's Health Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1322-2017/US-HR-1322-2017.introduced.txt",
+          "sha256": "8569ae08fdac2a79e7b99c3fd573db4449c841817f1da2009c3c38aa156d7f37"
+        }
+      }
+    },
+    {
+      "id": "5043b9e4654ce6fb848782ec61488fe98f47bf565b7f9358e46a5cc93a164536",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-vance-wont-say-trump-lost-2020-election-walz-says-thats-a-damning-non-answer",
+      "date": "2024-10-01",
+      "date_precision": "day",
+      "passage": "This idea that there's censorship to stop people from doing, threatening to kill someone, threatening to do something. That's not censorship. Censorship is book banning,",
+      "note": "Debate as a candidate for vice president, on what censorship is.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-23T13:31:19Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af",
+          "sha256": "7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af"
+        }
+      }
+    },
+    {
+      "id": "946838b5b5447bdd542ad9fe92d1c73b44b3418a8434b1eb18e3a5a76f6e4ec3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "signed",
+      "motion": "Governor approval",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-05-17.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Walz \"2020 election\" Biden won OR stolen OR fraud Minnesota",
+        "search: Tim Walz \"2020 election\" interview OR debate \"January 6\" Trump lost election lie",
+        "opened: https://patch.com/minnesota/across-mn/gov-tim-walz-certifies-minnesota-s-electors-2020",
+        "opened: https://www.pbs.org/newshour/politics/watch-vance-wont-say-trump-lost-2020-election-walz-says-thats-a-damning-non-answer"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tim Walz \"voter ID\" OR \"photo ID\"",
+        "search: Tim Walz \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Tim Walz voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.cbsnews.com/minnesota/news/walz-signs-democracy-for-the-people-act-allowing-automatic-voter-registration-pre-registration-for-teens/",
+        "https://www.democracydocket.com/news-alerts/minnesota-governor-signs-pro-voting-package/",
+        "https://www.cbsnews.com/amp/minnesota/news/minnesota-save-act-steve-simon-tom-emmer"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tim Walz\" Minnesota governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Walz\" Minnesota governor oil gas drilling permits statement: finished",
+        "search 2 \"Tim Walz\" public lands drilling fracking governor said: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    }
+  ]
+}

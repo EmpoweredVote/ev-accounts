@@ -310,7 +310,518 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ca5af79e7ef6185610c1d06dff8cba1ce1eb8723c25c7f71b5b84a2b74b8d65e",
+      "kind": "own-words",
+      "url": "https://barrett.house.gov/media/press-releases/barrett-helps-pass-funding-customs-and-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "“For 116 days, the historic progress we made to secure the southern border was jeopardized by a partisan refusal to fund the agencies responsible for that progress,” said Barrett. “Tonight, Congress changed that by fully funding border patrol and customs enforcement working on the front lines every day to keep our border secure, stop fentanyl from flowing into our country, and keep our communities safe.”",
+      "note": "Statement issued with his vote for the Secure America Act (S.2), which funds ICE and CBP through 2028. It speaks of border agents and funding; it does not mention asylum.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b05cbef1a937ddce6a18fefdb247c64748a41e67d46850a2fab4b90ac3f94dc7",
+          "sha256": "b05cbef1a937ddce6a18fefdb247c64748a41e67d46850a2fab4b90ac3f94dc7"
+        }
+      }
+    },
+    {
+      "id": "ab0ef976497a74319eca563868f6c54e59a7dc6071ff70c9d4f56a4fa1239c54",
+      "kind": "own-words",
+      "url": "https://barrett.house.gov/media/press-releases/congressman-tom-barrett-applauds-president-trump-signing-laken-riley-act-law",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "“This bill passed with considerable bipartisan support, and it marks the first step we’ve taken to secure our border and remove criminals who are already in the country illegally.”",
+      "note": "Statement on the signing of the Laken Riley Act, which requires detention of people here illegally who are arrested for certain crimes. It is about enforcement, not asylum.",
+      "subjects": [
+        "border security",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88349fb8ee2f616e08ffd214a8faa9e1e7b7509dd2ac463f61018d9d17f52cbd",
+      "kind": "record",
+      "url": "https://barrett.house.gov/media/press-releases/barrett-helps-pass-funding-customs-and-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-2-2026",
+      "act": "yea",
+      "motion": "Secure America Act (S.2), passed the House 214-212",
+      "note": "Voted for a bill that funds ICE ($38 billion) and Border Patrol ($26 billion) through 2028. Per his release, this was his fourth vote since February to fund border security.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e663ee67e27cb54a5fbd27ccb809e026b278ae76a113fe0a5f870bbfab1f6ac9",
+      "kind": "own-words",
+      "url": "https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "Saying anything else is harmful to our country, our politics, and our very democracy.\"An email to Barrett's campaign last week was not returned, but according to an article in the Detroit Free Press published Tuesday morning, Barrett isn't sure whether the 2020 election was fair.“It's an unknowable thing. How many people mailed in absentee ballots that were ineligible to participate in the election?\"",
+      "note": "Michigan congressional candidate Tom Barrett (MI-7, not the Milwaukee mayor), answering a WXYZ Detroit question on the 2020 election. He does not say whether he accepts Biden's win. WXYZ attributes the quote to a Detroit Free Press report; the page itself shows no clear date, so the date is approximate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f94332e0e8c04b83ed8a65f51cf2db2fda8ff6e3dac9b8e7adb859e3fd731712",
+          "sha256": "f94332e0e8c04b83ed8a65f51cf2db2fda8ff6e3dac9b8e7adb859e3fd731712"
+        }
+      }
+    },
+    {
+      "id": "d4efd5538854c516934f9416305edbd75d20163b84bae3bd07ce838dcbb1fb7c",
+      "kind": "own-words",
+      "url": "https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "“It's an unknowable thing. How many people mailed in absentee ballots that were ineligible to participate in the election?\" he said to the Free Press. \"We can't know for sure what effect that had. That's why we have to stop it before it happens.\"",
+      "note": "More of the same source: Michigan congressional candidate Tom Barrett (MI-7, not the Milwaukee mayor), answering a WXYZ Detroit question on the 2020 election. He does not say whether he accepts Biden's win. WXYZ attributes the quote to a Detroit Free Press report; the page itself shows no clear date, so the date is approximate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f94332e0e8c04b83ed8a65f51cf2db2fda8ff6e3dac9b8e7adb859e3fd731712",
+          "sha256": "f94332e0e8c04b83ed8a65f51cf2db2fda8ff6e3dac9b8e7adb859e3fd731712"
+        }
+      }
+    },
+    {
+      "id": "347db68ec6991edef3e6cfecf658ad86133b818dce8b1e45146d97acf5e50187",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 841",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 841, 2018-12-13: yea (tally 62–47); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fbe4f5a41603a2a13ececa8f29a01da970d4730ab9875f4322d427a54aa378d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 688",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 688, 2016-12-14: yea (tally 69–37); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd4410579703fb84598bc0ab1d7dbfe15eaa64b663734eaedd48bea312ea78cb",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 689",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 689, 2016-12-14: yea (tally 68–39); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3548a19c985f624f47f47a50d1f668e0573b1e76b14511f404029ebc06868fd2",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0357",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-357-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-357-2019 (LegiScan sponsor list): Health: abortion; fetal heartbeat protection act; enact. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-357-2019/MI-SB-357-2019.introduced.txt",
+          "sha256": "907c537b327572b2b7490f68045e4507a48cfc747833a02dd351c2473e2e886d"
+        }
+      }
+    },
+    {
+      "id": "1d1e09b7be5499891b2b9f40b4fb437bdb56b1d230e4e3768a11eb9d57a137fe",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 723",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 723, 2018-12-06: yea (tally 58–51); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border funding and agents",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-07-16 House floor, about a veterans bill; nothing on the subject)",
+        "search 1 \"Tom Barrett\" asylum: returned his Dec 2025 release of a St. Johns resident from ICE custody (not an asylum matter) and unrelated people with the same name; no asylum statement",
+        "search 2 \"Remain in Mexico\" OR \"Migrant Protection Protocols\": nothing about him",
+        "search 3 \"Title 42\" border: nothing about him",
+        "search 4 border bill asylum 2024: nothing about him (he took office in January 2025)",
+        "search 5 immigration issues border: returned his own press releases on border funding and the Laken Riley Act, read both; the ontheissues page there is a different Tom Barrett",
+        "search 6 site barrett.house.gov asylum border: returned no pages from his site; nothing",
+        "his official House site: read three press releases (border funding June 2026, Laken Riley Act signing Jan 2025, ICE release Dec 2025) and the first-vote release; the priorities page had no issue text; none mention asylum",
+        "bill-text store: read US-HR-273-2025 (Return Excessive Migrants and Asylees to International Neighbors in Mexico Act of 2025); he is on its cosponsor list, already on file",
+        "blocked: https://ballotpedia.org/Tom_Barrett_(Michigan) (returned empty to my fetch)",
+        "not reviewed: congress.gov sponsorship lists (not fetched)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:34:26.440Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Barrett \"2020 election\" Biden won OR stolen OR fraud (results mostly the Milwaukee mayor Tom Barrett, a different person; set aside)",
+        "search: Tom Barrett January 6 2021 electoral votes statement objection (nothing for the Michigan Tom Barrett)",
+        "search: Tom Barrett \"2020 election\" interview OR debate",
+        "search: Tom Barrett Michigan congressman 2020 election Biden legitimately won OR stolen",
+        "search: Rep. Tom Barrett Michigan 7th District asked whether Biden won 2020 election legitimately",
+        "opened: https://en.wikipedia.org/wiki/Tom_Barrett_(Michigan_politician) (used only to find the original source)",
+        "opened: https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Barrett \"2020 election\" Biden won OR stolen OR fraud (results mostly the Milwaukee mayor Tom Barrett, a different person; set aside)",
+        "search: Tom Barrett January 6 2021 electoral votes statement objection (nothing for the Michigan Tom Barrett)",
+        "search: Tom Barrett \"2020 election\" interview OR debate",
+        "search: Tom Barrett Michigan congressman 2020 election Biden legitimately won OR stolen",
+        "search: Rep. Tom Barrett Michigan 7th District asked whether Biden won 2020 election legitimately",
+        "opened: https://en.wikipedia.org/wiki/Tom_Barrett_(Michigan_politician) (used only to find the original source)",
+        "opened: https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.076Z",
+      "by": "source-collector"
+    }
+  ]
 }

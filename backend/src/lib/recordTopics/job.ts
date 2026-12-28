@@ -44,7 +44,7 @@ import {
   deriveSubjectTags, isListApproved, loadSubjectList, parseSubjectAnswer,
   renderSubjectInstructions, subjectAnswerSchema, type SubjectList, type SubjectMapRow, type SubjectTags,
 } from './subjects.js';
-import { claudeCliBatchCall, UsageLimitError, type BatchCall } from './cliCall.js';
+import { claudeCliBatchCall, cliUsageSoFar, UsageLimitError, type BatchCall } from './cliCall.js';
 
 const log = (m: string) => console.log(`[record-topics] ${m}`);
 const PAGE = 500;
@@ -396,7 +396,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
     }
     if (!dryRun) await writePage(done, dequeue);
     if (res.usageLimit) { log('stopping: usage limit reached; the rest stays queued'); break; }
-    log(`page done: ${res.seen} seen, ${res.bySubjectMap} subject-map, ${res.byModel} model, ${res.unchanged} unchanged, ${res.left} left`);
+    log(`page done: ${res.seen} seen, ${res.bySubjectMap} subject-map, ${res.byModel} model, ${res.unchanged} unchanged, ${res.left} left${cliUsageSoFar()}`);
   }
 
   // With no model this run (the Render run), say so: "model 0 (held)" read as if bills had been coded and held back.

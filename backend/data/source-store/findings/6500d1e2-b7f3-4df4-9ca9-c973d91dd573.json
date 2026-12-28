@@ -505,6 +505,454 @@
           "sha256": "9fdc2faa5d231df35351b3a61d539d1de4242a8713e3c1f97ceb9c1816b9c38d"
         }
       }
+    },
+    {
+      "id": "59a056e6a7bf6eba69baafddc28d7ec7fa5c5a28a2dcabe993f5a1d1350585e1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220124005108id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-responds-to-governor-s-veto-of-election-bills/",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "passage": "“The Spring and Fall 2020 elections faced unprecedented challenges due to the pandemic and legal battles,”",
+      "note": "Own statement on vetoed election bills.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cd4a49e400a0bf468fa98a41bc0e791a7610469686c4bcea668b8b7e02226314",
+          "sha256": "cd4a49e400a0bf468fa98a41bc0e791a7610469686c4bcea668b8b7e02226314"
+        }
+      }
+    },
+    {
+      "id": "2672f01bc1584e84a93cb9ac778782d5eaa060877255163ae39c628e0527ce53",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220524192358id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-votes-to-increase-ballot-integrity/",
+      "date": "2021-06-10",
+      "date_precision": "day",
+      "passage": "“Last Fall, too many questions were raised about our election system and it was a top priority to identify and address these issues. The bills we voted on were part of a continued effort to bring integrity back to our elections.”",
+      "note": "Own statement on election bills.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/58f1177a6c2d38e6ceeea0e7753d3e58a72c5f6bc40d1714bfb8e58daeee6128",
+          "sha256": "58f1177a6c2d38e6ceeea0e7753d3e58a72c5f6bc40d1714bfb8e58daeee6128"
+        }
+      }
+    },
+    {
+      "id": "943300d27da47dc85b06fcd719bf7837ec76d0649b44af19a8187b15a463c0e2",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab180",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-180-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-05-15: yea (tally 62–35); census gate: none.",
+      "subjects": [
+        "medication abortion reversal disclosure and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "740a7e2bc21abefb8d6c8672adeda626aa49d60e1b4b386b1acc3fcc9ba8bf6f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab217",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-217-2014",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2013-06-13: yea (tally 58–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81516b86c52d7a52f898e6b5391eb9bb1dc4c4f032c577dc4fef6cafdd30a308",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb206",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-206-2014",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2013-06-13: yea (tally 56–39); census gate: none.",
+      "subjects": [
+        "admitting privileges and mandatory ultrasound"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "711f0c849cac178679961d67a05018d736b98d219711dab3206dbc6010daa3ca",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb343",
+      "date": "2023-10-17",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-343-2023",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2023-10-17: yea (tally 22–10); census gate: none.",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "787dcd1b874ce3a77982005371442bfcfd8bce1a8892b6ee019a43f567e7b625",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2026-02-11: yea (tally 17–16); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "337f76cb28497053c4a12d56571233bb6b180a93e9ecad45c5e36f870b2d7c9a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2025-11-18: yea (tally 18–15); census gate: none.",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "059c716b862760ec4c1448d9563f6f780d35744c9f5ce19bf2b77cbc74e7c06a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2021-10-20: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a6c31184aa44c892157865b9a68f05e03b6ef100f307fcb9d4273448aad784fd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2021-10-20: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc4f01001f2f75bb65a7966aaf680a2c0d18061f33fd4c016b907dd4c69e6a9a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab180",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-180-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-180-2019 (LegiScan sponsor list): Informed consent regarding a certain abortion-inducing drug regimen and reporting requirements for induced abortions..",
+      "subjects": [
+        "medication abortion reversal disclosure and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8394a3aa517cc96513b491d713fa714fa600d99a6c541b421b5d153f88fe167",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb206",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-206-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-206-2014 (LegiScan sponsor list): Requirements to perform abortions, requiring an ultrasound before informed consent for an abortion, and providing a penalty. (FE).",
+      "subjects": [
+        "admitting privileges and mandatory ultrasound"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5abdfc981f91c0c55fbf5a13cb4be32bc9dc0c4040aac62a95d34ba0c8f4fe03",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-343-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-343-2023 (LegiScan sponsor list): The definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51c42b2cda65888a1c4b120e30354202d976d25dfa33dd9274f6e99e40384cbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-384-2025 (LegiScan sponsor list): Requirements for children born alive following abortion or attempted abortion and providing a penalty..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "faa3330819b3178e3e45ceda4ac50ab95e6e48310e2ff5297635d5f74aafa62a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-591-2021 (LegiScan sponsor list): Informed consent regarding a certain abortion-inducing drug regimen and reporting requirements for induced abortions..",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "10d64df3f01c0e64530258af1c26db505cd358ebf5fb25730e2fbea623db9929",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-593-2021 (LegiScan sponsor list): Sex-selective, disability-selective, and other selective abortions and providing a penalty..",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "776619fdeaf42363a49fd1a556be0aed4d1dde426c56e93380d6566653914024",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/related/votes/assembly/av0113",
+      "date": "2015-07-09",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-179-2015",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, final passage, 2015-07-09: yea (tally 61–34); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e20473eb0505c8d5d024022837b36b407599a105b562025a27804d3b6904233d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/votes/senate/sv0312",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Wisconsin Senate Joint Resolution 117 (2023-2024), which asked the governor to send \"aid and resources\" to the border with Mexico",
+      "note": "ACT: voted Yes in the Senate on Wisconsin Senate Joint Resolution 117 (2023-2024), 21 to 11. The text (https://docs.legis.wisconsin.gov/document/enrolledbills/2023/REG/SJR117.pdf): \"requests Governor Tony Evers to send aid and resources to the U.S.−Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -570,6 +1018,95 @@
       "found": 0,
       "at": "2026-11-10T22:15:40.283Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20220124005108id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-responds-to-governor-s-veto-of-election-bills/",
+        "opened by script: https://web.archive.org/web/20220524192358id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-votes-to-increase-ballot-integrity/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:06:33.507Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Jagler\" Wisconsin state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Jagler\" Wisconsin state senator campaign website issues abortion life reproductive rights; \"John Jagler\" Wisconsin state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"John Jagler\" Wisconsin state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Jagler\" Wisconsin state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Jagler\" Wisconsin state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 0 opened and read, 13 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/3414/election/423 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/3414/election/516 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/3414/election/708 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/1465/election/204 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/3414/election/803 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/7660/race/3414/election/319 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -471,6 +471,257 @@
           "sha256": "79e90ebc48e656276b1cf2a56ef9e94e0cf0286d51d38dec17f5f451ff55443d"
         }
       }
+    },
+    {
+      "id": "6e130de43ad26730e8b3af4d1a47d41532dd2301a6a438af86ac4b6773c6fd66",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #177",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #177, 2021-03-08: yea (tally 35–16); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "72b0df40fa7f3ba11a06a5cde6b776ae61de3f8d51029c3718aa0e7255a3187a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Agree To House Substitute: Senate Vote #757",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #757, 2022-03-30: yea (tally 29–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "ef2e6571e192ef83df436079d141a4dff18f94471913cc7010b39d9baaee27dd",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-154-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-13, sponsor list on file",
+      "note": "co sponsor of GA-SB-154-2023 (introduced 2023-02-13, sponsor list on file): SB 154 (2023-2024 Georgia Regular Session): Sale or Distribution of Harmful Materials to Minors; provisions of Code Section 16-12-103 shall be applicable to libraries operated by schools; provide.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:23.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB154-2023",
+          "sha256": "f2ed99a146f9625a18ee734cf69f540e9786652ded095c1405a78fcaf679dad3"
+        }
+      }
+    },
+    {
+      "id": "67503c734b9fa33dee5b2b194895d21f045eb34bdf8795f0adebcb80d7789c09",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-248-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-24, sponsor list on file",
+      "note": "prime sponsor of GA-SB-248-2025 (introduced 2025-02-24, sponsor list on file): SB 248 (2025-2026 Georgia Regular Session): Georgia Council on Library Materials Standards; establish and provide.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:20.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB248-2025",
+          "sha256": "dbb0a9dd7e6b11c3837b9f4966846d7e1b6aac62668d6a153c4f9c97d343a28b"
+        }
+      }
+    },
+    {
+      "id": "d34e7ae2e55ca85c83471f2c4b9e23ae59eb67b0a65f57d24ee31fb9b1ae296a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-394-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-24, sponsor list on file",
+      "note": "prime sponsor of GA-SB-394-2024 (introduced 2024-01-24, sponsor list on file): SB 394 (2023-2024 Georgia Regular Session): \"Restricting Explicit and Adult-designated Educational Resources (READER) Act\"; enact.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB394-2023",
+          "sha256": "33402b8273846f9ac8459fbfca2e415b2a73429235b3a3de9447b30d8cc21d90"
+        }
+      }
+    },
+    {
+      "id": "9334166ceff0afbe3ecd6c3c32d23604da595a4d029681b679be2d6bfe151d0e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2730ee341c976fd86f148248bf999e32b9e3975b957f4976a6aa2007ddc7a14e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-456-2021 (LegiScan sponsor list): Health; requirements relating to the use of abortion-inducing drugs; provide.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "28c7221b24865e0bd5c9a571d3a14a6356bfb466b446eebfdab95bbf04fa6e42",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Clint-Dixon-Questionnaire-2020.pdf",
+      "date": "2019-12-11",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2020 election, filled in and signed by the candidate. Office sought: Georgia Senate District 45. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/12b8e557c7e01049a2b38c4362edc3626078d299fbf11d6f69586180a22d4a77",
+          "sha256": "12b8e557c7e01049a2b38c4362edc3626078d299fbf11d6f69586180a22d4a77"
+        }
+      }
+    },
+    {
+      "id": "cba711a80167496d9a78bc6cb89517dc3d5d5a85d0d0b4ec7f5ad44f8c643548",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB67/2021",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-67-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan GA 2021-2022 Regular Session SB67: Clint Dixon is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d529568e95c5242b63ce085a6e1ab6c50be6b4e0fbb499de78c31752ee9e0ef8",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "Adoption Of Constitutional Amendment: Senate Vote #653",
+      "note": "GA Senate, LegiScan GA 2025-2026 Regular Session SR838, roll call 1656826 (Senate, 2026-03-06, \"Adoption Of Constitutional Amendment: Senate Vote #653\"): Clint Dixon voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -514,6 +765,77 @@
       "found": 4,
       "at": "2026-10-28T20:51:14.409Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Clint Dixon\" Georgia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Clint Dixon\" Georgia state senator campaign website issues abortion life reproductive rights; \"Clint Dixon\" Georgia state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Clint Dixon\" Georgia state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Clint Dixon Senator Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:17:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Clint Dixon\" Georgia state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/53015/race/11750/election/961"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Clint Dixon\" Georgia state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.wabe.org/lawmakers-back-a-wave-of-controversial-library-regulations-in-the-senate-this-week/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

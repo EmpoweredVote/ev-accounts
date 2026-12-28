@@ -1264,6 +1264,17 @@ describe('state roll-call pages — reading Kansas', () => {
     expect(stateRollCallLinesFor(KS_H23, h23, 'Blew', 'Tory Marie Blew')[0]).toMatch(/: Tory Blew voted Yea\.$/);
   });
 
+  it('reads a vote on a resolution, which the current site files under /resolutions/ and not /bills/', () => {
+    // SCR 1603 of 2023-2024 (2026-12-23): all three of its votes were refused, "the page does not name one bill of this session"
+    const bill = ksPage('ks-2026-senate-vote_407_HB2535');
+    const res = bill.split('/b2025_26/bills/HB2535/">HB 2535').join('/b2025_26/resolutions/SCR1603/">SCR 1603');
+    expect(res.split('/resolutions/SCR1603/').length - 1).toBe(2); // the tamper applied to both places the page names it
+    const url = KS_S26.replace('HB2535', 'SCR1603');
+    expect(ksRender(url, res).split('\n')[0]).toBe('Kansas Senate vote vote_407_SCR1603 (2025-2026), SCR 1603, 2026-04-11.');
+    // the two places must still name the same measure
+    expect(ksWhy(url, tamper(res, '/resolutions/SCR1603/">SCR 1603', '/resolutions/SCR1604/">SCR 1604'))).toMatch(/does not name one bill/);
+  });
+
   it('refuses a vote on a motion, and knows which questions are votes on the bill', () => {
     expect(ksWhy(KS_S17_MOTION, ksPage('ks-2017-senate-je_20170601142214_051767'))).toMatch(/^the question is not a vote on the bill/);
     for (const q of ['Final Action - Passed as amended', 'Emergency Final Action - Not passed', 'Conference Committee Report was adopted',
@@ -1599,6 +1610,21 @@ describe('state roll-call pages — reading North Dakota', () => {
     expect(ndRender(ND_H25_PASS).split('\n')[2]).toBe('Yea 56; Nay 35; Absent or excused 2.');
     // the motion to reconsider, between them, is not a vote on the bill
     expect(ndWhy(`${ND}69-2025/regular/journals/hr-dailyjnl-34.pdf#Page819-HB1326`, ndDocs(ND_H25_PASS))).toMatch(/^the journal holds 0 roll calls on HB 1326/);
+  });
+
+  it('reads a vote over the Governor\'s veto by its own closing line, and that line on no other question', () => {
+    // the words of 2023 SB 2360 (Senate, day 72) and 2025 SB 2307 (Senate, day 70)
+    const [j, m] = ndDocs(ND_H17);
+    const Q = 'on the final passage of the amended bill, which has been read';
+    const END = /Engrossed HB 1279 passed and the emergency[^\n]*/.exec(j)![0];
+    const over = tamper(j, `The question being ${Q}`, 'The question being on the final passage of the enrolled bill, over the Governor\'s veto, which has been read');
+    for (const verb of ['overrode', 'sustained']) {
+      const line = `The House ${verb} the Governor's veto of HB 1279, as enrolled.`;
+      expect(ndRender(ND_H17, [tamper(over, END, line), m]).split('\n').slice(1, 3)).toEqual([
+        "Question: Final passage of the enrolled bill, over the Governor's veto", 'Yea 89; Nay 0; Absent or excused 5.']);
+      expect(ndWhy(ND_H17, [tamper(j, END, line), m])).toMatch(/^the roll call does not end on the bill's result/);
+    }
+    expect(ndWhy(ND_H17, [tamper(over, END, "The House overrode the Governor's veto of HB 1280, as enrolled."), m])).toMatch(/^the roll call does not end on the bill's result/);
   });
 
   it('refuses a journal whose bill, question, counts, pages, result or members do not hold together', () => {

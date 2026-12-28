@@ -1,0 +1,639 @@
+{
+  "politician_id": "6451060b-575e-4729-bbbe-8d10581a738b",
+  "findings": [
+    {
+      "id": "185e9955ebf31c2d24fe8c1d4174f2bc4f71d1f09ce592895d54cdb0f9442b35",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74500",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2111-2021",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-02-24: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "state and local non-cooperation with conflicting federal firearm rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2111-2021.chaptered.html",
+          "sha256": "45ea8e85fbc2a7e034e07d63f5e80f3b848ccbcefd65120293e76ac59569fecf"
+        }
+      }
+    },
+    {
+      "id": "1a5413970ead1ec5bae54a4b0df4032d6980c08a1cb950906c3ab91000f1c51c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76920",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2414-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-17: nay (tally 31–27); census gate: none.",
+      "subjects": [
+        "loaded-firearm limit removed for vehicles on school grounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2414-2022.engrossed.html",
+          "sha256": "e01803f8448e86e0a931318466176235ca3c2c5818509493c15669d48c9221f1"
+        }
+      }
+    },
+    {
+      "id": "dc9df6a847c998ffab387c3b7f4c276f5f45b2547b494520e8ec9aab42c0611a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78706",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1109-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-04-04: nay (tally 31–28); census gate: none.",
+      "subjects": [
+        "suppressors removed from prohibited weapons list"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-SB-1109-2023.engrossed.html",
+          "sha256": "837e8c7cea691c075629d0bad7c7740938a2973ca4d251f8fe3874dfc6f46db3"
+        }
+      }
+    },
+    {
+      "id": "a4347bbf6de4075ab31089d97284351e238303357165ad961d689b0e754abb9b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76818",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2316-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-17: nay (tally 31–28); census gate: none.",
+      "subjects": [
+        "permit holders exempt from public-building and public-event carry request rule",
+        "secured facilities, schools and bars excluded"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2316-2022.engrossed.html",
+          "sha256": "4dec07451f487707350ba056eaf9213053029d2b5e8bc164bb3ef712033f30b3"
+        }
+      }
+    },
+    {
+      "id": "b411d8ca3739682da947e1867580657d58eb7043967be1dbb948f3d585583319",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76967",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2489-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-22: nay (tally 29–30); census gate: none.",
+      "subjects": [
+        "concealed carry permit for ages 18 to 20",
+        "provisional permit converts to full permit at 21",
+        "exemption from under-21 concealed carry offence",
+        "recognition of other states provisional permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2489-2022.engrossed.html",
+          "sha256": "41c4a28ad4b09f59de39c539ceeffe273ca4a0f8f7fe8fa4b03f2adfc232c145"
+        }
+      }
+    },
+    {
+      "id": "0b1b12e74b0df950f2a39f7cfe49ef473d8d15489a624079a11ee0be448899aa",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76967",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2489-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: nay (tally 30–29); census gate: none.",
+      "subjects": [
+        "concealed carry permit for ages 18 to 20",
+        "provisional permit converts to full permit at 21",
+        "exemption from under-21 concealed carry offence",
+        "recognition of other states provisional permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2489-2022.engrossed.html",
+          "sha256": "41c4a28ad4b09f59de39c539ceeffe273ca4a0f8f7fe8fa4b03f2adfc232c145"
+        }
+      }
+    },
+    {
+      "id": "30a80e2ad78ffa7046115734eb92e99dfd51850950d3d7fa128d47dbc1677326",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78523",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2394-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-02-21: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "no state help enforcing special federal taxes on guns and ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2394-2023.engrossed.html",
+          "sha256": "199e1da01376ea5bfcc4a3058e5bebb025c34a22056f6d967647ca0c5c36a9fe"
+        }
+      }
+    },
+    {
+      "id": "ba9a6ae5cc4313415a319a6e6e8b56a9777591aab13c6c30a4461c80f2b1c513",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78984",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1331-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-04-11: nay (tally 31–26); census gate: none.",
+      "subjects": [
+        "permit-holding parents may carry on school grounds",
+        "school boards barred from banning such carry",
+        "exception to school-grounds weapons offence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-SB-1331-2023.engrossed.html",
+          "sha256": "340c166fe3fc1891d31da368cc2af33848661f748b1c6757143b7546a3ea5d47"
+        }
+      }
+    },
+    {
+      "id": "e232dfce793a7f53ce2689fb95a1fc3349bb90895c26706b1c07cf2a2e71b7aa",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In Congress, he’ll continue to work to keep our communities safe by taking action to reduce gun violence, fully funding our police, and stopping the flow of fentanyl across the border.",
+      "note": "Own campaign site for Congress, 2026. Campaign site for Congress, issues page, public safety section; general statement that names no specific gun law",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633",
+          "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
+        }
+      }
+    },
+    {
+      "id": "dc5b2d100177713bb3a49d6e6906610600ec5cd42b3300f3024eefe5088f8da7",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As an emergency room physician, Amish has seen firsthand the devastating impacts of gun violence and illegal drug trafficking.",
+      "note": "Own campaign site for Congress, 2026. Campaign site for Congress, issues page, public safety section, about experience as a physician",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633",
+          "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
+        }
+      }
+    },
+    {
+      "id": "cae60b251f3fe422d14214bae8747d28a3a2f8ee7f427306e0ca2bbbdc4b1883",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Amish believes that only a woman and her provider should make decisions about reproductive healthcare. That’s why he worked across the aisle in the Arizona State Legislature to protect access to the abortion drug mifepristone. Dr. Shah has a 100% pro-choice voting record, and he will continue protecting a woman’s right to choose in Congress by codifying Roe v. Wade.",
+      "note": "Campaign site issues page on reproductive care, mifepristone and codifying Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633",
+          "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
+        }
+      }
+    },
+    {
+      "id": "2b57c57a58c105c07c32133dce996ff5d2c82ee7b7299415e9f50a48db18c602",
+      "kind": "own-words",
+      "url": "https://coppercourier.com/news/politics/abortion-in-arizona-race/",
+      "date": "2026-08",
+      "date_precision": "unknown",
+      "passage": "In the state House, Shah voted against 2022 Republican-sponsored legislation that sought to ban abortion.",
+      "note": "as a state House member he voted against a 2022 abortion ban bill (bill number not printed).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bf44225d696ac7ab436c8eab3b12a87f805a20ce59aac757768c55cfd73554e5",
+          "sha256": "bf44225d696ac7ab436c8eab3b12a87f805a20ce59aac757768c55cfd73554e5"
+        }
+      }
+    },
+    {
+      "id": "aa603bf0c511416067758dc087c8fa4f78b6ac94f59f33e9d60cc1acc3d33dd4",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/elections/2026-10-20/arizona-cd1-voters-to-decide-maga-republican-or-democrat",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "passage": "Feely also said in the debate that Biden failed on the border, but claimed Shah will refuse to say that. “The Biden administration failed at the border,” Shah responded.",
+      "note": "KJZZ, a public radio station, on a debate between the two candidates for the U.S. House seat. The date is that of the news report.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:48:23.526Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7106bfd0a924cade89a7f68b78f52147627c07b64c084fa895e80bdc031c9cae",
+          "sha256": "7106bfd0a924cade89a7f68b78f52147627c07b64c084fa895e80bdc031c9cae"
+        }
+      }
+    },
+    {
+      "id": "ee4e49b41aa8d6c4e48d9f86ff573526001dbc04218c3aa8a36d0272dd712e70",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HB2492/id/1156610",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2492-2022",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (31-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a10504f73b298d8ab56d46df2888fd844e28db6669863eb602e833de2dfcf1c3",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/SCR1012/id/1156483",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCR-1012-2022",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (31-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fba389e668697068d00d1b65c100705f29b12e80d237f5978ef22f88f2341676",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/SB1713/id/1085489",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1713-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (29-31).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "50c547ba8011f6d5bd44ddfbf74c0ed55fed5d5383a7ea09c27d3d8d4b09b428",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "818d143b041fbe7d8c466549ac56ee96398f179f1c2585a8b9f20bb37d45a7e2",
+      "kind": "own-words",
+      "url": "https://amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Extremists have cast doubt on the results of our elections, threatened to decertify the will of Arizona’s voters, and incited a deadly insurrection to stop the counting of votes.",
+      "note": "Issues page of the campaign website for the U.S. House, under \"democracy\". The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.845Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633",
+          "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Amish Shah\" Arizona Congress guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 10,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amish Shah\" Arizona Congress campaign website issues abortion life reproductive rights; \"Amish Shah\" Arizona Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Amish Shah\" Arizona Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 11 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 29 pages listed, 16 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passage kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:48:23.526Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amish Shah\" Arizona Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amish Shah\" Arizona Congress official campaign website issues priorities",
+        "search: \"Amish Shah\" Arizona Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amish Shah\" Arizona Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.azvoterguide.com/wp-content/uploads/2024/10/General-Voter-Guide-2024-FINAL-PDF.pdf",
+        "https://amishforarizona.com/issues",
+        "https://www.localcandidates.org/politicians/amish-shah/positions",
+        "https://www.localcandidates.org/politicians/amish-shah",
+        "https://www.abc15.com/news/region-northeast-valley/scottsdale/dr-amish-shah-on-his-path-to-congress-lower-prices-bipartisan-bills-and-its-about-them",
+        "https://www.kjzz.org/the-show/2026-11-09/az-cd1-congressman-elect-amish-shah-says-he-will-focus-on-everyday-concerns-like-gas-and-healthcare",
+        "https://pbs.org/newshour/politics/amish-shah-wins-democratic-congressional-primary-in-arizona-a-blow-to-the-party-establishment",
+        "https://www.kjzz.org/elections/2026-09-15/amish-shah-is-touting-arizona-independent-party-endorsement-but-that-party-doesnt-exist",
+        "https://www.hrc.org/press-releases/human-rights-campaign-pac-endorses-dr-amish-shah-for-arizonas-first-district",
+        "https://guides.vote/?p=5721",
+        "https://guides.vote/wp-content/uploads/2026/09/Arizona-AZ-01-Guide-2026.pdf",
+        "https://srpmic-nsn.gov/wp-content/uploads/2024/10/Amish-Shah-CD1.pdf",
+        "https://freebeacon.com/wp-content/uploads/2024/10/Amish-Shah.pdf",
+        "https://ballotpedia.org/Amish_Shah",
+        "https://bluevoterguide.org/AZ/candidate_Amish_Shah/302141",
+        "https://progressivevotersguide.com/arizona/2024/general/amish-shah",
+        "https://amishforarizona.com/",
+        "https://amishforarizona.com/about",
+        "https://www.amishforarizona.com/about",
+        "https://amishforarizona.com/media"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amish Shah\" Arizona Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.202Z",
+      "by": "source-collector"
+    }
+  ]
+}

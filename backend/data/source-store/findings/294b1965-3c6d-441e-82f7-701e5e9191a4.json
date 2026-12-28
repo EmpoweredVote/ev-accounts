@@ -1,0 +1,440 @@
+{
+  "politician_id": "294b1965-3c6d-441e-82f7-701e5e9191a4",
+  "findings": [
+    {
+      "id": "32b0bccf41bf9006deb0afa1f1046a035e5c6d7af4d301f24c9e97e3af881ca7",
+      "kind": "record",
+      "url": "https://legiscan.com/ID/rollcall/S1322/id/1670012",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1322-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (67-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57bbe2de556554e84b5ba9ddd80e3a1ae8502bf764605354ba5b436be9088a32",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0376/",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-376-2025",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 56 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 56 nays 10, 2025-03-13: yea (tally 56–10); census gate: none.",
+      "subjects": [
+        "hidden guns at private or ticketed events on public property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-376-2025.introduced.txt",
+          "sha256": "d2d317bad36f991a432d73c3c49ebeed18cdd86de7aa814d733c197640d90a1a"
+        }
+      }
+    },
+    {
+      "id": "d5107f88a1c0b33870d80e0471f9c810a34c15f1a94b57d789d7cec4b0e1043a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 65 nays 2",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 65 nays 2, 2025-02-20: yea (tally 65–2); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "c1424308d3f0dd9be39c895b24ffe3db2c7a511020210cca91cd646786f9798f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0573/",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-573-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 68 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 68 nays 0, 2026-02-13: yea (tally 68–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-573-2026.introduced.txt",
+          "sha256": "d5c9b5a734c63d256b00b8e7b9d53cfd79f376f44c4a8479912d917495e8df28"
+        }
+      }
+    },
+    {
+      "id": "793ec8dbd250ff835eebfcc002fed28da77105afbe108b4387610e944ae5780f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0621/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-H-621-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 56 nays 11",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 56 nays 11, 2026-04-02: yea (tally 56–11); census gate: none.",
+      "subjects": [
+        "hidden guns in courthouses outside the courtrooms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-621-2026.introduced.txt",
+          "sha256": "1e9c10178521e5eac6faab8a32598d052cb9c41e847c461626b8fccf9f48fc94"
+        }
+      }
+    },
+    {
+      "id": "cef64b08da14effb3618fb2515707dd482e33515ca05281520b37b7c465c425f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1430/",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1430-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 60 nays 8",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 60 nays 8, 2026-04-01: yea (tally 60–8); census gate: none.",
+      "subjects": [
+        "penalties for local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1430-2026.introduced.txt",
+          "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
+        }
+      }
+    },
+    {
+      "id": "6dc9a4c759b8d3783b7de90922975f1ed8caa3737dfb8e37218b645e6c42e3fa",
+      "kind": "own-words",
+      "url": "https://www.shawndygert4idaho.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defending the right to life is not just a fundamental duty; it is a moral imperative that resonates deeply within any just and compassionate society. We bear a profound responsibility to safeguard and treasure the sanctity of life at every stage, and this duty compels us with unwavering passion and strength.",
+      "note": "Campaign site issues page, right to life section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dbc4c1d30ed155a49deaf83deb6eea669033f1629b4d96d1b8ef1098df6e7c4f",
+          "sha256": "dbc4c1d30ed155a49deaf83deb6eea669033f1629b4d96d1b8ef1098df6e7c4f"
+        }
+      }
+    },
+    {
+      "id": "15444a009cb9951235fb57f362c030e0d8b8c6b3e71fb33b5d31492e9185ca79",
+      "kind": "own-words",
+      "url": "https://shawndygert4idaho.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I advocate passionately for the protection of private property rights, the sanctity of life, and the upholding of the Second Amendment.",
+      "note": "Campaign site about page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7f6409cc9f8380da8df927e27be1e2591183f039e3eae37e27cc45d7489f7687",
+          "sha256": "7f6409cc9f8380da8df927e27be1e2591183f039e3eae37e27cc45d7489f7687"
+        }
+      }
+    },
+    {
+      "id": "5d9687f8a9d97d79cb0840aefa348b9eb199c4b64ec7bd4d15d483cffc3cd287",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0083/",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho House Bill 83 (2025), a bill to make it a state crime to enter Idaho illegally, \"at any location other than a lawful port of entry or through another manner of lawful entry\"",
+      "note": "ACT: voted Yes in the House on Idaho House Bill 83 (2025), passed 61 to 9. The text (https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/H0083E1.pdf): \"at any location other than a lawful port of entry or through another manner of lawful entry […] The federal government has granted the defendant […] Asylum under 8 U.S.C. 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2ae19831b91f68123477cfba723931b838653859607be3e0cd48b32a765e2a08",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "yea",
+      "motion": "House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu, 2026-04-02: yea (tally 54–11); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Idaho legislative candidates voter ID questionnaire",
+        "search: Idaho legislature SAVE Act proof of citizenship voting legislators statement",
+        "search: Idaho candidate voter guide photo ID polls Idaho Statesman candidate questionnaire legislature",
+        "search: Idaho Capital Sun voter ID bill 2025 legislator said student ID",
+        "search: Idaho legislators proof of citizenship register to vote bill 2026 Idaho Capital Sun",
+        "search: Idaho Education News candidate voter guide election integrity voter ID legislative candidates",
+        "search: Idaho Reports debate legislative district voter ID candidates",
+        "search: Idaho Democrats Ilana Rubel Melissa Wintrow voter ID student ID bill statement",
+        "search: Idaho Freedom Foundation voter ID absentee ballot ID number legislators",
+        "search: Idaho Republican candidate campaign website election integrity voter ID Representative Idaho House",
+        "search: Idaho personal identification affidavit voting bill legislature 2025 2026 House State Affairs",
+        "search: Idaho legislators letter Congress SAVE America Act Idaho delegation state lawmakers",
+        "search: Jaron Crane House Bill 94 citizenship voter rolls House vote Idaho debate",
+        "search: Idaho House voter ID bill 2025 H0377 voter ID House floor debate Gannon Rubel Idaho free ID",
+        "search: Idaho Senate S1322 affidavit voter ID Senate floor debate Semmelroth Wintrow Ruchti",
+        "search: Idaho Freedom Caucus legislators signed SAVE America Act letter Thune Idaho Representatives Senators",
+        "search: Idaho lawmakers sue lawsuit student ID voting law HB 124 legislators intervene Idaho legislature",
+        "search: Idaho legislative candidate forum voter ID election integrity candidates answered East Idaho News 2026",
+        "search: Idaho legislators voter ID bill House State Affairs hearing",
+        "search: Idaho proof of citizenship to vote bill legislators debate",
+        "search: Idaho Senate student ID voting bill floor debate Ward-Engelking Wintrow",
+        "search: Idaho Capital Sun voter ID personal identification affidavit bill Rubel",
+        "search: Idaho absentee ballot ID number requirement bill legislators",
+        "search: Idaho SAVE Act Congress Idaho legislators resolution proof of citizenship",
+        "search: Idaho Reports voter ID student ID concealed carry license voting bill",
+        "search: Idaho legislature 2025 voter registration citizenship verification bill",
+        "search: Idaho 2026 bill remove affidavit voting without ID Idaho legislature",
+        "search: legislature.idaho.gov voter identification bill statement of purpose",
+        "search: Idaho citizen-only voting constitutional amendment legislators voter ID Phil McGrane testimony",
+        "search: Idaho Republican representative says voter ID bill Mathias OR Semmelroth OR Gannon election bill",
+        "search: Idaho House voter ID bill 2025 Star Card REAL ID voting committee Boise State Public Radio",
+        "search: Idaho SB 1322 voter affidavit Senate State Affairs testimony senators",
+        "search: Idaho HB 126 2025 proof of residency identification register to vote House vote debate",
+        "search: Idaho Senate Lenney affidavit bill S1237 hearing senators debate 2026",
+        "search: Idaho legislators SAVE Act proof of citizenship letter signed Idaho representatives",
+        "search: Idaho voter ID photo ID polls legislator op-ed",
+        "search: Idaho House Republican caucus press release voter ID proof of citizenship election bill",
+        "search: Idaho Democrats caucus statement voter ID student ID ban photo ID bill Rubel Wintrow",
+        "search: Idaho Capital Sun proof of citizenship voter registration bill 2025 legislators quoted",
+        "search: Idaho personal identification affidavit voting no ID legislator Ward-Engelking Semmelroth",
+        "search: Idaho legislator newsletter voter ID election integrity Zito Marmon Crane Shippy",
+        "search: Idaho mail ballot ID number absentee bill legislature 2026 voter ID",
+        "search: Idaho lawmakers SAVE America Act support state legislators letter Congress",
+        "search: Idaho Secretary of State McGrane legislators proof of citizenship voter rolls bill testimony",
+        "search: Idaho Reports voter ID bill House State Affairs debate Representative quoted",
+        "search: Idaho Freedom Foundation voter ID citizenship legislators election bills 2026",
+        "search: State Freedom Caucus Network letter Thune SAVE America Act signers Idaho Freedom Caucus legislators",
+        "search: Idaho Capital Sun SB 1322 affidavit date of birth driver's license number Senate debate senators",
+        "search: Idaho House 33-36 affidavit repeal Alfieri vote representatives debate",
+        "search: Brian Lenney affidavit bill 2026 Senate State Affairs Idaho senators testimony voter ID",
+        "search: Idaho House committee proof of citizenship register to vote 2026 bill Idaho representative introduces",
+        "search: Idaho lawmaker voter ID guest opinion Idaho Capital Sun senator representative",
+        "search: Babe Vote v. McGrane legislators Mitchell statements student ID appeals court Idaho lawmakers",
+        "search: Idaho Capital Sun voting rights groups 2023 laws hurdles register vote proof of residence legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shawn Dygert\" Idaho state representative asylum seekers border immigration: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shawn Dygert\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shawn Dygert\" Idaho state representative campaign website issues abortion life reproductive rights; \"Shawn Dygert\" Idaho state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Shawn Dygert\" Idaho state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Shawn Dygert Representative Idaho 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:26:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shawn Dygert\" Idaho state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shawn Dygert\" Idaho state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/32954/election/1476 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/16011/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/16011/election/1106 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

@@ -1,6 +1,83 @@
 {
   "politician_id": "0a0736c2-3e12-4296-9abe-d2b7a793c8b8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "99d5db56d4efb9cc5ecc86dc5fecf9837c292a9e148b2d9f33a6e77c41c37e4b",
+      "kind": "own-words",
+      "url": "https://treasurer.sc.gov/about-us/newsroom/loftis-joins-letter-warning-energy-dependence",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "passage": "The Russian invasion of Ukraine exposed just how detrimental international dependence on oil and gas has been for countries like Germany, whose commitment to green energy resulted in significant reliance on Russian oil and gas,",
+      "note": "Text of an April 2022 letter to the President co-signed with 26 other state financial officers, quoted on the State Treasurer's site, about energy dependence. Signed paper.",
+      "subjects": [
+        "energy independence",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c18c739fbfd67915bf225b150264aec47f5a2b2c876599924c5f0a22bc7319af",
+          "sha256": "c18c739fbfd67915bf225b150264aec47f5a2b2c876599924c5f0a22bc7319af"
+        }
+      }
+    },
+    {
+      "id": "53ae0a4f43dcf6462e2c8d33a1d9ca19d66b6307d681cb16babdcda5571a1a27",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Curtis_Loftis#Campaign_themes",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "Instead of asking Americans to purchase electric vehicles—which is simply not an option for a great number of American families—government leaders should eliminate barriers to and expand development of these critical resources, bringing down the price of gas at the pump,",
+      "note": "Text of an April 2022 letter to the President co-signed by him and 26 other state financial officers, as quoted by Ballotpedia, about oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cb6c0cca5d795d9f8e7d38a1c76057442f427ba2f45b71a5e0354a8fed78cf01",
+          "sha256": "cb6c0cca5d795d9f8e7d38a1c76057442f427ba2f45b71a5e0354a8fed78cf01"
+        }
+      }
+    },
+    {
+      "id": "c921a470b3a428373507b6892b6c3312fb8f9bd716ade1194ef399dc3d83ac0a",
+      "kind": "record",
+      "url": "https://treasurer.utah.gov/wp-content/uploads/SFOF-Letter-Declaration-of-Americas-Energy-Independence.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "providing certainty on oil and natural gas leasing by compelling the Department of Interior (DOI) to meet deadlines and honor its obligation to lease on federal lands and waters.",
+      "act": "signed",
+      "motion": "Letter of state financial officers to the President on American energy production, 2022-04-05 (full text)",
+      "note": "Signed as a state financial officer, one of 27. It asks the President to have the Interior Department keep to its deadlines and lease federal land and waters for oil and gas.",
+      "subjects": [
+        "more federal lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02",
+          "sha256": "e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -48,6 +125,155 @@
       "found": 0,
       "at": "2026-11-14T17:51:00.587Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Curtis Loftis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Curtis Loftis South Carolina 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Curtis Loftis \"2020 election\" interview OR debate",
+        "search: Curtis Loftis treasurer South Carolina Trump 2020 election Loftis said Biden",
+        "no page opened; no result named this person on the topic"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.053Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Curtis Loftis South Carolina Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.washingtonexaminer.com/?p=4675167"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Curtis Loftis\" South Carolina Treasurer asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 19 pages listed, 14 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Curtis Loftis\" South Carolina Treasurer campaign website issues abortion life reproductive rights; \"Curtis Loftis\" South Carolina Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Curtis Loftis\" South Carolina Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Curtis Loftis\" South Carolina Treasurer oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Curtis Loftis\" South Carolina Treasurer official campaign website issues priorities",
+        "search: \"Curtis Loftis\" South Carolina Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Curtis Loftis\" South Carolina Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://treasurer.sc.gov/about-us/newsroom/state-treasurer-committed-to-south-carolina-voters-not-politics-as-usual/",
+        "https://treasurer.sc.gov/about-us/newsroom/stop-the-witch-hunt-protect-south-carolina-s-financial-future/",
+        "https://treasurer.sc.gov/about-us/newsroom/leadership-corner-south-carolina-treasurer-curtis-loftis/",
+        "https://treasurer.sc.gov/media/2ccc5tll/treasurer-bio-march-2026.pdf",
+        "https://treasurer.sc.gov/about-us/meet-the-treasurer",
+        "https://scdailygazette.com/voter-guides/contests/2026-treasurer/",
+        "https://www.wsoctv.com/news/local/political-beat-candidate-guide-south-carolina-state-treasurer/LYIWGCQOARDQFA6A6YPYO2EVT4/?outputType=amp",
+        "https://www.wsoctv.com/news/local/political-beat-candidate-guide-south-carolina-state-treasurer/63R24YRDFRE6DAUKBH4LPI5JBY/?outputType=amp",
+        "https://ballotpedia.org/Curtis_Loftis",
+        "https://www.ballotready.org/people/curtis-m-loftis-jr",
+        "https://ballotpedia.org/South_Carolina_Treasurer_election,_2022",
+        "https://ballotpedia.org/South_Carolina_Treasurer_election,_2026",
+        "https://treasurer.sc.gov/about-us/newsroom/?page=2",
+        "https://abcnews4.com/news/state/treasurer-curtis-loftis-announces-plans-for-reelection-south-carolina-campaign-announcement-finance-transparency-community-leaders"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Curtis Loftis South Carolina Treasurer campaign website issues abortion; Curtis Loftis South Carolina candidate questionnaire forum abortion Roe v. Wade; What has Treasurer Curtis Loftis of South Carolina said about abortion?); 17 pages listed or crawled, 9 opened, 7 barred by the site's robots file, 1 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Curtis Loftis\" South Carolina Treasurer candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/24112/race/17533/election/958 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24112/race/31885/election/1469 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

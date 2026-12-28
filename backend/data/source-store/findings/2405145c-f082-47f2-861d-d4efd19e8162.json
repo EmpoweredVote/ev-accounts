@@ -881,6 +881,243 @@
           "sha256": "149d7474ae33f3558091f1e7fe97dba59780ef5e4f731e28d14e5c174b5aaa12"
         }
       }
+    },
+    {
+      "id": "dcf06a7df43859a3ada8744c457e09270cbc67aca0a8a7c03839940758a92d06",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/bill/HB2670/2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2670-2024",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5f3fb9e0fb037e7d0d4f4feb14357e1f67695e6f0ee9abe68cac0b1a48a4c9e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: nay (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7202e45db2eec46cbd53618b2defca7a77341ffef6afd11fe02fc2f2e3dc8cc",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: nay (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e9c43f5cf4e532ff652853564d136e0608426cbfdf7294d2466ed5e35595b0b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: nay (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "687af17014f6f7ee7d3eca5b233671f3e360adcd1df0b8f40d4f4f85d23703ed",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: nay (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0708f99f88cdabd3e1b176dc9b83c0aee53818610eced9263ba3c9a27d1a0b1f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: yea (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed534140be3b8028e840b418e762ac8bdde4f318560b1a1742eda2d098e28ca8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: nay (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ed713b81ae46006b6ee23ec31ffa634f9e310d303a6678292a16dbf3ca5ca1c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2677-2024 (LegiScan sponsor list): HB 2677 (Laws 2024, Chapter 181) (2024 Second Regular (56th Legislature)) — Repeals A.R.S. 13-3603, the pre-statehood ban on procuring a miscarriage (exception: necessary to save the woman's life).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c6b4b5e8f7908c8dee39c05c25dc0938dc62bceb4b446925de3d2b13482fa4a7",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84479",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2653-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2653-2026 (LegiScan sponsor list): Abortion; repeals..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T15:56:57.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45df37dacc22935443bf5454affdda1d746c324d0206262bbec8871075041acf",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2024%20House%20Journal.pdf",
+      "date": "2024-03-26",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border",
+      "note": "ACT: voted No in the state House on Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border, 31 to 24. The text: \"supporting the people and government of the state of texas in its efforts to secure our nation's southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -935,6 +1172,132 @@
       "found": 1,
       "at": "2026-10-28T23:23:11.511Z",
       "by": "identity-az-2026-10-28b"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Arizona legislative candidates voter guide Vote411 voter ID questionnaire 2024",
+        "search: Arizona legislature candidates questionnaire voter ID proof of citizenship azcentral voter guide",
+        "search: Alexander Kolodin voter ID proof of citizenship statement",
+        "search: Arizona Democratic legislators SAVE Act statement proof of citizenship oppose",
+        "search: Arizona state senator candidate debate election integrity voter ID early ballot",
+        "search: Arizona legislative district candidates forum voter ID answers KJZZ/Mirror/Capitol Times",
+        "search: Arizona Republican legislators SAVE America Act support letter state lawmakers",
+        "search: Janae Shamp/Justin Olson/Selina Bliss/Matt Gress voter ID early ballot ID bill",
+        "search: Arizona Votebeat legislators proof of citizenship federal-only voters bill quote",
+        "search: Arizona Senate Democrats Sundareshan Ortiz Diaz voter ID bill statement",
+        "search: Arizona candidate campaign website issues election integrity voter ID state representative",
+        "search: Arizona legislators early ballot affidavit ID requirement ballot measure legislators say",
+        "search: Arizona Prop 144 voter ID legislators Gillette/Kolodin/Bliss/Heap/Keshel quoted",
+        "search: Arizona House Democrats De Los Santos Stahl Hamilton voter ID mail ballot SCR 1001 statement",
+        "search: Prop 309 2022 Arizona legislators voter ID Capitol Times Allen Farnsworth Gillette",
+        "search: Arizona Freedom Caucus legislators SAVE America Act Hoffman letter signed",
+        "search: Arizona Capitol Times Republicans bring back Florida-style election measure voter ID Shamp Gillette",
+        "search: Arizona legislator op-ed voter ID mail ballots proof of citizenship 2026",
+        "search: Arizona legislators voter ID mail ballot bill floor debate Kolodin",
+        "search: Arizona proof of citizenship voting bill Senate Democrats said Hobbs veto",
+        "search: Arizona Early Ballot ID SB 1485 HB 2243 legislators quoted voter ID",
+        "search: Arizona legislature SAVE Act resolution Republicans Democrats statement Hildy Angius Janae Shamp",
+        "search: Arizona ballot measure 2026 voter ID Prop referral legislature Republicans mail ballot ID",
+        "search: Arizona House committee hearing voter ID Democrats Analise Ortiz Flavio Bravo Priya Sundareshan",
+        "search: Arizona federal-only voters proof of citizenship legislature bill Gress Olson Heap Carbone",
+        "search: azleg.gov voter identification bill 2025 Senate Elections Committee minutes",
+        "search: Arizona Mirror voter ID bill lawmakers Sylvia Allen Selina Bliss Lisa Fink",
+        "search: Arizona Capitol Times ID early ballot drop off bill Epstein Alston Gabaldon Sundareshan",
+        "search: Arizona Native American voters ID bill tribal ID Peshlakai Tsosie Hatathlie testimony",
+        "search: Arizona SB1011 SB1012 HB2492 proof of citizenship Kolodin Hobbs veto statement",
+        "search: Prop 144 Arizona voter ID legislative council arguments for against legislators",
+        "search: Prop 309 2022 Arizona voter ID legislators Senate vote arguments",
+        "search: Arizona House passes HCR 2001 voter ID amendment floor vote quoted",
+        "search: Arizona married women proof of citizenship birth certificate bill legislators",
+        "search: Arizona Senate SAVE Act committee SAVE checks agencies bill ACLU legislators",
+        "search: Arizona 2026 voter guide candidates legislature voter ID photo ID questionnaire answer",
+        "search: Arizona legislators SAVE Act proof of citizenship statement Kolodin",
+        "search: Arizona Senate Democrats press release voter ID early ballot SB1011 senator quoted",
+        "search: Arizona House Democrats caucus statement SAVE America Act proof of citizenship voters",
+        "search: Arizona Republican legislators letter Congress pass SAVE Act signed",
+        "search: Arizona lawmaker op-ed voter ID early ballot drop-off ID requirement",
+        "search: Arizona legislature federal-only voters proof of citizenship bill Hobbs veto legislator said",
+        "search: Arizona Mirror voter ID bill Senate committee lawmakers testimony 2026",
+        "search: Arizona Capitol Times proof of citizenship ballot measure legislature referral voter ID 2026",
+        "search: Alexander Kolodin voter ID newsletter OR op-ed OR post",
+        "search: Arizona legislators amicus brief lawsuit proof of citizenship Mi Familia Vota RNC",
+        "search: Arizona Democratic legislators Native American voters ID tribal ID polling SAVE Act Peshlakai Hatathlie Tsosie",
+        "search: azleg.gov Arizona voter ID bill 2026 sponsors Shamp Werner Farnsworth Gress Olson",
+        "search: Arizona Navajo Nation voter ID bill legislators Hatathlie Peshlakai Tsosie chaos rural Navajo",
+        "search: Arizona Senate Republicans press release election bill voter ID Shamp OR Werner OR Farnsworth OR Hoffman OR Bolick",
+        "search: Prop 144 HCR 2001 voter ID Arizona legislators arguments for sign names",
+        "search: Arizona House Democrats press release voter suppression ID early ballot Rep. quoted Sandoval OR Contreras OR Gutierrez OR Villegas",
+        "search: Votebeat Arizona voter ID ballot measure Kolodin Democrats lawmakers say",
+        "search: Arizona Republican state lawmakers sign letter Senate SAVE America Act Arizona state legislators",
+        "search: Arizona legislator Facebook OR X post voter ID proof of citizenship Rep. Sen. Arizona 2026 campaign",
+        "search: Arizona legislature HB2806 SAVE program voter registration Hobbs veto House Democrats Senate Democrats statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stephanie Stahl Hamilton\" Arizona state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Stephanie Stahl Hamilton State Representative Arizona 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:48:31.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 3 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

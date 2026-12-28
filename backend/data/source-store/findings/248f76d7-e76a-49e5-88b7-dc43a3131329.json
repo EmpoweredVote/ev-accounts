@@ -166,7 +166,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd",
+          "sha256": "78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd"
+        }
       }
     },
     {
@@ -186,7 +190,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd",
+          "sha256": "78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd"
+        }
       }
     },
     {
@@ -206,7 +214,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd",
+          "sha256": "78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd"
+        }
       }
     },
     {
@@ -228,7 +240,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd",
+          "sha256": "78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd"
+        }
       }
     },
     {
@@ -249,7 +265,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd",
+          "sha256": "78265a46b2d8df2a32f9d41673940b5597de9b9796a3ef7cd700cd2c97714dcd"
+        }
       }
     },
     {
@@ -332,7 +352,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c53f2207545a3047982291d7d267304aba37c3a04d9f7ed1f58c5da8ca2b8383",
+          "sha256": "c53f2207545a3047982291d7d267304aba37c3a04d9f7ed1f58c5da8ca2b8383"
+        }
       }
     },
     {
@@ -353,7 +377,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-01T01:55:02.569Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c53f2207545a3047982291d7d267304aba37c3a04d9f7ed1f58c5da8ca2b8383",
+          "sha256": "c53f2207545a3047982291d7d267304aba37c3a04d9f7ed1f58c5da8ca2b8383"
+        }
       }
     },
     {
@@ -404,6 +432,168 @@
         "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29)",
         "fetched_at": "2026-10-29T23:15:37.091Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7b530329e853cfe2fbb5c6d68b05fc85d844874bb50744cb582b77f2908caeda",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S456",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-456-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-456-2019 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-456-2019.introduced.txt",
+          "sha256": "7cdcdec309c14c7fc11157f301fd925a930a643dbb538fcdf13da1b84d4e9499"
+        }
+      }
+    },
+    {
+      "id": "22fd02b9f04030effb21381828972ce0482b4c823e0809786f1b2696cece07fb",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "For school libraries, an appropriate process for considering whether to remove a book would include assurance that a challenged book remains available to library patrons while the process plays out, guarding against frivolous or unfounded complaints.",
+      "note": "Senator's own site, press release on Senate passage of S.2696, process for removing a school library book, as official.",
+      "subjects": [
+        "school library books",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fb4fda2bac6a9033b9a85f4efd698af948d10e162aa0d723b34e0a8e292c9a0c",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "The legislation requires that school library materials be age-appropriate, serve an educational purpose, and be chosen based on a teacher or employee’s professional training—leaving aside personal, political, or doctrinal views which could affect their decision to place the book on the shelf.",
+      "note": "Senator's own site, press release on S.2696, selection of school library books, as official.",
+      "subjects": [
+        "school library books",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "72e669190f4b574d2c0558f59844fd010c65facde5bfadae40b59529cd36b94a",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "The Massachusetts Senate today took action to protect freedom of thought in Massachusetts schools and public libraries and safeguard open access to books and other educational materials as part of its Response 2025 initiative to respond to federal threats.",
+      "note": "Senator's own site, press release on S.2696, access to books, as official.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -482,6 +672,62 @@
       "found": 11,
       "at": "2026-11-01T01:55:02.569Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cynthia Friedman\" Massachusetts state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cynthia F. Friedman Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:15:54.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cynthia Friedman\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cynthia Friedman\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

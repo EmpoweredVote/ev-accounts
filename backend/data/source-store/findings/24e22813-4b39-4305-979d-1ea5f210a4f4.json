@@ -650,7 +650,1243 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "4591951067b491195f62c0e56a1a38232c981f14406b7bf74f31e150d3804c56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2374",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2374-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-29",
+      "note": "co sponsor of US-HR-2374-2023 (cosponsor 2023-03-29): HR 2374 (118th Congress): New Way Forward Act.",
+      "subjects": [
+        "immigration detention",
+        "arrests",
+        "criminal grounds for removal",
+        "local enforcement",
+        "repeal of migration crimes",
+        "reopening past cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2374ih.xml",
+          "sha256": "c020789e30c012c438b920733963b27138f2dca968f86811692ce661198824e5"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "4a1ffba1ddcda48f15aa293c1cb678c86f64ecd2c7ed8791e6918e77f4c1e9ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8554",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8554-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-09",
+      "note": "co sponsor of US-HR-8554-2024 (cosponsor 2024-07-09): HR 8554 (118th Congress): End Polluter Welfare Act of 2024.",
+      "subjects": [
+        "ends offshore royalty relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:43:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8554-2024.introduced.txt",
+          "sha256": "dfa0556de541847369d529e429a79bbfa9bb7264a6e059951a0a1a9974300749"
+        }
+      }
+    },
+    {
+      "id": "c29c35315bf7a52bceafdcd9512be80cda8e6ae787467af73371e4ddf392de17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4714-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-23",
+      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2025-07-23): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
+      "subjects": [
+        "ends royalty relief for offshore leases",
+        "raises royalty rates on coal, oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:32:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
+          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
+        }
+      }
+    },
+    {
+      "id": "6d573c516bc92319512480a11f16b2b6fa62fc6533a421303bebbb780b156dc0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5022",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5022-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-24",
+      "note": "co sponsor of US-HR-5022-2023 (cosponsor 2023-10-24): HR 5022 (118th Congress): ACHE Act.",
+      "subjects": [
+        "Halts new and renewed mountaintop removal coal authorizations until a health study leads to a finding of no risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5022-2023.introduced.txt",
+          "sha256": "c8f9e69aad84a496dda02c6068d3739130ff4e6a6230bca97621800d4027856b"
+        }
+      }
+    },
+    {
+      "id": "8eda208431ba511be899325ce14f43b5b92ea63fd84b31a5eb057538e1f72cde",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-19",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2024-09-19): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "763378af6e9f0873295ab5ce24c5d13dec3bc1ffab5e97fa896ac2cdf5e09939",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-05",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2023-12-05): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "99d400166314ed740bc3cff39f852736c350d4a43981658935b5503bcd27a400",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/324",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-324-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HRES-324-2023 (cosponsor 2023-04-25): HRES 324 (118th Congress): Expressing support for the staff of this Nation's public, school, academic, and special libraries and the essential services they provide to our communities, recognizing the need for funding commensurate with the broad scope of social services and community supports provided by libraries, preserving the right of all citizens to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-324-2023.ih.htm",
+          "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
+        }
+      }
+    },
+    {
+      "id": "37461d6594681a562b69c09e4b58a28f8ff1c7ca61343f5e5101f0ccb06d76e5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HRES-328-2025 (cosponsor 2025-04-10): HRES 328 (119th Congress): Expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-328-2025.ih.htm",
+          "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
+        }
+      }
+    },
+    {
+      "id": "64b4dad01954606596e7972ce011565443127f67208218238aaf62847f59a255",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-congressman-greg-casar-co-leads-bicameral-coalition-nearly-80-lawmakers",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "The expansion of Title 42 and the transit ban will not solve this humanitarian crisis. People fleeing for their lives to this country need safe and legal pathways to asylum.",
+      "note": "Statement in his name on the day he co-led a letter from nearly 80 lawmakers: he opposes the Title 42 expansion and the proposed asylum transit ban, and wants safe legal pathways. Quote on his House release; the page's quote has the attribution phrase in the middle.",
+      "subjects": [
+        "Title 42 expulsions",
+        "asylum bar for passing through another country",
+        "more legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3400d7372c7218459f8c9bb1abfb707cff04f7faa74dcb862e4cb3480275526d",
+          "sha256": "3400d7372c7218459f8c9bb1abfb707cff04f7faa74dcb862e4cb3480275526d"
+        }
+      }
+    },
+    {
+      "id": "553323150984c7ef601c74546f3176600b5b57efdc129ca9abb31e51162ec9d0",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-congressman-greg-casar-co-leads-bicameral-coalition-nearly-80-lawmakers",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "We believe that your administration can and must continue to expand legal pathways for migrants and refugees into the United States – without further dismantling the right to seek asylum at our border.",
+      "note": "Text of the letter to the President that he co-led and signed, copied from his House release: asks to expand legal pathways while keeping the right to seek asylum at the border.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal pathways",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a9bf0ee108eff9a896a8398226c8f0383e45794320a881fd8da4232f51cc780a",
+          "sha256": "a9bf0ee108eff9a896a8398226c8f0383e45794320a881fd8da4232f51cc780a"
+        }
+      }
+    },
+    {
+      "id": "2efcd4961615db955878784807dfb35f4a4e395ecb3255a7b385ddf04bba59cc",
+      "kind": "record",
+      "url": "https://casar.house.gov/media/press-releases/news-congressman-greg-casar-co-leads-bicameral-coalition-nearly-80-lawmakers",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the President opposing Title 42 expansion and the asylum transit ban, co-led and signed (2023-01-26)",
+      "note": "Co-led and signed a bicameral letter (nearly 80 lawmakers) to the President opposing expansion of Title 42 and the proposed asylum transit ban, while supporting expanded legal pathways. Not a bill; no instrument id.",
+      "subjects": [
+        "Title 42 expulsions",
+        "asylum bar for passing through another country",
+        "more legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "41e7857646a4779e02d2e651566fab56282754af4ceaf66685b881da031a7192",
+      "kind": "own-words",
+      "url": "https://www.democracynow.org/2023/12/13/greg_casar_border_militarization_aid_package",
+      "date": "2023-12-13",
+      "date_precision": "day",
+      "passage": "Instead, we should say, “Let’s open up more legal pathways for people to migrate here. Let’s open up the ability for folks to ask for parole and get on a plane and apply and come here and get a work permit quickly.”",
+      "note": "Interview transcript (Democracy Now): on the Senate border talks, he calls for more legal pathways, including applying for parole from abroad with a quick work permit.",
+      "subjects": [
+        "more legal pathways",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ec66a0fed169dc95854331ce23a4132fc2f5bc473d0ea08a31792981d0f6d74f",
+          "sha256": "ec66a0fed169dc95854331ce23a4132fc2f5bc473d0ea08a31792981d0f6d74f"
+        }
+      }
+    },
+    {
+      "id": "8d2249e473fee06dd3cc8b26c79858899eb2ca0866c1df4e3334d43c82e19e72",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-congressman-greg-casar-says-senate-border-deal-would-make-our-situation",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Force the United States to close its doors to asylum seekers by creating a new authority to turn away or expel them away without due process.",
+      "note": "Statement in his name on the Senate border package: he lists, as a reason to oppose it, a new authority to turn away or expel asylum seekers without due process.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2be09a44ba06c59e678617ab63b4e7e12d509f5c7c284cea6088c3f01288d05a",
+          "sha256": "2be09a44ba06c59e678617ab63b4e7e12d509f5c7c284cea6088c3f01288d05a"
+        }
+      }
+    },
+    {
+      "id": "99cae45ffcdf54a687fdd7d6c40b60c8ae964c1bcb8bcb6b1a3d908035944ee0",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-congressman-greg-casar-says-senate-border-deal-would-make-our-situation",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Increase the number of unjust removals by creating a rushed process with heightened standards for people seeking asylum, with no judicial oversight.",
+      "note": "Same statement: he objects to a rushed asylum process with higher standards and no judicial oversight.",
+      "subjects": [
+        "stricter asylum interview",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2be09a44ba06c59e678617ab63b4e7e12d509f5c7c284cea6088c3f01288d05a",
+          "sha256": "2be09a44ba06c59e678617ab63b4e7e12d509f5c7c284cea6088c3f01288d05a"
+        }
+      }
+    },
+    {
+      "id": "82bc17f8ddefe50776f360b7533b8e7a69a7447c1826a99fd817fe83e5b69945",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-casar-pushes-back-biden-executive-order-drafting-legislation-reduce",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "Before we blame asylum seekers for fleeing hunger and violence, we should first end U.S. policies that contribute to starvation and instability in their home countries.",
+      "note": "Statement in his name opposing the President's asylum executive order (called anti-asylum on the page) and announcing a bill in draft on root causes of migration, without gutting asylum policy.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b2944d5c6e0a0eede2be3b581df88368bc51dcff877ebad855a1f39f6c44782b",
+          "sha256": "b2944d5c6e0a0eede2be3b581df88368bc51dcff877ebad855a1f39f6c44782b"
+        }
+      }
+    },
+    {
+      "id": "72bd440c3acf3c6996e037b3b3a73d646ca528f9fdf94d5ea67a2d8655f38139",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-casar-pushes-back-biden-executive-order-drafting-legislation-reduce",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "Instead of enforcing this shortsighted executive order, President Biden should end sanctions in Latin America, and update our trade and economic policies.",
+      "note": "Same release: he urges the President not to enforce the asylum executive order.",
+      "subjects": [
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b2944d5c6e0a0eede2be3b581df88368bc51dcff877ebad855a1f39f6c44782b",
+          "sha256": "b2944d5c6e0a0eede2be3b581df88368bc51dcff877ebad855a1f39f6c44782b"
+        }
+      }
+    },
+    {
+      "id": "702f4caa872c0311f87b3d6522259ffc98f580acf5ade650514525fbd9b1586b",
+      "kind": "own-words",
+      "url": "https://www.austinchronicle.com/news/judges-are-ignoring-the-rule-of-law-in-immigration-court-greg-casar-says-13343853/",
+      "date": "2025-08-01",
+      "date_precision": "day",
+      "passage": "These are law-abiding folks showing up at court, wanting to check in with the judge. They have a right to apply and these judges should be listening to these cases.",
+      "note": "Austin Chronicle quotes him after his July 28, 2025 visit to a San Antonio immigration court, on asylum seekers whose cases were dismissed without a hearing.",
+      "subjects": [
+        "hearing before a judge",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af28b1fa7ae8681ab241edde91acda66d411264852d1b92489c1269e040b3180",
+          "sha256": "af28b1fa7ae8681ab241edde91acda66d411264852d1b92489c1269e040b3180"
+        }
+      }
+    },
+    {
+      "id": "db4458aec0d05bfd238c3d51fac9ad702d4fd195e5bc1b01973c8396f1dd6f75",
+      "kind": "own-words",
+      "url": "https://www.austinchronicle.com/news/judges-are-ignoring-the-rule-of-law-in-immigration-court-greg-casar-says-13343853/",
+      "date": "2025-08-01",
+      "date_precision": "day",
+      "passage": "Once there’s no due process or constitutional rights for some of these immigrants, the next thing could be no due process for U.S. citizens, too,",
+      "note": "Austin Chronicle quote: he says dismissing asylum cases without a hearing breaks due process.",
+      "subjects": [
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.189Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af28b1fa7ae8681ab241edde91acda66d411264852d1b92489c1269e040b3180",
+          "sha256": "af28b1fa7ae8681ab241edde91acda66d411264852d1b92489c1269e040b3180"
+        }
+      }
+    },
+    {
+      "id": "7fba89530eff0319a7cc4e9e95130ccbd2bbdb38b9e2d0b59dfca2f5193b27ba",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-sherrod-brown-greg-casar-introduce-american-energy-worker-opportunity-act",
+      "date": "2024-09-12",
+      "date_precision": "day",
+      "passage": "We have a responsibility to protect our planet from the climate crisis — while also protecting America’s fossil fuel workers from being left behind in the transition to a clean energy economy. We don’t have to choose between the planet and workers. We can do right by fossil fuel workers and their families, while also accelerating our fight against the climate crisis.",
+      "note": "His quoted statement on introducing a bill with wage, health, training and hiring help for fossil fuel workers moving to clean energy jobs. It speaks of the transition, not of drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a237ac9e65f57a5aefdfdd1b243e66523ead6128697be71168907ce3c64a20d3",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/issues/climate",
+      "date": "2025-08-20",
+      "date_precision": "year",
+      "passage": "I’m a proud co-sponsor of the Green New Deal and similar legislation to create good union jobs in clean energy and protect communities harmed by pollution and natural disasters. I’ve also introduced the American Energy Worker Opportunity Act to make sure energy and fossil fuel workers aren’t left behind as we move towards a clean energy economy.",
+      "note": "From the climate page of his official site: he names the Green New Deal and the worker transition bill. Nothing here on drilling or mining itself. The page was read in late 2026; its exact writing date is unknown.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/31c9cff74341b01054a34e9bd75d4b87f649de1d788009e946980c3c58e1ede2",
+          "sha256": "31c9cff74341b01054a34e9bd75d4b87f649de1d788009e946980c3c58e1ede2"
+        }
+      }
+    },
+    {
+      "id": "02041a99a7072de4b220616bff6a6e4fdc1b3774242c54793787c58828c20d7f",
+      "kind": "own-words",
+      "url": "https://doggett.house.gov/media/press-releases/texas-congressmembers-urge-epa-hold-texas-railroad-commission-accountable",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "The Texas Railroad Commission has repeatedly catered to the powerful and the polluters over public health and the people. It’s hard to believe the Environmental Protection Agency would even consider giving additional oversight authority to a state agency bought and sold by fossil fuel corporations.",
+      "note": "His quoted statement in a joint release by seven Texas House members about a letter to the EPA, which questions handing the state oil and gas regulator authority over carbon storage wells. It is about oversight of the regulator and wells, not about whether to drill.",
+      "subjects": [
+        "oversight of the state oil and gas regulator",
+        "wells near communities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "759616f20ca140dd6b11890522681cf92f065905c383e44b4e7f6b75fc1b3048",
+      "kind": "record",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-rep-grijalva-urge-biden-administration-to-better-consider-health-environmental-and-climate-impacts-in-deepwater-oil-export-project-approvals",
+      "date": "2024-08-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the Maritime Administration on deepwater oil export ports",
+      "note": "Named as a co-signer of a letter asking the Maritime Administration to pause licensing of new and pending deepwater oil export ports (Blue Marlin, Bluewater, Gulflink) and to reopen the decision on the approved SPOT terminal, citing climate, health and justice impacts.",
+      "subjects": [
+        "pipelines and export terminals",
+        "pause on oil export terminal licenses"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "16285e7d0a83661ff6cb4b2142d83a12ca02d981bc7cb3acb23912e58cb46c2c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-03",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2026-02-03): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "b104960fed2c21f66e31192e1b618ab18a51b25b7481805887ae2503ac596b6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-04-30): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "4805b9d522faeb0b945094328f848f09c35170f0a0757e4fba9e03d5483d2ba1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4227",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4227-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-15",
+      "note": "co sponsor of US-HR-4227-2025 (cosponsor 2025-07-15): HR 4227 (119th Congress): AMMO Act.",
+      "subjects": [
+        "background check to buy ammunition",
+        "cap on bulk ammunition sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4227-2025.introduced.txt",
+          "sha256": "5737d2395edb809559de786e03d9800482c17765d0ae01b477921cd9336a776e"
+        }
+      }
+    },
+    {
+      "id": "3c676733653d9fcb239adf91ee0c126a507592b8847eeeb0d055a622c0a79d5e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6172",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6172-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-30",
+      "note": "co sponsor of US-HR-6172-2023 (cosponsor 2023-11-30): HR 6172 (118th Congress): AMMO Act.",
+      "subjects": [
+        "background check to buy ammunition",
+        "cap on bulk ammunition sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-6172-2023.introduced.txt",
+          "sha256": "5481e2816e5eeec0852be688aa206e30effc5f3b3dbd4a9ceeb2a0fcf5d603f2"
+        }
+      }
+    },
+    {
+      "id": "9da5a9277463d30aa69821df024acc769d7a683b36359f67f50d1cb2c0d98118",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8427",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8427-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-18",
+      "note": "co sponsor of US-HR-8427-2024 (cosponsor 2024-07-18): HR 8427 (118th Congress): Stop Arming Cartels Act of 2024.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-8427-2024.introduced.txt",
+          "sha256": "7ac0423824404e3464adfd2dd15565e21d76dcaee3c61361143efa0ebc7c5de2"
+        }
+      }
+    },
+    {
+      "id": "9eb7b082914b6f2e2dd41b8e9f392a616d69a14ce1407b151827e45a97d17263",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/923",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-923-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-04",
+      "note": "co sponsor of US-HR-923-2025 (cosponsor 2025-02-04): HR 923 (119th Congress): Stop Arming Cartels Act of 2025.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-923-2025.introduced.txt",
+          "sha256": "3cce4d3c2bd26ae1cd2ea8dd89cd8c684ae1c3ef5667a002a76b846044544d84"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d29c3ef659008a5bcb5f42c0cd25c3c00e929afb5f65b03228959abce584195e",
+          "sha256": "d29c3ef659008a5bcb5f42c0cd25c3c00e929afb5f65b03228959abce584195e"
+        }
+      }
+    },
+    {
+      "id": "d55dd5676eeeb011e6fd61528f39660edf6ff3111668132226df69c06e85492c",
+      "kind": "record",
+      "url": "https://www.foodandwaterwatch.org/wp-content/uploads/2021/04/Elected-Officials-Against-Fracking-4.13.21-formatted-letter.pdf",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "Ban the practice of fracking nationwide, effective no later than 2025.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President and Congress on fracking",
+      "note": "Signed as an elected official, named with the office held then. It asks for a national ban on fracking by 2025, no new fracking permits on federal land, and an end to wells within 2,500 feet of homes and schools.",
+      "subjects": [
+        "ban fracking",
+        "no wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda",
+          "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
+        }
+      }
+    },
+    {
+      "id": "e63a582a3f3f681de8edfe70c65d2198c2cb9202d5cd99185b9fe2570e5b205c",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20190406213705/http://www.uselectedofficials.org",
+      "date": "2018-12-14",
+      "date_precision": "day",
+      "passage": "End permitting of new oil, gas, and coal projects and infrastructure, and begin a swift, managed decline of fossil fuel production, starting with phasing out production within a 2,500-foot public health buffer zone of occupied buildings and vulnerable areas",
+      "act": "signed",
+      "motion": "Letter of elected officials from 40 states to governors, Congress and other elected officials on fossil fuels",
+      "note": "Signed as an elected official, one of 365 named with the office held then. The letter was released in December 2018. It asks governments to end permits for new oil, gas and coal projects and to begin a swift, managed decline of fossil fuel production.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee",
+          "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
+        }
+      }
+    },
+    {
+      "id": "5c0c3bc4ee4a7eb31e1ae82b2afbd6359987af6d13c1b7eda3566b2ccb0baeb4",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-30/html/CREC-2023-03-30-pt1-PgH1662-4.htm",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "Right now, top Texas officials are considering new laws to, one, create vigilante bounty hunter groups to go after immigrant families; two, defund our public schools; three, bar doctors from providing healthcare to transgender Texans; four, cap how much renewable energy our State can create; five, ban books and drag shows; six, block water breaks for construction workers; seven, ban citizens from Asian countries from attending public college; eight, they have already banned abortion and now they are going after emergency contraception.",
+      "note": "House floor remarks in the Congressional Record about Texas proposals, including a book ban.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:58.975Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or passing through another country",
+        "stopping asylum claims at the border",
+        "asking asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for him",
+        "Search 1 (name + asylum): returned his House press releases on the Title 42 letter, the asylum executive order and the Senate deal, plus news stories (Austin Chronicle, Texas Tribune, Democracy Now, The Hill)",
+        "Search 2 (Remain in Mexico / Migrant Protection Protocols): no page tying him to that policy; only his Title 42 and executive-order pages came back",
+        "Search 3 (Title 42 border): his Jan 2023 coalition letter release, Texas Tribune and Democracy Now stories",
+        "Search 4 (border bill asylum 2024): his Feb 2024 Senate-deal statement and June 2024 executive-order release; no introduced bill number found for the drafted bill",
+        "Search 5 (immigration issues border): his House press releases on Operation Lone Star, border wall waivers and Abbott; his House Immigrant Rights issue page read, with no asylum-terms sentence",
+        "Search 6 (site casar.house.gov asylum border): returned only the June 2024 executive-order release, which was read",
+        "His official House site: read press releases and the Immigrant Rights issue page https://casar.house.gov/issues/immigrant-rights",
+        "campaign site: https://gregcasar.com is a placeholder page, nothing on the subject",
+        "blocked: https://ballotpedia.org/Greg_Casar (403)",
+        "blocked: https://clerk.house.gov/evs/2023/roll209.xml (error page); the border-bill floor vote was not confirmed",
+        "not reviewed: congress.gov bill pages beyond the three cosponsorships already on file",
+        "Democracy Now Aug 2024 interview https://www.democracynow.org/2024/8/23/greg_casar read: on the border bill, nothing on asylum terms saved",
+        "Texas Tribune story https://www.texastribune.org/2023/01/26/greg-casar-biden-trump-title-42-immigration-deal/ read; its quotes not saved because they name a party"
+      ],
+      "found": 10,
+      "at": "2026-12-22T23:30:19.189Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil and gas production",
+        "limits on drilling",
+        "more drilling",
+        "opening public land or waters",
+        "pipelines and export terminals",
+        "old-well clean-up and wells near communities",
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (oil gas drilling): returned a 2024 letter to the EPA about the Texas oil regulator, the worker transition bill, and a hearing roster; no sentence from him on drilling itself",
+        "search 2 (offshore drilling or public lands leasing): returned only a public-lands vote scorecard and general stories; nothing quoting him on offshore drilling or leasing",
+        "search 3 (fracking or coal mining): returned the worker transition bill release and the public-lands scorecard; he is not listed on the nationwide fracking ban bill; nothing from him on fracking",
+        "search 4 (energy issues): returned his grid-connection and utility-cost pages, nothing on drilling or mining",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned nothing naming him",
+        "search 6 (official site only): the site operator returned no pages from his own site; I opened his own climate issues page and a worker-bill release directly instead",
+        "official House site climate page (https://casar.house.gov/issues/climate): read, saved a finding",
+        "official House site press release on the worker transition bill: read, saved a finding",
+        "extra search on deepwater oil export ports: led to a Senate release listing him as a letter co-signer, read, saved a record",
+        "Texas Railroad Commission letter release on a colleague's site: read, saved a finding",
+        "a campaign press site quoting a news story about him and offshore terminals: opposing-side source with none of his own words, not saved",
+        "congress.gov and Ballotpedia: not opened; the votes and sponsorships on file were not re-collected"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:48:10.293Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Casar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Casar January 6 2021 electoral votes statement objection",
+        "search: Greg Casar \"2020 election\" interview OR debate",
+        "search: Casar Austin council 2021 Jan. 6 Capitol Trump election statement",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Greg Casar\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Greg Casar\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Greg Casar\" voter ID would support instead sworn statement utility bill interview",
+        "https://casar.house.gov/media/in-the-news",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Greg Casar\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

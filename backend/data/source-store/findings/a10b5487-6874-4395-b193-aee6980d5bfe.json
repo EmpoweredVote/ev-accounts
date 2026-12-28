@@ -419,6 +419,552 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "25d77834e59adc62c39021d69adb01cea7f87a695663e9f40c66ad3ec87938b6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/318",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-318-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-04",
+      "note": "co sponsor of US-HR-318-2025 (cosponsor 2025-02-04): HR 318 (119th Congress): Border Safety and Security Act of 2025.",
+      "subjects": [
+        "Lets the Secretary prohibit entry of aliens without valid documents at a border for as long as judged necessary",
+        "Requires a stop on their entry whenever they cannot be detained or placed in a program of waiting outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr318ih.txt",
+          "sha256": "60533f20cb1a672b95ff6befaebc4c6cebc8b5ff0131c2e16ea20ff3c19721a9"
+        }
+      }
+    },
+    {
+      "id": "d3784c612e1d4aa9f531b5a3572238fd99c813fba849cca0146b2dff47871c78",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9199",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9199-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-10",
+      "note": "co sponsor of US-HR-9199-2026 (cosponsor 2026-06-10): HR 9199 (119th Congress): Permanent Trump Secure Border Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Imposes an asylum application fee",
+        "Widens crime-based bars to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:02:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr9199ih.txt",
+          "sha256": "bfe7d90eb4a2d8b917e097e9d41c7ffc3b48cecb49915fd657fc60412ac1ddfd"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "eb36d984f5c401e636f232b6b21b6768af352d990737e8df8dbde91ca64d498f",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/media/press-releases/rep-mark-harris-fights-stop-criminals-gaining-asylum",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "Asylum should be reserved for individuals who need it because of persecution – not granted to violent criminals. After the Biden administration abused the law to intentionally let illegal aliens in our country, it's clear we need to strengthen asylum law. Allowing convicted felons to enter the U.S. not only risks the safety of American citizens, but it also risks the safety of other asylum seekers and adds to the backlog of claims.",
+      "note": "Statement from his office on introducing a bill that bars asylum for people with criminal convictions; says asylum law should be strengthened and that asylum is for people facing persecution.",
+      "subjects": [
+        "asylum bar for people convicted of crimes",
+        "stronger asylum law",
+        "asylum backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3d21625006bffc91f762d0fb3bf099dcc24fe59c1b423c84016344a6bb79d82e",
+          "sha256": "3d21625006bffc91f762d0fb3bf099dcc24fe59c1b423c84016344a6bb79d82e"
+        }
+      }
+    },
+    {
+      "id": "0f79dd6bcef065db0c8ad1ed33adb72f0e100c0fe0d2194cb71ec1c3b1f60f05",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1312ih/html/BILLS-119hr1312ih.htm",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1312-2025",
+      "act": "sponsor",
+      "note": "Lead sponsor of the No Asylum for Criminals Act of 2025. It amends section 208(b)(2) of the Immigration and Nationality Act so a person finally convicted of a felony or misdemeanor is ineligible for asylum, with an exception for political offenses abroad that DHS may designate. Referred to the House Judiciary Committee.",
+      "subjects": [
+        "asylum bar for people convicted of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a781e2ea5ff57f3c16150eefe3088db8556148d69715da06a63b1f895e33b713",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/media/press-releases/rep-mark-harris-congress-must-act-solidify-trumps-border-wins",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "passage": "We must properly fund border enforcement and codify this administration's executive actions so that regardless of who is in the White House, our nation will remain secure.",
+      "note": "Quote from his Townhall op-ed, reposted by his office; calls on Congress to fund border enforcement and write the administration's border executive actions into law. No asylum-specific terms are named.",
+      "subjects": [
+        "codifying border executive actions",
+        "border funding agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b4aa5fc6a40212df67101f2949f8dc9e3044021e92bddb8f6a691e9f32c763f2",
+          "sha256": "b4aa5fc6a40212df67101f2949f8dc9e3044021e92bddb8f6a691e9f32c763f2"
+        }
+      }
+    },
+    {
+      "id": "b56b438ca211598975bf628af482ac22c8c0f77b0ca424ff9b0ed978cac96a10",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/media/press-releases/rep-mark-harris-congress-must-act-solidify-trumps-border-wins",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "passage": "[Democrats] tried to sell the American people on a border ‘compromise’ bill out of the Senate that would have permanently enshrined in law the Biden Border Crisis at 5,000 entries a day.",
+      "note": "Criticizes the 2024 Senate border compromise bill for what he says it would have locked in.",
+      "subjects": [
+        "2024 Senate border bill",
+        "border funding agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b4aa5fc6a40212df67101f2949f8dc9e3044021e92bddb8f6a691e9f32c763f2",
+          "sha256": "b4aa5fc6a40212df67101f2949f8dc9e3044021e92bddb8f6a691e9f32c763f2"
+        }
+      }
+    },
+    {
+      "id": "6ac6de6cb12ca664faeda34c145eb7acbc907be46f1fc9aaa934db1e73c04156",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/media/press-releases/harris-applauds-passage-secure-america-act-fully-fund-ice-and-cbp",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "In passing the Secure America Act, House Republicans are fully funding the brave men and women of ICE and CBP through the remainder of President Trump’s term.",
+      "note": "Statement on House passage of S. 2, the Secure America Act, which funds CBP, ICE and DHS through fiscal year 2029. Says nothing on asylum terms.",
+      "subjects": [
+        "border funding agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/07582b6dc3e94c4f0ef8bdcf3530a1a6a40c3d8f879ed8baae5b7bfdc0003d37",
+          "sha256": "07582b6dc3e94c4f0ef8bdcf3530a1a6a40c3d8f879ed8baae5b7bfdc0003d37"
+        }
+      }
+    },
+    {
+      "id": "c870c609eaceba1d11a5adfe83edec18c4076742da0448058059d35537895c3d",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/media/press-releases/harris-applauds-passage-budget-reconciliation-framework-fund-cbp-ice",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "passage": "By passing this budget resolution, we are taking a critical step toward ensuring President Trump has the resources he needs to secure the border, enforce our immigration laws, and keep the American people safe.",
+      "note": "Statement on House passage of S. Con. Res. 33, the budget framework to fund CBP and ICE.",
+      "subjects": [
+        "border funding agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cb7a2e6717175092a324a451f034eca7d226f7f636c900aec4dc7c230b6a4096",
+          "sha256": "cb7a2e6717175092a324a451f034eca7d226f7f636c900aec4dc7c230b6a4096"
+        }
+      }
+    },
+    {
+      "id": "0721123f8ce0bea68613d49a7030bc6598a6476225014f2dfcbadda16362df30",
+      "kind": "own-words",
+      "url": "https://markharris.house.gov/issues/border-and-immigration",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "As a member of the House Judiciary Committee, Congressman Harris is fully committed to prioritizing border security, restoring law and order, and protecting American citizens, including North Carolina residents, from the impacts of unchecked immigration.",
+      "note": "Intro text of his official issue page on border and immigration; no mention of asylum terms. Page date is the day it was read (undated page).",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a7b4176cc3b3ad4850f11f8d65a1aa7e5efd69eb520fcd35b7655a6fa9f05ac2",
+          "sha256": "a7b4176cc3b3ad4850f11f8d65a1aa7e5efd69eb520fcd35b7655a6fa9f05ac2"
+        }
+      }
+    },
+    {
+      "id": "ff4c4d9c6a196ccfd59204895fc5a409464148935b516bf51b7af25af4bbd1ff",
+      "kind": "own-words",
+      "url": "https://www.theassemblync.com/politics/mark-harris-congress-2024/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "“In 2020,” Harris says, “Democrats stole the election from President Trump. The year before, they did it to me.”",
+      "note": "From his campaign announcement video for the 2024 NC-8 race, as transcribed by The Assembly (article dated 2024-01-03). The video date is approximate (Sept 2023). The quote begins mid-quote-mark as printed by the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a0b164ae6490a46f566faddc8c67deff17952ae7edca5b2d71785ba8110e1866",
+          "sha256": "a0b164ae6490a46f566faddc8c67deff17952ae7edca5b2d71785ba8110e1866"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d24a2f1d56ad67040950a61b94b06f2d988001db7c7c52283568ea7cfd12efe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-31",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-01-31): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61f8a6c7b8591d9e3315542a92c6c9585d440119187ec6a0043a993479be9dfb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/682/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-682-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-682-2025 (LegiScan sponsor list): Heartbeat Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-682-2025/US-HR-682-2025.introduced.txt",
+          "sha256": "25db92dcd9011cbee41dc6796edc015462435469a22aeecda35d198326ebb36f"
+        }
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
     }
   ],
   "searches": [
@@ -448,6 +994,83 @@
       "found": 5,
       "at": "2026-10-30T15:06:55.237Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar for people convicted of crimes",
+        "asylum backlog",
+        "Remain in Mexico",
+        "Title 42",
+        "stricter asylum interview",
+        "asylum for illegal crossing",
+        "border funding agents",
+        "codifying border executive actions"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Mark Harris\" asylum: only results about mental asylums and other people; nothing on this person",
+        "search 2 \"Mark Harris\" Remain in Mexico / Migrant Protection Protocols: nothing about this person",
+        "search 3 \"Mark Harris\" Title 42 border: nothing about this person (results were other people)",
+        "search 4 \"Mark Harris\" border bill asylum 2024: found the No Asylum for Criminals Act (H.R. 1312, 2025), his office release and a news story quoting him",
+        "search 5 \"Mark Harris\" immigration issues border: found his official issue page and border press releases; an older issue-summary site was a lead only",
+        "search 6 site:markharris.house.gov asylum border: same official pages as search 5, plus the asylum release",
+        "his official House site (issue page and four press releases, read in full)",
+        "bill text of H.R. 1312 from the saved bill-text store",
+        "blocked: https://ballotpedia.org/Mark_Harris_(North_Carolina) (403)",
+        "blocked: https://www.congress.gov/member/mark-harris/H001106 (403)",
+        "campaign site: not separately found; official site used",
+        "one news story quoting him (Washington Examiner via a Colorado news site)"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:38:26.203Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Harris NC congressman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Harris announcement video stole the 2020 election",
+        "opened: https://www.theassemblync.com/politics/mark-harris-congress-2024/",
+        "opened: https://www.aol.com/north-carolinas-mark-harris-gets-192006038.html (404)",
+        "not run: separate January 6 2021 search (he held no office then)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.232Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Harris\" North Carolina Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Harris\" North Carolina Congress school library books book ban: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -119,6 +119,12 @@ export interface LegiscanRunRow {
   /** States that finished without an error (loaded, or every session unchanged). */
   loaded: number;
   failedStates: string[];
+  /**
+   * Dataset downloads refused in the run, `<ST> <session_id> <kind>` (CA_0753, rule (m)). kind: 'repeat' (our ledger
+   * refused a version LegiScan already sent), 'legiscan' (LegiScan refused: a suspension), 'gate' (the ledger could
+   * not be read). Missing on runs before CA_0753.
+   */
+  datasetRefusals?: string[];
 }
 
 /**
@@ -569,6 +575,27 @@ export function evaluate(input: {
     });
   }
 
+  // (m) A refused LegiScan dataset download in the newest run (CA_0753). Each needs a person: 'legiscan' means LegiScan
+  // has suspended dataset access (write to LegiScan); 'repeat' means the job wanted a version it has no copy of and may
+  // not download again (put a copy in the bucket); 'gate' means the ledger could not be read (fix the database).
+  const [newestRun] = input.legiscanRuns ?? [];
+  if (newestRun?.datasetRefusals?.length) {
+    const r = newestRun.datasetRefusals;
+    const suspended = r.some((x) => x.endsWith(' legiscan'));
+    problems.push({
+      job: 'ev-jobs-legiscan (dataset downloads)',
+      what:
+        `${r.length} dataset ${r.length === 1 ? 'download was' : 'downloads were'} refused in the run of ` +
+        `${newestRun.finishedAt.toISOString()}: ${r.slice(0, 10).join(', ')}${r.length > 10 ? ', …' : ''}. ` +
+        (suspended
+          ? 'LegiScan refused (dataset access suspended): no more downloads until LegiScan restores it; write to them. '
+          : '') +
+        `A 'repeat' needs a copy of that version in the legiscan-datasets bucket (it may not be downloaded again); ` +
+        `a 'gate' means ops.legiscan_dataset_served could not be read`,
+      since: newestRun.finishedAt,
+    });
+  }
+
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.
   for (const h of input.http) {
     if (h.status_code === 409 && h.responses < HTTP_CONFLICT_MIN_RESPONSES) continue;
@@ -602,5 +629,7 @@ export function formatProblemLine(p: Problem, now: Date): string {
   const howLong = p.since
     ? `for ${formatDuration((now.getTime() - p.since.getTime()) / 60_000)}`
     : 'for an unknown time';
+  // The profile list is a backlog, not an outage: it has no start time to report.
+  if (p.job === 'officeholder-profiles') return `${p.job} — ${p.what}`;
   return `${p.job} — ${p.what} — ${howLong}`;
 }

@@ -452,6 +452,637 @@
         "fetched_at": "2026-12-03T00:26:14.028Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "beffe2f44f13f039bb63a9e0b28f235f882514c6195bf915c83b9de6a475dbc2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-06",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-03-06): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "e85cc307c77defb4e48f9a1910a26643d001a1bc5ffe11b966898b0b80b0745e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-21",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2026-01-21): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "44ecdf99061c439fd82d4a87310a96410f21aedb6ce3f54302d23c09af278fe8",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/biden-enforce-border",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "passage": "“TODAY, with a stroke of a pen, President Biden could secure the border. Don’t let them fool you. This Administration could take real action, instead of talking, by canceling mass parole, stopping the repositioning of border agents away from the border, resuming construction of the border wall, and banning asylum claims between ports of entry,”",
+      "note": "Statement from his office calling on the President to act by order, including banning asylum claims made between ports of entry, ending mass parole and resuming the border wall.",
+      "subjects": [
+        "asylum bar for crossing between ports of entry",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bfd1546406ddbdfa42010dbefd3c8c680e7cead582bb5a5bddf7921800507fd0",
+          "sha256": "bfd1546406ddbdfa42010dbefd3c8c680e7cead582bb5a5bddf7921800507fd0"
+        }
+      }
+    },
+    {
+      "id": "614ce7538425028f919461912bd382f0e00ed0fc7a18bf97e13fb02de57af31b",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/jan24border",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "“The President must reinstate the Remain in Mexico policy, the Senate must pass the Secure the Border Act, and blue cities must end their sanctuary policies. The American people need their leaders to act.”",
+      "note": "Statement after his third border trip, calling for the Remain in Mexico policy to be reinstated and for the Senate to pass H.R. 2.",
+      "subjects": [
+        "waiting in Mexico",
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/479e0b75429cc895444a2ed3f4ef6dfeb48276bf1a660cb51a58a678266c75d0",
+          "sha256": "479e0b75429cc895444a2ed3f4ef6dfeb48276bf1a660cb51a58a678266c75d0"
+        }
+      }
+    },
+    {
+      "id": "6ab209c7990d392ba008dd9fc20f125ac1bafc5636691ca2ad38b4bb1d9f7270",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“Our border security, asylum process, and immigration system have been broken for decades and there is plenty of blame to go around for how bad it has gotten. Today’s Secure the Border Act takes real action to support the dedicated men and women of our Border Patrol, invest in technology to end this Administration’s reckless catch-and-release policies, and seeks to renegotiate proven policies like Remain in Mexico and the Asylum Cooperation Agreements,”",
+      "note": "Statement on voting for H.R. 2; says the asylum process is broken and that the bill seeks to renegotiate Remain in Mexico and Asylum Cooperation Agreements.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum cooperation agreements",
+        "asylum process broken",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/518491508c32cf249a63f27566e645c3d94c06f78348dddb980c34d4b3d1762f",
+          "sha256": "518491508c32cf249a63f27566e645c3d94c06f78348dddb980c34d4b3d1762f"
+        }
+      }
+    },
+    {
+      "id": "82ac77b95e97d3e220cdfe3f5fc1eb1c499ebb738f725c70151877bd4fb68f72",
+      "kind": "record",
+      "url": "https://lalota.house.gov/media/press-releases/hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, the Secure the Border Act",
+      "note": "His office reports he voted yes on H.R. 2, which his later releases describe as ending fraudulent asylum claims, ending catch and release, resuming the border wall and adding Border Patrol resources.",
+      "subjects": [
+        "asylum claims",
+        "waiting in Mexico",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ad53b2a382b094f9acb2f2096364cd528326c76659598cf613c77abcb869684",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/securityalliesborder",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "First, he called on the President to issue Executive Orders that would reinstate Remain in Mexico, resume border wall construction, and end mass parole.",
+      "note": "Background paragraph in his office's release on cosponsoring H.R. 7372 (already on file); says he asked the President to reinstate Remain in Mexico by executive order.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/32ab526244636ba1cbd0a345dfa8f3e3c3ad232ed9a4b0e0bfd4e873f0a4533f",
+          "sha256": "32ab526244636ba1cbd0a345dfa8f3e3c3ad232ed9a4b0e0bfd4e873f0a4533f"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "8d5ce0276faee6b50c6412cb33850da0f1dc37d99d858c3347616398f4ee172c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5838",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5838-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-12",
+      "note": "co sponsor of US-HR-5838-2023 (cosponsor 2023-10-12): HR 5838 (118th Congress): SAFER Act.",
+      "subjects": [
+        "Raises the credible fear standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5838ih.xml",
+          "sha256": "f93f3002af66450a42de4891b02178f750099cbbecd7f7a6cae10699ddc0db27"
+        }
+      }
+    },
+    {
+      "id": "f1d69cfb4bb3dd65c7d2ae8ea0acc6b3766d6b8a0ab1101b0baa79a0a2fea766",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "tell The New York Times that there is no evidence of voting irregularities, in response to false statements made by President Trump and his allies claiming rampant voter fraud denied him a second term.“Both Biden and Trump supporters can be confident their ballots were counted properly.",
+      "note": "Said as party Commissioner of the Suffolk County Board of Elections (not yet in Congress), reported by WSHU public radio. Speaks to the county count and fairness; does not state who won the presidency.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.249Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e676c9c9956e9d1a0715bfdf0b7be93cefacb6476532ef72b3d5964c58232f66",
+          "sha256": "e676c9c9956e9d1a0715bfdf0b7be93cefacb6476532ef72b3d5964c58232f66"
+        }
+      }
+    },
+    {
+      "id": "da2183e6f80b224346acf16e966265af5e8f8ceff2d9e60fca06c4e657d1e5ef",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "And this is to prevent the fraud, the funny business, which is alleged in several other states right now",
+      "note": "Same WSHU report, same interview. Explains why New York's bipartisan boards guard against fraud; refers to claims elsewhere as alleged.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.249Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e676c9c9956e9d1a0715bfdf0b7be93cefacb6476532ef72b3d5964c58232f66",
+          "sha256": "e676c9c9956e9d1a0715bfdf0b7be93cefacb6476532ef72b3d5964c58232f66"
+        }
+      }
+    },
+    {
+      "id": "567dafec5ad1291baf4ab66c887c3ec6fc261bb808ebc1520b9576c3463ef969",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB22/2025",
+      "date": "2025-01-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-22-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a4fadca4c3206c97847ea64b9d1c248ee546c9467e44a36e8a4d4d635a35e9a",
+      "kind": "own-words",
+      "url": "https://shelterislandreporter.archive.timesreview.com/2022/10/candidates-for-1st-congressional-district-discuss-the-issues/",
+      "date": "2022-10-29",
+      "date_precision": "day",
+      "passage": "I do not oppose abortion when it comes to rape, incest and the life of the mother. I do not oppose abortion in the first trimester. Conversely, I do oppose abortion in the second and third trimesters,",
+      "note": "As a candidate for the U.S. House, quoted in a news story.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/67bf56fb4cd2bc91830adc53026fe9a943f3415f99b85eb3dc55037db88677f6",
+          "sha256": "67bf56fb4cd2bc91830adc53026fe9a943f3415f99b85eb3dc55037db88677f6"
+        }
+      }
+    },
+    {
+      "id": "3e25a34b717be7a40b0e7a8927afd0bf921b2007185a5edd556ecdb7e086d724",
+      "kind": "own-words",
+      "url": "https://www.easthamptonstar.com/government/20221027/sharp-contrasts-congressional-debate",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "passage": "I do oppose abortion in the second and third trimesters. I would insist that government funds not be used for abortions",
+      "note": "In a debate at a newspaper, as a candidate for the U.S. House, quoted in a news story.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9cfa38f616d40aa60ddb6806bcaafd87d340b2c4438531d3babe6379646a66a8",
+          "sha256": "9cfa38f616d40aa60ddb6806bcaafd87d340b2c4438531d3babe6379646a66a8"
+        }
+      }
+    },
+    {
+      "id": "99ce620c45b76087271e7b83d9f44b2ab56b3d056515bfa2576d4a1b91678f08",
+      "kind": "own-words",
+      "url": "https://tbrnewsmedia.com/?p=149160",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "That’s a 20-year supply, so there’s absolutely no reason to beg OPEC, Russia, Venezuela or anybody else to export their oil to this country.",
+      "note": "Quoted in TBR News Media debate report, as candidate for New York's 1st District, on domestic oil reserves.",
+      "subjects": [
+        "domestic oil",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e891616fdd0871ed75055bf048636e450143332527ebc420f1f41c395d278e62",
+          "sha256": "e891616fdd0871ed75055bf048636e450143332527ebc420f1f41c395d278e62"
+        }
+      }
+    },
+    {
+      "id": "94bfe1dbc981b2e39a8635a4b99ef91f46fb40bbdcc34d7634804f747ecabe76",
+      "kind": "own-words",
+      "url": "https://tbrnewsmedia.com/?p=149160",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It is right for the private and public sectors to make investments in renewable, alternative energies — wind and solar, specifically — to ensure we are on a trajectory to be energy independent,",
+      "note": "Quoted in TBR News Media debate report, as candidate for New York's 1st District, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e891616fdd0871ed75055bf048636e450143332527ebc420f1f41c395d278e62",
+          "sha256": "e891616fdd0871ed75055bf048636e450143332527ebc420f1f41c395d278e62"
+        }
+      }
     }
   ],
   "searches": [
@@ -478,6 +1109,96 @@
       "found": 1,
       "at": "2026-12-03T00:26:14.028Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar between ports of entry",
+        "waiting in Mexico",
+        "asylum claims and the asylum process",
+        "asylum cooperation agreements",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract script returned no appearances)",
+        "search 1 (name + asylum): returned his office's press-release pages on schools and a migrant letter plus unrelated asylum stories; nothing new beyond office pages",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): no result named him; only general policy pages",
+        "search 3 (Title 42 border): no result named him; only other members' pages and general explainers",
+        "search 4 (border bill asylum 2024): led to his office's March 2024 cosponsor release and Congressional Record pages",
+        "search 5 (immigration issues border): led to several of his office's border press releases (Feb 2024, Jan 2024, May 2023, April 2023)",
+        "search 6 (official site only, asylum border): returned no pages from his own site; only hearing records and other members' pages",
+        "his official site: read press releases https://lalota.house.gov/media/press-releases/biden-enforce-border, /hr-2, /jan24border, /securityalliesborder, /border-reinforcement-act, /lettermigrants; issues page https://lalota.house.gov/issues had nothing on the subject",
+        "blocked: https://ballotpedia.org/Nick_LaLota (empty response)",
+        "congress.gov not fetched; bill text for on-file bills not re-collected",
+        "https://lalota.house.gov/media/press-releases/lettermigrants: asylum sentence there is by a different member, not saved"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:23:08.538Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nick LaLota \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nick LaLota January 6 2021 electoral votes statement objection",
+        "search: Nick LaLota \"2020 election\" interview OR debate Biden legitimately elected",
+        "search: LaLota Suffolk Board of Elections 2020 election Biden Trump fraud claims said",
+        "opened: https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+        "search: Nick LaLota Did Joe Biden win 2020 election legitimately candidate questionnaire",
+        "search: LaLota 2020 election Biden won Newsday Zeldin Suozzi",
+        "search: Nick LaLota 2020 election Biden legitimately OR won Long Island congressional candidate 2022",
+        "opened: https://cityandstateny.com/politics/2020/12/what-nys-gop-members-of-congress-are-saying-about-trumps-election-loss/175399 (no LaLota content)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.249Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Nick LaLota\" New York Congress abortion position ban weeks exceptions Roe viability: finished; 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nick LaLota\" New York Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nick LaLota\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

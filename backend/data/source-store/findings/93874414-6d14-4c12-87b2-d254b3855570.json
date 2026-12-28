@@ -87,6 +87,262 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "45da3a8c3bdf05431e995ca52fae1173fb02b14f9f0b13500a1da8f798dd7c1c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-27",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-04-27): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "07f96a98f3a5d7a8cd8d646a8c5c8c650dbef297b7404556145059cd1e6ed951",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2881",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2881-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-27",
+      "note": "co sponsor of US-HR-2881-2025 (cosponsor 2026-08-27): HR 2881 (119th Congress): COAST Anti-Drilling Act of 2025.",
+      "subjects": [
+        "Permanently bans oil and gas leases and other drilling authorizations in four offshore planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2881-2025.introduced.txt",
+          "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
+        }
+      }
+    },
+    {
+      "id": "dde572ee4fcfbfc11901db5a6719ce03d9ec1ce44989284d7e02f36142ed57c0",
+      "kind": "own-words",
+      "url": "https://mejia.house.gov/media/press-releases/rep-mejia-slams-supreme-court-s-decision-to-restrict-access-to-asylum-and-allow-the-termination-of-temporary-protected-status",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Asylum seekers deserve the opportunity to have their claims heard before the government decides their fate.",
+      "note": "From a statement issued in her name on her official House site, reacting to a Supreme Court decision that restricted access to asylum. She says asylum seekers should have their claims heard before a decision is made, and calls the ruling cruel.",
+      "subjects": [
+        "hearing for asylum seekers",
+        "general support for the right to asylum",
+        "stopping asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.642Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f80e17b57fca8e9d09d184cc476e38e98fb8a1bda0cbebb5bddcb0e4df237f4",
+          "sha256": "4f80e17b57fca8e9d09d184cc476e38e98fb8a1bda0cbebb5bddcb0e4df237f4"
+        }
+      }
+    },
+    {
+      "id": "9544f6759d217b6051728a959e1bfac415eff492a5f397b5d72e3ce2c2b235ab",
+      "kind": "own-words",
+      "url": "https://mejia.house.gov/media/press-releases/rep-mejia-slams-supreme-court-s-decision-to-restrict-access-to-asylum-and-allow-the-termination-of-temporary-protected-status",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Whether denying asylum seekers the chance to be heard or ripping Temporary Protected Status away from families who have spent years building their lives in this country, this corrupt Court, beholden to an authoritarian-like President, once again chose politics over the Constitution.",
+      "note": "Same statement. She describes the Court's asylum ruling as denying asylum seekers the chance to be heard, and says it conflicts with the Constitution.",
+      "subjects": [
+        "hearing for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.642Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f80e17b57fca8e9d09d184cc476e38e98fb8a1bda0cbebb5bddcb0e4df237f4",
+          "sha256": "4f80e17b57fca8e9d09d184cc476e38e98fb8a1bda0cbebb5bddcb0e4df237f4"
+        }
+      }
+    },
+    {
+      "id": "a2a08ba7f8212bbfbc61289bde1f3fa3d482872a838a7728e28b91f987467fd2",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB7008/id/1715944",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7008-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (232-198).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "316d762da9a068ba1c10891ae627b467d44aa37b3914492716ed84c38b1dc59c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB8800/id/1715942",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8800-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (216-212).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7afdd470204330ae2c36f81098cfa1d65be72d3c8d26fb2ad355bd201cab26d3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-18",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2026-06-18): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "abca596aa4a9619e7f9afa2cbefd63bd4ee012069597cbdeaa81d6d34ba733c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-03",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2026-06-03): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "93d1fb9b7fff33031005562648bd80cd6e3649ce1e548c9024276a75ed613463",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2618",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2618-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-23",
+      "note": "co sponsor of US-HR-2618-2025 (cosponsor 2026-06-23): HR 2618 (119th Congress): Federal Firearm Licensee Act.",
+      "subjects": [
+        "gun sales through marketplaces must go through a licensed dealer",
+        "gun dealer business rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2618-2025.introduced.txt",
+          "sha256": "26d75127a9f84c49451341531f217886c9c3b4cb51a236b2323ac366cf50b20e"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
     }
   ],
   "searches": [
@@ -115,6 +371,98 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge for asylum seekers",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor speech of 2026-12-03 about conditions at the Delaney Hall detention center; nothing on the subject)",
+        "search 1 '\"Analilia Mejia\" asylum': returned pages about other people named Mejia; nothing on her",
+        "search 2 '\"Analilia Mejia\" Remain in Mexico or Migrant Protection Protocols': general background on the program only; nothing on her",
+        "search 3 '\"Analilia Mejia\" Title 42 border': general background on Title 42 only; nothing on her",
+        "search 4 '\"Analilia Mejia\" border bill asylum 2024': general coverage of the 2024 border bills only; nothing on her (she was not yet in Congress)",
+        "search 5 '\"Analilia Mejia\" immigration issues border': returned her House site pages on Delaney Hall detention (off-subject) and led to the asylum press release",
+        "search 6 'site:mejia.house.gov asylum border': returned her 2026-06-25 statement on the Supreme Court asylum decision (saved) and showed she sits on the Border Security and Enforcement Subcommittee",
+        "her official House site: read the 2026-06-25 asylum statement; the issues/immigration page and press-release list showed nothing further on the subject; Delaney Hall roundtable release has nothing on asylum",
+        "blocked: https://ballotpedia.org/Analilia_Mejia",
+        "blocked: https://www.congress.gov/member/analilia-mejia/M001236"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.642Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Analilia Mejia \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Analilia Mejia January 6 2021 electoral votes statement objection",
+        "search: Analilia Mejia \"2020 election\" interview OR debate",
+        "web search: the person's name with \"stolen election\" and \"2020 election\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:51:04.998Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Analilia Mejia\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Analilia Mejia\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Analilia Mejia\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Analilia Mejia\" New Jersey Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Analilia Mejia\" New Jersey Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,0 +1,155 @@
+{
+  "politician_id": "717f801f-17a6-40c4-9708-279c06f98bea",
+  "findings": [
+    {
+      "id": "97d5ceb1f82a2802309630ee2a8eed3f6ce9e2194fbb0d59131c98315ef163ce",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51006642",
+      "date": "2024-05-12",
+      "date_precision": "day",
+      "passage": "We need more resources, more staffing and we need to improve the asylum process",
+      "note": "KSL report on border tour; fixes needed at the border",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/88f63002f2e0fe1da3ea28c8777cdcd9d0920863c2c9b75c817da3aefb69fba8",
+          "sha256": "88f63002f2e0fe1da3ea28c8777cdcd9d0920863c2c9b75c817da3aefb69fba8"
+        }
+      }
+    },
+    {
+      "id": "8bb9d1615891333f35380519411c8700a566ba4d1e4a28aca9d1c793e3a62444",
+      "kind": "own-words",
+      "url": "https://www.heraldextra.com/news/local/2024/may/29/utah-sheriffs-say-us-government-needs-to-do-their-job-after-visits-to-southern-border",
+      "date": "2024-05-29",
+      "date_precision": "day",
+      "passage": "The problem is we don’t know who they are. … To me, and in my experience, we’re not doing the right thing to identify and resolve some of these concerns,” Arbon said. “Many of the residents here in Weber County, we welcome immigrants. But they need to do it the right way, and it’s got to be done right.",
+      "note": "News report; on release of asylum seekers processed in Tucson",
+      "subjects": [
+        "asylum seekers",
+        "vetting"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f467985b00307f8144c6d10e003ec22e920dff287f33534d7f78b6b24d69c989",
+          "sha256": "f467985b00307f8144c6d10e003ec22e920dff287f33534d7f78b6b24d69c989"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Weber County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission clerk Ricky Hatch"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ryan Arbon\" Weber County Sheriff Utah campaign website issues abortion life reproductive rights; \"Ryan Arbon\" Weber County Sheriff Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Ryan Arbon\" Weber County Sheriff Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 7 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ryan Arbon Sheriff Weber County Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:52:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

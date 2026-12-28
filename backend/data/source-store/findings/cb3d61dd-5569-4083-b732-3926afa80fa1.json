@@ -1,6 +1,55 @@
 {
   "politician_id": "cb3d61dd-5569-4083-b732-3926afa80fa1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b8d38e76168452634605d2980cb15fede071472a0299c53e9a9d9b15d2e318db",
+      "kind": "own-words",
+      "url": "https://monteroforaz.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'll fight to expand access to care, protect reproductive rights, and ensure no one has to choose between their health and financial security. [...] Defend reproductive rights and ensure safe and legal access to contraception",
+      "note": "Own campaign website as a candidate for the Arizona House, undated (read in December 2026), under access to health care. The page does not use the word abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0427bee51231f2683932c2bc77f1d1bda91b0a89abca2b6c90cd318b5b7ea112",
+          "sha256": "0427bee51231f2683932c2bc77f1d1bda91b0a89abca2b6c90cd318b5b7ea112"
+        }
+      }
+    },
+    {
+      "id": "6cb7256d55c14711f31169e64811422099c00973720288af0d27cb871f47ce20",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/education-prodigy-armando-montero-seeks-a-second-term-on-the-tempe-union-high-school-governing-board",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“To the question on book bans and the attacks on the LGBTQ community, we, as a board, have been very outspoken against these types of attacks on our students.",
+      "note": "Blog for Arizona interview, about book bans, as Tempe Union High School board member seeking a second term.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:15:58.293Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dd84fe9bf7bcc1292715dc3bd9d82a14b87ac5da0f2ccf801ff744fe6508844e",
+          "sha256": "dd84fe9bf7bcc1292715dc3bd9d82a14b87ac5da0f2ccf801ff744fe6508844e"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +75,160 @@
       ],
       "found": 0,
       "at": "2026-11-11T04:13:41.559Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 5 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Armando Montero\" Arizona state representative campaign website issues abortion life reproductive rights; \"Armando Montero\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Armando Montero\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 7 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Armando Montero\" Arizona state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Armando Montero\" Arizona house of representatives official campaign website issues priorities",
+        "search: \"Armando Montero\" Arizona house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Armando Montero\" Arizona house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://humanevotersaz.org/2026-legislative-candidate-survey-responses/",
+        "https://bluevoterguide.org/AZ/candidate_Armando_Montero/332984",
+        "https://www.ballotready.org/people/armando-a-montero",
+        "https://blogforarizona.net/gen-z-candidate-armando-montero-continues-his-meteoric-political-rise-with-a-campaign-for-the-arizona-state-house",
+        "https://leaderswedeserve.com/candidate/armando-montero/",
+        "https://victoryfund.org/candidate/armando-montero/",
+        "https://goodparty.org/candidate/armando-montero/arizona-house-of-representatives-district-12",
+        "https://cronkitenews.azpbs.org/2026/03/23/voter-id-amendment/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Armando Montero Arizona state representative campaign website issues abortion; Armando Montero Arizona candidate questionnaire forum abortion Roe v. Wade; What has state representative Armando Montero of Arizona said about abortion?); 18 pages listed or crawled, 15 opened, 2 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.855Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Armando Montero\" Arizona state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95982/race/30487/election/1455 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.191Z",
       "by": "source-collector"
     }
   ]

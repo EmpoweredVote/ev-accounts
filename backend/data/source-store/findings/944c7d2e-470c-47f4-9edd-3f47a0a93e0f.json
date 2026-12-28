@@ -368,7 +368,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:47:20.850Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/009192314c1635d44637df2947044aff27e8be086d5935856aa8aa92e33a02ba",
+          "sha256": "009192314c1635d44637df2947044aff27e8be086d5935856aa8aa92e33a02ba"
+        }
       }
     },
     {
@@ -928,6 +932,1517 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "08a822b595087adcd8eb15f25df96716ad4ac7a736453b515793151ab84c2b06",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-02-04): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "349f9335460bc7d09bfb2f738e241dec1ad118597b336f7b6584faf543c2a51d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/751",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-751-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-03",
+      "note": "co sponsor of US-HR-751-2021 (cosponsor 2021-02-03): HR 751 (117th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-751-2021.introduced.txt",
+          "sha256": "1ebd5983f242435a4e842ecab5410d93836642d8ff7b26cb76fd5119ccf8f3e4"
+        }
+      }
+    },
+    {
+      "id": "09e0c38487855ccad2945473cbf75245ae5ae7253d97e1a0d0d0d940fe7cb4c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/859",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-859-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-05",
+      "note": "co sponsor of US-HR-859-2021 (cosponsor 2021-02-05): HR 859 (117th Congress): Protecting American Energy Jobs Act.",
+      "subjects": [
+        "bars the President from stopping or delaying new oil, gas and coal leases and permits without Congress",
+        "cancels the climate order tied to the general leasing pause",
+        "cancels the order that restored offshore Arctic closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-859-2021.introduced.txt",
+          "sha256": "bfdedd00e12a38bbd5ab451f0bc7a712a44f1c47943a408a650ca44cae955495"
+        }
+      }
+    },
+    {
+      "id": "e25d2ac70edab2bb8ac23b02313664ad8fdffb2873974247143e99c1a00dcd9c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1726",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1726-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-01",
+      "note": "co sponsor of US-HR-1726-2021 (cosponsor 2021-04-01): HR 1726 (117th Congress): ANWR Act.",
+      "subjects": [
+        "Voids any executive moratorium on oil and gas leasing in the Arctic Refuge unless Congress approves it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1726-2021.introduced.txt",
+          "sha256": "f777b3f20d034f17338838b624fb8d01a0117884fdc5412fce9437aa1e77b7f3"
+        }
+      }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: nay (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "4cca2ccfd46227be02d838f59ae616c1257522f6443d549bf0a9b6afa5dd726f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: nay (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6f90324bcb4b4624f27ebe2964e0c9b603886b3db65eab48ade207ec7a47d7d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: yea (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "6a3b825659acf81f93e42b088eae25cb50ec95dc234786970125d404e112b81f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: nay (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "3fc323f3e77a10ef99064ff9d56f2b347650694e13dfcc76a49ea3c2b685269d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: nay (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "c563eb4fb4a17ce28c75d3734253c8077ef23effe94013354293910577b043bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: nay (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "8f889e60be1f70b542cb0ffd9c405b8c3209f6d8f667142fe8071b3ac3768001",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-07",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-12-07): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "1a7a677238f1b3a5818d3f89f2e93aeded71a160b42eeb2922dd75815a98c404",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/emmer-statement-on-the-expiration-of-title-42",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "Today is the first day since President Biden let Title 42 expire without a strategy to deal with the border. He has opened the floodgates to allow even more international criminals and illicit drugs into our country.",
+      "note": "His own statement on the end of the Title 42 border order; he criticises letting it lapse without a replacement plan. Does not state terms for asylum.",
+      "subjects": [
+        "Title 42",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/32eaf76f6b7b9811da29367fd4425d28c097af0c1bf2fab5136dcfab6d10a0cf",
+          "sha256": "32eaf76f6b7b9811da29367fd4425d28c097af0c1bf2fab5136dcfab6d10a0cf"
+        }
+      }
+    },
+    {
+      "id": "3b0e21afbbee8ec34c16b24a5f2664e5b408ecc60a4ba9628f4918ee27be1321",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/02/06/tom-emmer-steve-doocy-border-legislation",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "You have to reform the parole process where the president has been abusing it, allowing people to come across the border. You have to reinstate remain in Mexico. You have to end catch and release. And you have to reform our asylum laws.",
+      "note": "Quoted by the Daily Caller from his TV interview on Fox & Friends about the Senate border bill; he lists reinstating Remain in Mexico and reforming asylum laws as needed steps.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum reform",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a26ae2f916e77e6b7f2c0e873314152f041245c4d6bf3d8274f925fb370a50b4",
+          "sha256": "a26ae2f916e77e6b7f2c0e873314152f041245c4d6bf3d8274f925fb370a50b4"
+        }
+      }
+    },
+    {
+      "id": "200f1a89fec1a43446f3b3223b6a27ed2bb6c3c4e22211b5447916ffd3678527",
+      "kind": "own-words",
+      "url": "https://stefanik.house.gov/2024/2/house-republican-leadership-statement-on-senate-immigration-bill",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Among its many flaws, the bill expands work authorizations for illegal aliens while failing to include critical asylum reforms. Even worse, its language allowing illegals to be ‘released from physical custody’ would effectively endorse the Biden ‘catch and release’ policy.",
+      "note": "Joint statement issued in his name and three other House leaders, opposing the Senate border bill partly for lacking asylum reforms and for its release language, and urging the Senate to take up H.R. 2.",
+      "subjects": [
+        "asylum reform",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/448733bb62e9f75dc7aec7d687f5cac1f8901d4ae84384612ee9af5ee9064fb4",
+          "sha256": "448733bb62e9f75dc7aec7d687f5cac1f8901d4ae84384612ee9af5ee9064fb4"
+        }
+      }
+    },
+    {
+      "id": "c892f4021136af351f08a4a07b042a9cba1f887ff995e752f3dd88fe7ce01d27",
+      "kind": "own-words",
+      "url": "https://stefanik.house.gov/2024/5/house-gop-leadership-statement-on-the-senate-taking-up-failed-immigration-legislation-this-week",
+      "date": "2024-05-20",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act (H.R.2), which would end the border catastrophe by resuming construction of the border wall, ending the exploitation of parole, reinstating Remain in Mexico, and ending catch-and-release, has also been collecting dust on Schumer’s desk for over a year.",
+      "note": "Joint statement issued in his name and three other House leaders, describing H.R. 2 as including Remain in Mexico, a border wall and an end to catch-and-release, and calling for the Senate to pass it.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/35c1a11945e33457e72453e6dede26fedf90377d5a008ebfd20816785468ba4c",
+          "sha256": "35c1a11945e33457e72453e6dede26fedf90377d5a008ebfd20816785468ba4c"
+        }
+      }
+    },
+    {
+      "id": "bccbb6d44f6fa9c26233209210cac05b252fb2f057e8547940a3003966a438fe",
+      "kind": "own-words",
+      "url": "https://kstp.com/politics/at-issue/at-issue-republican-tom-emmer-points-to-ldquoprocessrdquo-in-presidential-electionbr/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "“Everybody has the right to count every vote.",
+      "note": "KSTP 'At Issue' interview after the November 2020 election. Asked whether Trump should concede, he did not say who won and pointed to the 'process'. The page shows no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/351cb68c38baaf0fc88c563710622d0a5731d900fb2b0e7f2829735bc27fc456",
+          "sha256": "351cb68c38baaf0fc88c563710622d0a5731d900fb2b0e7f2829735bc27fc456"
+        }
+      }
+    },
+    {
+      "id": "6412d484e75e060cee842ae75e495261c25157336899f4b51e16012b5847ecff",
+      "kind": "own-words",
+      "url": "https://kstp.com/politics/at-issue/at-issue-republican-tom-emmer-points-to-ldquoprocessrdquo-in-presidential-electionbr/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "This time across the country, mail-in ballots threw a whole new curveball into it.",
+      "note": "Same KSTP interview. He names mail-in ballots as a complication and does not say whether it changed who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/351cb68c38baaf0fc88c563710622d0a5731d900fb2b0e7f2829735bc27fc456",
+          "sha256": "351cb68c38baaf0fc88c563710622d0a5731d900fb2b0e7f2829735bc27fc456"
+        }
+      }
+    },
+    {
+      "id": "2c760e997fcbfaa8c17e2b913a5634e0dcc535f67e06d3568658d55b3fb4bac3",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2020/12/17/despite-electoral-college-vote-emmer-refused-to-accept-biden-as-presidentelect",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "“Because once it's over you've got people that are going to be on one side or the other, and they've all got to be satisfied that our election was conducted in a fair and transparent manner.\"Minnesota U.S.",
+      "note": "Rep. Emmer's words as quoted by MPR News on 2020-12-17, after the Electoral College vote. It is a partial quote with the start of the sentence cut, and it is phrased as what people must be satisfied of. It does not say who won. The headline says he refused to accept Biden as president-elect; that is the outlet's description, not his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "61d1d886da5bd45c8173b4e4a2dbe5e512a70204eb96d40f82c884aa42779650",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/emmer-statement-on-election-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Simply put, Congress does not have the authority to discard an individual slate of electors certified by a state’s legislature in accordance with their constitution.",
+      "note": "Emmer's own House press release on the Jan 6, 2021 count. The reason given is about Congress's constitutional role (Article 2, 12th Amendment). It says doing so 'undermines the state-based system of elections'. It does not state who won. Search leads (not opened as sources) say he voted to accept the electors and had earlier signed the Texas amicus brief in Dec 2020; I did not open those.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8521dd7bfde813c32c29d540e0794bdc4a35718bf1a10c6da5c3b8a6394b16f9",
+          "sha256": "8521dd7bfde813c32c29d540e0794bdc4a35718bf1a10c6da5c3b8a6394b16f9"
+        }
+      }
+    },
+    {
+      "id": "bedb773bfd1f8a5d38c931dc8081bb7374e949503460aabf51dccaf6924d0ed2",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "EMMER: He's sworn, he's serving. He is the President of the United States.MARGARET BRENNAN: He is the president of the United States.REP.",
+      "note": "Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25",
+          "sha256": "bd11ba3ce2848b9978598ea82834c1fb31afae47386e4a268f068228519e9c25"
+        }
+      }
+    },
+    {
+      "id": "31a488fbef3df50e32c82a23cb8d08e9d8cb79cf1017d3be2a98095f736bf6da",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "What you're referring to, I've never sowed doubts about the election. I have definitely raised questions--",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "b940d7c065fe86f998270a38cb23ba22766fd8471a0cbc4dfc56d871ca271e74",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "What it said was, Margaret, what that said, that amicus brief, is that a lot of people, governors, attorneys general, secretaries of state, took unilateral action during COVID changing--",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "7a2d3cc6966ce155e4537fdef8548799f270c60197ac6e7148ed347621f8e010",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "--changing the election laws themselves--",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "8700fd104fa0683663aa74fdcdd8a0e9be59ebd895871566056d4726480644b8",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "Again, if I can finish, changing election laws themselves to try and make sure that we were safe while we exercised our right to vote. That particular amicus brief, all it said was that we need to reaffirm that state legislatures and legislatures alone make their election laws. So as we go forward, once we're out of COVID, we have to--",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "0bdec0949ddfd4a328c09982bd8efa24356be24057699c0c8957e98973dac210",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "--go back to that.",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704",
+          "sha256": "6060952d8ddebaacbdbbcd439528ce9fa31c6f5dfa899e1b17712bdf8d9ca704"
+        }
+      }
+    },
+    {
+      "id": "d9168069957b250979ed282a1d80e818fe2cbed27c3f403923aa1ba4236c0e49",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+      "date": "2022-10-30",
+      "date_precision": "day",
+      "passage": "Absolutely not.",
+      "note": "More of the same source: Face the Nation transcript (CBS News). Asked whether Biden is legitimately elected, Emmer said this; this only calls Biden the president and does not directly answer the legitimacy question. He then said 'We've got an election in nine days.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bf9663e10f277231dd035506779d66336828ade6e0e3f502f8c5d72943e4415",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "f6790dd1d6a197bc8423bc2048b7d7ce881a72e94d32fecf6cc353e84c540115",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-36-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-36-2017 (LegiScan sponsor list): H.R. 36 (Pain-Capable Unborn Child Protection Act) (115th Congress, 2017) — Federal criminal ban on abortion at 20 weeks post-fertilization or later, with exceptions for the mother's life (physical only), rape, and incest against a minor.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73c2d3c8241a770ca9823edb788549392ab2ccf50ed7d958dd6f53b3c303b842",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/490/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-490-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-490-2017 (LegiScan sponsor list): Heartbeat Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-490-2017/US-HR-490-2017.introduced.txt",
+          "sha256": "ad339fd5a139c7c9d49de8b5ab08a544c534479eb78ad4e8e859e3400ce7a6eb"
+        }
+      }
+    },
+    {
+      "id": "2aff918514b6fadd0a358a00da9926051f0b73a6b7c27e58b3d177b54da17d55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/490/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-490-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-490-2019 (LegiScan sponsor list): Heartbeat Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-490-2019/US-HR-490-2019.introduced.txt",
+          "sha256": "832986ace81f1dc9c46a57173094686b7345eeaf6ddf77696616b2f2a10a9722"
+        }
+      }
+    },
+    {
+      "id": "958adfcb4babdc57d16c2a2374adc86644a57ec791a4d5044764ef53fe96253c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/705/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-705-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-705-2021 (LegiScan sponsor list): Heartbeat Protection Act of 2021.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-705-2021/US-HR-705-2021.introduced.txt",
+          "sha256": "3a297cb2d692f344e233eb589d098b365238a76ae55312e0c92d38f7cdb5e1bc"
+        }
+      }
+    },
+    {
+      "id": "e80c18c8b52316d2da6f73a1495c509ab6f4fe5ea8dd8f6a38b81d2aea6bef15",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/784/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-784-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-784-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-784-2019/US-HR-784-2019.introduced.txt",
+          "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
+        }
+      }
+    },
+    {
+      "id": "d15cc350ebf7d035dc3ab9746744cfd88ad757c7fe6eafe59efe7023dc5a6901",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8814/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8814-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-8814-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8814-2021/US-HR-8814-2021.introduced.txt",
+          "sha256": "3573bc48aa4fd830c79c62791970ff7d6921f3b7dd4f4f80c5ae794e0fcce1d2"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "31210d4d65026c23ef83be886b19576aaece329f756f7b9f86a41ce6322efef2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/71",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-71-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-08",
+      "note": "co sponsor of US-HJRES-71-2017 (cosponsor 2017-03-08): HJRES 71 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Office of Natural Resources Revenue of the Department of the Interior relating to consolidated Federal oil and gas and Federal and Indian coal valuation reform.",
+      "subjects": [
+        "Cancels the federal rule on valuing oil, gas and coal for royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:55:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HJRES-71-2017.introduced.txt",
+          "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
+        }
+      }
+    },
+    {
+      "id": "2c316a181f449615d643926787d23435144382ef933fc9b5030c45d1f193b63c",
+      "kind": "own-words",
+      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/",
+      "date": "2020-11-15",
+      "date_precision": "day",
+      "passage": "We're gonna find out - if it's accurate - how much they skewed the outcome of the election in Georgia and elsewhere.",
+      "note": "Radio interview 12 days after the election. Older than the words of 2022 on file. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "170943e2fa5035f2ee747f4bdf5002ebce7d8f8b901b1cb665da0245a7dc4b9c",
+      "kind": "own-words",
+      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/",
+      "date": "2020-11-15",
+      "date_precision": "day",
+      "passage": "I think that you will see the courts, if nothing else, this president is making sure that he stays focused and his team stays focused on these questionable election practices,",
+      "note": "Same radio interview, the sentence before. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "f46e0123ce1820913617985e447b965526737fd668b7cbefe70fc9e39198b4bf",
+      "kind": "own-words",
+      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "This brief asserts the democratic right of state legislatures to make appointments to the Electoral College was violated in several states",
+      "note": "Said to a local newspaper in December 2020 on the Texas brief. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "00fe12de936fb01578754156e8860a849aab86e00340e9dd4c1848c95b2d8a08",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/icymi-emmer-cosponsors-resolution-to-recognize-american-oil-and-natural-gas",
+      "date": "2022-08-18",
+      "date_precision": "day",
+      "passage": "Domestic energy is essential to America’s national security and economic prosperity. Our domestic oil and natural gas reserves are important components of an all-of-the-above energy portfolio that will reduce costs for consumers, improve the reliability of our energy supply, and make our country energy independent once again.",
+      "note": "Their office's press release on a resolution supporting American oil and natural gas production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5cfa59e1277e155f4cf0ff5f824e9ae402aa2d4ebd2ca50f00c206b915e68a81",
+          "sha256": "5cfa59e1277e155f4cf0ff5f824e9ae402aa2d4ebd2ca50f00c206b915e68a81"
+        }
+      }
+    },
+    {
+      "id": "ff232c1fd1d3a328870b47a58e699ee38470d61e7c02e2eb59f29f730a4a197d",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/what-they-are-saying-emmer-minnesotans-celebrate-passage-of-lower-energy-costs-act",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "The core tenets of H.R. 1 are simple: lower costs for Americans, remove the bureaucratic red tape holding our energy industry back, and restore America's energy independence.",
+      "note": "Their office's release on House passage of the Lower Energy Costs Act, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c35cb11b3209a6569f4b4dc31f6eb8c7ac6b61b5de8e47e3d7f58ebe08001441",
+          "sha256": "c35cb11b3209a6569f4b4dc31f6eb8c7ac6b61b5de8e47e3d7f58ebe08001441"
+        }
+      }
+    },
+    {
+      "id": "46a44f683b74858ecfafd6175d501af93bc982064c6dc4e20030a4b5d729ecae",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/making-america-an-energy-superpower",
+      "date": "2017-01-24",
+      "date_precision": "day",
+      "passage": "There is new hope we can get clearance for pipeline improvements from the North Dakota oilfields to the Port of Duluth bringing jobs and revenue to the state of Minnesota.",
+      "note": "Their statement on executive action on the Keystone XL and Dakota Access pipelines, as U.S. Representative.",
+      "subjects": [
+        "pipelines",
+        "oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a259dfb79f5fc0b9f9822b633fb1b9ef0544ddb1fadb5c7b1e9b9c623e9a7498",
+          "sha256": "a259dfb79f5fc0b9f9822b633fb1b9ef0544ddb1fadb5c7b1e9b9c623e9a7498"
+        }
+      }
     }
   ],
   "searches": [
@@ -955,6 +2470,141 @@
       "found": 6,
       "at": "2026-10-30T23:47:20.850Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum reform",
+        "ending catch and release",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Tom Emmer\" asylum: returned news on the Abrego Garcia case, Somali-community remarks and a third-party scorecard; no own-words asylum-terms page; scorecard page itself did not load its content",
+        "search 2 \"Remain in Mexico\" / MPP: nothing naming him; only hearings and policy pages",
+        "search 3 \"Title 42\" border: found his May 2023 statement on its expiration (fetched, on his official site) and a Fox piece behind a wall (not reviewed: https://www.foxnews.com/politics/biden-only-cares-border-because-become-political-liability-rep-tom-emmer)",
+        "search 4 border bill asylum 2024: found his Feb 2024 TV exchange (fetched via a news story) and joint leadership statements (fetched); Washington Times page blocked",
+        "search 5 immigration issues border: official site releases on Minneapolis enforcement operations and sanctuary policy, off the asylum subject",
+        "search 6 site:emmer.house.gov asylum border: search engine returned no asylum page from his site; the official site's Issues menu has no immigration or border page; the Title 42 release was read",
+        "his official site https://emmer.house.gov (Title 42 release read; press release lists searched via results)",
+        "blocked: https://m.washingtontimes.com/news/2024/mar/1/tom-emmer-calls-border-joe-bidens-crime-scene/",
+        "blocked: https://www.axios.com/2023/05/10/republican-border-security-bill-tom-emmer",
+        "blocked: https://www.startribune.com/rep-tom-emmer-pushes-to-impeach-homeland-security-secretary-while-opposing-border-security-bill/600341478",
+        "blocked: https://ballotpedia.org/Tom_Emmer",
+        "blocked: https://clerk.house.gov/evs/2023/roll209 (his H.R. 2 vote not confirmed from a primary source)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (sponsor/cosponsor list not checked)",
+        "H.R. 2 text read via the saved bill-text copy (US-HR-2-2023)",
+        "Votesmart statements page blocked; ontheissues.org treated as a lead only and not cited"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.645Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Emmer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Emmer January 6 2021 electoral votes statement objection",
+        "search: Tom Emmer \"2020 election\" interview OR debate",
+        "opened: https://www.mprnews.org/story/2020/12/10/hundreds-of-gop-members-sign-onto-texasled-election-lawsuit (only a clipped Emmer quote on states and the Constitution)",
+        "opened: https://kstp.com/politics/at-issue/at-issue-republican-tom-emmer-points-to-ldquoprocessrdquo-in-presidential-electionbr/",
+        "blocked: https://www.startribune.com/rep-tom-emmer-will-attend-joe-biden-s-presidential-inauguration-but-still-won-t-call-him-preside/573419261 (429)",
+        "blocked: https://minnesotareformer.com/2020/12/11/pair-of-minnesota-gop-congressmen-keep-on-trumpin/ (403)",
+        "blocked: https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/ (403)",
+        "Texas-suit amicus brief and Jan 6 vote were seen only in search summaries, so they are not saved here.",
+        "search: Tom Emmer Biden legitimately won 2020 election said",
+        "opened: https://www.mprnews.org/story/2020/12/17/despite-electoral-college-vote-emmer-refused-to-accept-biden-as-presidentelect",
+        "opened: https://www.fox9.com/news/president-elect-joe-biden-for-minnesotas-rep-emmer-not-yet - Dec 17 2020, comments on Trump's legal options only",
+        "blocked: https://www.startribune.com/rep-tom-emmer-will-attend-joe-biden-s-presidential-inauguration-but-still-won-t-call-him-preside/573419261 (HTTP 429)",
+        "opened: https://emmer.house.gov/media-center/press-releases/emmer-statement-on-election-certification",
+        "blocked: https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/ (HTTP 403)",
+        "opened: https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.204Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Emmer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Emmer January 6 2021 electoral votes statement objection",
+        "search: Tom Emmer \"2020 election\" interview OR debate",
+        "opened: https://www.mprnews.org/story/2020/12/10/hundreds-of-gop-members-sign-onto-texasled-election-lawsuit (only a clipped Emmer quote on states and the Constitution)",
+        "opened: https://kstp.com/politics/at-issue/at-issue-republican-tom-emmer-points-to-ldquoprocessrdquo-in-presidential-electionbr/",
+        "blocked: https://www.startribune.com/rep-tom-emmer-will-attend-joe-biden-s-presidential-inauguration-but-still-won-t-call-him-preside/573419261 (429)",
+        "blocked: https://minnesotareformer.com/2020/12/11/pair-of-minnesota-gop-congressmen-keep-on-trumpin/ (403)",
+        "blocked: https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/ (403)",
+        "Texas-suit amicus brief and Jan 6 vote were seen only in search summaries, so they are not saved here.",
+        "search: Tom Emmer Biden legitimately won 2020 election said",
+        "opened: https://www.mprnews.org/story/2020/12/17/despite-electoral-college-vote-emmer-refused-to-accept-biden-as-presidentelect",
+        "opened: https://www.fox9.com/news/president-elect-joe-biden-for-minnesotas-rep-emmer-not-yet - Dec 17 2020, comments on Trump's legal options only",
+        "blocked: https://www.startribune.com/rep-tom-emmer-will-attend-joe-biden-s-presidential-inauguration-but-still-won-t-call-him-preside/573419261 (HTTP 429)",
+        "opened: https://emmer.house.gov/media-center/press-releases/emmer-statement-on-election-certification",
+        "blocked: https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/ (HTTP 403)",
+        "opened: https://www.cbsnews.com/news/tom-emmer-face-the-nation-transcript-10-30-2022",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 12,
+      "at": "2026-12-23T03:26:29.087Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/23/tom-emmer-cast-doubt-on-the-2020-election-and-supported-lawsuit-to-throw-election-to-trump/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Emmer\" Minnesota Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://emmer.house.gov/2022/3/emmer-fights-for-american-energy-independence",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/38894/tom-emmer/104/oil-and-gas"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tom Emmer\" Minnesota Congress school library books book ban: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

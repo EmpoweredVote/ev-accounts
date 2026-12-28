@@ -450,7 +450,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:27:41.721Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef",
+          "sha256": "c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef"
+        }
       }
     },
     {
@@ -471,7 +475,816 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:27:41.721Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/07c546c32c8e755333c764850478ca34381121cb87b820dea7e2bb57c248a578",
+          "sha256": "07c546c32c8e755333c764850478ca34381121cb87b820dea7e2bb57c248a578"
+        }
+      }
+    },
+    {
+      "id": "8abad50c14e1d4d103bb09ee6d2d04300fb735724baaafb46a3a3d69436c96ff",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-16): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "2bec94be007f9cd844e91b17868195bd44e358b5c77703d1a8a7a9cac49e0f5b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-15",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-02-15): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "4e172700ef217ce4df489eb8c62170b67ef08fef537a73c4a28ce4d4cb8c5838",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2738",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2738-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-10",
+      "note": "co sponsor of US-HR-2738-2023 (cosponsor 2024-07-10): HR 2738 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people to a neighboring country while their case is decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2738ih.xml",
+          "sha256": "36291d706745af0f44b9a28709d4e383fe067c1afcee83209be1685236af2f11"
+        }
+      }
+    },
+    {
+      "id": "d2e72a81dbdcf0d4eca56f88060f3c2f2696c64a3fb91828536d21e65e7f9f48",
+      "kind": "own-words",
+      "url": "https://www.npr.org/transcripts/1247741607",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "passage": "Biden needs to exercise his existing authority under Remain in Mexico, and Congress needs to give him back the presidential expulsion authority under Title 42.",
+      "note": "In an NPR interview she called on the then-President to use existing authority to make people wait in Mexico, and on Congress to restore Title 42 expulsion power at the border.",
+      "subjects": [
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "expulsion authority at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b343489639f6d9cbaa62f05e5606c6c971d96d04ed31d6aeafbebddec1bc66b0",
+          "sha256": "b343489639f6d9cbaa62f05e5606c6c971d96d04ed31d6aeafbebddec1bc66b0"
+        }
+      }
+    },
+    {
+      "id": "2bb39c9a6248a61d1d2d446a4ee4b6997b81a30ab6f50e83e8288c43d4172af7",
+      "kind": "own-words",
+      "url": "https://www.npr.org/transcripts/1247741607",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "passage": "I don't think it's a question of stemming immigration. I mean, immigration itself is not the problem. The problem is that the U.S. does not have operational control of the southern border",
+      "note": "In the same interview she said the aim is control of the border rather than less immigration overall.",
+      "subjects": [
+        "border control",
+        "general immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b343489639f6d9cbaa62f05e5606c6c971d96d04ed31d6aeafbebddec1bc66b0",
+          "sha256": "b343489639f6d9cbaa62f05e5606c6c971d96d04ed31d6aeafbebddec1bc66b0"
+        }
+      }
+    },
+    {
+      "id": "902ec32f64bf8b3ed3dde8342cec28c00da26b67783e07cacb5745a4adacf3ee",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-golden-peltola-gonzalez-davis-call-on-biden-and-congress-to-take-immediate-action-on-border-security",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "passage": "We are also calling today on President Biden to use the authority given the executive by Congress to immediately reimplement 8 U.S.C. § 1225(b)(2)(C) and we are calling today on leaders in both the House and Senate to pass legislation to give Border Patrol back the expulsion authority that expired last year.",
+      "note": "Joint statement issued in her name with four other House members: asks the President to use the statutory power to return people to the contiguous country, and asks Congress to restore expulsion authority.",
+      "subjects": [
+        "waiting in Mexico",
+        "expulsion authority at the border",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/84d39200f3dd7e4bbfa34043bb261f56bc834cf9241e11f619e17ee0a308568c",
+          "sha256": "84d39200f3dd7e4bbfa34043bb261f56bc834cf9241e11f619e17ee0a308568c"
+        }
+      }
+    },
+    {
+      "id": "7b075fa3082d14015dc0adaa46b4e5d02d861e4b200645c43a4847080834f3af",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-golden-peltola-davis-call-on-biden-and-congress-to-do-more-now-on-border-security",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "Put simply, the proposal is not good enough, and it is taking far too long for President Biden to take the steps he urgently needs to take to restore operational control of our Southern border.",
+      "note": "Joint statement in her name responding to a new asylum processing rule, saying it does not give Border Patrol the authority needed and repeating the call for expulsion authority and for use of 8 U.S.C. § 1225(b)(2)(C).",
+      "subjects": [
+        "asylum processing rule",
+        "expulsion authority at the border",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2828f6bb0d88280b1d617bec38178b334614ee7abf2281a4e078caa68820dd35",
+          "sha256": "2828f6bb0d88280b1d617bec38178b334614ee7abf2281a4e078caa68820dd35"
+        }
+      }
+    },
+    {
+      "id": "4c1c71e74ee04b0d69a07e61fed0ae3964c1b0d2f90b26fa5932c9a50b4c3231",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-bipartisan-colleagues-introduce-bill-to-secure-borders-support-democratic-allies",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "The number of migrants arriving at our Southern Border is creating a growing humanitarian crisis, and failure to assist our ally Ukraine in defending its sovereignty would threaten freedom across our globe.",
+      "note": "Her release on introducing the Defending Borders, Defending Democracies Act, a one-year border-authority bill (on file as H.R. 7372). The release carries a co-sponsor's remark that it includes expulsion authority and a restored Remain in Mexico policy; that remark is not hers.",
+      "subjects": [
+        "border security bill",
+        "expulsion authority at the border",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b36228533b3f600e3c12bb5bf07528c2a46a29b2a2232da1fb522a120ccdffe",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-votes-to-support-defense-of-u-s-allies-and-secure-southern-border",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "passage": "Every country has an obligation to protect its citizens and secure its sovereign borders, and H.R. 3602 focuses on the urgent need to restore operational control of the Southern Border.",
+      "note": "Statement on voting for H.R. 3602; she says it avoids employer mandates and is unlike far-right immigration proposals. Does not mention asylum terms directly.",
+      "subjects": [
+        "border security bill",
+        "border control"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/407da6717e8de01d4c5d18fe5482b0e1c0696cc5b826ea07b469b5226415265b",
+          "sha256": "407da6717e8de01d4c5d18fe5482b0e1c0696cc5b826ea07b469b5226415265b"
+        }
+      }
+    },
+    {
+      "id": "54500498c01db4b35ee8f24e6423506fe6445f0d6b3ed7bb32b2e3bdbe0efe61",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-failed-vote-to-impeach-dhs-secretary-mayorkas",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "In absence of further action from the Biden Administration, it's up to Congress to find a bipartisan comprehensive immigration solution that delivers for our communities' safety, migrants seeking legal pathways to citizenship, and our small businesses and farms facing acute labor shortages.",
+      "note": "Statement on voting against impeaching the DHS Secretary; calls for a bipartisan immigration package that includes legal pathways and fentanyl measures.",
+      "subjects": [
+        "legal pathways",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b92958622242a27f41d182d5942fcf59520e99d066a6f88e189f516a31b94c06",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/rep-gluesenkamp-perez-statement-on-h-r-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Our immigration system is broken, and the solution needs to be comprehensive and bipartisan. H.R. 2 failed both these tests.",
+      "note": "Statement on voting against H.R. 2, the 2023 House border bill; she cites its limits on faith-based groups and its E-Verify mandate, and says the border situation needs a bipartisan compromise. Asylum terms are not discussed.",
+      "subjects": [
+        "border security bill",
+        "general immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e43ec439de3ebec0973a79ca293a7af4ee49915a2498e2834ce618f98a2e643",
+      "kind": "record",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-votes-to-support-defense-of-u-s-allies-and-secure-southern-border",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "note": "Her own statement says she voted for H.R. 3602, a House bill on restoring operational control of the Southern Border, paired with foreign aid.",
+      "subjects": [
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "443eaf708e83e1035edd3cc34882e67f02d7f719b99ae060b9138b6f39c486bb",
+      "kind": "record",
+      "url": "https://gluesenkampperez.house.gov/posts/rep-gluesenkamp-perez-statement-on-h-r-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Her own statement says she voted against H.R. 2, the 2023 House border bill.",
+      "subjects": [
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:13.956Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c3336d15b0ef2d8143bc0780c4d1c5284d2d71a95a0306d2a004d5547b1c68cd",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/reps-gluesenkamp-perez-delbene-kilmer-offer-amendment-to-protect-pacific-northwest-from-offshore-drilling",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "“The health of Southwest Washington’s economy depends on a clean Pacific Coast and ocean ecosystem,” said Rep. Gluesenkamp Perez. “Preventing offshore drilling in the region will both protect our environment and way of life, and I’d like to thank Reps. DelBene and Kilmer for their leadership on this critical issue.”",
+      "note": "Statement in her name from her office's release on the amendment she joined to keep offshore drilling out of the Washington/Oregon planning area.",
+      "subjects": [
+        "keep Washington and Oregon coast closed to offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:36.304Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bf9bc0c79fc388a0f004b0f88785eb2e434a1a2a94af34b81e7caf9056d4fb67",
+          "sha256": "bf9bc0c79fc388a0f004b0f88785eb2e434a1a2a94af34b81e7caf9056d4fb67"
+        }
+      }
+    },
+    {
+      "id": "387bfa4c2102a36cf6ee93a6e6f149211b7b7fe8505a65c1430150eb8a61cdf8",
+      "kind": "record",
+      "url": "https://gluesenkampperez.house.gov/posts/reps-gluesenkamp-perez-delbene-kilmer-offer-amendment-to-protect-pacific-northwest-from-offshore-drilling",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "other",
+      "motion": "Joined offering an amendment to H.R. 21 barring offshore drilling in the Washington/Oregon Planning Area from the Energy Department plan to lease more federal land",
+      "note": "Her office says she joined two other members in offering an amendment to H.R. 21 that would stop the Energy Department's plan to raise the share of federal land leased for oil and gas from including offshore drilling off the Washington and Oregon coasts.",
+      "subjects": [
+        "keep Washington and Oregon coast closed to offshore drilling",
+        "more federal lease acreage for oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:36.304Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cfec99eabbd137883b83ea86006e7974233affe7a6f1554f2fef41d78393e411",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-h-r-1",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "The reason I voted for this legislation is because we’re in desperate need of permitting reform. So many of the solar, wind, hydro, nuclear and fusion projects we’re relying on haven’t been able to move forward because of a lack of transmission capacity.",
+      "note": "Statement after voting yea on H.R. 1 (Lower Energy Costs Act); she ties her vote to faster permitting for power lines and clean energy projects, and says the bill is flawed. The release says nothing about drilling itself.",
+      "subjects": [
+        "faster permitting",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:36.304Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b9bd58a36ee723280e5dd9ca79310d5e7c45fb705960fabd80a71fb1a39c01f",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-h-r-1",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "For years, America’s energy policies have driven up the cost of my constituents heating their homes and filling up their tanks. Working people can’t afford that. We have to make clean energy less expensive than fossil fuels.",
+      "note": "Same statement; she frames energy cost and clean energy, nothing on drilling or mining directly.",
+      "subjects": [
+        "moving to clean energy",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:36.304Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f93ee36a503b8fa4649b60c756fbffd46f393729752bf48e0af5fae50c3d5bdb",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-highlights-need-for-policy-that-supports-all-small-energy-producers-during-committee-hearing",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "passage": "How do we reconcile the urgent need to support working-class Americans who rely on fossil fuels to get to work everyday with the imperative to transition to cleaner, more sustainable sources of energy?",
+      "note": "Question she put at a small business subcommittee hearing on small energy producers; about balancing fossil fuel reliance and a move to cleaner energy, not about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "small energy producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:36.304Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "7afbb4413a62916a15def171c8055e33bdcc1b2a0aba0d7165bf5a4d2e5078d9",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/10/24/opb-questions-marie-gluesenkamp-perez-southwest-washington-us-house-3rd-district-election",
+      "date": "2022-10-24",
+      "date_precision": "day",
+      "passage": "Do you believe there was widespread fraud in the 2020 presidential election? Of course not. We had a free and fair election in 2020, one in which Joe Biden defeated Donald Trump nationally, and Jay Inslee defeated Loren Culp by double digits here in Washington State. That my opponent refuses to admit this, and instead claims repeatedly that the election was stolen and that Trump and Culp won is frankly dangerous, irresponsible, and disqualifying.",
+      "note": "Written answers to a public radio questionnaire, as a candidate for the U.S. House. The first sentence is the question.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-03T01:07:32.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef",
+          "sha256": "c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef"
+        }
+      }
+    },
+    {
+      "id": "09217b148962f7b7e0e178ec651d92e39d689ad84261a6d3cd9f5e247f745d57",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/10/24/opb-questions-marie-gluesenkamp-perez-southwest-washington-us-house-3rd-district-election",
+      "date": "2022-10-24",
+      "date_precision": "day",
+      "passage": "I’ll stand strong to protect the integrity of our elections systems and protect our democracy from attacks like we witnessed on January 6th, instead of encouraging and excusing such assaults the way my opponent does.",
+      "note": "Same questionnaire, on January 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-03T01:07:32.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef",
+          "sha256": "c99557486bcf15b865f20de48ecd53ac5328b337d023df8088863f37b298ebef"
+        }
       }
     }
   ],
@@ -500,6 +1313,101 @@
       "found": 2,
       "at": "2026-12-03T00:27:41.721Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border",
+        "expulsion authority at the border",
+        "legal pathways",
+        "border security bill"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 '\"Marie Gluesenkamp Perez\" asylum': returned her House site releases, an NPR interview and local news from 2024",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned the NPR interview, TV segment (video, not reviewed: https://www.goodmorningamerica.com/news/video/2-congresswomen-discuss-house-bill-reinstate-remain-mexico-107850408) and her House site release on the February 2024 bill",
+        "search 3 Title 42 border: returned the April 2024 NPR interview and many station copies of one wire story",
+        "search 4 border bill asylum 2024: returned her House site releases and the Columbian and Chronicle stories on the February 2024 bill",
+        "search 5 immigration issues border: returned her House site releases and Wikipedia; no separate issue page or campaign page found",
+        "search 6 site: her official House site asylum border: returned one joint statement from May 2024",
+        "her official House site (https://gluesenkampperez.house.gov): read seven press releases from 2023-2024 and the May 2026 funding statement (about immigration enforcement, nothing on asylum terms)",
+        "Ballotpedia: blocked or empty page (https://ballotpedia.org/Marie_Gluesenkamp_Perez); her House site shows posts through December 2026, so she is a sitting member",
+        "nothing on the subject: her 2025-2026 statements found by search (January 2025 enforcement bill vote, a January 2026 statement on a shooting) did not address asylum terms",
+        "not reviewed: https://chronline.com/stories/an-overdue-step-mgp-says-biden-must-do-more-at-southern-border-as-president-issues-executive,341560 (paywall, June 2024)",
+        "The Columbian, 16 February 2024 (https://columbian.com/news/2024/feb/16/3rd-district-rep-marie-gluesenkamp-perez-co-introduces-border-bill): read; describes the bill's asylum restrictions and Remain in Mexico terms in the reporter's words, no new quote from her beyond her release",
+        "congress.gov: not opened; the four sponsorships on file were not re-collected",
+        "Bill text: H.R. 7372 already on file; not re-downloaded"
+      ],
+      "found": 10,
+      "at": "2026-12-23T00:39:13.956Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept closed off Washington and Oregon coast",
+        "more federal lease acreage for oil and gas",
+        "faster permitting",
+        "moving to clean energy",
+        "fuel prices",
+        "small energy producers"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned her office's 2023 offshore drilling amendment release, the 2023 H.R. 1 statement, a small-energy-producers hearing release; read all three",
+        "search 2 offshore drilling OR public lands leasing: same 2023 amendment release plus advocacy scorecards and other members' letters that do not name her; nothing new",
+        "search 3 fracking OR coal mining: nothing on fracking or coal mining policy; a Centralia plant visit release is a visit only",
+        "search 4 energy issues: mostly 2023 releases, manufactured-home energy costs, right to repair, power marketing bill; nothing more on drilling",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: no statement from her; results were other lawmakers and advocacy groups",
+        "search 6 her official site only: returned the offshore drilling amendment release only",
+        "her official site (read the amendment release, the H.R. 1 statement, the small energy producers hearing release)",
+        "KATU 2026 candidate interview (read; fuel prices answer is about the war with Iran, not drilling; confirms she is on the 2026 ballot for WA-3)",
+        "blocked: https://washingtonstatestandard.com/2023/07/07/gluesenkamp-perez-dishes-on-gas-prices-energy-policy-and-electric-vehicles/",
+        "blocked: https://www.newsfromthestates.com/article/gluesenkamp-perez-dishes-gas-prices-energy-policy-and-electric-vehicles",
+        "Ballotpedia (page returned empty to the fetch tool)",
+        "congress.gov not opened; sponsorships not checked there",
+        "morethanjustparks.com and LCV scorecards seen in search only; advocacy ratings, not cited"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:03:36.304Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marie Gluesenkamp Perez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Marie Gluesenkamp Perez January 6 2021 statement 2020 election legitimate",
+        "search: Marie Gluesenkamp Perez 2020 election interview OR debate Joe Kent",
+        "opened: https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-statement-on-president-biden (July 2024 statement on Biden ending his campaign; says nothing about the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marie Gluesenkamp Perez\" Washington Congress school library books book ban: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://washingtonobserver.substack.com/p/curbing-book-bans-in-schools (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

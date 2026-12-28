@@ -362,7 +362,96 @@
           "sha256": "4c12290d7102e775dd5c835545eb97fc83e2aaa21e31e43c18f939acda36636d"
         }
       }
+    },
+    {
+      "id": "213301a7e4906c7ac62d90caf52df5028b7b49ff0e119ba0d43e21885fb12f33",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0462f.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-462-2026",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 462 (2026). Every in-person voter must show photo ID; a utility bill or similar paper is only an extra beside a non-government photo ID. A voter without it gets a provisional ballot, but the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR ... A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION; AND\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6ee5e06d5373113ae1b5e6d7fe409792c8e14f37aaf436bd451265c07dfa72d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2026-03-17: nay (tally 96–37); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Barry Beauchamp\" Maryland state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Barry Beauchamp\" Maryland state delegate campaign website issues abortion life reproductive rights; \"Barry Beauchamp\" Maryland state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Barry Beauchamp\" Maryland state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 6 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Barry Beauchamp Delegate Maryland 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:12:52.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    }
+  ]
 }

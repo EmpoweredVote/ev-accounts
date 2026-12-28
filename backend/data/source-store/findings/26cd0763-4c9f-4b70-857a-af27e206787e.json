@@ -1,6 +1,104 @@
 {
   "politician_id": "26cd0763-4c9f-4b70-857a-af27e206787e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e838259b75e7964f681e1b528d9011ed363f0ff8443bb95676b7b531c0fecc36",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Brett_Ligon",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The Texas border is a national crisis zone. It is the frontline of our sovereignty, safety, and economic stability. Open-border policies have unleashed unprecedented illegal immigration, drug trafficking, and human exploitation. Communities are overwhelmed, families are suffering, and Washington continues to fail in its duty. Texas cannot—and will not—wait. I will support policies that secure the border, strengthen enforcement, and ensure Texas has the tools to defend itself.",
+      "note": "Ballotpedia candidate survey answer on border security",
+      "subjects": [
+        "border security",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c2e18e3e3042b6316fc63d714d0c1bebd3ace2008973f7591afc7502d4aed309",
+          "sha256": "c2e18e3e3042b6316fc63d714d0c1bebd3ace2008973f7591afc7502d4aed309"
+        }
+      }
+    },
+    {
+      "id": "a384daba1ecd3c1f4230b7f7f9fe171e3d082de681cde59fc4b577bc8a97452d",
+      "kind": "own-words",
+      "url": "https://ligonfortexas.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border security is a public safety issue, plain and simple. Brett has seen firsthand how cartel activity, human trafficking, and drug smuggling tied to an unsecured border reach deep into Texas communities. These crimes do not stop at the Rio Grande. They show up in local courtrooms, strain law enforcement resources, and put families at risk. Texas must continue to take decisive action to secure the border, disrupt criminal networks, and support state and local law enforcement efforts. Sovereignty, safety, and the rule of law are not negotiable.",
+      "note": "Campaign site priorities page on border security",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/286a7227aad74875f08f1dee0e3b83164ddf82cdc01ac61d5251aa49a922662b",
+          "sha256": "286a7227aad74875f08f1dee0e3b83164ddf82cdc01ac61d5251aa49a922662b"
+        }
+      }
+    },
+    {
+      "id": "de480f8549aadffd8bbc5ae82f08c7c24191df7fbbd578517957eda1e69ddb13",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/brett-ligon/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state senate to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/23ed0613f328e08ba5962455fc5bf43bf17048d55f5fdcdaf9f279912f114fc7",
+          "sha256": "23ed0613f328e08ba5962455fc5bf43bf17048d55f5fdcdaf9f279912f114fc7"
+        }
+      }
+    },
+    {
+      "id": "7503b3288c2b7620a32e5660be8032bcb5624938dbb1022f32b631a40e874bfc",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/brett-ligon/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state senate to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/23ed0613f328e08ba5962455fc5bf43bf17048d55f5fdcdaf9f279912f114fc7",
+          "sha256": "23ed0613f328e08ba5962455fc5bf43bf17048d55f5fdcdaf9f279912f114fc7"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -49,6 +147,199 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Texas League of Women Voters candidate questionnaire voter ID House",
+        "search: Texas House Democrats SAVE Act proof of citizenship statement",
+        "search: Texas Senate Bill 16 proof of citizenship register to vote House debate Democrats",
+        "search: Texas Tribune voter guide candidates voter ID photo ID position",
+        "search: Taylor Rehmet voter ID SB 8 senate campaign",
+        "search: Molly Cook senator voter ID proof of citizenship statement",
+        "search: Texas mail ballot ID number SB 1 2021 Rafael Anchia Senfronia Thompson voter ID statement",
+        "search: Brett Ligon voter ID election integrity district attorney statement",
+        "search: Texas candidate debate voter ID Republican House candidates Brad Buckley Matt Morgan Mike Olcott",
+        "search: Texas Democratic legislators letter SAVE America Act Texas voters",
+        "search: Texas lawmakers op-ed voter ID mail ballot driver license number Texas Legislature",
+        "search: Texas Legislature 2025 proof of citizenship voter registration bill hearing testimony House Elections Committee",
+        "search: Texas Democrats credit cards hospital bracelets voter ID bill SB 102 senator",
+        "search: Texas Democrats voter ID bill filed 2026 prefiled representative alternative ID student ID",
+        "search: John Bucy III proof of citizenship HB 5337 Elections Committee quote",
+        "search: Texas Tribune voter ID Democrat state representative photo ID reasonable impediment declaration quoted",
+        "search: Rehmet Senate District 9 special election voter ID election position",
+        "search: Texas House candidate issues page voter ID Democrat state representative campaign website elections",
+        "search: Texas Democrats quorum break 2025 voter ID SAVE Act Gene Wu Chris Turner statement elections",
+        "search: Texas legislature Democratic Caucus press release SB 1 mail ballot ID number Jolanda Jones Ann Johnson Penny Morales Shaw",
+        "search: Texas Senate Bill 1 2021 voter ID mail ballot Democrats quoted House debate",
+        "search: Texas SB 16 proof of citizenship voter registration 2025 House Democrats testimony",
+        "search: Texas SB 1 2021 mail ballot ID number Anchia Martinez Fischer Turner voter ID",
+        "search: Texas SB 14 2011 voter ID House debate Thompson Davis Dutton",
+        "search: Texas SAVE Act Democrats legislators statement proof of citizenship Wu Jones",
+        "search: Texas Tribune voter ID mail ballot SB 1 Ligon Moody Johnson Cain",
+        "search: Texas Prop 16 2025 SJR 37 citizenship voting",
+        "search: Texas House Journal SB 1 2021 voter ID mail ballot record vote statement",
+        "search: Texas HB 1 SB 7 2021 quorum break voter ID Hinojosa Collier",
+        "search: Texas voter ID mail ballot ID Rehmet Cook proof of citizenship",
+        "search: Texas Legislature 2025 election bills Buckley Morgan Schoolcraft Olcott",
+        "search: Texas 2017 SB 5 voter ID reasonable impediment House debate",
+        "search: Texas SB 16 House Democrat quoted Elections Committee",
+        "search: Texas Prop 16 House Democrats floor debate 2025",
+        "search: Texas SB 1 2021 House debate Jones Johnson Thompson Walle",
+        "search: Texas SB 1 2021 Senate floor Ligon Alvarado West transcript",
+        "search: Texas 2023 2025 mail ballot ID fix Rehmet Ligon special session",
+        "search: Texas Democrats Collier Hinojosa Anchia SAVE America Act statement",
+        "search: Texas House Democrats statement SAVE Act proof of citizenship voter ID",
+        "search: Texas SB 16 proof of citizenship voter registration House Democrats testimony",
+        "search: Chris Turner Texas House Democratic Caucus press release voter ID",
+        "search: Rafael Anchia SAVE Act op-ed Texas voters",
+        "search: Senfronia Thompson voter ID statement",
+        "search: Trey Martinez Fischer proof of citizenship voting bill statement",
+        "search: Texas mail ballot ID number SB 1 2021 Democrats quoted Gene Wu",
+        "search: Texas Legislative Black Caucus SAVE America Act statement",
+        "search: Mexican American Legislative Caucus proof of citizenship statement",
+        "search: Molly Cook senator voter ID proof of citizenship Texas Senate",
+        "search: Brad Buckley OR Brett Ligon OR Matt Morgan election integrity proof of citizenship voter ID",
+        "search: Texas lawmakers letter SAVE Act Congress signed legislators",
+        "search: Texas Democrats SB 102 voter ID Menendez Cook House companion",
+        "search: Texas Tribune April 2025 House hearing proof of citizenship HB 5337 Democrat said",
+        "search: Texas Democrats warn SAVE Act new barriers state representative quoted",
+        "search: Texas House Democrat lawsuit SB 1 voter ID mail ballot plaintiff",
+        "search: Jolanda Jones OR Ann Johnson OR Gene Wu voter ID proof of citizenship SAVE Act",
+        "search: Texas state representative newsletter voter ID SB 16 constituents Democrat",
+        "search: Taylor Rehmet OR Gina Hinojosa voter ID proof of citizenship",
+        "search: Texas voter ID 2011 SB 14 House debate Democrats quoted",
+        "https://journals.senate.texas.gov/sjrnl/872/pdf/87S208-11-F.PDF",
+        "https://journals.senate.texas.gov/sjrnl/872/pdf/87S208-29-F.PDF",
+        "https://api.texastribune.org/2021/08/11/texas-voting-bill-filibuster/",
+        "https://www.texastribune.org/2023/06/30/texas-mail-voting-fixes-2023",
+        "https://www.yahoo.com/news/bill-requiring-voters-show-proof-225025310.html",
+        "https://open.pluralpolicy.com/tx/bills/89R/SB16"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brett Ligon\" Texas state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 6 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brett Ligon\" Texas state senator campaign website issues abortion life reproductive rights; \"Brett Ligon\" Texas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brett Ligon\" Texas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brett Ligon Senator Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:36:51.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 3 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brett Ligon\" Texas state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/89671/race/23597/election/1343"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Brett Ligon Texas state senator campaign website issues abortion; Brett Ligon Texas candidate questionnaire forum abortion Roe v. Wade; What has state senator Brett Ligon of Texas said about abortion?); 15 pages listed or crawled, 12 opened, 2 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brett Ligon\" Texas state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/89671/race/32348/election/1471 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/89671/race/24689/election/1377 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/89671/race/23597/election/1343 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1,0 +1,210 @@
+{
+  "politician_id": "9d8e3a1a-dd68-433e-8f5c-6056317845d5",
+  "findings": [
+    {
+      "id": "2367c62b6f34897ce48f49351ccb2b3857efbf0e434d042c8d4942ab620a14f6",
+      "kind": "own-words",
+      "url": "https://ladailypost.com/qa-with-congressional-candidate-laura-montoya/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to work on policies that keep our communities safe. As you look at gun safety measures, it is critical to pay attention to the specifics, especially how items are defined because entities change the technology to circumvent the rules. All stakeholders need to be involved in the discussion. We need people that are gun owners and users at the table just as much as we need people who have never owned or held a gun in their lifetime. I support similar legislation at the federal level that we got passed at the state level with background checks for gun purchases whether or not they are purchased in a store, excluding “immediate family” purchases and heirlooms. I support a different level of expertise and clearance for automatic weapons.",
+      "note": "Answer in a newspaper Q&A as a congressional candidate, on firearm regulation",
+      "subjects": [
+        "background checks",
+        "automatic weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dacc76e52b366505970a005c5c54b41981f69ee99e29dbe304e22c4a98112bc1",
+          "sha256": "dacc76e52b366505970a005c5c54b41981f69ee99e29dbe304e22c4a98112bc1"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Montoya New Mexico Treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laura Montoya Sandoval County Treasurer 2020 election OR \"January 6\" OR Trump statement candidate Congress",
+        "no page opened; no statement on the 2020 result found",
+        "search: \"Laura Montoya\" New Mexico treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Laura Montoya\" New Mexico 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Laura Montoya\" New Mexico treasurer \"2020 election\" interview OR debate",
+        "search: Laura Montoya Sandoval County treasurer congressional candidate 2020 Trump election result Biden statement"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.049Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Laura Montoya New Mexico State Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Laura Montoya\" New Mexico Treasurer campaign website issues abortion life reproductive rights; \"Laura Montoya\" New Mexico Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Laura Montoya\" New Mexico Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 11 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 11 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Laura Montoya\" New Mexico Treasurer official campaign website issues priorities",
+        "search: \"Laura Montoya\" New Mexico Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Laura Montoya\" New Mexico Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://lauramontoya4nm.com",
+        "https://nmsto.gov/about-the-treasurer",
+        "https://www.stateside.com/sites/default/files/2026-07/Laura%20Montoya%20Candidate%20Profile.pdf",
+        "https://ballotpedia.org/Laura_Montoya",
+        "https://www.abqjournal.com/election/state-treasurer-laura-montoya-d/3129405",
+        "https://enewmexican.pressreader.com/article/281659668651406",
+        "https://sourcenm.com/voter-guides/contests/state-treasurer/",
+        "https://sourcenm.com/2026/09/14/new-mexico-election-2026-new-mexico-state-treasurer/",
+        "https://www.abqjournal.com/news/incumbent-faces-former-gubernatorial-candidate-in-state-treasurers-race/3127526",
+        "https://bluevoterguide.org/fr/NM/candidate_Laura_Montoya/314706",
+        "https://nm.gov/?p=3774",
+        "https://www.ballotready.org/people/laura-montoya",
+        "https://secure.actblue.com/donate/lm4nm",
+        "https://secure.actblue.com/donate/lauramontoya",
+        "https://lauramontoya4nm.com/",
+        "https://www.lauramontoya4nm.com/press-release"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Laura Montoya New Mexico Treasurer campaign website issues abortion; Laura Montoya New Mexico candidate questionnaire forum abortion Roe v. Wade; What has Treasurer Laura Montoya of New Mexico said about abortion?); 16 pages listed or crawled, 1 opened, 14 barred by the site's robots file, 1 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

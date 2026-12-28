@@ -1,0 +1,355 @@
+{
+  "politician_id": "221c0754-3b15-47d1-8904-887500a96f3f",
+  "findings": [
+    {
+      "id": "aea58d39daf009fe51f8ff9e71c92ed96d951388e172391e68951be07ea1249a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=R&bn=106",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-106-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HR-106-2013 (LegiScan sponsor list): Memorializing the Congress of the United States to repeal the provision in the Federal Safe Drinking Water Act that exempts oil and gas industries from restrictions on hydraulic fracturing operations located near drinking water sources, and to require oil and gas industries to disclose all hydraulic fracturing chemicals and chemical constituents in the event of a medical emergency..",
+      "subjects": [
+        "Urges Congress to end the Safe Drinking Water Act exemption for fracking",
+        "Urges Congress to require disclosure of fracking chemicals in medical emergencies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:59:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-106-2013.introduced.txt",
+          "sha256": "c885819447312dd38e24ec0ef5e1004122b4b463b5d47da8c0a0231c08435cd5"
+        }
+      }
+    },
+    {
+      "id": "c9d6d0ec8e80507b17e0fc2427f416b349adc28e5c65695596d787a5aba485a7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=818",
+      "date": "2013-04-23",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "As a state representative, voted No on Pennsylvania House Bill 818 (2013), final passage in the House, 144 to 53. The bill barred most abortion cover in health plans sold on the insurance exchange. It sets no point in pr",
+      "note": "As a state representative, voted No on Pennsylvania House Bill 818 (2013), final passage in the House, 144 to 53. The bill barred most abortion cover in health plans sold on the insurance exchange. It sets no point in pregnancy. The page says: Opt-out for abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6f2de8692abbd64bdafa9b4addbdfd2833c1aa7c33fdb7e7f3c31f46694a470",
+      "kind": "record",
+      "url": "https://whyy.org/articles/mayor-parker-100-days-in-office-el-ride-walk-through-kensington",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as mayor, announced city settlement with ghost-gun makers halting ghost gun kit sales in Philadelphia, at 100-days Kensington tour",
+      "local_record": true,
+      "note": "as mayor, announced city settlement with ghost-gun makers halting ghost gun kit sales in Philadelphia, at 100-days Kensington tour The page says: announcing a settlement between the city and Polymer 80 and JSD Supplies, the primary makers of ghost guns",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "12475f9b092fde69e0c09e6712aa4fc75e07822c08fa1bfdbc2e39da24128018",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-04-12-city-of-philadelphia-announces-settlement-agreement-in-lawsuit-against-primary-distributors-of-ghost-guns-polymer80-inc-and-jsd-supply/",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "This settlement agreement reached by our city Law Department under Solicitor Renee Garcia, her team, and our external legal partners means that the two largest manufacturers and distributors of ghost gun parts can no longer distribute or market them in Philadelphia. That’s a huge win for our public safety efforts.",
+      "note": "As Philadelphia mayor, in the city's news release on the settlement with Polymer80 and JSD Supply",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a7af5daf5c999d31ede1cac106c3975a692f33384e7e55ff80071e61d07656cd",
+          "sha256": "a7af5daf5c999d31ede1cac106c3975a692f33384e7e55ff80071e61d07656cd"
+        }
+      }
+    },
+    {
+      "id": "d914fc8deb50540ea2597b47a5fe58154ec67ff677be10547a3b5632e87434ed",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-04-12-city-of-philadelphia-announces-settlement-agreement-in-lawsuit-against-primary-distributors-of-ghost-guns-polymer80-inc-and-jsd-supply/",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "Ghost guns fuel and cause harm to Philadelphians,",
+      "note": "Same news release",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a7af5daf5c999d31ede1cac106c3975a692f33384e7e55ff80071e61d07656cd",
+          "sha256": "a7af5daf5c999d31ede1cac106c3975a692f33384e7e55ff80071e61d07656cd"
+        }
+      }
+    },
+    {
+      "id": "03e7e817d32aee1c42b9ae2bdb2662f56f4d01a668bcd20498bf8b0b8991f4f7",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-06-18-mayor-cherelle-l-parker-signs-three-additional-public-safety-bills-into-law/",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "We will not accept gun violence, hazardous roads, or irresponsible eviction practices in our city. Today, I proudly signed three pieces of legislation reaffirming my administration’s dedication to enhancing public safety in our communities,",
+      "note": "As Philadelphia mayor, on signing three bills; one is Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c7a83b92548aa6ae144fbf709111348642d33909d51dc0b0f8fa65a6a29a8cdd",
+          "sha256": "c7a83b92548aa6ae144fbf709111348642d33909d51dc0b0f8fa65a6a29a8cdd"
+        }
+      }
+    },
+    {
+      "id": "c5fa9624885fc232091741d8e8d40fc8bc42f254b1701c9f29c62f2491a5c3fa",
+      "kind": "record",
+      "url": "https://www.phila.gov/2024-06-18-mayor-cherelle-l-parker-signs-three-additional-public-safety-bills-into-law/",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "as Philadelphia mayor, signed Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches, in the city.",
+      "local_record": true,
+      "note": "as Philadelphia mayor, signed Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches, in the city. The official record says: signed by Mayor Parker today, (Bill No. 240472), bans the production, purchase, sale, transfer, or possession of rate-of-fire acceleration devices, including switches, in the City of Philadelphia.",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15dbc3097ba2758bd0ce5c083064b261b067af3466101020605033a072cdf1cd",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/philadelphia/philly-bump-stock-ban-lawsuit-dismissed-20250731.html",
+      "date": "2025-07-31",
+      "date_precision": "day",
+      "passage": "Switch devices have caused mass destruction in our communities and we will continue the fight to get them off of our streets,",
+      "note": "As Philadelphia mayor, in a statement on a court ruling that kept the city ban on rate-of-fire devices",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7e4eac39757d80d510c7cc8a06586f439584f21645e60b62f59c07e43f59ae97",
+          "sha256": "7e4eac39757d80d510c7cc8a06586f439584f21645e60b62f59c07e43f59ae97"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Philadelphia \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Parker commissioners",
+        "search: Philadelphia City Commissioners Bluestein Deeley Sabir SAVE America Act voter ID statement",
+        "search: Philadelphia City Council resolution SAVE Act OR \"voter ID\" Krasner OR Parker OR Brooks OR Landau",
+        "https://6abc.com/post/pennsylvania-officials-rejecting-president-trumps-call-nationalize-elections/18555171/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cherelle Parker\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cherelle Parker\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cherelle Parker\" Philadelphia Mayor Pennsylvania campaign website issues abortion life reproductive rights; \"Cherelle Parker\" Philadelphia Mayor Pennsylvania candidate questionnaire voter guide answers abortion exceptions weeks; \"Cherelle Parker\" Philadelphia Mayor Pennsylvania abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cherelle L. Parker City of Philadelphia Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:56:27.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 24 pages listed, 21 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 24 pages listed, 21 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 24 pages listed, 21 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cherelle Parker\" Philadelphia Pennsylvania oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 5,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cherelle Parker\" Philadelphia Pennsylvania candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

@@ -20,7 +20,60 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:43:22.221Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e",
+          "sha256": "cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e"
+        }
+      }
+    },
+    {
+      "id": "0e5ba70b4a5c48f06589f7b04523ce96d510da4a1e2e347874bb9e7e115f3d64",
+      "kind": "own-words",
+      "url": "https://www.votekristaperez.org/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This means investments in sustainable infrastructure that creates green union jobs, immediate action that reduces carbon emissions and water waste, and protecting the natural spaces across District 29, and creating more of them.",
+      "note": "Campaign issues page, environment section. Calls for investment in sustainable infrastructure and cutting carbon emissions. It does not mention drilling or mining for oil, gas or coal.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing carbon emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:23.710Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e",
+          "sha256": "cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e"
+        }
+      }
+    },
+    {
+      "id": "7050f9aa2d6a5889b3e1a9c68c4961e7055fb0e0aa2f7bebb149561183e8c841",
+      "kind": "own-words",
+      "url": "https://www.votekristaperez.org/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Washington has led the way in protecting reproductive freedom, and I'm committed to keeping it that way. [...] push back against any effort to limit reproductive autonomy in our state.",
+      "note": "Own campaign website as a candidate for the Washington House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e",
+          "sha256": "cb6148a4a51ea1372b2943c67e1f2d118c4ef6ffa0c84096becb15573d8ee54e"
+        }
       }
     }
   ],
@@ -51,6 +104,125 @@
       "found": 1,
       "at": "2026-11-13T20:43:22.221Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "reducing carbon emissions"
+      ],
+      "places": [
+        "scope: on the 2026 general-election ballot for State House, District 29, Position 1 (https://www.ballotready.org/people/krista-perez-491556fb-df46-442d-bab0-6077b0995ed3 and https://ivoterguide.com/candidate/93076/race/34987/election/1502)",
+        "On the Record (0 appearances, 0 sources)",
+        "search 1 oil gas drilling: nothing about this person (unrelated Texas lease records)",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing about this person (results about a different member of Congress)",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: found her voter guide and ballot pages, no drilling or mining statement",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing about this person",
+        "search 6 campaign site (energy, drilling, oil, gas): read https://www.votekristaperez.org/issues, only a general environment paragraph and one clean-energy jobs line, nothing on drilling or mining",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-29-house-position-1/",
+        "Ballotpedia: only a 2025 city-council page found, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:28:23.710Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Krista Perez\" Washington state representative campaign website issues abortion life reproductive rights; \"Krista Perez\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Krista Perez\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 4 pages listed, 1 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Krista Perez\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Krista Perez\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Krista Perez\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://washingtonstatestandard.com/voter-guides/contests/legislative-district-29-house-position-1/",
+        "https://bluevoterguide.org/fr/WA/candidate_Krista_Perez/762407",
+        "https://www.ballotready.org/people/krista-perez-491556fb-df46-442d-bab0-6077b0995ed3",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_29/56205/721"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Krista Perez\" Washington state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93076/race/34987/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93076/race/28829/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

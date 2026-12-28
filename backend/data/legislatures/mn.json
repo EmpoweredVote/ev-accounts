@@ -66,6 +66,7 @@
     "Revisor action rows also name a floor vote as \"Third reading Failed to pass\" and \"Third reading Passed as amended\" (Senate) and \"repassed as amended by the Senate\" (House); a House \"Committee report\" row with a tally is a motion (2023 HF 3). fetch-legislature-rollcalls.ts reads these since 2026-12-03.",
     "The Open States dump labels every text version \"Introduced\"; the Revisor version number (v0 = as introduced) says which it is. A version page keeps <ins>, span.del, screen-reader words and <var class=\"ln\"> margin numbers inside <div id=\"document\">.",
     "A special-session bill is stored as MN-<HF|SF>-<n>-S<session>-<year> (2020 Sixth Special Session HF 21: MN-HF-21-S6-2020); bill_skeletons.py names it from the special flag (-<year>-S1) and must be renamed by hand.",
-    "mnsenate.gov has no robots.txt (404, 2026-12-03)."
+    "mnsenate.gov has no robots.txt (404, 2026-12-03).",
+    "Write check, 2026-12-25: it wants two roll calls compared with the legislature's own. When a batch holds no Minnesota vote, compare the same people's other votes on file."
   ]
 }

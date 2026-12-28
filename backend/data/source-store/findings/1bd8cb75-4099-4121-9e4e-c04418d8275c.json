@@ -67,9 +67,9 @@
       }
     },
     {
-      "id": "8cdf77c4c457877fb297f4ca4a428970349bdd30855f5edac4bb39cf8652fef4",
+      "id": "ef08ca11cc80b37ffe618fa4d1f87aec7e0c165aa4f827f68770fa4ca1c81ab5",
       "kind": "record",
-      "url": "https://www.legis.ga.gov/legislation/ (bill detail and vote API answer 401; token needed; not obtained, not bypassed)",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/243655",
       "date": "2026",
       "date_precision": "year",
       "instrument_id": "GA-SR-838-2026",
@@ -205,6 +205,132 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "ef2e6571e192ef83df436079d141a4dff18f94471913cc7010b39d9baaee27dd",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-154-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-13, sponsor list on file",
+      "note": "co sponsor of GA-SB-154-2023 (introduced 2023-02-13, sponsor list on file): SB 154 (2023-2024 Georgia Regular Session): Sale or Distribution of Harmful Materials to Minors; provisions of Code Section 16-12-103 shall be applicable to libraries operated by schools; provide.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:23.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB154-2023",
+          "sha256": "f2ed99a146f9625a18ee734cf69f540e9786652ded095c1405a78fcaf679dad3"
+        }
+      }
+    },
+    {
+      "id": "1cf1e99384e05e9724b22dce3a24f55f72d99aacc88608062b09edcb38b2c266",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-365-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-22, sponsor list on file",
+      "note": "co sponsor of GA-SB-365-2024 (introduced 2024-01-22, sponsor list on file): SB 365 (2023-2024 Georgia Regular Session): Education; notification to parents and legal guardians of public school students of the right to receive email notification each time their child obtains school library materials; provide.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB365-2023",
+          "sha256": "9f6fc199cd8a2780ff8b67a27e39b6668666cc65b9eb787d2f0494593f0f8818"
+        }
+      }
+    },
+    {
+      "id": "f0bbd2090ef93dd895507073a8de393c03a7d37078effdb571f9cfea6c9df886",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-394-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-24, sponsor list on file",
+      "note": "co sponsor of GA-SB-394-2024 (introduced 2024-01-24, sponsor list on file): SB 394 (2023-2024 Georgia Regular Session): \"Restricting Explicit and Adult-designated Educational Resources (READER) Act\"; enact.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB394-2023",
+          "sha256": "33402b8273846f9ac8459fbfca2e415b2a73429235b3a3de9447b30d8cc21d90"
+        }
+      }
+    },
+    {
+      "id": "8bea5902c6c1b5eada500e2bdb3650aa747cb2a5f757e2365f0a1fb812704490",
+      "kind": "record",
+      "url": "https://www.justsecurity.org/wp-content/uploads/2022/06/january-6-clearinghouse-nara-records-regarding-invalid-alternate-slate-elector-21-0174-FOIA.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "STATE OF GEORGIA COUNTY OF FULTON CERTIFICATE OF THE VOTES OF THE 2020 ELECTORS FROM GEORGIA WE, THE UNDERSIGNED, being the duly elected and qualified Electors for President and Vice President of the United States of America from the State of Georgia, do hereby certify the following:",
+      "act": "signed",
+      "motion": "Signed: Certificate of the Votes of the 2020 Electors from Georgia (Trump-Pence electors)",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.221Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6",
+          "sha256": "af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6"
+        }
+      }
+    },
+    {
+      "id": "85fceaf7d1c69aa62ee1bc393a30400b8ac7b8f6e750f65dcfbbd39b83161c2d",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Resolution 838 on March 6, 2026. The amendment requires voters to present photo ID before casting a ballot, and does not say what happens to a voter who has none. It limits voting to citizens but asks nobody for proof of citizenship. The proposal says: \"registered electors must present ... photographic identification, the forms of which the General Assembly shall provide by law, prior to casting a ballot in any election\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -248,6 +374,65 @@
       "found": 2,
       "at": "2026-10-28T20:51:14.418Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.221Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shawn Still\" Georgia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shawn Still\" Georgia state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/65365/race/11898/election/961"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shawn Still\" Georgia state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/65365/race/11898/election/961 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65365/race/19963/election/1226 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65365/race/11898/election/884 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

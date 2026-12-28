@@ -5,10 +5,10 @@
       "id": "1cc985b55780901753da6d704e665b442b008841b6c230382c28ba01e450055b",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/92275/race/28197/election/1426",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "date": "2026-07-21",
+      "date_precision": "day",
       "passage": "I strongly believe in the 2nd amendment and in our Arizona State Article 2, Section 26 protections. We have very strong gun ownership protections in Arizona and I would work strongly to defend them. Law abiding citizens should not be prohibited from protecting themselves! I also strongly believe in constitutional carry.",
-      "note": "His answer on the iVoterGuide 2026 questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Undated.",
+      "note": "His answer on the iVoterGuide 2026 questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Undated. Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2026-07-21.",
       "subjects": [
         "gun rights and the Second Amendment",
         "carry a gun without a permit",
@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:15:50.200Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732",
+          "sha256": "fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732"
+        }
       }
     },
     {
@@ -61,7 +65,84 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:15:50.200Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af",
+          "sha256": "60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af"
+        }
+      }
+    },
+    {
+      "id": "f859bcc387d4b90a42ba4f31206ed6438c21ccaf46219797807998f7596b4133",
+      "kind": "own-words",
+      "url": "https://georgekhalaf.com/#:~:text=Safe%20communities%20start%20with%20a%20secure",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Safe communities start with a secure border. While illegal crossings have dropped significantly under the leadership of President Trump, the job of securing our border is far from over and we cannot let down our guard.",
+      "note": "Community safety section of his campaign site, on securing the border and illegal crossings.",
+      "subjects": [
+        "secure border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af",
+          "sha256": "60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af"
+        }
+      }
+    },
+    {
+      "id": "edd1babf5c1e3dd5f1d1b87d984612fa2bbec653c943a5f1c5239e3e283e944f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/92275/race/28197/election/1426",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for AZ State Representative, District 3 candidate - George Khalaf. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/42-khalaf.txt",
+          "sha256": "fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732"
+        }
+      }
+    },
+    {
+      "id": "74a60cda1bca787ac0184fbca7df6a494c19eb1e0638622c5de90f04ebc57a79",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/92275/race/28197/election/1426",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Under what circumstances should an elective abortion be allowed? Never [...] Human life deserves legal protection from conception until natural death. Strongly Agree There is not room for negotiation on this.",
+      "note": "Own answers as a candidate for the Arizona House in 2026 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Read on the copy of the page that a person opened and saved, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732",
+          "sha256": "fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732"
+        }
       }
     }
   ],
@@ -91,6 +172,134 @@
       ],
       "found": 3,
       "at": "2026-11-11T04:15:50.200Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"George Khalaf\" Arizona state representative campaign website issues abortion life reproductive rights; \"George Khalaf\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"George Khalaf\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 10 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Khalaf\" Arizona state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"George Khalaf\" Arizona house of representatives official campaign website issues priorities",
+        "search: \"George Khalaf\" Arizona house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"George Khalaf\" Arizona house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://humanevotersaz.org/2026-legislative-candidate-survey-responses/",
+        "https://georgekhalaf.com",
+        "https://www.maricopa.gov/DocumentCenter/View/118196/Khalaf---LD-3-Responses",
+        "https://humanevotersaz.org/wp-content/uploads/George-Khalaf.pdf",
+        "https://www.ballotready.org/people/george-khalaf",
+        "https://goodparty.org/candidate/george-khalaf/arizona-house-of-representatives-district-3",
+        "https://www.maricopa.gov/DocumentCenter/View/118197/LD3-Candidate-Questionnaire",
+        "https://ballotpedia.org/George_Khalaf",
+        "https://georgekhalaf.com/",
+        "https://georgekhalaf.com/media/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (George Khalaf Arizona state representative campaign website issues abortion; George Khalaf Arizona candidate questionnaire forum abortion Roe v. Wade; What has state representative George Khalaf of Arizona said about abortion?); 10 pages listed or crawled, 7 opened, 2 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.857Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"George Khalaf\" Arizona state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/92275/race/28197/election/1426 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/92275/race/30478/election/1455 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.207Z",
       "by": "source-collector"
     }
   ]

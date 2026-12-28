@@ -602,6 +602,276 @@
           "sha256": "de32f90837570328bff6961cd48e7e48723ac5cf4e9a5212248e37c5fe143cd1"
         }
       }
+    },
+    {
+      "id": "fc4b8b672a695920afd97edd86415b7a9d017448c2b90e7d569c03988a3e27fb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 44",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 44, 2025-02-20: nay (tally 76–16); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "bca4773660be741693bcb067019d6c17f4a9b7424de6b23345695d4386a982a1",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/HB261.htm",
+      "date": "2018-02-22",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-261-2018",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 165",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY House, House: Third Reading RCS# 165, 2018-02-22: yea (tally 91–0); census gate: near-unanimous.",
+      "subjects": [
+        "Strikes the separate acreage cap on adding underground coal workings through a minor permit revision"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-261-2018.introduced.txt",
+          "sha256": "07e3974d291b7036fb7ca06d10f09c749435ffb981c7687a85df8c0b5abc873d"
+        }
+      }
+    },
+    {
+      "id": "267c8f871acfe11f48910a0b239a1865def34963eee2790498164e32b3b10dee",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/SB249.htm",
+      "date": "2018-03-20",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-249-2018",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 370",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY House, House: Third Reading RCS# 370, 2018-03-20: yea (tally 95–0); census gate: near-unanimous.",
+      "subjects": [
+        "Drops the hearing and finding once needed before permitting a well closer to a boundary or another well than the spacing rule allows",
+        "Widens the grounds for a well spacing exception to include geologic mapping and reservoir data"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:32:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-249-2018.introduced.txt",
+          "sha256": "0d7674e9d9d2a3fb1b5c7c59ce7370ad6fb5e7fb98d51dffd3691a498dbeeff7"
+        }
+      }
+    },
+    {
+      "id": "96cf47e60dd86c0b5f91c45b7308d29e49dc914dcabc21f56429d09480ee8949",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "nay",
+      "motion": "passage with House Committee Substitute 1 (RCS 44)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, passage with House Committee Substitute 1 (RCS 44), 2019-02-15: nay (tally 69–20); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49305a82e5d64b781297426cd08e5f69b31873f31ee04154e611e5c90c9f5505",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "nay",
+      "motion": "veto override (RCS 541)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, veto override (RCS 541), 2022-04-13: nay (tally 76–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c1f436ecc2bd1e3a611cb96335d8ae84b19a7cf3ab3b40e1b060ab2c96db037",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/sb9.html",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2019",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 366",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 366, 2019-03-14: nay (tally 71–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-9-2019/KY-SB-9-2019.introduced.txt",
+          "sha256": "6d7c0d2b7e82bb48d51d60d30987777394b643f4bbb62b81791841a862fa0121"
+        }
+      }
+    },
+    {
+      "id": "39bc1c52d922d77dec1324f7193f12722bff23df8feda48dfe729ada53258b46",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb5.html",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-5-2019",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 145",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 145, 2019-02-26: nay (tally 67–25); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81f34e3f5d4365c595161da63c7b35f7c2eac223cdd0453887bc5eff935932fc",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 127",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 127, 2021-02-25: nay (tally 76–20); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe66cf299352f511c87517e35e379f48dcfee8e2128d1198c58f37e705207fb2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb72.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-72-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-72-2022 (LegiScan sponsor list): AN ACT relating to reproductive privacy and declaring an emergency..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-72-2022/KY-HB-72-2022.introduced.txt",
+          "sha256": "ca178f1dfdcd22e78d6f2f35871c7a30763ecc43be17fb81b08c00ef70387c86"
+        }
+      }
+    },
+    {
+      "id": "e63a582a3f3f681de8edfe70c65d2198c2cb9202d5cd99185b9fe2570e5b205c",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20190406213705/http://www.uselectedofficials.org",
+      "date": "2018-12-14",
+      "date_precision": "day",
+      "passage": "End permitting of new oil, gas, and coal projects and infrastructure, and begin a swift, managed decline of fossil fuel production, starting with phasing out production within a 2,500-foot public health buffer zone of occupied buildings and vulnerable areas",
+      "act": "signed",
+      "motion": "Letter of elected officials from 40 states to governors, Congress and other elected officials on fossil fuels",
+      "note": "Signed as an elected official, one of 365 named with the office held then. The letter was released in December 2018. It asks governments to end permits for new oil, gas and coal projects and to begin a swift, managed decline of fossil fuel production.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee",
+          "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
+        }
+      }
     }
   ],
   "searches": [
@@ -663,6 +933,140 @@
       "found": 4,
       "at": "2026-11-11T21:12:46.598Z",
       "by": "identity-ky-2026-11-11"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Kentucky voter guide candidate questionnaire voter ID General Assembly candidates",
+        "search: Vote411 Kentucky state representative candidate photo ID polls answer",
+        "search: Kentucky HB 44 voter ID 2023 House floor debate representatives quoted",
+        "search: Kentucky Lantern voter ID bill senator says photo ID Reed/Webb/Chambers Armstrong",
+        "search: Kentucky SAVE Act proof of citizenship state legislators statement 2025 2026",
+        "search: Kentucky House Bill 2026 voter ID mail ballots proof of citizenship Berg/Herron/Kulkarni",
+        "search: Kentucky candidate forum interview voter ID state representative election integrity",
+        "search: Kentucky voter ID law HB 574 House debate Dotson/Nemes/Marzian/Aull",
+        "search: Kentucky Senate voter ID Neal/Thomas/Nunn/Rawlings/Bledsoe election bill",
+        "search: Kentucky legislators letter pledge newsletter voter ID photo ID election integrity",
+        "search: Kentucky Herald-Leader Courier Journal candidate questionnaire voter ID 2024 legislative candidates",
+        "search: Kentucky 2026 session election bill photo ID absentee ID number Adams",
+        "search: Sweeping elections bill draws bipartisan opposition but clears Kentucky House HB 139",
+        "search: Kentucky Republicans voter ID Beshear veto override HB 139 Democrats Marzian/Willner/Herron/Burke/Hampton",
+        "search: Ballotpedia Candidate Connection Kentucky House 2024 election integrity voter ID",
+        "search: Kentucky House passes HB 534 citizenship verification noncitizen voting lawmakers said",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators said",
+        "search: Kentucky Senate Bill 216 voter ID 2023 senators debate Thayer",
+        "search: Kentucky House Bill 1 2025 voter ID proof of citizenship Kentucky House vote debate",
+        "search: Kentucky HB 44 2026 voter ID bill House floor Democrats Republicans quoted",
+        "search: Kentucky Lantern voter ID bill committee testimony lawmakers",
+        "search: Kentucky SAVE Act proof of citizenship state legislature bill citizenship verification voter rolls Rep.",
+        "search: Kentucky mail-in absentee ballot ID requirement bill lawmakers 2026",
+        "search: Kentucky House State Government Committee voter ID bill Rep. named",
+        "search: Kentucky Senate State and Local Government voter ID Sen. Neal/Thomas/Chambers Armstrong/Berg",
+        "search: Kentucky voter ID law 2023 HB 574 photo ID polls lawmakers",
+        "search: Kentucky Legislature Research Commission voter ID bill 2026 session news",
+        "search: Kentucky legislators voter ID Rep. Sen. statement Camuel/Bojanowski/Burke/Kulkarni",
+        "search: Kentucky House Bill 534 Senate vote citizenship verification Democrats county clerks",
+        "search: Kentucky House Bill 139 2026 proof of citizenship voter registration documentation sponsor",
+        "search: Kentucky Amendment 1 2024 citizenship voting SB 143 lawmakers debate",
+        "search: Kentucky House Elections Committee voter ID 2020 SB 2 House debate",
+        "search: Kentucky student ID voter bill 2024 House vote HB 374 SB 80",
+        "search: Kentucky veto override 2026 election bills Beshear voter ID",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators statement photo ID",
+        "search: Kentucky legislator op-ed voter ID photo ID polls",
+        "search: Kentucky SAVE Act proof of citizenship legislators Kentucky General Assembly resolution",
+        "search: Kentucky Senate Republican caucus press release voter ID Southworth Mills Adams",
+        "search: Kentucky House Democratic caucus voter ID mail ballots ID number Marzian Neal statement",
+        "search: Kentucky 2026 election bill voter ID mail-in ballot proof of citizenship",
+        "search: Kentucky Lantern voter ID bill lawmakers said",
+        "search: Kentucky lawmaker newsletter constituents voter ID election integrity",
+        "search: Kentucky Cassie Chambers Armstrong voter ID",
+        "search: Kentucky Rep. Decker/Holloway/Calloway voter ID election bill",
+        "search: Kentucky Senator Webb/Thomas/Berg/Herron voter ID suppression",
+        "search: Kentucky Rep. Dotson/Lockett/Bauman/Rabourn/Imes election integrity voter ID",
+        "search: Kentucky HB 534 2026 T.J. Roberts paper ballots Democrats quoted",
+        "search: Kentucky HB 139 2026 veto override voter ID statements",
+        "search: Kentucky House Bill 923 voter registration citizenship 2026",
+        "search: Kentucky Senate bill restrict more forms voter ID Tichenor 2026",
+        "search: Kentucky state representative Facebook post SAVE America Act",
+        "search: Kentucky voter ID veto override 2020 House Democrats quoted",
+        "https://apps.legislature.ky.gov/record/26rs/hb139/vote_history.pdf",
+        "https://lpm.org/news/2020-03-03/kentucky-house-passes-voter-id-bill-ahead-of-2020-elections",
+        "https://wfpl.org/kentucky-house-passes-voter-id-bill-ahead-of-2020-elections/",
+        "https://www.wuky.org/local-regional-news/2020-03-03/voter-id-push-poised-for-success-after-kentucky-house-vote",
+        "https://www.wuky.org/wuky-news/2026-03-06/election-reform-package-advances-in-the-kentucky-house-over-democratic-objections",
+        "https://www.yahoo.com/news/articles/sweeping-elections-bill-draws-bipartisan-231536624.html",
+        "https://www.yahoo.com/news/articles/bill-changing-ky-election-law-100000571.html",
+        "https://apps.legislature.ky.gov/record/26rs/hb534/vote_history.pdf",
+        "https://www.owensborotimes.com/?p=265622",
+        "https://m.washingtontimes.com/news/2020/feb/20/photo-id-bill-advances-but-draws-threat-of-legal-c/",
+        "https://m.washingtontimes.com/news/2020/mar/3/gop-backed-voter-photo-id-bill-passes-kentucky-hou/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mary Lou Marzian\" Kentucky state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mary Lou Marzian Representative Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:08:13.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mary Lou Marzian\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Lou Marzian\" Kentucky state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19773/race/15936/election/1211 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

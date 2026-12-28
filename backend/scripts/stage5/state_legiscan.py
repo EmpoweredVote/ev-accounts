@@ -28,7 +28,8 @@ legiscan-rollcalls.ts matches a vote to every session whose span covers its year
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _args.py sits beside this file
 from _args import opt, positional
 from _onfile import newest_roll_call
-import csv, glob, json, re
+import _door
+import csv, datetime, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
 mode, B, F = positional(3, USAGE)
 if mode not in ('plan', 'pairs'): raise SystemExit('usage: ' + USAGE)
@@ -39,6 +40,12 @@ SUF = {'Jr.', 'Sr.', 'II', 'III', 'IV', 'Jr', 'Sr'}
 # A degree set off by a comma ("Grant L. Campbell, MD") is never the surname: dropped as the verifier's
 # lastNameOf does (src/lib/researchVerifier.ts DEGREE), else the pair asks LegiScan for a member named "MD".
 DEGREE = re.compile(r'^(m\.?d|ph\.?d|d\.?d\.?s|d\.?m\.?d|d\.?o|d\.?v\.?m|r\.?n|j\.?d|ed\.?d|esq|c\.?p\.?a|m\.?p\.?h|m\.?b\.?a)\.?$', re.I)
+def maine_roll_number(h):
+    """The House or Senate roll-call number a Maine hit prints, in its description or in the roll-call file's name; None when it prints none."""
+    m = re.search(r'\bRC ?#\s*(\d+)\b', h.get('desc') or '') or re.search(r'/RollCalls/\d+\.(\d+)\.', h.get('state_link') or '')
+    return int(m[1]) if m else None
+
+
 def _strip_degrees(n):
     while ',' in n and DEGREE.match(n.rsplit(',', 1)[1].strip()): n = n.rsplit(',', 1)[0]
     return n
@@ -61,7 +68,7 @@ def dataset_bills():
     """(letters, number) -> [(session first year, session last year, LegiScan's bill number)] for the regular sessions
     in the datasets on disk; {} when LEGISCAN_DATASETS is not set."""
     idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
-    for d in glob.glob(os.path.join(root, f'{ST}-*', '*', '*', 'bill')) if root else []:
+    for d in _door.files(root, ST, '*', '*', 'bill') if root else []:
         names = sorted(os.listdir(d))
         if not names: continue
         s = json.load(open(os.path.join(d, names[0])))['bill']['session']
@@ -80,7 +87,7 @@ def openstates_bills():
     were converted from Open States data (scripts/stage5/openstates/; each carries a .openstates.json). Such a bill
     has no legiscan.com page: its roll calls and sponsors are cited on the legislature's own pages."""
     idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
-    for top in glob.glob(os.path.join(root, f'{ST}-*')) if root else []:
+    for top in _door.files(root, ST) if root else []:
         if not os.path.exists(os.path.join(top, '.openstates.json')): continue
         for d in glob.glob(os.path.join(top, '*', '*', 'bill')):
             names = sorted(os.listdir(d))
@@ -101,15 +108,36 @@ def openstates_bill(letters, num, year, sp):
     return hit[0][3] if len(hit) == 1 else None
 
 
+# LegiScan's own letters for a measure of Congress: H.R. 36 is HB36 there, and its HR36 is H.Res. 36, another measure.
+CONGRESS = {'HR': 'HB', 'S': 'SB', 'HRES': 'HR', 'SRES': 'SR', 'HJRES': 'HJR', 'SJRES': 'SJR', 'HCONRES': 'HCR', 'SCONRES': 'SCR'}
+# The store holds a few House bills as US-H-R-26-2023.
+store_id = lambda i: re.sub(r'^US-H-R-', 'US-HR-', i or '')
+
+
 def bill_of(letters, num, year, sp=None):
     """(LegiScan bill number, the year its bill page is named by). From the datasets when exactly one regular session
-    covering the year holds the bill; else from the flags."""
+    covering the year holds the bill; else from the flags. A measure of Congress takes the first year of its Congress."""
+    if ST == 'US': return CONGRESS.get(letters, letters) + str(int(num)), year - 1 + year % 2
     hit = [] if sp else [e for e in DS.get((letters, int(num)), []) if e[0] <= year <= e[1]]
     # An older store id form can carry 'HB'/'SB' where the datasets use one letter (fl-01: FL-HB-543-2023 is H0543).
     if not hit and not sp and len(letters) == 2 and letters[1] == 'B':
         hit = [e for e in DS.get((letters[0], int(num)), []) if e[0] <= year <= e[1]]
     if len(hit) == 1: return hit[0][2], hit[0][0]
     return letters + num.zfill(PAD), (year - 1 if ODD and year % 2 == 0 else year)
+
+
+def carried_over(hit, year):
+    """Is this special-session roll call on a bill carried over from that year's regular session? A special session can
+    also reuse a number for another bill, so the two files must share a floor roll call: same day, chamber and tally."""
+    m = re.search(r'/bill/([^/]+)/(\d{4})/X\d+/?$', hit['bill_url'])
+    if not m: return False
+    floor = {0: set(), 1: set()}
+    root = os.environ.get('LEGISCAN_DATASETS')
+    for f in _door.files(root, ST, '*', '*', 'bill', m.group(1) + '.json') if root else []:
+        b = json.load(open(f))['bill']; s = b['session']; sp = 1 if int(s.get('special') or 0) else 0
+        if int(s['year_start']) != year or (sp and (b.get('url') or '').rstrip('/') != hit['bill_url'].rstrip('/')): continue
+        floor[sp] |= {(v['date'], v['chamber'], int(v['yea']), int(v['nay'])) for v in b.get('votes') or [] if int(v['nay']) and int(v['yea']) + int(v['nay']) >= 30}
+    return bool(floor[0] & floor[1])
 
 
 def or_sponsor_named(by, full_name):
@@ -252,8 +280,9 @@ def _text_line(bill_file, cited, full_name, pick=None):
     while len(toks) > 1 and toks[-1].lower() in ('jr', 'sr', 'ii', 'iii', 'iv', 'v'): toks.pop()
     sur = toks[-1] if toks else ''
     import unicodedata
-    fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
+    fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).replace('\u2019', "'")
     # Nevada prints names in capitals without accents ("DONATE" for Doñate): compare with accents dropped.
+    # It prints a curly apostrophe ("D’SILVA"): compare with a straight one.
     if not sur or not re.search(r'\b' + re.escape(fold(sur)) + r'\b', fold(by), re.I): return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
     words = t[m.start():].split(' ')
     n = max(len(t[m.start():end].split(' ')) + 8, 25)
@@ -300,9 +329,40 @@ def hi_introducer_line(cited, full_name):
     # The line runs from the page's own heading ("HB427 Measure details Measure Title: ...") through the Introducer(s)
     # list, so the snippet prints the bill number the gate looks for (hi-01 gate run 2: 46 instrument-not-cited).
     # The heading can carry the draft and a button: "SB308 SD2 Subscribe Measure details" (hi-01 replay 4: 61 short snippets).
-    hs = [h for h in re.finditer(r'\b[HS][BR]\d+\b[^.:]{0,40}?Measure details\b', t[:m.start()])]
+    # HCR and SCR too: without them a concurrent resolution's line held the bare name list (hi-r12, 2026-12-24: 14 gate highs).
+    hs = [h for h in re.finditer(r'\b[HS](?:B|C?R)\d+\b[^.:]{0,40}?Measure details\b', t[:m.start()])]
     st = hs[-1].start() if hs and m.start() - hs[-1].start() < 1500 else m.start()
     return cited, t[st:m.end(1)].strip(), None
+
+
+def ma_petitioner_line(cited, full_name):
+    """Massachusetts (ma-01, 2026-12-23): (the bill's PDF, the petitioner list's own words around the name), or
+    (None, None). LegiScan lists one sponsor of S 2328 (2025) where the bill prints 21, and the bill page prints four.
+    The PDF prints every signer under "PETITION OF:", so it is cited. The first and the family name must stand together
+    in that list; a committee's redraft prints no list and gets no line here."""
+    import hashlib, subprocess, time, unicodedata
+    m = re.match(r'(https://malegislature\.gov/Bills/\d+/[A-Z]+\d+)(?:\.pdf)?$', cited)
+    if not m: return None, None
+    pdf = m.group(1) + '.pdf'; f = f'{B}/pages/{hashlib.sha1(pdf.encode()).hexdigest()}.txt'
+    if os.path.exists(f): t = open(f).read()
+    else:
+        time.sleep(1)
+        body = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-A', 'Mozilla/5.0', pdf], capture_output=True).stdout
+        if body[:5] != b'%PDF-': return None, None
+        t = re.sub(r'\s+', ' ', subprocess.run(['pdftotext', '-layout', '-', '-'], input=body, capture_output=True).stdout.decode('utf-8', 'replace')).strip()
+        os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w').write(t)
+    # pdftotext prints a page's number after the page ("... 4/3/2025 1 of 2"), the verifier's reader before it. The words
+    # are quoted in the verifier's order, or a line that crosses a page is not found on the live page (ma-01: 6 of 59).
+    s = re.split(r'\b(\d+ of \d+)\b', t)
+    t = re.sub(r'\s+', ' ', ''.join(f' {n} {page}' for page, n in zip(s[::2], s[1::2])) + ' ' + s[-1]).strip()
+    i = t.find('PETITION OF:'); j = t.find(' DOCKET, NO', i)  # the list ends where the bill's own first page begins
+    if i < 0 or j < 0: return None, None
+    fold = lambda s: ''.join(unicodedata.normalize('NFKD', c)[0] for c in s).replace('\u2019', "'")
+    names = re.sub(r',?\s+(?:jr|sr|ii|iii|iv)\.?$', '', full_name, flags=re.I).split()
+    hits = [h for h in re.finditer(r'(?<!\w)' + re.escape(fold(names[0])) + r'(?: [\w.\'-]+){0,2} ' + re.escape(fold(names[-1])) + r'(?!\w)', fold(t[i:j]), re.I)]
+    if len(hits) != 1 or len(fold(t[i:j])) != j - i: return None, None  # two people of the name, or folding moved the letters
+    a = i + hits[0].start()
+    return pdf, ' '.join(t[:a].split()[-9:] + t[a:].split()[:20])
 
 
 def introduced_text_line(bill_file, cited, full_name):
@@ -333,12 +393,22 @@ def introduced_text_line(bill_file, cited, full_name):
 NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that starts near the name (_text_line)
 
 
+def special_no(sp, url):
+    """The number of a special session. Texas prints it in its bill address (LegSess=892: the 89th, second special), and a
+    store id there can carry S1 for any of them (TX-HB-144-S1-2025 is of the second; abortion tx-01, 2026-12-24). Indiana
+    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01)."""
+    ind = re.search(r'iga\.in\.gov/legislative/\d{4}ss(\d)/', url or '')
+    if ind: return ind.group(1)
+    m = re.search(r'LegSess=\d\d([1-9])\b', url or '') if sp else None
+    return m.group(1) if m else sp
+
+
 VOTE = ('yea', 'nay', 'abstain'); AUTH =('author', 'coauthor', 'sponsor', 'cosponsor', 'co-sponsor', 'chief patron', 'patron', 'copatron')
 
 
 def key(f):
     """bill, year, chamber, tally and date of a vote finding; None when any is missing."""
-    m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP(\d)-)?(\d{4})$', f.get('instrument_id') or '')  # MO-HB-16-SP1-2020: a special session (mo-01); CO-SB25-003-2025: year in the number (co-01)
+    m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(f.get('instrument_id')))  # MO-HB-16-SP1-2020: a special session (mo-01); CO-SB25-003-2025: year in the number (co-01)
     if not m: return None
     txt = (f.get('note') or '') + ' ' + (f.get('motion') or '')
     # A note that opens with the voting body ("CA Assembly, SB 2 ... Senate Third Reading") names the chamber; the
@@ -352,7 +422,7 @@ def key(f):
     # a motion that ends '(RSN# 3461), 26-11' names its tally after the roll-call number (ky-02: Bledsoe's four votes)
     t = t or re.search(r'\((?:RSN|RCS)\s*#\s*\d+\),\s*(\d+)\s*[–-]\s*(\d+)', txt)
     if not ch or not t or not f.get('date'): return None
-    return {'bill': bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))[0], 'year': int(m.group(4)) + YS, 'sp': m.group(3), 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
+    return {'bill': bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))[0], 'year': int(m.group(4)) + YS, 'sp': special_no(m.group(3), f.get('url')), 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
 
 
 def acts():
@@ -376,6 +446,7 @@ if mode == 'plan':
 else:
     hits = {h['url']: h for h in json.load(open(f'{B}/legiscan/rollcall-hits.json'))}
     rmap, needs, unmapped, pairs, own_page, text_lines, text_why = {}, {}, [], [], [], [], []
+    late = set()
     for r, f, u in acts():
         n, act, ins = r['full_name'], (f.get('act') or '').lower(), f.get('instrument_id') or ''
         if act in VOTE:
@@ -383,21 +454,47 @@ else:
             if committee(f.get('motion')): unmapped.append([n, u, ins, f"{act}: a committee vote ({(f.get('motion') or '')[:60]})"]); continue
             if not k: unmapped.append([n, u, ins, f'{act}: the finding lacks a bill id, chamber, tally or date']); continue
             hs = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == k['date']]
+            if not hs and 'open states' in ((f.get('provenance') or {}).get('fetched_by') or '').lower():
+                # Open States stores UTC: an evening vote is filed a day late (ut-01: HB 437 and SB 254, 2026). The day
+                # before counts only with one roll call of this tally whose motion is the same; never a guess.
+                eve = (datetime.date.fromisoformat(k['date']) - datetime.timedelta(days=1)).isoformat()
+                words = lambda s: re.sub(r'^((house|senate|assembly) )+', '', ' '.join(re.sub(r'[^a-z0-9]+', ' ', (s or '').lower()).split()))
+                early = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == eve]
+                if len(early) == 1 and words(early[0].get('desc')) and words(early[0].get('desc')) == words(f.get('motion')):
+                    hs = early; late.add(f"{kid(k)}: stored one day late; the roll call is {eve}")
+            if not hs and ST == 'MD' and re.search(r'\bthird reading\b', f.get('motion') or '', re.I):
+                # Maryland's vote sheets print a legislative date (the finding's) and a calendar date (the dataset's), days
+                # or weeks later (md-01: SB 169, 2026, Mar 17 and Apr 2). One third reading of this bill, chamber and tally.
+                far = (datetime.date.fromisoformat(k['date']) + datetime.timedelta(days=45)).isoformat()
+                cal = [h for h in hits.get(kid(k), {}).get('hits', []) if k['date'] < h['date'] <= far and re.search(r'\bthird reading\b', h.get('desc') or '', re.I)]
+                if len(cal) == 1: hs = cal; late.add(f"{kid(k)}: stored on its legislative date; the calendar date is {cal[0]['date']}")
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
+            day = hs
             hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') or h.get('record') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
+            # Virginia carried its 2021 bills into Special Session I (va-01: HB 1899 and SB 1252): the store holds one bill,
+            # and its later votes are filed under the special session. Only a bill proven to be the same one counts.
+            if not hs and not k['sp']: hs = [h for h in day if h.get('bill_url') and carried_over(h, k['year'])]
             # convert.py keeps a dump row the legislature's record did not place as "<Chamber> Committee or not placed
             # (...)", so that no step maps it; the record's own copy is the vote (co-01: SB25-003's House third reading
             # and Senate concurrence each had both, and the finding's motion wording matched neither, so 49 were held).
             hs = [h for h in hs if not ((h.get('openstates') or h.get('record')) and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
             if len(hs) > 1:  # same day, same tally: break the tie on the motion text, then on identical duplicates
                 mo = re.sub(r'[^a-z0-9 ]', '', (f.get('motion') or '').lower()).strip()
-                by = [h for h in hs if mo and re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower()).startswith(mo)]
+                # Texas: LegiScan prints the chamber before the motion ("Senate adopts conference committee report", 2025 SB 13)
+                by = [h for h in hs if mo and re.sub(r'^(?:house|senate) ', '', re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower())).startswith(re.sub(r'^(?:house|senate) ', '', mo))]
                 if by: hs = by
+                # Texas's Senate takes "Rules suspended" and "Read 3rd time" on one day with one tally (HB 1280, 2021-05-25);
+                # the finding says "third reading, final passage". Only the third-reading roll call can be that vote.
+                elif re.search(r'\b(?:third|3rd) reading\b', mo): hs = [h for h in hs if re.search(r'\bread (?:3rd|third) time\b|\b(?:third|3rd) reading\b', (h.get('desc') or '').lower()) and 'to 3rd reading' not in (h.get('desc') or '').lower()] or hs
                 rc = re.search(r'(?:Roll Call|RSN|RCS) ?#?\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01)
                 if len(hs) > 1 and rc: hs = [h for h in hs if re.search(r'#\s*' + rc.group(1) + r'\b', h.get('desc') or '')] or hs
                 if len({(h.get('desc') or '').lower() for h in hs}) == 1: hs = sorted(hs, key=lambda h: int(h['roll_call_id']))[:1]
+                # Maine: LegiScan's copy ("Enactment RC #535") and the legislature's own copy (.../RollCalls/041.535.131R2.pdf)
+                # are one vote when both print the same roll number. Keep the copy that opens the legislature's page.
+                own = [h for h in hs if h.get('state_link')]
+                if len(hs) > 1 and len(own) == 1 and len({maine_roll_number(h) for h in hs}) == 1 and maine_roll_number(own[0]): hs = own
             if len(hs) != 1:
                 why = f'{act}: {len(hs)} LegiScan roll calls on {k["date"]} with {k["yea"]}-{k["nay"]}'
                 # a dataset is a snapshot: say so when the vote is later than its last roll call
@@ -415,7 +512,11 @@ else:
                 ls = f"https://legiscan.com/{ST}/rollcall/{bill}/id/{hs[0]['roll_call_id']}"
             rmap[kid(k)] = {**hs[0], 'legiscan': ls}
         elif act in AUTH:
-            m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP(\d)-)?(\d{4})$', ins)
+            if ST == 'MA' and (got := ma_petitioner_line(u, n))[0]:
+                e = {'url': got[0], 'official': u, 'act': act, 'instrument': ins}
+                if e not in needs.setdefault(n, []): needs[n].append(e)
+                text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': got[0], 'snippet': got[1], 'snippet_index': ''}); continue
+            m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(ins))
             if m and (bf := openstates_bill(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))):
                 # A sponsorship on a bill converted from Open States data has no LegiScan page to line. It keeps the
                 # official page it is cited on, and the verifier reads that page's own words as for any source,
@@ -433,10 +534,12 @@ else:
                 own_page.append([n, u, ins, act]); continue
             # LegiScan's bill page names the session's start year (oh-01, 2026-11-06) and its own spelling of the number
             bn, yr = bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3)) if m else (None, 0)
-            ls = f"https://legiscan.com/{ST}/bill/{bn}/{yr}" + (f"/X{m.group(3)}" if m.group(3) else '') if m else None
+            ls = f"https://legiscan.com/{ST}/bill/{bn}/{yr}" + (f"/X{special_no(m.group(3), u)}" if special_no(m.group(3), u) else '') if m else None
             if not ls: unmapped.append([n, u, ins, f'{act}: no bill id']); continue
         else: unmapped.append([n, u, ins, f'act {act} (not a vote or authorship)']); continue
         e = {'url': ls, 'official': u, 'act': act, 'instrument': ins}
+        # Washington files every roll call of a bill under one address, so the address does not say which vote it is.
+        if act in VOTE and hs[0].get('openstates'): e['call'] = kid(k)
         if e not in needs.setdefault(n, []): needs[n].append(e)
         pairs.append((n, last(n), TOPIC, ls))
     pairs = list(dict.fromkeys(pairs))
@@ -449,6 +552,7 @@ else:
     json.dump(text_why, open(f'{B}/legiscan/sponsor-text-no-line.json', 'w'), indent=1)
     if text_lines or text_why: print('sponsorships cited on the introduced text', len({(x['full_name'], x['source_url']) for x in text_lines}), 'with no line', len(text_why))
     w = csv.writer(open(f'{B}/legiscan/pairs.csv', 'w', newline='')); w.writerow(['full_name', 'last_name', 'topic_key', 'source_url']); w.writerows(pairs)
+    for x in sorted(late): print('  late date:', x)
     print('people', len(needs), 'pairs', len(pairs), 'unmapped', len(unmapped), 'roll calls', len(rmap),
           *(['· sponsorships left on the official page (Open States bills, no LegiScan page)', len(own_page)] if own_page else []))
     by_why = {}

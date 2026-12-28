@@ -247,6 +247,580 @@
           "sha256": "0fad1b08f164e0fea7293d6fc72a9631dd6b308638cdd4bc24c1dc455132cb5f"
         }
       }
+    },
+    {
+      "id": "e641e873b66369065f27cad7412cce3f59c68e1c1dad4c6f6bd4e1d20f93c2b6",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB1509/id/1078343",
+      "date": "2021-04-28",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1509-2021",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Texas Senate Bill 1509 on April 28, 2021. Every mail voter must give a driver's license or state ID number, or the last four Social Security digits if they were never issued one. The mail ballot is accepted only if that number matches the voter's registration. The bill says: \"A ballot may be accepted only if: ... the information required under Section 86.002(g) provided by the voter matches the information on the voter's application for voter registration\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "48ce2b937f72142c8c2f90e88b2cdb0b05744e2389a3672ef1c777b47213ef6e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "yea",
+      "motion": "third reading, final passage (no amendments, no concurrence needed)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, third reading, final passage (no amendments, no concurrence needed), 2021-05-25: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c1a75e51ed782ce4cf07e64fdcfdf64fea9dffba4604430ccbeaaa85c97cc19",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1647",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1647-2021",
+      "act": "yea",
+      "motion": "Record vote",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Record vote, 2021-03-29: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-1647-2021/TX-SB-1647-2021.engrossed.txt",
+          "sha256": "a7fd27a41432f9f4b9ff028f8accccfdd6bc68a588e7b0e8f512deca61ea3668"
+        }
+      }
+    },
+    {
+      "id": "41f3bd8505e5714f9d0690ed7a4c58e0f8455b3c83676c7b67de0c1374d8a18e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021-05-13",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "yea",
+      "motion": "concur in House amendments (final vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, concur in House amendments (final vote), 2021-05-13: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a7f6c71a715d191f97f72144acbbba2ec74c4653409773aa15eb8887a30c6fcb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB9",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-9-2021",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2021-03-30: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-9-2021/TX-SB-9-2021.engrossed.txt",
+          "sha256": "655b45e3efa7963f26154357abe2835f3acb308f3b1c430016b93b5b7e7caf18"
+        }
+      }
+    },
+    {
+      "id": "a2762f550529f3930a52bbf00e2cf421b1337655f04a39e693db45c97b0b93ad",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-02: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e670949308c993e799cc4478aa152a1f0bdd70286da086cff9729f70f8dc806c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-23: yea (tally 29–2); census gate: near-unanimous.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "112f57d0d22799d58c2e101fd3186350ee106a6cfa50caf62353295dd198197c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB2160",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2160-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-2160-2019 (LegiScan sponsor list): Relating to prohibition of abortion; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-2160-2019/TX-SB-2160-2019.introduced.txt",
+          "sha256": "ffc057eafc0be45d774f4060a1e722497467553725c714b6dae4cf6931ddaea6"
+        }
+      }
+    },
+    {
+      "id": "9f0fc062c69749ab80a8946d8973b662e65f3aefaa43949f8aea187e4f04232c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB391",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-391-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-391-2021 (LegiScan sponsor list): Relating to prohibition of abortion; providing a civil penalty; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-391-2021/TX-SB-391-2021.introduced.txt",
+          "sha256": "b15ff307022a018ecc956d9b5294fa303f73e0c29c266a7ac8a403965f4da04f"
+        }
+      }
+    },
+    {
+      "id": "36c0164012d166694a48b16b03b7acb2022cb9c65750ca0e979f6870fb561493",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-8-2021 (LegiScan sponsor list): SB 8 (Texas Heartbeat Act) (87(R) 2021) — Bans abortion once a fetal heartbeat is detected (or no heartbeat test was done), enforced only by private civil suits; medical-emergency exception only..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0c22b6b6869fb634ffc82895ba366ab5999cfdb49629e3dd8efcc3df1a8c65",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB9",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-9-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-9-2021 (LegiScan sponsor list): Relating to prohibition of abortion; providing a civil penalty; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-9-2021/TX-SB-9-2021.engrossed.txt",
+          "sha256": "655b45e3efa7963f26154357abe2835f3acb308f3b1c430016b93b5b7e7caf18"
+        }
+      }
+    },
+    {
+      "id": "18e3d78ce2fe971334180310e86304aff26453a9d98eb1a89b76ba9a797db667",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-22-2019 (LegiScan sponsor list): Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider..",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d3aa3d505d0ac579db4822b25710eef75b0326c231fdb0e1508efd613bb0c7d",
+      "kind": "own-words",
+      "url": "https://dallasexpress.com/state/texas-land-commissioner-backs-federal-offshore-oil-lease-sale-in-gulf/",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Texas is the energy capital of the world, and expanding responsible offshore production in the Gulf of America is essential to our nation’s economic strength and national security",
+      "note": "News release on comments to BOEM about a proposed federal Gulf offshore lease sale.",
+      "subjects": [
+        "offshore drilling",
+        "federal lease sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/40be8f9dcee298ee553e12546f6511a1bf604d3ac45885b5930aeffb6f207545",
+          "sha256": "40be8f9dcee298ee553e12546f6511a1bf604d3ac45885b5930aeffb6f207545"
+        }
+      }
+    },
+    {
+      "id": "fc8aa8bba52f63c6fc8cc49a12b6a2a86eff4333e616928b5c4844dcfd7f07f3",
+      "kind": "own-words",
+      "url": "https://dallasexpress.com/state/texas-land-commissioner-backs-federal-offshore-oil-lease-sale-in-gulf/",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "I applaud BOEM for continuing to deliver on President Trump’s commitment to predictable, pro-energy leasing that puts America first.",
+      "note": "News release on the proposed federal Gulf offshore lease sale.",
+      "subjects": [
+        "offshore leasing",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/40be8f9dcee298ee553e12546f6511a1bf604d3ac45885b5930aeffb6f207545",
+          "sha256": "40be8f9dcee298ee553e12546f6511a1bf604d3ac45885b5930aeffb6f207545"
+        }
+      }
+    },
+    {
+      "id": "c3aad72af185565d1400aca3d518c09fb5d8bfdd16c911e01b64dbd11ee755a9",
+      "kind": "own-words",
+      "url": "https://shalemag.com/commissioner-dawn-buckingham/",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "I will unapologetically defend the oil and gas industry to ensure we continue to fund the next generation of Texans",
+      "note": "Quoted in a magazine profile about the oil and gas industry.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/033c1f22fd7480a672dc1c4a2ad56cc173f39a5a0a5f81e141acb35f442a5ed7",
+          "sha256": "033c1f22fd7480a672dc1c4a2ad56cc173f39a5a0a5f81e141acb35f442a5ed7"
+        }
+      }
+    },
+    {
+      "id": "bf2371024439ece35a1d862e7cbe3a22a47e3d31330836faec10ec36ccc27ea7",
+      "kind": "own-words",
+      "url": "https://www.glo.texas.gov/about-glo/press-releases/commissioner-buckingham-releases-statement-condemning-biden-administration",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“Under the Biden Administration, illegal immigration on our southern border has skyrocketed at an alarming rate. Being a border state, Texas has borne the brunt of this administration’s disastrous open border policies. Our wonderful border communities are being overrun and destroyed by crime, ongoing property damage, and the resources in these communities are being drained due to the constant influx of illegal immigration. The Biden Administration and elitist D.C. Democrats have turned a blind eye on these small communities, their inaction has allowed drug and human trafficking to spill across our porous border and filter in throughout our state and this nation.”",
+      "note": "GLO statement on the expiration date of Title 42, on illegal immigration at the southern border",
+      "subjects": [
+        "Title 42",
+        "illegal crossings",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad",
+          "sha256": "4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad"
+        }
+      }
+    },
+    {
+      "id": "1f3650718c54345330efcfe4507d2b7d871d2070bbc2e0f16a4f74369fa64123",
+      "kind": "own-words",
+      "url": "https://www.glo.texas.gov/about-glo/press-releases/commissioner-buckingham-releases-statement-condemning-biden-administration",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“The federal government’s inaction on our border is not only appalling – it’s downright dangerous. This lawlessness is unprecedented.",
+      "note": "GLO statement on the expiration date of Title 42, on federal border policy",
+      "subjects": [
+        "Title 42",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad",
+          "sha256": "4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad"
+        }
+      }
+    },
+    {
+      "id": "256ec5800d1cd661a541561067e240c510682e3324dc6dde4bb78c6aa5b6fe9f",
+      "kind": "own-words",
+      "url": "https://www.glo.texas.gov/about-glo/press-releases/commissioner-buckingham-releases-statement-condemning-biden-administration",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Land Office (GLO) will use all means available at our agency to gain complete operational control of the border.”",
+      "note": "GLO statement on Title 42 expiration, on agency border efforts",
+      "subjects": [
+        "Title 42",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad",
+          "sha256": "4e9f22c082623af12f3d389a7918f6c66477c4f3c662b07cae45a8ce7c9114ad"
+        }
+      }
+    },
+    {
+      "id": "1b8cb460244d6fb8b1a2329a056837e661cd1dfa024e3c3bc40ea20a3fcedf21",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/politics/texas-takes-control-island-hotspots-migrants-hide-arrest",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "passage": "\"It takes two to secure a border. But the bottom line is, until the Biden administration steps up and actually enforces our federal laws, this is going to continue. We have been dedicated in Texas to filling in where the federal government is not doing its job, but we're going to continue to fight every step of the way,\"",
+      "note": "Fox Business interview on Rio Grande islands opened to state police patrol",
+      "subjects": [
+        "border security",
+        "state enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010",
+          "sha256": "04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010"
+        }
+      }
+    },
+    {
+      "id": "82f7cd227b465781f5e3d510771910bd05ad78a743186e28d250c607b3730cbd",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/politics/texas-takes-control-island-hotspots-migrants-hide-arrest",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "passage": "\"We're seeing hundreds of thousands of people a month come across our border. It is completely overwhelming,\"",
+      "note": "Fox Business interview on border crossings",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010",
+          "sha256": "04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010"
+        }
+      }
+    },
+    {
+      "id": "1b43a08e5ecb524dcb44f1fa373823bce5ace2b950f24b62b548aa79f3e458f3",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/politics/texas-takes-control-island-hotspots-migrants-hide-arrest",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "passage": "\"[Migrants] basically hide out, and when the time is right, they make their final stretch. So we're going to take that away from their ability to access our state,\"",
+      "note": "Fox Business interview on migrants using Rio Grande islands near Eagle Pass",
+      "subjects": [
+        "illegal crossings",
+        "state enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010",
+          "sha256": "04aa98110c88ad2603ac8368fcc33ec8fb8c556d6b70180f053f3e4f05a7b010"
+        }
+      }
+    },
+    {
+      "id": "ece7a08f016637a828fb4f5142bb2c4710184d948499e3adf184cb47e16b545c",
+      "kind": "own-words",
+      "url": "https://www.glo.texas.gov/es/node/18656",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In the fall of 2024, Commissioner Buckingham acquired a 1,402-acre ranch in Starr County, Texas, and within 24 hours of closing on the property, signed an easement with the Texas Facilities Commissioner (TFC) to construct a 1.5-mile border wall.",
+      "note": "ACT: GLO office site year review, on signing an easement for border wall construction",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9b3db49651a9ae585c3da16be160a1fcba8ec5d25972a1e498d278f18e973ba",
+          "sha256": "e9b3db49651a9ae585c3da16be160a1fcba8ec5d25972a1e498d278f18e973ba"
+        }
+      }
+    },
+    {
+      "id": "d4473e5c51542e1e100a809fa33de14ad19c1742e800c21eab6b9e1705560ee3",
+      "kind": "own-words",
+      "url": "https://glo.texas.gov/#:~:text=A%20secure%20border%20protects%20public%20safety%2C",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A secure border protects public safety, property rights, and livelihoods. We work tirelessly to support border security.",
+      "note": "GLO office site home page, key initiatives section",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/119a109382a2a66ab3bbb0bf6dc8d21f84c347a314d05252033ee0dc55388c22",
+          "sha256": "119a109382a2a66ab3bbb0bf6dc8d21f84c347a314d05252033ee0dc55388c22"
+        }
+      }
     }
   ],
   "searches": [
@@ -275,6 +849,66 @@
       "found": 6,
       "at": "2026-10-28T15:15:14.799Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dawn Buckingham \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dawn Buckingham Texas 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Dawn Buckingham \"2020 election\" interview OR debate",
+        "search: Dawn Buckingham state senator Texas election audit OR election integrity 2021 Trump 2020 election",
+        "search (extended): Glenn Hegar OR Dawn Buckingham OR Christi Craddick statement Trump election fraud claims Texas officials 2020",
+        "opened: https://www.texastribune.org/2020/11/04/texas-republicans-trump/ (does not quote her)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dawn Buckingham\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"claim asylum\" OR \"asylum seekers\": finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dawn Buckingham\" Texas Land Commissioner oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 11 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 8 passages kept"
+      ],
+      "found": 8,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": "TN-SB-1826-2023",
+  "scope": "state:tn",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 15; Title 63 and Title 68, relative to women's health.",
+  "urls": [
+    "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1826&ga=113",
+    "https://www.capitol.tn.gov/Bills/113/Bill/SB1826.pdf"
+  ],
+  "version": "other",
+  "operative_text": "HOUSE BILL 1884 By Hakeem SENATE BILL 1826 By Lamar AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 15; Title 63 and Title 68, relative to women's health. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE: SECTION 1. Tennessee Code Annotated, Section 39-15-213, is amended by deleting subsections (b) and (c) and substituting: (b) A person commits the offense of criminal abortion when the person performs or attempts to perform an abortion that was not: (1) Performed or attempted by a licensed physician who determined, based upon the facts known to the physician at the time, that the abortion was necessary to protect the physical or mental health of the pregnant woman; or (2) Performed or attempted by a licensed physician on a patient whose pregnancy is the result of aggravated rape, as described in § 39-13-502; rape, as described in § 39-13-503; rape of a child, as described in § 39-13-522; especially aggravated rape, as described in § 39-13-534; especially aggravated rape of a child, as described in § 39-13-535; or incest, as described in § 39-15-302. (c) Criminal abortion is a Class C felony. SECTION 2. This act takes effect July 1, 2024, the public welfare requiring it. SB1826 011801 -1- \\f",
+  "sponsors": [
+    {
+      "name": "London Lamar",
+      "politician_id": "9c83e282-cb78-4e39-aa1e-13875a86e872",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1826-2023.txt",
+      "sha256": "b4c0f762ae5325bdb02993c0c8c807f0851d695ce27a915dce52c500f3f93a1a"
+    }
+  }
+}

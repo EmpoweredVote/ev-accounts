@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-3931-2023",
+  "scope": "federal",
+  "title": "HR 3931 (118th Congress): Angellyh Yambo Gun Free Zone Expansion Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/3931",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr3931ih/xml/BILLS-118hr3931ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend title 18, United States Code, to expand the definition of school zone, to prohibit the transfer and possession of ghost guns, and for other purposes.\n2. Gun Free School Zones Section 921(a) of title 18, United States Code, is amended— (1) in paragraph (26)(B), by striking 1,000 feet and inserting 5,000 feet; and (2) in paragraph (27), by inserting or an early childhood education program (as such term is defined in section 103 of the Higher Education Act of 1965) before the period.\n3. Prohibiting ghost guns (a) In general Section 922 of title 18, United States Code, is amended by adding at the end the following: (aa) Ghost gun prohibition It shall be unlawful for any person to transfer or possess a ghost gun. . (b) Definition Section 921(a) of title 18, United States Code, as amended by section 2, is further amended by inserting after paragraph (37) the following: (38) The term ghost gun means a firearm that lacks a unique serial number engraved or cast on the frame or receiver of the firearm by a licensed manufacturer or licensed importer in accordance with section 923(i) of title 18, United States Code, and includes any combination of parts designed or intended to be assembled, or to be used in converting a device, into a firearm. .",
+  "sponsors": [
+    {
+      "name": "Ritchie Torres",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "606e50d6-7c2d-424e-86f3-e7da3c2d37f7"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3931-2023.introduced.txt",
+      "sha256": "951200993df8fa61df2ab6bf841463799a3fafb76a2464b56150e51da87e2123"
+    }
+  }
+}

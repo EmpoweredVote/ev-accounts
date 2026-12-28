@@ -675,6 +675,156 @@
         "fetched_at": "2026-12-03T23:52:34.977Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "30b657f6da2a535a029c91c432f1cacb05c147cb32650614ad64f49b897a78d1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF5150&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5150-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-25, sponsor list on file",
+      "note": "co sponsor of MN-HF-5150-2024 (introduced 2024-03-25, sponsor list on file): HF 5150 (2023-2024 Minnesota Regular Session): School instructional materials with sexually explicit images prohibited.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-HF-5150-2024.txt",
+          "sha256": "183bf5fa4506ce665c3db3e063d4eba5d4a2355f97664c334b3dfaedb5239b73"
+        }
+      }
+    },
+    {
+      "id": "262aacbece5be9a5f93f27aacb1fd9c8971cc4c53cae253fc0be4c7b654a54c4",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2022/11/02/nearly-1-in-4-minnesota-gop-legislative-candidates-questioned-2020-election",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "“It’s time to confront the fact once and for all that our election system is fundamentally broken and deeply corrupt,” Hudson says in a video on his campaign website, despite the lack of evidence of fraud. “We need to transform the way our election system works in order to restore integrity and accountability in the process.”",
+      "note": "Walter Hudson, in a video on the campaign website. direct quote on election system, in context of 2020 absentee voting claims",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b589cabf5cf7d17771c4da8b2da4a5f8655dc107ec292988800f62f43fd625f0",
+          "sha256": "b589cabf5cf7d17771c4da8b2da4a5f8655dc107ec292988800f62f43fd625f0"
+        }
+      }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader; signed by name.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "dc67da9b40e28ec15fbb94b0f15d86e63481a1f9995b96a82adfb6631902a58c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: nay (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4f006bfd75f8d022860493fc1b5ae94e5139ea90261137050ad62cd58ee17a1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1809&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1809-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1809-2023 (Open States sponsor list): Partial-birth abortions and abortions in third trimester of pregnancy prohibited, licensure of abortion facilities required, notice to parent or guardian of minor on whom an abortion is performed required, unborn child who is born alive following an attempted abortion required to be treated as person under law, and money appropriated..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-1809-2023/MN-HF-1809-2023.introduced.txt",
+          "sha256": "d7281cc74bb014d7c1915123ac2604ee8d98bebd308ac9b95eeaa0fe171e9aea"
+        }
+      }
+    },
+    {
+      "id": "abcef3708aba00dc1e650452c367a77676e66dde603f8d34270622a8cecd2abd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "nay",
+      "motion": "Repassage, as amended by Conference,",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN House, Repassage, as amended by Conference,, 2024-05-15: nay (tally 68–59); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -701,6 +851,64 @@
       "found": 5,
       "at": "2026-12-03T23:52:34.977Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://www.mprnews.org/story/2022/11/02/nearly-1-in-4-minnesota-gop-legislative-candidates-questioned-2020-election"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.034Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Walter Hudson\" Minnesota state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Walter Hudson\" Minnesota state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/70597/race/12166/election/981"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Walter Hudson\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/70597/race/12166/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70597/race/12166/election/981 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

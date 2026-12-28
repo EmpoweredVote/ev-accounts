@@ -298,6 +298,153 @@
         "fetched_at": "2026-11-14T14:04:21.866Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5624f28ab73de062ab19d7d18d6601b2d93bd7b0d922bd987c18dd225bd97e9c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 44",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 44, 2025-02-20: yea (tally 76–16); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "81ba53ed7beba58007631f3b7d68fef5e5e189281f0826987bf86a126b900215",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb759.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-759-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-759-2025 (LegiScan sponsor list): AN ACT relating to abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-759-2025/KY-HB-759-2025.introduced.txt",
+          "sha256": "12efe6d796d3b2a49349d3948d53dbf23597aca25b4196df86664ee5449cbb41"
+        }
+      }
+    },
+    {
+      "id": "dbeb809cc3bc5a56a8d091b7bde55762ce81fcb6747995e70ec3b34c7e34c7cb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb831.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-831-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-831-2026 (LegiScan sponsor list): AN ACT relating to abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-831-2026/KY-HB-831-2026.introduced.txt",
+          "sha256": "fc9f6dac8d162af5d1db2c35237ef9add6ad114367c011c8ceef01624edab4a1"
+        }
+      }
+    },
+    {
+      "id": "ca9f2dc534ea5f9fbd5d8b4e0b48ed5fda7fd0349e258bd5e50438a815b461a6",
+      "kind": "own-words",
+      "url": "https://www.weku.org/the-commonwealth/2024-10-10/45th-kentucky-legislative-race-features-two-first-time-candidates",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I think there is a misnomer democrats want late-term abortions, that’s 8th month and ninth month, which is just patently false unless the mother is gonna die without the procedure. But, I think most of us fall in the 20 to 24 weeks, whatever the medical community says is that",
+      "note": "His 2024 candidate interview on abortion and viability; the page text is cut at this point.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/283eba662c58dab677a1f4080411cf26b1bd3bed1b5448562ae7d3840e67ef8c",
+          "sha256": "283eba662c58dab677a1f4080411cf26b1bd3bed1b5448562ae7d3840e67ef8c"
+        }
+      }
+    },
+    {
+      "id": "8319d0ba96258a088bc794677ef11a8616fc70d678afbaac24e243f33762b3cf",
+      "kind": "record",
+      "url": "https://www.lex18.com/news/state-of-the-commonwealth/filed-bill-aims-to-provide-legal-abortion-care-in-medical-emergencies-state-rep-says",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "his office's release, as quoted, on HB 759, the Compassionate Care Act, which he filed.",
+      "note": "his office's release, as quoted, on HB 759, the Compassionate Care Act, which he filed. The page says: allows for legal abortion care in cases of medical emergencies, medical necessity, and nonviable pregnancies.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5777203aafea92486a9c6e1ccb8df0a177b0eb45f275d797125fd9da31f09fb2",
+      "kind": "record",
+      "url": "https://www.lex18.com/news/state-of-the-commonwealth/filed-bill-aims-to-provide-legal-abortion-care-in-medical-emergencies-state-rep-says",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "as quoted from his release on HB 759, for rape and incest survivors.",
+      "note": "as quoted from his release on HB 759, for rape and incest survivors. The page says: right to make a decision up to the point of viability.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -366,6 +513,148 @@
       "found": 4,
       "at": "2026-11-14T14:04:21.866Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Kentucky voter guide candidate questionnaire voter ID General Assembly candidates",
+        "search: Vote411 Kentucky state representative candidate photo ID polls answer",
+        "search: Kentucky HB 44 voter ID 2023 House floor debate representatives quoted",
+        "search: Kentucky Lantern voter ID bill senator says photo ID Reed/Webb/Chambers Armstrong",
+        "search: Kentucky SAVE Act proof of citizenship state legislators statement 2025 2026",
+        "search: Kentucky House Bill 2026 voter ID mail ballots proof of citizenship Berg/Herron/Kulkarni",
+        "search: Kentucky candidate forum interview voter ID state representative election integrity",
+        "search: Kentucky voter ID law HB 574 House debate Dotson/Nemes/Marzian/Aull",
+        "search: Kentucky Senate voter ID Neal/Thomas/Nunn/Rawlings/Bledsoe election bill",
+        "search: Kentucky legislators letter pledge newsletter voter ID photo ID election integrity",
+        "search: Kentucky Herald-Leader Courier Journal candidate questionnaire voter ID 2024 legislative candidates",
+        "search: Kentucky 2026 session election bill photo ID absentee ID number Adams",
+        "search: Sweeping elections bill draws bipartisan opposition but clears Kentucky House HB 139",
+        "search: Kentucky Republicans voter ID Beshear veto override HB 139 Democrats Marzian/Willner/Herron/Burke/Hampton",
+        "search: Ballotpedia Candidate Connection Kentucky House 2024 election integrity voter ID",
+        "search: Kentucky House passes HB 534 citizenship verification noncitizen voting lawmakers said",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators said",
+        "search: Kentucky Senate Bill 216 voter ID 2023 senators debate Thayer",
+        "search: Kentucky House Bill 1 2025 voter ID proof of citizenship Kentucky House vote debate",
+        "search: Kentucky HB 44 2026 voter ID bill House floor Democrats Republicans quoted",
+        "search: Kentucky Lantern voter ID bill committee testimony lawmakers",
+        "search: Kentucky SAVE Act proof of citizenship state legislature bill citizenship verification voter rolls Rep.",
+        "search: Kentucky mail-in absentee ballot ID requirement bill lawmakers 2026",
+        "search: Kentucky House State Government Committee voter ID bill Rep. named",
+        "search: Kentucky Senate State and Local Government voter ID Sen. Neal/Thomas/Chambers Armstrong/Berg",
+        "search: Kentucky voter ID law 2023 HB 574 photo ID polls lawmakers",
+        "search: Kentucky Legislature Research Commission voter ID bill 2026 session news",
+        "search: Kentucky legislators voter ID Rep. Sen. statement Camuel/Bojanowski/Burke/Kulkarni",
+        "search: Kentucky House Bill 534 Senate vote citizenship verification Democrats county clerks",
+        "search: Kentucky House Bill 139 2026 proof of citizenship voter registration documentation sponsor",
+        "search: Kentucky Amendment 1 2024 citizenship voting SB 143 lawmakers debate",
+        "search: Kentucky House Elections Committee voter ID 2020 SB 2 House debate",
+        "search: Kentucky student ID voter bill 2024 House vote HB 374 SB 80",
+        "search: Kentucky veto override 2026 election bills Beshear voter ID",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators statement photo ID",
+        "search: Kentucky legislator op-ed voter ID photo ID polls",
+        "search: Kentucky SAVE Act proof of citizenship legislators Kentucky General Assembly resolution",
+        "search: Kentucky Senate Republican caucus press release voter ID Southworth Mills Adams",
+        "search: Kentucky House Democratic caucus voter ID mail ballots ID number Marzian Neal statement",
+        "search: Kentucky 2026 election bill voter ID mail-in ballot proof of citizenship",
+        "search: Kentucky Lantern voter ID bill lawmakers said",
+        "search: Kentucky lawmaker newsletter constituents voter ID election integrity",
+        "search: Kentucky Cassie Chambers Armstrong voter ID",
+        "search: Kentucky Rep. Decker/Holloway/Calloway voter ID election bill",
+        "search: Kentucky Senator Webb/Thomas/Berg/Herron voter ID suppression",
+        "search: Kentucky Rep. Dotson/Lockett/Bauman/Rabourn/Imes election integrity voter ID",
+        "search: Kentucky HB 534 2026 T.J. Roberts paper ballots Democrats quoted",
+        "search: Kentucky HB 139 2026 veto override voter ID statements",
+        "search: Kentucky House Bill 923 voter registration citizenship 2026",
+        "search: Kentucky Senate bill restrict more forms voter ID Tichenor 2026",
+        "search: Kentucky state representative Facebook post SAVE America Act",
+        "search: Kentucky voter ID veto override 2020 House Democrats quoted",
+        "https://www.yahoo.com/news/articles/sweeping-elections-bill-draws-bipartisan-231536624.html",
+        "https://www.yahoo.com/news/articles/bill-changing-ky-election-law-100000571.html",
+        "https://hoptownchronicle.org/?p=96474",
+        "https://www.wkms.org/2026-03-06/kentucky-house-oks-bill-authorizing-federal-citizen-verification-for-state-elections",
+        "https://www.wuky.org/wuky-news/2026-03-06/election-reform-package-advances-in-the-kentucky-house-over-democratic-objections"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Moore\" Kentucky state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Moore\" Kentucky state representative campaign website issues abortion life reproductive rights; \"Adam Moore\" Kentucky state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Moore\" Kentucky state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adam Moore Representative Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:54:08.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Moore\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Moore\" Kentucky state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82763/race/31209/election/1461 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82763/race/11169/election/1211 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

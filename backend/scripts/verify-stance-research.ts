@@ -29,6 +29,9 @@
  *     --apply rewrites the context row and its evidence in one transaction per pair, never the value, after writing
  *     the old content to <dir>/refresh-undo-<batch>.jsonl. A row holding a written position summary or a pending
  *     review row is left `unchanged` and says why. Not queued for review: the batch's yes covers the new wording.
+ *     --text-only (2026-12-23): rewrite the reasoning and keep the stored sources and evidence, only when the new text
+ *     quotes the same passages as the stored one (stanceRefresh.textOnlyPlan). Use it for a wording pass:
+ *     without it, a page that fails to load during the run drops that source from the stored row, or queues the seat.
  *
  *   REVIEW-ALL IS THE DEFAULT. Without --auto-push, a row that passes every check
  *     goes to the review queue with reason `review-all-mode` instead of being
@@ -39,7 +42,7 @@
  *
  * Usage:
  *   npx tsx scripts/verify-stance-research.ts --dir data/stance-research/<batch> \
- *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--editor-id <uuid>]
+ *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--text-only] [--editor-id <uuid>]
  * Requires <dir>/gate-findings.json from scripts/stance-gate.ts, and <dir>/topics.json
  * from scripts/build-stance-topic-bundle.ts: every scored row's ladder must still be the open
  * season's — the same pin AND the same served revision (ADR 0006; a clarifying publish moves the
@@ -63,6 +66,18 @@
  *   with --auto-push, or on --season open. After the season is read, --auto needs it to be the draft one
  *   (assertDraftSeason), and a draft season named by uuid needs --yes or --auto too. The output prints
  *   `ALLOWED BY: yes "<words>"` or `ALLOWED BY: auto: <set> <sha256 of the log>`. The open season is unchanged.
+ * --hand-opened <manifest.json> (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung sources that a
+ *   person opened and saved by hand are taken as examined and never requested (scripts/lib/handOpenedPages.ts). A bad
+ *   entry, or a listed address that the batch itself cites, exits 2. Rungs are checked as always.
+ * --no-page-requests: ask no web page for anything (scripts/lib/noPageRequests.ts), for a batch whose pages were opened by
+ *   hand and may not be opened again. Give it to the rehearsal and to the write. Nothing on a page verifies then.
+ * <dir>/closed-pages.json (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung pages on a site that
+ *   refuses us, whose bill text was read instead, are not looked for (scripts/lib/closedPages.ts). They count as not
+ *   examined, so the blank still waits for an approval that names it.
+ * <dir>/rung-carriers.json (topic-stage5-write.ts, 2026-12-26): what carries each seat's rung. A seat whose rung-carrying
+ *   bill or page did not verify is held as re-research (`rung-page-unverified`), even when another page of it verified.
+ *   It is not queued. --rung-page-checked "<Full Name>" (repeatable) says a person opened that page: the row goes to
+ *   review with the reason `rung-page-checked-by-hand`. A name that is not in the batch exits 2.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -87,6 +102,7 @@ import { parseStancesCsv, parseEvidenceCsv } from '../src/lib/stanceResearchCsv.
 import {
   verifyEvidence,
   createPageFetcher,
+  warmCongressPages,
   aliasesFrom,
   lastNameOf,
   normTopic,
@@ -96,14 +112,20 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, htmlToText } from '../src/lib/verificationFetch.js';
-import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage, robotsAllows, robotsBarsClaude } from '../src/lib/verificationFetch.js';
+import { createHeadingCheck } from '../src/lib/headingAttribution.js';
+import { createRevisorAuthorCheck, fetchRawHtml as revisorHtml } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
+import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
+import { isClosedPage, loadClosedPages } from './lib/closedPages.js';
+import { refusingBarred } from './lib/barredSites.js';
+import { pageRequests } from './lib/noPageRequests.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
 import { loadMemberIds, MN_LRL } from '../src/lib/memberIds.js';
+import { readOfficialRecords } from '../src/lib/officialRecordPages.js';
 import { legiscanQuery } from '../src/lib/legiscan/client.js';
 import {
   buildEvidenceRowsForInsert,
@@ -122,8 +144,10 @@ import {
 import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
+import { rungProven, type RungCarrier } from './lib/stage5RungCheck.js';
+import { flags as readFlags } from './lib/cliEnv.js';
 import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
-import { planRefresh, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
+import { planRefresh, textOnlyPlan, applyRefresh, isWrittenSummary, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
@@ -176,6 +200,12 @@ const AUTO_PUSH = flag('--auto-push');
 // Stamps re_research_attempted on queued rows that are actually below-threshold re-research
 // attempts — not on every queued row (R7; see the queued-rows loop below).
 const RE_RESEARCHED = flag('--re-researched');
+// Reword stored reasoning only: a row whose sources or evidence would change, or that would be queued, is left alone.
+const TEXT_ONLY = flag('--text-only');
+if (TEXT_ONLY && AUTO_PUSH) { console.error('ERROR: --text-only never publishes a seat; drop --auto-push'); process.exit(2); }
+
+// Ask no web page for anything (scripts/lib/noPageRequests.ts): the cited pages were opened by hand and stay closed.
+const NO_PAGE_REQUESTS = flag('--no-page-requests');
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const EDITOR_ID = opt('--editor-id', process.env.EV_EDITOR_ID) ?? null;
@@ -211,6 +241,18 @@ if (!existsSync(topicsPath)) {
   process.exit(2);
 }
 
+// Old source pages a person opened by hand (draft blanks only); the season's status is checked once it is read.
+let handOpened: ReturnType<typeof loadHandOpenedPages> = new Map();
+if (flag('--hand-opened')) {
+  if (SEASON_SPEC === 'open') { console.error('ERROR: --hand-opened is for blanks in a draft season only'); process.exit(2); }
+  try { handOpened = loadHandOpenedPages(opt('--hand-opened') ?? ''); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
+}
+
+// Old source pages on a site that refuses us, whose bill text was read instead (<dir>/closed-pages.json; draft blanks only).
+let closedPages: ReturnType<typeof loadClosedPages>;
+try { closedPages = loadClosedPages(DIR); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
+if (closedPages.size && SEASON_SPEC === 'open') { console.error('ERROR: closed-pages.json is for blanks in a draft season only'); process.exit(2); }
+
 // ---------------------------------------------------------------- load CSVs
 const stancesPath = join(DIR, 'stances.csv');
 const evidencePath = join(DIR, 'evidence.csv');
@@ -243,6 +285,11 @@ if (existsSync(evidencePath)) {
 if (allStances.some((s) => s.source_urls === undefined)) {
   console.error(`ERROR: ${stancesPath} has no source_urls column — it was written by an older stance-gate. Re-run scripts/stance-gate.ts --dir ${DIR}`);
   process.exit(2);
+}
+
+{
+  const cited = handOpenedCited(handOpened, [...allStances.flatMap((s) => s.source_urls ?? []), ...evidenceRows.map((e) => e.source_url)]);
+  if (cited.length) { console.error(`ERROR: --hand-opened lists address(es) this batch cites, which would be requested: ${cited.join(' ')}`); process.exit(2); }
 }
 
 // value=null rows are an explicit "insufficient evidence" signal: skip verification,
@@ -450,6 +497,12 @@ try {
   if (ALLOWANCE.auto) { // --auto writes the draft season only
     try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--auto: ${(e as Error).message}`); }
   }
+  if (closedPages.size) {
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`closed-pages.json: ${(e as Error).message}`); }
+  }
+  if (handOpened.size) {
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--hand-opened: ${(e as Error).message}`); }
+  }
   if (APPLY && season.status === 'draft' && !ALLOWANCE.recorded) {
     throw new SeasonTargetError(`season ${season.number} is a draft: --apply needs the runner's --yes "<words>" or --auto <auto_yes.py log>; nothing written`);
   }
@@ -529,16 +582,27 @@ if (duplicatePairs.length) {
   process.exit(2);
 }
 
+{
+  const known = new Set(stanceRows.map((s) => s.full_name));
+  const strange = process.argv.flatMap((a, i) => (a === '--rung-page-checked' ? [process.argv[i + 1]] : [])).filter((n) => !known.has(n));
+  if (strange.length) { console.error(`ERROR: --rung-page-checked names nobody with a scored row in this batch: ${strange.join(', ')}`); await pool.end(); process.exit(2); }
+}
+
 // ---------------------------------------------------------------- verify
 // Tiered fetch ladder (HTTP → Wayback). No LLM in the loop.
-const fetchSession = createVerificationFetchSession();
+// A cited web.archive.org copy waits out the archive's request limit instead of reading as a broken link. When the
+// archive refuses us outright, ARCHIVE_CLOSED=1 asks it for nothing: those rows come out unread (RE-RESEARCH).
+const fetchSession = createVerificationFetchSession({
+  archiveRetryWaitsMs: [30_000, 60_000, 120_000], archiveClosed: process.env.ARCHIVE_CLOSED === '1',
+});
+const pages = pageRequests(NO_PAGE_REQUESTS);
 // On the Record meeting pages are a JS SPA with no transcript in the HTML: resolve them through
 // the OTR transcript API instead (src/lib/otrTranscript.ts). Everything else takes the tiered ladder.
 // LegiScan bill and roll-call pages sit behind a bot challenge: resolve them through the LegiScan
 // API instead (src/lib/legiscanEvidence.ts), every call counted against the monthly cap.
 const legiscanKey = process.env.LEGISCAN_API_KEY ?? '';
 const fetcher = withLegiscanRecords(
-  withOtrTranscripts(createPageFetcher(fetchSession.fetch)),
+  withOtrTranscripts(createPageFetcher(refusingBarred(pages.guard(fetchSession.fetch)))),
   createLegiscanRecordFetcher(async (op, params) => {
     if (!legiscanKey) throw new Error('LEGISCAN_API_KEY is not set');
     return legiscanQuery(legiscanKey, op, params);
@@ -551,6 +615,13 @@ try {
   const manifest = JSON.parse(readFileSync(join(DIR, 'sources.json'), 'utf8')) as { sources?: { url: string; source_kind?: string }[] };
   for (const src of manifest.sources ?? []) if (src.source_kind === 'own-site') ownSiteUrls.add(src.url);
 } catch { /* no manifest: nothing is waived */ }
+// Saved official vote and sponsor lists (src/lib/officialRecordEvidence.ts): --official-records <file>, or
+// <dir>/official-records.json. Saved pages only, never the live site. With no file, every official line is refused.
+const officialArg = process.argv.indexOf('--official-records');
+const officialPath = officialArg !== -1 ? process.argv[officialArg + 1] : join(DIR, 'official-records.json');
+if (officialArg !== -1 && (!officialPath || !existsSync(officialPath))) { console.error(`ERROR: --official-records file not found: ${officialPath}`); process.exit(2); }
+const officialRecords = existsSync(officialPath) ? await readOfficialRecords(officialPath) : null;
+await warmCongressPages(evidenceRows.map((e) => e.source_url), fetcher);
 const { pushable, needsReResearch } = await verifyEvidence({
   stanceRows,
   evidenceRows,
@@ -559,8 +630,15 @@ const { pushable, needsReResearch } = await verifyEvidence({
   politicianNames,
   ownSiteUrls,
   // Minnesota Revisor author lists: attribution by the member link (ruling 2026-11-19).
-  memberLinkCheck: createRevisorAuthorCheck(),
+  memberLinkCheck: createRevisorAuthorCheck(pages.guard(revisorHtml)),
+  // Questionnaires and interviews that name the person once, in a heading or a speaker label.
+  headingCheck: createHeadingCheck(refusingBarred(pages.guard(async (url) => (await fetchRawHtml(url)).html))),
+  officialRecords,
 });
+
+for (const row of [...pushable, ...needsReResearch]) for (const src of row.verifiedSources) for (const sn of src.snippets) {
+  if (sn.attributedBy) console.log(`  NAMED BY HEADING (${sn.attributedBy})  ${row.stance.full_name}  ${src.url}`);
+}
 
 const failedUrls = (row: VerifiedRow) => row.failedSources.map((s) => s.url);
 
@@ -610,6 +688,7 @@ const displayed = new Map<string, { value: number; season: number }>();
 // row already cites was fetched above and is not fetched again.
 const isBlankRow = (s: StanceRow) => s.value === 0 && Boolean(s.blank_reason);
 let fallbackFindings = 0;
+const checkedByHand = new Map<VerifiedRow, Awaited<ReturnType<typeof examineOldSources>>['byHand']>();
 for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.stance))) {
   const pid = idByName.get(row.stance.full_name) ?? null;
   const tid = topicIdByKey.get(normTopic(row.stance.topic_key)) ?? null;
@@ -625,8 +704,21 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
     [pid, tid, shown.season],
   );
   const fallbackSources = ctx[0]?.sources ?? [];
-  const live = new Map<string, boolean>();
-  for (const u of fallbackSources) live.set(u, (await fetcher(u)).ok);
+  // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
+  const { live, byHand } = await examineOldSources(fallbackSources, handOpened, async (u) => {
+    if (await isClosedPage(u, closedPages, async (x) => (await robotsAllows(x)) && !(await robotsBarsClaude(x)))) {
+      console.log(`  NOT OPENED (the site refuses us; text of ${closedPages.get(u.trim())!.bill} read instead)  ${row.stance.full_name}  ${u}`);
+      return false;
+    }
+    // Not asked for is not the same as gone: the blank must still name this page, or have it in --hand-opened.
+    if (NO_PAGE_REQUESTS) return true;
+    const p = await fetcher(u);
+    return p.ok && !isChallengePage(p.text);
+  });
+  if (byHand.length) {
+    checkedByHand.set(row, byHand);
+    for (const h of byHand) console.log(`  CHECKED BY HAND (${h.opened_on})  ${row.stance.full_name}  ${h.url}`);
+  }
   const finding = checkBlankExaminedFallback({
     row: { full_name: row.stance.full_name, topic_key: row.stance.topic_key, source_urls: row.stance.source_urls ?? [] },
     displayedValue: shown.value, fallbackSources, fetchable: (u) => live.get(u) ?? false,
@@ -638,11 +730,14 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
   }
 }
 await fetchSession.close();
+if (NO_PAGE_REQUESTS) console.log(`NO PAGE REQUESTS: ${pages.refused.size} address(es) not asked for`);
 
 // ---------------------------------------------------------------- refresh: same value, new content (runner 2026-12-01)
 // For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and
 // any pending review row, and plan what a refresh would rewrite (scripts/lib/stanceRefresh.ts). decidePublish turns a
-// non-empty plan into `refresh`, unless a written position summary (summary_sha256 set) or a pending review owns it.
+// non-empty plan into `refresh`, unless a written position summary (summary_sha256 = the hash of the stored text) or a pending review owns it.
+const LADDER_TEXTS = (bundleTopicsRaw as { stances?: { text?: string }[] }[])
+  .flatMap((b) => (b.stances ?? []).map((s) => s.text ?? '')).filter(Boolean);
 const refreshPlans = new Map<VerifiedRow, RefreshPlan>();
 const storedState = new Map<VerifiedRow, StoredContextState>();
 {
@@ -670,15 +765,33 @@ const storedState = new Map<VerifiedRow, StoredContextState>();
     const reasoning = isBlankRow(row.stance)
       ? blankContextReasoning(season.number, row.stance.blank_reason as string, today, row.stance.reasoning)
       : row.stance.reasoning;
-    const plan = planRefresh({ ...ctx[0], evidence: ev }, {
+    const planned = planRefresh({ ...ctx[0], evidence: ev }, {
       reasoning,
       sources: row.verifiedSources.map((s) => s.url),
       evidence: buildEvidenceRowsForInsert({ row, politicianId: pid, topicId: tid, batchId: BATCH_ID })
         .map((e) => ({ source_url: e.source_url, snippet_index: e.snippet_index, snippet: e.snippet })),
     });
+    const plan = TEXT_ONLY ? textOnlyPlan(planned, LADDER_TEXTS) : planned;
     refreshPlans.set(row, plan);
-    storedState.set(row, { changed: plan.changed, summaryWritten: ctx[0].summary_sha256 !== null, pendingReview: pend.length > 0 });
+    storedState.set(row, { changed: plan.changed, summaryWritten: isWrittenSummary(ctx[0]), pendingReview: pend.length > 0 });
   }
+}
+
+// ---------------------------------------------------------------- the page that carries the rung
+const readJson = <T>(f: string): T | null => (existsSync(join(DIR, f)) ? JSON.parse(readFileSync(join(DIR, f), 'utf8')) as T : null);
+const carriers = readJson<({ full_name: string; topic_key: string; value: number } & RungCarrier)[]>('rung-carriers.json');
+if (!carriers) console.log('no rung-carriers.json: whether the page behind each rung verified is NOT checked (topic-stage5-write.ts writes it)');
+const carrierByKey = new Map((carriers ?? []).map((c) => [stanceKey(c.full_name, c.topic_key), c]));
+// A LegiScan or bill-text address that stands for an official page names its bill here (state_legiscan.py).
+const needs = readJson<Record<string, { url: string; instrument?: string }[]>>('legiscan/needs.json') ?? {};
+const rungByHand = new Set(readFlags(process.argv, '--rung-page-checked'));
+function rungPageOf(row: VerifiedRow): 'proven' | 'unproven' | 'by-hand' | undefined {
+  const c = carrierByKey.get(stanceKey(row.stance.full_name, row.stance.topic_key));
+  if (!c || c.value !== row.stance.value) return undefined;
+  const mapped = (needs[row.stance.full_name] ?? []).filter((v) => v.instrument && c.bills.includes(v.instrument)).map((v) => v.url);
+  const verified = row.verifiedSources.map((s) => ({ url: s.url, lines: s.snippets.filter((x) => x.verdict.verdict === 'verified').map((x) => x.snippet) }));
+  if (rungProven({ bills: c.bills, pages: [...c.pages, ...mapped] }, verified)) return 'proven';
+  return rungByHand.has(row.stance.full_name) ? 'by-hand' : 'unproven';
 }
 
 type Decided = { row: VerifiedRow; pid: string | null; tid: string | null; decision: Decision };
@@ -698,6 +811,8 @@ const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
     autoPushEnabled: AUTO_PUSH,
     humanSavedSourceCount: humanSavedCount.get(row) ?? 0,
     storedContext: storedState.get(row) ?? null,
+    rungPage: rungPageOf(row),
+    textOnly: TEXT_ONLY,
   });
   return { row, pid, tid, decision };
 });
@@ -753,6 +868,7 @@ writeFileSync(join(DIR, 'publish-report.json'), JSON.stringify(decided.map((d) =
   ...(isBlankRow(d.row.stance) ? { blank_reason: d.row.stance.blank_reason } : {}),
   action: d.decision.action, reasons: reasonsOf(d),
   ...(fallbackFindingFor(d) ? { blank_unexamined_fallback: fallbackFindingFor(d) } : {}),
+  ...(checkedByHand.has(d.row) ? { checked_by_hand: checkedByHand.get(d.row) } : {}),
   displayed_value: (d.pid && d.tid ? displayed.get(`${d.pid} ${d.tid}`) : undefined) ?? null,
   verified_sources: d.row.verifiedSources.map((s) => s.url), failed_urls: failedUrls(d.row),
   // Only on rows that go to inform.stance_research_review: true = a `pending` row the admin
@@ -951,6 +1067,7 @@ if (!APPLY) {
         servedRevisionId: bundleServedByKey.get(normTopic(row.stance.topic_key)) ?? null,
         // I2: why this row is in the queue, so the reviewer can see it.
         queueReasons: reasonsOf(d),
+        handOpened: checkedByHand.get(row),
       }), { columns: reviewColumns });
       if (!wrote) {
         // I1: this batch's row for the pair was already resolved or rejected by a person.

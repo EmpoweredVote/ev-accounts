@@ -1,0 +1,81 @@
+{
+  "politician_id": "8551b594-fce3-4d93-9d8a-9d9eb9375ce5",
+  "findings": [
+    {
+      "id": "7ddc7b8607437b817141770cbeafb3e638343839a40c6aaa669dc0de8355c3dc",
+      "kind": "own-words",
+      "url": "https://racism.io/states/missouri/where-do-sps-board-candidates-stand-on-banning-restricting-library-books/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "let’s make sure that the books in a school building, in a public library, wherever kids might encounter them, let’s make sure that they are age appropriate and I have no problem with that. I think books should be age appropriate.",
+      "note": "Judy Brunner on book bans. Candidate answer, 2023 election, News-Leader article read from a third-party copy. Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:00.271Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/mo-racismio.txt",
+          "sha256": "d6719c6784bb06f9b0c39989c0d32f0ab2921f47d5fc73b22d81f4370d2c543c"
+        }
+      }
+    },
+    {
+      "id": "f12c5bf11e39d9e803cf438df106f3023ff595cda76216030600547559e35e84",
+      "kind": "own-words",
+      "url": "https://racism.io/states/missouri/where-do-sps-board-candidates-stand-on-banning-restricting-library-books/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "She said “parents need to have a voice” and noted there is a mechanism set up in Springfield schools that allows the parent to request their child not read certain books, texts or participate in specific assignments related to any of that material.",
+      "note": "Judy Brunner on book bans. Candidate answer, 2023 election, News-Leader article read from a third-party copy. Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:00.271Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/mo-racismio.txt",
+          "sha256": "d6719c6784bb06f9b0c39989c0d32f0ab2921f47d5fc73b22d81f4370d2c543c"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://racism.io/states/missouri/where-do-sps-board-candidates-stand-on-banning-restricting-library-books/",
+        "search: \"Springfield Missouri R-XII school board library book challenge vote Board of Education remove book\"",
+        "search: \"Behind closed doors, Springfield school board rejected two book ban attempts in 2021\"",
+        "search: Springfield school board candidates library books question (names)",
+        "search: News-Leader candidates who should decide what books are in school libraries",
+        "search: \"Mohammadkhani Springfield school board book library\"",
+        "search: \"Gail Smart OR Sarah Hough school board books library 2025\""
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:27:30.513Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

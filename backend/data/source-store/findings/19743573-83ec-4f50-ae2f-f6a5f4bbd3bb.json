@@ -1,0 +1,469 @@
+{
+  "politician_id": "19743573-83ec-4f50-ae2f-f6a5f4bbd3bb",
+  "findings": [
+    {
+      "id": "99c52a37fd720049094f76477f587c12bac065c8353617f89e901ba1cfda1f4b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes on Senate: Veto Override (15-5).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae890c0a7d7097d3556bd5d26c9b465d5afaced4ff27db805bc9b8960efefcfa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: yea (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "95d60fe33d90fe8dfefcb605ce637e42cd0df9b17c92f711697c750334fb0caa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: yea (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "9ea3619daa8ce8fd7e38bce5433e94ec118585a4488b53d169081ebc52b01cf7",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y19 N- E1 #1130",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y19 N- E1 #1130, 2025-05-05: yea (tally 19–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "ad07ec7dc3544864c467723025228c0f12bfbc432854a21e30b90370c42d3a55",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) CONCUR AM OF (H) Y20 N- #1341",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) CONCUR AM OF (H) Y20 N- #1341, 2025-05-19: yea (tally 20–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "a17bd304c1e928b0703193330c50960222cbf24b77ebf9107767e9ada6fd1123",
+      "kind": "record",
+      "url": "https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "East Anchorage Assemblyman Forrest Dunbar proposed an amendment to an amendment that would have added language affirming that President-elect Joe Biden had won the 2020 presidential election fairly.",
+      "act": "other",
+      "motion": "Proposed an amendment in the Anchorage Assembly, January 12, 2021, to a resolution on the attack on the Capitol",
+      "note": "The text of the amendment was not found; two news sites with opposite views describe it in the same way. The other (Must Read Alaska, 2021) writes that Dunbar \"wanted the resolution to state that Joe Biden won the election fairly, but his amendment was voted down\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/81d30658dba84ec26b496f20c0dc3f54d04f9d120a6e8b29f2a9ae1cc71fc38d",
+          "sha256": "81d30658dba84ec26b496f20c0dc3f54d04f9d120a6e8b29f2a9ae1cc71fc38d"
+        }
+      }
+    },
+    {
+      "id": "7f3814ed532a7c754f838abd2e875266a8aa42ef9aacc0cae46dee8528761297",
+      "kind": "own-words",
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Dunbar,%20Forrest_SenJ_Eng_07.16.24-PWeb.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "And we can continue to protect healthcare and abortion access.",
+      "note": "Candidate statement in the Alaska official election pamphlet, state senate race.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:43:39Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dcbffbaf86d1dd60098902a993aa344f47055deb2b658505beb05da286a3ee03",
+          "sha256": "dcbffbaf86d1dd60098902a993aa344f47055deb2b658505beb05da286a3ee03"
+        }
+      }
+    },
+    {
+      "id": "00ba898ab4e1f985ad63cc33431ae3ceca3e5c2ea0aa19a8c9e75fc3266c4bb2",
+      "kind": "own-words",
+      "url": "https://www.adn.com/alaska-news/anchorage/2022/03/16/anchorage-assembly-candidate-qas-do-you-acknowledge-the-results-of-the-2020-presidential-election-what-are-your-thoughts-on-what-took-place-on-jan-6-2021-in-the-us-capitol/",
+      "date": "2022-03-16",
+      "date_precision": "day",
+      "passage": "Yes, Joe Biden won the 2020 election. Just saying \"Joe Biden is the president,\" or similar statements, without acknowledging that the election was legitimate, is a dodge. Efforts to delegitimize the election are fundamentally attacks on our democracy, which should be opposed regardless of whether you voted for him or not.",
+      "note": "Written answer to a newspaper that asked every candidate: \"Do you acknowledge the results of the 2020 presidential election?\" and about January 6. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/e0f5485dbb9bb2803f29dbb4424c06cead2ef2b7e0dbfccd25b3be5a941c3d6a",
+          "sha256": "e0f5485dbb9bb2803f29dbb4424c06cead2ef2b7e0dbfccd25b3be5a941c3d6a"
+        }
+      }
+    },
+    {
+      "id": "bb4bfab16006084e9eb83970669b50fe96b72103c0b8880102cc0da33e5bfa19",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/dunbar/053024_newsletter.htm",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "These bills have ranged from reducing royalties on Cook Inlet oil and gas to integrating more renewable energy on the Railbelt.",
+      "note": "Dunbar Dispatch newsletter on the Alaska Senate site about energy bills including Cook Inlet royalties, as State Senator.",
+      "subjects": [
+        "royalties",
+        "Cook Inlet gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eb4af62ba1b6f34919b2aa33470342cc2004d0728112d5ea4df2ee51fae003e0",
+          "sha256": "eb4af62ba1b6f34919b2aa33470342cc2004d0728112d5ea4df2ee51fae003e0"
+        }
+      }
+    },
+    {
+      "id": "abcb1d01cd230600885ccc2e81193bc05703404660aa2d7fe7f1178776c02401",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/dunbar/053024_newsletter.htm",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Energy stability for Alaska has been a major topic this session due to the dwindling supply of Cook Inlet gas.",
+      "note": "Dunbar Dispatch newsletter on the Alaska Senate site about Cook Inlet gas supply, as State Senator.",
+      "subjects": [
+        "natural gas supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eb4af62ba1b6f34919b2aa33470342cc2004d0728112d5ea4df2ee51fae003e0",
+          "sha256": "eb4af62ba1b6f34919b2aa33470342cc2004d0728112d5ea4df2ee51fae003e0"
+        }
+      }
+    },
+    {
+      "id": "673932c035e28194bd92efc243a8517eab339fb66d4581337e475375cc35e98a",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/2022/07/28/qa-with-alaska-senate-district-j-candidate-forrest-dunbar/",
+      "date": "2022-07-28",
+      "date_precision": "day",
+      "passage": "The right to a safe, legal abortion must be protected in Alaska. The Alaska Constitution’s privacy provisions clearly protect abortion and bodily autonomy, but we must turn back any laws that chip away at that right (“TRAP” laws, for example). And it is yet another reason to reject a constitutional convention, as that right would be directly threatened.",
+      "note": "Own written answer as a candidate for the Alaska Senate in 2022 to a survey of a news site, which printed the answers unedited. The question: \"What policies and laws should Alaska follow with regard to abortion?\" Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 45 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T00:21:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27c/ak22-dunbar.txt",
+          "sha256": "09086e18168cbbf5bcad58d754a4d9d69e653a1e709cb04b8123fab433ab4ef0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://alaskapublic.org/news/politics/2026-07-30/23-alaska-legislators-ask-state-to-restore-voters-wrongfully-removed-from-the-rolls",
+        "https://www.ktoo.org/?p=354253"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.adn.com/alaska-news/anchorage/2022/03/16/anchorage-assembly-candidate-qas-do-you-acknowledge-the-results-of-the-2020-presidential-election-what-are-your-thoughts-on-what-took-place-on-jan-6-2021-in-the-us-capitol/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Forrest Dunbar\" Alaska state senator campaign website issues abortion life reproductive rights; \"Forrest Dunbar\" Alaska state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Forrest Dunbar\" Alaska state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 3 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/25125/race/15924/election/1255 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25125/race/15924/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25125/race/15924/election/914 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25125/race/15924/election/989 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25125/race/1217/election/321 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

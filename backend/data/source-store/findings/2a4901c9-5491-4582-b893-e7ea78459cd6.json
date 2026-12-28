@@ -1,0 +1,197 @@
+{
+  "politician_id": "2a4901c9-5491-4582-b893-e7ea78459cd6",
+  "findings": [
+    {
+      "id": "eac05f00bcf7941aff106d710c16b11ed4eab93a62da6efca242aa07c777687f",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=217301",
+      "date": "2020-11-02",
+      "date_precision": "day",
+      "passage": "pro second amendment",
+      "note": "Interview on his election and political stances, describing himself on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea3791b521cff239f07985a3c2829fa5b4d4d42930a315adc363bd7bbac3a32e",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/education/2023-06-21/leon-county-schools-superintendent-rocky-hanna-settlement",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "passage": "“What’s happening in the building behind me is concerning to say the least. It’s disappointing we’ve now pitted parents against teachers. For so long we’ve worked together where the parent and teacher supported the child,\" Hanna said.",
+      "note": "Quoted in a news story about words at a March 2023 book giveaway; the story says the speech was about removing books from school libraries.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-26T19:37:57Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d30616ffca5b58594fbf35fb88d6c3ac0d89a1401f54e37ac38d51f7b61e3272",
+          "sha256": "d30616ffca5b58594fbf35fb88d6c3ac0d89a1401f54e37ac38d51f7b61e3272"
+        }
+      }
+    },
+    {
+      "id": "00ca8c072aa3899dbd90c36ae9dae944d0ff32bcf10648fb700bb4f79709ca48",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/leon-county-superintendent-of-schools-candidate-forum-for-general-election-october-17-2024-wzbhwu",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "HOW HAS LEON AVOIDED AND HOW MANY HAVE BEEN REMOVED? >> ROCKY HANNA: WE HAVE OVER 400,000 SELECTIONS IN OUR PUBLIC SCHOOL LIBRARIES. THAT IS NOT COUNTING ALL THE CLASSROOM LIBRARIES THAT HER TEACHERS HAVE. FROM TIME TO TIME WE MAY HAVE BOOKS THAT HAVE BEEN DONATED THAT ARE INAPPROPRIATE AND IF WE COME ACROSS THOSE WE GET THEM OFF THE SHELVES. IF YOU HAVE TITLES THAT YOU THINK ARE INAPPROPRIATE THAT BRING THEM TO US AND WE WILL MAKE THE RESEARCH INSTEAD OF DOING A BIG POLITICAL SHOW. I AM PROUD OF THE WORK WE HAVE DONE. IF WE HAVE BOOKS ON OUR SHELVES THAT DON'T BELONG THERE WE WILL TAKE ACTION.",
+      "note": "Candidate forum for school superintendent (captions).",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-26T19:37:39Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c2c854df39c0225c0261708a119f3f2397567226ac26de7978d3c534a69d87e",
+          "sha256": "2c2c854df39c0225c0261708a119f3f2397567226ac26de7978d3c534a69d87e"
+        }
+      }
+    },
+    {
+      "id": "0acd7170c09a206ea799999cdcb880c2a8f70668c2c423290267ed05602a31a2",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/leon-county-superintendent-of-schools-candidate-forum-june-272024-srkgjw",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "passage": "WE HAVE OVER 400,000 TITLES IN OUR MEDIA CENTERS, WHICH IS A LOT. FROM TIME TO TIME WE WILL COME ACROSS A BOOK THAT HAS BEEN DONATED THAT MAY BE AGE INAPPROPRIATE FOR STUDENTS AND IF WE COME ACROSS THOSE BOOKS WE WILL REMOVE THEM. ALL I ASK IS IF YOU HAVE A LIST, DON'T MAKE POLITICAL THEATER OUT OF THIS. WE HAVE A COMMITTEE THAT EVALUATES THEM COMPRISED OF PROFESSIONAL MEDIA SPECIALISTS AND IF THERE ARE MATERIALS THAT ARE INAPPROPRIATE, WE WILL HAVE THEM REMOVED.",
+      "note": "PBS/WFSU Leon County superintendent candidate forum, answering whether Hanna's administration removed books from school libraries; as superintendent and candidate.",
+      "subjects": [
+        "school library books",
+        "book removal",
+        "book review committee"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T05:50:03.428Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Leon County Florida commission OR sheriff McNeil OR supervisor of elections Mark Earley \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Leon County Commission Florida voter ID OR \"SAVE Act\" OR \"proof of citizenship\" commissioner Proctor OR Maddox OR Minor OR Matlow"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rocky Hanna\" Leon County Superintendent of Schools Florida campaign website issues abortion life reproductive rights; \"Rocky Hanna\" Leon County Superintendent of Schools Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Rocky Hanna\" Leon County Superintendent of Schools Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Rocky Hanna Superintendent of Schools Leon County Florida 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 0 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:02:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

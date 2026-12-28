@@ -1,0 +1,53 @@
+{
+  "politician_id": "017b7ba3-9ecf-4245-a44a-585d5fc781ab",
+  "findings": [
+    {
+      "id": "033234d7b87245ee30d52040ae6435c9f0d81997f2ed9039178c73045244eeb0",
+      "kind": "own-words",
+      "url": "https://franklinstrong.substack.com/p/mckinney-isd-changes-its-definition",
+      "date": "2023-01-16",
+      "date_precision": "day",
+      "passage": "“If a parent comes and says page 5, 9, 27, whatever, then the librarian and principal have the authority to go, ‘Okay.’”",
+      "note": "At the board meeting, on removing a book over particular pages. Only the words in quotation marks are the person's own. Source type: other.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:13.131Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/mck_strong.txt",
+          "sha256": "7e24152dd3d0c71b35a3ecbae626901f1098d0ea7c57d7f3b6901418343ff4cb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://franklinstrong.substack.com/p/mckinney-isd-changes-its-definition",
+        "search: \"McKinney ISD\" school board library book challenge reconsideration vote trustees",
+        "search: McKinney ISD board 2023 level III appeal book moved to middle school",
+        "search: McKinney ISD trustee election 2026",
+        "search: \"Roxane Morrison\" McKinney ISD trustee"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -46,6 +46,169 @@
         "fetched_at": "2026-10-27T14:25:44.912Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7b39bbc2c49de0e94210d779efda906a4818b131ca4ea47fef76713f22cd34ef",
+      "kind": "own-words",
+      "url": "https://www.news9.com/oklahoma-elections/oklahoma-us-house-election-guide",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Tedford says he wants to “unleash American energy production.”",
+      "note": "A TV station's 2026 election guide summarises his energy answer and quotes the phrase 'unleash American energy production'. Only the quoted phrase is his; it names no specific drilling or mining step. Saved because nothing closer was found.",
+      "subjects": [
+        "more energy production",
+        "general call to produce more",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:35.742Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ae1d823e2a8d5689f40f7312dcf0f10beea891149302e0b5d6cb2899c6d657a4",
+      "kind": "own-words",
+      "url": "https://www.tedfordforcongress.com/#comp-mphguwjk",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’ll defend our constitutional rights, parental rights, religious liberty, and the conservative values that hold our nation and community together. Protect the unborn Defend the Second Amendment",
+      "note": "Own campaign site for Congress, 2026. No gun law is named.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0",
+          "sha256": "cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0"
+        }
+      }
+    },
+    {
+      "id": "298955ca5838a49bdfd7d1ce79ca4f79c73a698314d75c21f656e69c2b7fdad2",
+      "kind": "own-words",
+      "url": "https://www.tedfordforcongress.com/#:~:text=Protect%20the%20unborn",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect the unborn",
+      "note": "Priority list on the person's own congressional campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T13:18:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0",
+          "sha256": "cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0"
+        }
+      }
+    },
+    {
+      "id": "ce9028380a7b6c742c37bad5298c728ea6220d3a4348da936ae2dbd77462c955",
+      "kind": "record",
+      "url": "https://tulsaflyer.org/2026/06/09/government/post/mark-tedford-us-house-race/",
+      "date": "2026-06",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "In an interview he cites his Oklahoma House vote to make trafficking the abortion pill a felony (bill number and year not given).",
+      "note": "In an interview he cites his Oklahoma House vote to make trafficking the abortion pill a felony (bill number and year not given). The page says: Was he talking about when I was voting to make trafficking the abortion pill a felony?",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee265b993ae8ec28f74965ae6687e934f3ba7c746c753d7cfb8ba9b4a0df5ada",
+      "kind": "own-words",
+      "url": "https://tedfordforcongress.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect the unborn",
+      "note": "Listed under a values heading on his campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0",
+          "sha256": "cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0"
+        }
+      }
+    },
+    {
+      "id": "52e3a049c8242482e89c4020b798bcb8c25712ca7a80947c810f2d6f6d1ad3ab",
+      "kind": "own-words",
+      "url": "https://tedfordforcongress.com/#:~:text=Protect%20the%20unborn",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect the unborn",
+      "note": "Listed under a values heading on his campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0",
+          "sha256": "cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0"
+        }
+      }
+    },
+    {
+      "id": "c836c8b14b8460b7dc4e16da3613f72b0183d05cd44b67ded7d2b5d0c07c92d5",
+      "kind": "own-words",
+      "url": "https://www.tedfordforcongress.com/#:~:text=Every%20nation%20has%20the%20right%20to%20secure%20its%20borders",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Every nation has the right to secure its borders, enforce its laws, and put its citizens first.",
+      "note": "Priorities part of the campaign site, which is one page; the link opens at the words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0",
+          "sha256": "cf964f5dc866530888bd997910ac63ce026fd849e9fbef2b3119a653f35d86e0"
+        }
+      }
     }
   ],
   "searches": [
@@ -109,6 +272,179 @@
       "found": 2,
       "at": "2026-10-27T14:25:44.912Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to apply"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 own-words sources)",
+        "Search 1 '\"Mark Tedford\" asylum': returned only pages about psychiatric asylums, none about this person",
+        "Search 2 '\"Mark Tedford\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': only general program pages, no mention of this person",
+        "Search 3 '\"Mark Tedford\" \"Title 42\" border': only general Title 42 pages, none naming this person",
+        "Search 4 '\"Mark Tedford\" border bill asylum 2024': general 2024 border bill pages and UK bills, none naming this person",
+        "Search 5 '\"Mark Tedford\" immigration issues border': other members' issue pages only, none for this person",
+        "Search 6 'site:tedford.house.gov asylum border': no pages from the member site returned",
+        "https://tedford.house.gov/ (read home, about, press releases, in the news, votes-and-legislation): newly sworn in 2026-11-30, only two oath-of-office releases, no issue page, nothing on asylum; recent votes listed (Dec 2026) include none on asylum or border bills",
+        "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge: interview covers orientation and committees, nothing on asylum or border",
+        "Ballotpedia: fetch returned no usable text, not reviewed: https://ballotpedia.org/Mark_Tedford",
+        "congress.gov sponsorships: not separately fetched; web searches turned up no federal asylum sponsorship",
+        "State legislature record (Oklahoma House 2024-2026): searched news; state immigration bills found are state-level crimes and benefit checks, not asylum, and none name him individually, so nothing saved",
+        "Official Oklahoma House page and OCPA scorecard: scorecard is a lead only, nothing on asylum"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.559Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more oil, gas and coal production",
+        "no new drilling permits",
+        "lease sales",
+        "limits on drilling and mining",
+        "opening closed public land or waters",
+        "all of the above energy",
+        "pipelines and export terminals",
+        "energy independence"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "Confirmed in office: sworn in to the U.S. House for Oklahoma's 1st District on 2026-11-30 (https://tedford.house.gov/media/press-releases)",
+        "search 1 (name + oil gas drilling): returned only general oil and gas material, nothing about this person",
+        "search 2 (name + offshore drilling OR public lands leasing): returned only general offshore leasing pages, nothing about him",
+        "search 3 (name + fracking OR coal mining): returned only fracking and coal seam gas reports, nothing about him",
+        "search 4 (name + energy issues): returned energy pages about other people, nothing about him",
+        "search 5 (name + drilling permits OR lease sale OR Arctic refuge): returned Arctic refuge lease sale stories and statements by others, nothing from him",
+        "search 6 (site: his official site + drilling oil gas energy): returned other members' pages, none from his site; his own site fetched directly",
+        "official House site https://tedford.house.gov: press release list has only two swearing-in items; the Energy issue page has no text beyond an invitation to contact the office; nothing on the subject",
+        "campaign site https://marktedfordforcongress.com: one announcement page, nothing on the subject",
+        "Ballotpedia: page returned no readable text, not reviewed: https://ballotpedia.org/Mark_Tedford",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/ok-mark-tedford/: a scorecard of public-lands votes; it attributes to him only two Dec 1 2026 votes on a hardrock mining permitting bill, no oil, gas or coal vote and no statements",
+        "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge: interview, he says he will ask for the Energy and Commerce committee; no drilling or mining statement",
+        "https://tulsaflyer.org/2026/06/09/government/post/mark-tedford-us-house-race/: reporter says he lists energy independence among priorities; no drilling statement",
+        "congress.gov: not searched, he took office 2026-11-30 and no sponsorships were found on other sites",
+        "blocked: https://goodparty.org/candidate/mark-tedford/us-house-of-representatives-oklahoma-1st-congressional-district (browser check page)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:47:35.742Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Tedford Oklahoma \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Tedford Oklahoma Congress candidate \"2020 election\" interview OR debate",
+        "search: Mark Tedford Lankford coward 2020 election",
+        "opened: https://www.readfrontier.org/?p=30845 (Frontier, 2026-06-09; no Tedford words on the 2020 result; only 'I'm supportive of the President. I'm not running against the President.')"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mark Tedford\" Oklahoma \"voter ID\" OR \"photo ID\"",
+        "search: \"Mark Tedford\" Oklahoma \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Mark Tedford\" Oklahoma voter ID would support OR instead OR \"sworn statement\" OR \"utility bill\" interview OR questionnaire",
+        "https://www.oklegislature.gov/cf/2025-26 SUPPORT DOCUMENTS/votes/House/HB1005_VOTES.HTM",
+        "https://www.billtrack50.com/public/scorecard/legislator/sfcHcSv3YEanSBBXkUTQWQ/27627/embed",
+        "https://news.ballotpedia.org/2026/04/17/oklahoma-voters-to-decide-ballot-measure-to-add-voter-id-requirement-to-the-state-constitution-on-aug-25-2026/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mark Tedford\" Oklahoma Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mark Tedford\" Oklahoma Congress campaign website issues abortion life reproductive rights; \"Mark Tedford\" Oklahoma Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mark Tedford\" Oklahoma Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Tedford\" Oklahoma Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

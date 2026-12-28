@@ -2105,6 +2105,193 @@
           "sha256": "264846f6ba8d466085a045eda03e94c412cc97ea4004d6ab9d40137de792a12e"
         }
       }
+    },
+    {
+      "id": "527f18f36bf83db6cad96f88d83d016048a59e82477750d5111d12b853b062a0",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "nay",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-14: nay (tally 73–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "6b7600f40f3f12438bb3317592f1d41511388206067ae338e8a4f523b2a8d239",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0077&ga=111",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-77-2019",
+      "act": "nay",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2019-03-07: nay (tally 65–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-77-2019.txt",
+          "sha256": "a93510f87a1a2e931095830f2e3cb210e7b6ce3e1e9b3739048b16901775165f"
+        }
+      }
+    },
+    {
+      "id": "2e0535e45a4766a05e8939dc219548b4b54df53002b21585265f1d1fdb047c7f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "nay",
+      "motion": "SB 1257 regular calendar passage on third consideration (final House passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, SB 1257 regular calendar passage on third consideration (final House passage), 2019-04-22: nay (tally 69–24); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6bc111b401233502c94172e8c50feeee0e47e7ea182e6b0fab910ffed4a6fec7",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "nay",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2024-04-23: nay (tally 74–24); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a9c57e3173f9429a56e78c66d95232e8389c2834ba999d2a31e13498e561bff3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2026-04-16: nay (tally 74–20); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9dbeb4b8ddcb9f830abd4f05a5ce2807c792fc8663a5a33069ff072e62d96d97",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0003&ga=114",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-3-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2025-01-29: yea (tally 96–0); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion excludes contraception and IVF"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "22203e91f61d6db5c80e87e8ef5d5ed1f02c8fc79fe3cb433a37a9f9d519d7d9",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HJR1009&ga=112",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "TN-HJR-1009-2021",
+      "act": "yea",
+      "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-28: yea (tally 87–0); census gate: near-unanimous.",
+      "subjects": [
+        "Commends policies that increase domestic oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HJR-1009-2021.openstates.txt",
+          "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
+        }
+      }
     }
   ],
   "searches": [
@@ -2150,6 +2337,147 @@
       "found": 3,
       "at": "2026-11-12T15:13:42.080Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Tennessee candidate questionnaire voter ID photo ID",
+        "search: Tennessee legislator SAVE Act proof of citizenship statement",
+        "search: Tennessee Lookout voter ID bill lawmakers said photo ID",
+        "search: Tennessee proof of citizenship to vote bill 2025 Senate House sponsor",
+        "search: Tennessee absentee ballot ID number voter ID mail ballot legislator",
+        "search: Tennessee candidate voter guide election integrity photo ID Tennessean 2024 questionnaire",
+        "search: Tennessee college student ID voting bill Justin Pearson Justin Jones voter ID",
+        "search: Tennessee Democrats Gloria Johnson SAVE America Act voter ID statement",
+        "search: Tennessee Republican caucus voter ID citizenship verification legislation press release",
+        "search: Tennessee free voter photo ID Secretary of State legislators hearing testimony",
+        "search: Tennessee Aftyn Behn voter ID",
+        "search: Tennessee Senate Judiciary voter registration citizenship noncitizen voting bill Brent Taylor Bo Watson",
+        "search: Tennessee House passes citizenship verification voters 68-22 Lamberth Democrats said",
+        "search: Tennessee temporary driver's licenses election laws bill Republican leadership Lamberth voter ID",
+        "search: Tennessee digital driver's license voter ID bill prohibited HB 1316 SB 1297 sponsor",
+        "search: Tennessee State House candidate website election security voter ID photo ID campaign issues Representative",
+        "search: Tennessee Senate Democrats Akbari Yarbro Oliver Lamar voting rights photo ID citizenship statement",
+        "search: Tennessee lawmakers noncitizen voting constitutional amendment citizens only vote Tennessee legislators",
+        "search: Tennessee legislators voter ID bill proof of citizenship vote House Senate quoted",
+        "search: Tennessee proof of citizenship voter registration bill 2025 Lamberth Johnson Bulso debate",
+        "search: Tennessee photo ID voting law 2011 Senate debate Beavers Bowling Yarbro",
+        "search: Tennessee absentee ballot ID number bill Democrats Akbari Oliver Pearson Jones testimony",
+        "search: Tennessee student ID voting photo ID bill Justin Jones Pearson Behn Lamar",
+        "search: Tennessee SAVE Act Congress Tennessee lawmakers state resolution proof of citizenship",
+        "search: Tennessee Lookout voter ID citizenship bill lawmakers",
+        "search: Tennessee Senate State and Local Government Committee voter ID citizenship verification bill Hensley Taylor Bailey",
+        "search: Tennessee expired ID voting bill free voter ID Gloria Johnson Camper Love",
+        "search: Tennessee Journal House Floor voter ID noncitizen voting bill passes vote",
+        "search: Tennessee noncitizen voting constitutional amendment citizenship ballot measure lawmakers",
+        "search: Tennessee Tennessean voter ID bill lawmakers say Republican Democrat 2026",
+        "search: Tennessee Republicans belittle Congress voter rights resolution 2021 legislators",
+        "search: Tennessee Senate approves constitutional amendment US citizenship voter qualification floor debate senators",
+        "search: Tennessee Republican leadership file bill election laws temporary drivers licenses voter ID noncitizen",
+        "search: Tennessee House passes citizenship voter registration SAVE database bill HB 2185 debate Representatives",
+        "search: Tennessee voter ID law 2011 House debate Democrats Republicans photo ID quoted",
+        "search: Tennessee House subcommittee student ID voter ID bill rejected representatives said 2026",
+        "search: Tennessee Senate approves constitutional amendment citizenship voter Yarbrough Johnson Lamar Oliver Akbari",
+        "search: Tennessee legislators SAVE Act op-ed state representative senator voter ID proof of citizenship",
+        "search: Tennessee legislator statement SAVE Act proof of citizenship voter registration",
+        "search: Tennessee photo ID voting bill lawmaker said press release",
+        "search: Tennessee proof of citizenship voting bill Brent Taylor OR Lamberth OR Bulso",
+        "search: Tennessee Democratic caucus voter ID proof of citizenship statement Justin Pearson Jones Johnson",
+        "search: Tennessee absentee ballot ID number mail ballot bill legislator",
+        "search: Tennessee voter ID op-ed state representative OR senator",
+        "search: Tennessee college student ID voting bill legislators quoted",
+        "search: Tennessee noncitizen voting proof of citizenship Secretary of State Hargett legislators 2025",
+        "search: Tennessee Lookout voter ID legislation Republicans Democrats",
+        "search: Tennessee Senate Judiciary voter ID citizenship verification bill Akbari Yarbro Oliver",
+        "search: Tennessee House Republican Caucus election integrity voter ID newsletter",
+        "search: Tennessee legislators letter SAVE America Act Congress state lawmakers sign",
+        "search: Tennessee House passes SB 2204 HB 2185 citizenship verification voter rolls Rep. sponsor said",
+        "search: Jason Powell John Ray Clemmons voter citizenship letters Tennessee statement",
+        "search: Tennessee temporary driver's license voter ID bill Republican leadership Lamberth Johnson McNally",
+        "search: Tennessee Freedom Caucus state legislators proof of citizenship SAVE Act letter chair",
+        "search: Tennessee Republicans push for ballot security voter ID bill sponsor quoted",
+        "search: Tennessee bill voter ID expired license OR student ID OR tribal ID 2025 2026 House committee",
+        "search: Tennessee Senate Democratic Caucus press release SAVE Act voter suppression Akbari Lamar Campbell",
+        "search: Tennessee proof of citizenship bill 2026 House Elections subcommittee sponsor Rep."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bob Freeman\" Tennessee state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bob Freeman\" Tennessee state representative campaign website issues abortion life reproductive rights; \"Bob Freeman\" Tennessee state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Bob Freeman\" Tennessee state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 8 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Bob Freeman Representative Tennessee 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 0 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:29:11.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bob Freeman\" Tennessee state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bob Freeman\" Tennessee state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

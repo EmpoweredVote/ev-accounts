@@ -3220,7 +3220,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:48:27.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f562d8e5b0de7e40b672ac87c4e648c8c63490b4dd757e0efac6fd531d6bfc9",
+          "sha256": "9f562d8e5b0de7e40b672ac87c4e648c8c63490b4dd757e0efac6fd531d6bfc9"
+        }
       }
     },
     {
@@ -3241,7 +3245,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:48:27.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f562d8e5b0de7e40b672ac87c4e648c8c63490b4dd757e0efac6fd531d6bfc9",
+          "sha256": "9f562d8e5b0de7e40b672ac87c4e648c8c63490b4dd757e0efac6fd531d6bfc9"
+        }
       }
     },
     {
@@ -3263,6 +3271,367 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:48:27.156Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "a5e46845426e1fd3456ce764a56c2c34d57ddfc7c26589dbbee609922dd298c8",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "nay",
+      "motion": "On Third Reading (Emerg)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD Senate, On Third Reading (Emerg), 2024-03-14: nay (tally 36–10); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
+    },
+    {
+      "id": "02183c78188517b6faced2ece7c98bd44ff7f00c027955b745752829a50d6147",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-04-05",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-04-05: nay (tally 31–11); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
+    },
+    {
+      "id": "e358bc90d937bd136ad6f678103e831af217d456723720ae9312f6ac0059e026",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "nay",
+      "motion": "On Third Reading (Emerg/Amend)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD Senate, On Third Reading (Emerg/Amend), 2024-03-29: nay (tally 34–11); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "32c3686d0ab95abc087b20d4f38516f4f04f53e68762274df1e2462fbdb4d172",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0567f.pdf",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-567-2026",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Sponsored Maryland Senate Bill 567 (2026). Voters at the polls must show photo ID; a utility bill or similar paper only backs up a photo ID that no government issued. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted unless ID is shown later. The bill says: \"REQUIRING THE VOTER TO PRESENT: ... A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR (II) 1. A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION ... THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR A PROVISIONAL BALLOT\". Joined as a sponsor of Maryland Senate Bill 772 (2024). Joined as a s",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2c9301418b686a1294c2cdd2104eaef70b26db4cae3eb54a088a5f1ac23f9a8",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2024RS/bills/sb/sb0772f.pdf",
+      "date": "2024-02-01",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-772-2024",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Sponsored Maryland Senate Bill 567 (2026). Voters at the polls must show photo ID; a utility bill or similar paper only backs up a photo ID that no government issued. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted unless ID is shown later. The bill says: \"REQUIRING THE VOTER TO PRESENT: ... A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR (II) 1. A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION ... THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR A PROVISIONAL BALLOT\". Joined as a sponsor of Maryland Senate Bill 772 (2024). Joined as a s",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c915bf964f1c54827510a32e1bd585dc207184fa90542b678e9e1e305f622aa7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/bills/sb/sb0567f.pdf",
+      "date": "2023-02-06",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-567-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Sponsored Maryland Senate Bill 567 (2026). Voters at the polls must show photo ID; a utility bill or similar paper only backs up a photo ID that no government issued. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted unless ID is shown later. The bill says: \"REQUIRING THE VOTER TO PRESENT: ... A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR (II) 1. A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION ... THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR A PROVISIONAL BALLOT\". Joined as a sponsor of Maryland Senate Bill 772 (2024). Joined as a s",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1973e1bfd2172cbd9a6d92a6d40d7569f2da20dd3c1de92d4dc48b960e1fb925",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD Senate, Third Reading, 2017-03-27: nay (tally 36–10); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "67164b29dcfb60963798836de8965b2f87331788541e0bccb547edb18c5a35e0",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0862?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-862-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-862-2017 (Open States sponsor list): Environment - Hydraulic Fracturing - Moratorium and Referenda.",
+      "subjects": [
+        "extends the pause on fracking permits by two years, to October 2019",
+        "bars fracking in any local jurisdiction unless its voters approve it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:47:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-SB-862-2017.introduced.txt",
+          "sha256": "599b2349ae70d5c29d30110da0af25d8c5ee4e1fa8d80113183cb678fcb36fb4"
+        }
+      }
+    },
+    {
+      "id": "f094ad34084149e8a9d024f2a009980c1c0bb8d73ade93a4d78934273119926c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: nay (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84ec56d919a6f7336093ad6a4d8e2466a981304c382c1bb5f2307af304949749",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2026-02-09: nay (tally 32–11); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11acdd602714384504e5ec12d455aece2647c76bcf3e6a43719fe08f227a9dd9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: nay (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae431a7fd9c631c0e827837b39a05892fdf3ec86d12a780916701b787a32a70d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-03-27: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7122db77e4bdd9226f879706e633c9d91dd4d7dc3e542cfa552c3310d684209",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0449?ys=2018RS",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-449-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-449-2018 (Open States sponsor list): Public Health - Abortions - Viability.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-449-2018/MD-SB-449-2018.introduced.txt",
+          "sha256": "8b3b2214ee744c5c30f390c4ec668592ae6e86168ab48f3d62db377776036cc8"
+        }
+      }
+    },
+    {
+      "id": "83dc90a4a3612697a0536b78b10c5652e7bde7b2884d43c594a0f50ec8c5eb9f",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0907?ys=2019RS",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-907-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-907-2019 (Open States sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-907-2019/MD-SB-907-2019.introduced.txt",
+          "sha256": "6725c3f0f54f5e25a8024412b5f4757d2cf7fcf401e5430b07bec29e171b7647"
+        }
       }
     }
   ],
@@ -3289,6 +3658,62 @@
       "found": 3,
       "at": "2026-11-18T16:48:27.156Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Justin Ready\" Maryland state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Justin Ready Senator Maryland 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:14:39.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Justin Ready\" Maryland state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Justin Ready\" Maryland state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 3 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

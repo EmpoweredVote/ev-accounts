@@ -752,6 +752,364 @@
         "fetched_at": "2026-11-15T02:13:41.952Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "994047fb67f0e966723b0fe2db5151bb73ed06053e0331000209bd7e498ba613",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#506",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#506, 2022-02-10: yea (tally 78–40); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "9cae8673f0d9dc64f1e730c33a904813f5cd38b33f7517f748f546b452eb8e1d",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#868",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#868, 2022-03-10: yea (tally 79–41); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "fbaa72a4f31a8fa1257bce3e2acb072530fa5c939dcae35721558df29bb5fea8",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7050/id/1311025",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7050-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (28-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d96e918fb59f8c3d6252251f5467eb39ca26dbc3a75f3c53618b70af8ad3d7b",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7066/id/858547",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7066-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (67-42).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f50e5ef64bfff0477c5cb00cad883f4657e61d79e58e707c2064ca8ac36af71",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#29",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#29, 2025-04-23: yea (tally 37–1); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "9aa3e9ccbfb189809f678b11a1d246a7af2e63f326f9f5c463c4f5cff6c67cd3",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: yea (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "871921447ab1854c067c471e8bfbaa3d0a0c0795778ce63227c949c36a8614c9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "yea",
+      "motion": "SB 300 Third Reading (passed as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, SB 300 Third Reading (passed as amended), 2023-04-03: yea (tally 26–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b4971ff95b4d3d4a8a660e3e32381caac972e45dbb6e7b5fdb0090013ab7beb5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#177",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#177, 2019-04-17: yea (tally 69–44); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2162cc74e77f12b97b5dd84e2ff8a5b03fcfa5e9e9301245644e2f051a0c3c5",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/1429",
+      "date": "2018-03-01",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1429-2018",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#679",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#679, 2018-03-01: yea (tally 72–42); census gate: none.",
+      "subjects": [
+        "method ban (dismemberment / D&E)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acc11ec056c051407e4b425423ce55aa5b3bb38f0bda40fe8ebc8f7fec7afcdc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#469",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#469, 2020-02-20: yea (tally 75–43); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2419409151a1dbb30039823a6be9ef47344ad20741b7154e8e55f71cea830811",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-5-2022 (LegiScan sponsor list): CS/HB 5 (2022), \"Reducing Fetal and Infant Mortality\", Ch. 2022-69 (2022 Regular) — 15-week gestational limit; fatal fetal abnormality exception; reporting; fetal/infant mortality review committees; tobacco program; birthing QI; appropriation.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11105cc9e60ce39b82b2bc6a42c5572008546479d131906fd96f9f2adce0ae83",
+      "kind": "own-words",
+      "url": "https://myfloridacfo.com/news/pressreleases/press-release-details/2025/07/22/statement-from-cfo-blaise-ingoglia-regarding-today-s-state-board-of-immigration-enforcement-meeting",
+      "date": "2025-07-22",
+      "date_precision": "day",
+      "passage": "America has been overrun with illegal immigration due to pathetic leadership from the previous administration in Washington, D.C. Millions illegally crossed our southern border, alien criminals have committed savage crimes, and countless billions of taxpayer dollars have been abused.",
+      "note": "Office statement after State Board of Immigration Enforcement meeting",
+      "subjects": [
+        "illegal crossings",
+        "southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/187cc234661a9e7be6f0376ad6e7897a307176b467195dd4c1895ca140fa748d",
+          "sha256": "187cc234661a9e7be6f0376ad6e7897a307176b467195dd4c1895ca140fa748d"
+        }
+      }
+    },
+    {
+      "id": "33527716f9faa0cb906bfc76871b6709510830237b449c3e5cba7ed7b33bf73f",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/the-florida-roundup/2026-11-01/ingoglia-taddeo-what-florida-cfo-candidates-say-about-insurance-spending-audits",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "a flood of illegal immigrants coming over the border.",
+      "note": "Radio interview, on state immigration enforcement spending",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b998db0004f1f9428cc9bb656d3159214de7cb4aa8013c0f8e354fd0beda58dc",
+          "sha256": "b998db0004f1f9428cc9bb656d3159214de7cb4aa8013c0f8e354fd0beda58dc"
+        }
+      }
+    },
+    {
+      "id": "510b827b2cdb838c6cd6a9751947c4dd1fc1a6c2b94f26ea5a7731f00d2633f4",
+      "kind": "own-words",
+      "url": "https://www.myfloridacfo.com/news/pressreleases/press-release-details/2025/12/03/chief-financial-officer-blaise-ingoglia-announces-his-legislative-priority-to-fight-illegal-immigration",
+      "date": "2025-12-03",
+      "date_precision": "day",
+      "passage": "Florida has led the nation in fighting back against the mess that the Biden Administration created, but we must keep our foot on the gas and continue to disincentivize illegal aliens from coming to our state.",
+      "note": "Office press release announcing state legislative priorities on illegal immigration",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/30aa8a64d2d0ae5c11a390a7ba302895dace470f84901d22ec3a581f62d8e311",
+          "sha256": "30aa8a64d2d0ae5c11a390a7ba302895dace470f84901d22ec3a581f62d8e311"
+        }
+      }
     }
   ],
   "searches": [
@@ -780,6 +1138,136 @@
       "found": 1,
       "at": "2026-11-15T02:13:41.952Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Blaise Ingoglia \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Blaise Ingoglia Florida 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Blaise Ingoglia \"2020 election\" interview OR debate Hernando chairman Trump",
+        "search: Blaise Ingoglia Biden stolen OR rigged OR legitimate OR fraud Florida Politics Hernando",
+        "opened: https://en.wikipedia.org/wiki/Blaise_Ingoglia",
+        "blocked: https://www.nytimes.com/2021/04/29/us/politics/florida-voting-rights-bill.html",
+        "blocked (402): https://floridapolitics.com/archives/392714-floridas-state-leaders-denounce-protesters-siege-on-capitol-hill",
+        "opened: https://www.wusf.org/politics-issues/2021-01-06/florida-lawmakers-respond-to-violence-in-u-s-capitol (no Ingoglia statement)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.039Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Blaise Ingoglia Florida Chief Financial Officer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Ingoglia statement Florida SAVE Act citizenship voter registration CFO \"Ingoglia\" said",
+        "https://www.dailysignal.com/2026/03/12/florida-passes-voter-id-bill-national-save-act-stalls/",
+        "https://flvoicenews.com/desantis-signs-florida-save-act-aiming-to-end-non-citizen-voting-and-shoring-up-gold-standard-election-laws/",
+        "https://www.axios.com/local/tampa-bay/2026/03/02/florida-moves-to-pass-its-own-save-america-act",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://www.foxnews.com/politics/florida-republicans-send-save-act-style-proof-of-citizenship-voting-bill-desantis-desk.amp",
+        "https://votingrightslab.org/2026/03/12/florida-approves-save-act-copycat-as-trump-elections-agenda-advances-in-the-states/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Blaise Ingoglia\" Florida Chief Financial Officer asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 11 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Blaise Ingoglia\" Florida Chief Financial Officer oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Blaise Ingoglia\" Florida Chief Financial Officer official campaign website issues priorities",
+        "search: \"Blaise Ingoglia\" Florida Chief Financial Officer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Blaise Ingoglia\" Florida Chief Financial Officer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://flvoicenews.com/desantis-signs-florida-save-act-aiming-to-end-non-citizen-voting-and-shoring-up-gold-standard-election-laws/",
+        "https://www.myfloridacfo.com/sitePages/agency/cfo.aspx",
+        "https://myfloridacfo.com/about/meet-the-cfo",
+        "https://myfloridacfo.com/news/pressreleases/press-release-details/2026/07/16/chief-financial-officer-blaise-ingoglia-marks-1-year-of-financial-accomplishments-in-florida",
+        "https://www.myfloridacfo.com/news/pressreleases/press-release-details/2025/12/23/chief-financial-officer-blaise-ingoglia-highlights-major-accomplishments-of-2025",
+        "https://myfloridacfo.com/news/newsletter/past-issues/news-details/2025/07/21/florida-s-leading-voices-applaud-governor-ron-desantis--appointment-of-cfo-blaise-ingoglia",
+        "https://www.news4jax.com/voters-guide/2026/07/29/2026-voters-guide-florida-chief-financial-officer/",
+        "https://ballotpedia.org/Blaise_Ingoglia",
+        "https://www.wlrn.org/light/government-politics/2026-03-13/florida-legislature-passes-bill-requiring-proof-of-citizenship-at-the-ballot-box",
+        "https://www.dailysignal.com/2026/03/12/florida-passes-voter-id-bill-national-save-act-stalls/",
+        "https://www.axios.com/local/tampa-bay/2026/03/02/florida-moves-to-pass-its-own-save-america-act",
+        "https://www.yahoo.com/news/articles/florida-version-save-act-passes-234148836.html",
+        "https://washingtonstand.com/article/florida-legislature-does-what-congress-cant-and-passes-voter-id-law",
+        "https://www.cbsnews.com/miami/news/florida-senate-bill-proof-of-citizenship-voting"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Blaise Ingoglia\" Florida Chief Financial Officer candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

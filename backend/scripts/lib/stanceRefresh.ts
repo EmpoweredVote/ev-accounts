@@ -13,16 +13,19 @@
  *
  * Rules:
  * - 🔴 Never the value. The answer row is locked and must still hold the proposed value, or nothing is written.
- * - 🔴 Never a written position summary. A row whose summary_sha256 is set belongs to Stage 7b (summary-write.ts);
- *   the policy leaves it `unchanged` (summary-written) and the UPDATE here repeats the guard (`summary_sha256 IS NULL`).
+ * - 🔴 Never a written position summary. A row whose summary_sha256 is the hash of its own reasoning belongs to Stage 7b
+ *   (summary-write.ts); the policy leaves it `unchanged` (summary-written) and applyRefresh repeats the guard. A hash
+ *   of some OTHER text is left over from a blank a seat has since replaced (approval rewrites the reasoning and not the
+ *   hash): the row is no summary, it is refreshed, and the hash is cleared (24 fossil-fuels seats, 2026-12-24).
  * - Never creates a row: no stored context row = nothing to refresh.
- * - A person's human-verified citation (batch `human-review-…`, written on approval) is kept, and its URL stays in
+ * - A person's human-verified citation (batch `quote-checked-…`, before 2026-12-27 `human-review-…`, written on approval) is kept, and its URL stays in
  *   `sources`.
  * - Undo: before any write, one JSON line goes to the undo file with the old reasoning, sources and every evidence row
  *   removed or rewritten (all columns); a second line with `committed: true` follows the COMMIT. Only a run_id with a
  *   committed line names a change that happened.
  */
 import { appendFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import type { RefreshField } from './stancePublishPolicy.js';
 import { accumulateEvidence, type EvidenceInsertRow } from '../../src/lib/researchEvidenceService.js';
 import type { Queryable } from '../../src/lib/seasonService.js';
@@ -59,8 +62,9 @@ export interface RefreshPlan {
   keptHuman: StoredEvidence[];
 }
 
-/** A citation a person added on approval (resolveResearchReview): never removed by a refresh. */
-export const isHumanVerified = (e: StoredEvidence): boolean => (e.batch_id ?? '').startsWith('human-review-');
+/** A citation added by hand on approval (resolveResearchReview): never removed by a refresh. `human-review-` is the prefix
+ * used until 2026-12-27; many rows still carry it. */
+export const isHumanVerified = (e: StoredEvidence): boolean => /^(quote-checked|human-review)-/.test(e.batch_id ?? '');
 
 // A blank's context opens "Blank in Season N (reason) — researched on YYYY-MM-DD." (resolveResearchReview). The date
 // is when the row was written, not part of what it says, so it is not a change.
@@ -102,6 +106,27 @@ export function planRefresh(stored: StoredContext, proposed: ProposedContext): R
   };
 }
 
+const quotations = (r: string | null): string => ((r ?? '').replace(/[“”]/g, '"').match(/"[^"]*"/g) ?? [])
+  .map((q) => q.slice(1, -1).replace(/[’‘]/g, "'").replace(/[.,;:\s]+$/, '')).filter(Boolean).sort().join('\u0000');
+
+/**
+ * `--text-only`: keep the stored sources and evidence exactly as they are and change the reasoning alone. Only when
+ * the new reasoning quotes the same passages as the stored one (`allowed` = ladder wording, which is ours and may be
+ * added); otherwise the plan comes back as it was, and the policy leaves the row alone.
+ */
+export function textOnlyPlan(p: RefreshPlan, allowed: string[] = []): RefreshPlan {
+  const ours = new Set(allowed.map((a) => quotations(`"${a}"`)));
+  const own = (r: string | null) => quotations(r).split('\u0000').filter((q) => !ours.has(q)).join('\u0000');
+  if (!p.changed.includes('reasoning') || own(p.oldReasoning) !== own(p.reasoning)) return p;
+  return { ...p, changed: ['reasoning'], sources: p.oldSources, add: [], change: [], remove: [] };
+}
+
+/** The row holds a Stage 7b position summary: its hash is the hash of the text it holds now (the test voters' page uses). */
+export function isWrittenSummary(ctx: { reasoning: string | null; summary_sha256: string | null }): boolean {
+  return ctx.summary_sha256 !== null && ctx.reasoning !== null
+    && ctx.summary_sha256 === createHash('sha256').update(ctx.reasoning, 'utf8').digest('hex');
+}
+
 type Client = Queryable;
 
 export interface ApplyRefreshArgs {
@@ -135,21 +160,23 @@ export async function applyRefresh(c: Client, a: ApplyRefreshArgs): Promise<{ in
       `SELECT reasoning, sources, summary_sha256 FROM inform.politician_context
         WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3 FOR UPDATE`, pair);
     if (ctx.rows.length !== 1) throw new Error('no context row to refresh — nothing written');
-    if (ctx.rows[0].summary_sha256 !== null) throw new Error('the row now holds a position summary (summary_sha256 set) — nothing written');
+    if (isWrittenSummary(ctx.rows[0])) throw new Error('the row now holds a position summary (summary_sha256 matches its text) — nothing written');
+    const staleHash: string | null = ctx.rows[0].summary_sha256;
     if (ctx.rows[0].reasoning !== plan.oldReasoning) throw new Error('the stored reasoning changed since the dry run — nothing written; run it again');
 
     appendFileSync(a.undoPath, JSON.stringify({
       run_id: a.runId, saved_at: new Date().toISOString(), batch_id: a.batchId,
       politician_id: a.politicianId, topic_id: a.topicId, season_id: a.seasonId, value: a.value, changed: plan.changed,
-      old: { reasoning: plan.oldReasoning, sources: plan.oldSources },
+      old: { reasoning: plan.oldReasoning, sources: plan.oldSources, summary_sha256: staleHash },
       removed_evidence: plan.remove, rewritten_evidence: plan.change.map((x) => ({ id: x.id, source_url: x.source_url, snippet_index: x.snippet_index, snippet: x.oldSnippet })),
     }) + '\n');
 
     const upd = await c.query<any>(
       `UPDATE inform.politician_context
-          SET reasoning = $4, sources = $5::text[], editor_id = $6, updated_at = now()
-        WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3 AND summary_sha256 IS NULL`,
-      [...pair, plan.reasoning, plan.sources, a.editorId]);
+          SET reasoning = $4, sources = $5::text[], editor_id = $6, summary_sha256 = NULL, updated_at = now()
+        WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3 AND reasoning IS NOT DISTINCT FROM $7
+          AND summary_sha256 IS NOT DISTINCT FROM $8`,
+      [...pair, plan.reasoning, plan.sources, a.editorId, plan.oldReasoning, staleHash]);
     if (upd.rowCount !== 1) throw new Error(`context UPDATE changed ${upd.rowCount ?? 0} rows, not 1 — nothing written`);
 
     if (plan.remove.length) {

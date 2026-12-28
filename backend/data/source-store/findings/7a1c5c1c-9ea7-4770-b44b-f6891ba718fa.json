@@ -1,0 +1,145 @@
+{
+  "politician_id": "7a1c5c1c-9ea7-4770-b44b-f6891ba718fa",
+  "findings": [
+    {
+      "id": "cd440ef5aedcc1b80bcf713e52b028ca4731c558c4d35d16687495f7c540126b",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/2024/02/17/nine-venezuelan-family-members",
+      "date": "2024-02-17",
+      "date_precision": "day",
+      "passage": "that we are playing with people’s lives like that, that we don’t have a solution across the country for this sort of crisis.",
+      "note": "Said to a newspaper about a family of asylum seekers sent to Salt Lake City without a plan.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/daf3fdceb03b221be1d49e4dbc1e49d45592d335289acc018201c6f49a3a11d4",
+          "sha256": "daf3fdceb03b221be1d49e4dbc1e49d45592d335289acc018201c6f49a3a11d4"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Salt Lake City Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council OR Mendenhall"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alejandro Puy\" Salt Lake City Utah asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alejandro Puy\" Salt Lake City Utah guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alejandro Puy\" Salt Lake City Council Utah campaign website issues abortion life reproductive rights; \"Alejandro Puy\" Salt Lake City Council Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Alejandro Puy\" Salt Lake City Council Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 0 opened, 11 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Alejandro Puy Council City of Salt Lake City Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 1 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:48:48.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 11 pages listed, 1 opened and read, 10 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alejandro Puy\" Salt Lake City Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alejandro Puy\" Salt Lake City Utah candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

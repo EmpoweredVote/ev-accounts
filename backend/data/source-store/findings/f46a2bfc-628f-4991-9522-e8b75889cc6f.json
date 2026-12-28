@@ -522,7 +522,141 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:05:29.101Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1caba85e0b2a52742e4f8b056dc0147ca1051e4f5a8a1924284356e0fcc7b6bd",
+          "sha256": "1caba85e0b2a52742e4f8b056dc0147ca1051e4f5a8a1924284356e0fcc7b6bd"
+        }
+      }
+    },
+    {
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "e2b42426aceba32ae633de243e442e042e645acb36094dd0661a3409406e9746",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: nay (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "792ac6195ff20e30f872f91109b6bc9fa01ed0da5145bdcfe6ad830f62974a02",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: nay (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30013b9d54c609aa05ecdc625148d0fdc95925a2b4764d46048dd09b12b9c546",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H1119",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1119-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-1119-2021 (LegiScan sponsor list): Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-1119-2021/NC-H-1119-2021.amended.txt",
+          "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
+        }
+      }
+    },
+    {
+      "id": "ebbc01ef383c01a5c0b71e93251cc2d3b24ff1f12755645bf3fda2140a677a3b",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: nay (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -602,6 +736,85 @@
       "found": 1,
       "at": "2026-11-06T00:05:29.101Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rachel Hunt \"2020 election\" Biden won OR stolen OR fraud North Carolina",
+        "search: Rachel Hunt lieutenant governor 2024 Mark Robinson January 6 election denier 2020 election interview",
+        "no pages opened; nothing by her on the 2020 result found",
+        "search: Rachel Hunt \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rachel Hunt North Carolina 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Rachel Hunt \"2020 election\" interview OR debate",
+        "search: Rachel Hunt lieutenant governor Trump 2020 election Biden legitimately won asked",
+        "search: Rachel Hunt North Carolina state senator January 6 Capitol riot statement 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Rachel Hunt lieutenant governor North Carolina \"voter ID\" OR \"photo ID\"",
+        "search: Rachel Hunt North Carolina \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Rachel Hunt North Carolina voter ID would support instead sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rachel Hunt\" North Carolina Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rachel Hunt\" North Carolina Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rachel Hunt\" North Carolina Lieutenant Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

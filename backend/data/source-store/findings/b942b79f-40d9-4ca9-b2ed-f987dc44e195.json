@@ -1,6 +1,185 @@
 {
   "politician_id": "b942b79f-40d9-4ca9-b2ed-f987dc44e195",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a9b47e6b50a57925d22f72295ff98d2abd61106fc0b74d24f4b2ce009992e69d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0434&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-434-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-434-2019 (Open States sponsor list): SF434 (2019-2020 Regular): Firearms transfers and private party firearms transfers criminal background checks requirement.",
+      "subjects": [
+        "background check for private firearm sales",
+        "transfer record kept five years",
+        "transfer rules cover all firearms, not just pistols",
+        "monthly checks on carry-permit holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/434/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-434-2019.introduced.html",
+          "sha256": "59d7f046abb00e82e7efd6f990c623b8dd46255707da206e97ca43744456dd5e"
+        }
+      }
+    },
+    {
+      "id": "b87a794a0cf7f673d8a2090e226130dc1bdb284c4922451aadb00e6b0969d682",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2779&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2779-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2779-2017 (Open States sponsor list): SF2779 (2017-2018 Regular): Centralized register of individuals voluntarily choosing to be ineligible to purchase firearms for a self-determined period of time creation by Bureau of Criminal Apprehension (BCA) requirement.",
+      "subjects": [
+        "voluntary do-not-sell register for firearm purchases",
+        "transfer checks look up the register"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/90/2018/0/SF/2779/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-2779-2017.introduced.html",
+          "sha256": "29282e95c2a09a842ec69e85d6f26dacadc2d270fed026c5841df111d6d4a359"
+        }
+      }
+    },
+    {
+      "id": "c065ae9c733e96d992dab99e0617202e26aaf93ffd8365119cfd45771cd7a3e9",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3279&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3279-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3279-2017 (Open States sponsor list): SF3279 (2017-2018 Regular): Criminal background checks for firearm transfers requirement.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/90/2018/0/SF/3279/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-3279-2017.introduced.html",
+          "sha256": "6583a26352d7dd801d5679d0454237722879c64b737c755cd311799e779034dd"
+        }
+      }
+    },
+    {
+      "id": "705c61fd75e6c7c98dd8eda21694c52ee4d31c768edaa4a46a07080592a6ebad",
+      "kind": "own-words",
+      "url": "https://littleforcongress.com/key-issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will champion women's reproductive freedom, ensuring every woman can actually exercise her rights through accessible, affordable healthcare in every community.",
+      "note": "Campaign site key issues page, reproductive rights item.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c36fd2c71f6e4b99954aa0b60d312efd48852884b6f10479760ae978f7893a05",
+          "sha256": "c36fd2c71f6e4b99954aa0b60d312efd48852884b6f10479760ae978f7893a05"
+        }
+      }
+    },
+    {
+      "id": "7371f0e38356d0a8eb5dded3d3d9b265d6e9593743fc911c737075a6018114e2",
+      "kind": "own-words",
+      "url": "https://littleforcongress.com/key-issues/fighting-for-womens-reproductive-rights/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "But that isn’t just about overturning Dobbs and restoring Roe as the law of the land. It’s about making those legal rights practical and possible for every woman.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-26.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a9583045b2e5b32d62f2cf883c900b483d821710c3b5847e661745c8ad98f4b1",
+          "sha256": "a9583045b2e5b32d62f2cf883c900b483d821710c3b5847e661745c8ad98f4b1"
+        }
+      }
+    },
+    {
+      "id": "44f19f05069e5411c4c97c4ea3f192c37f5e463398f9f0719a967de22f849db5",
+      "kind": "own-words",
+      "url": "https://littleforcongress.com/key-issues/fighting-for-womens-reproductive-rights/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will fight to guarantee women’s reproductive rights, both in law and in life.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-26.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a9583045b2e5b32d62f2cf883c900b483d821710c3b5847e661745c8ad98f4b1",
+          "sha256": "a9583045b2e5b32d62f2cf883c900b483d821710c3b5847e661745c8ad98f4b1"
+        }
+      }
+    },
+    {
+      "id": "a8c83a320ac83369b6164fc1fde2bc73265dc2e63f7706b116c14fc2a5ef0221",
+      "kind": "own-words",
+      "url": "https://www.hometownsource.com/psa/second-congressional-district-candidate-questionnaire/article_bf3d9de4-5040-4b1d-87f4-ab8fdfe3ebd2.html",
+      "date": "2026-10-02",
+      "date_precision": "day",
+      "passage": "In order to make a more effective immigration system, we need to secure our southern border and fully fund our legal immigration system so immigration lawyers and judges can process asylum and immigration cases faster, and create new pathways to citizenship.",
+      "note": "Own written answer to a newspaper's questionnaire for the U.S. House race.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ae0677712b0e589d7b17799f89485053e5cfb17f996afe1e3579f9563575eedd",
+          "sha256": "ae0677712b0e589d7b17799f89485053e5cfb17f996afe1e3579f9563575eedd"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -50,6 +229,135 @@
       "found": 0,
       "at": "2026-10-27T15:09:52.629Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Matt Little\" Minnesota Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 3,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Matt Little\" Minnesota Congress campaign website issues abortion life reproductive rights; \"Matt Little\" Minnesota Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Matt Little\" Minnesota Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 24 pages listed, 20 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 27 pages listed, 18 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Little\" Minnesota Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Matt Little\" Minnesota Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.196Z",
+      "by": "source-collector"
     }
   ]
 }

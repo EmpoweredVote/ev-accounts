@@ -539,7 +539,592 @@
           "sha256": "1f42e6e5f01a0732fbeebe8720c0185c496b2252d387bb7618d35ce849fdfce3"
         }
       }
+    },
+    {
+      "id": "b8b6b83314262df0b6d24dc1364ca7302fac6c1d9742622e2b4e466acd80ad12",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-24",
+      "note": "co sponsor of US-HR-21-2023 (cosponsor 2023-01-24): HR 21 (118th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "672e8db41b1c42cc7046da6cca8956db493e26d26b28c580b038e365f030d400",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-14",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-14): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "6898ec3eb212edf4ac7875bd2be563bb1ff4245f7a970a978e85267b3a250635",
+      "kind": "own-words",
+      "url": "https://vanorden.house.gov/issues/border-security",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "I welcome those who wish to join our nation, but they must do so legally. I am committed to strengthening our immigration laws, securing our borders, ensuring our law enforcement and border patrol agents have the resources they need, and keeping our communities safe.",
+      "note": "His House issue page on border security. It says people should enter legally and does not mention asylum. Date is when the page was read; the page itself is undated.",
+      "subjects": [
+        "legal entry only",
+        "border agents and resources"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.213Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8b979693d98eeb4c181ba98a1ed0aadcecd7a1f7d3f62c015525bca12736d718",
+          "sha256": "8b979693d98eeb4c181ba98a1ed0aadcecd7a1f7d3f62c015525bca12736d718"
+        }
+      }
+    },
+    {
+      "id": "46d067092628ad556a8b19e20623a0d7d3df7b1fc82e8427030b35da989a8970",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/2024/01/31/editorial-would-you-prefer-a-bipartisan-deal-that-increases-border-security-or-no-deal-and-just-a-lot-of-talk-from-now-til-election-day/",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "“I will have no part of it,”",
+      "note": "A news outlet's editorial quotes a post by him rejecting the bipartisan 2024 Senate border package, which the editorial says would put limits on asylum seeking. The quote is short; the post itself was not reached.",
+      "subjects": [
+        "opposed 2024 Senate border deal",
+        "limits on asylum seeking"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "79ab631d0cecf48ac4e52d1446d2798631091953b660494cb0d076b9be753121",
+      "kind": "own-words",
+      "url": "https://vanorden.house.gov/media/press-releases/van-orden-votes-impeach-department-homeland-security-secretary-mayorkas",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Border security is national security, and we cannot have someone who refuses to secure the southern border in charge of protecting our homeland. It was clearly past time to impeach Secretary Mayorkas.",
+      "note": "Statement after he voted to impeach the Homeland Security Secretary over handling of the southern border and enforcement of immigration law. Does not address asylum terms.",
+      "subjects": [
+        "border security",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f84c05db0821091f77967c78e1f9eaad1e6eeff872ad7457ae6694d63c77010c",
+      "kind": "own-words",
+      "url": "https://vanorden.house.gov/media/press-releases/van-orden-joins-president-trump-signing-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "I will always back the men and women in law enforcement who work tirelessly to keep this nation safe. The Secure America Act ensures they have the resources they need to do their jobs and keep Americans safe.",
+      "note": "Statement on the Secure America Act, which his release says funds immigration and border enforcement agencies; he says he voted the day before to fully fund the Homeland Security department. Not about asylum terms.",
+      "subjects": [
+        "border agents and resources",
+        "funding border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bb72137208c01a6bd4314b0836cb9586a356f13e07e07bd6e528b679dc366d2c",
+      "kind": "own-words",
+      "url": "https://www.wizmnews.com/2020/12/02/la-crosse-gop-chair-feehan-confirms-hes-part-of-wi-election-lawsuit-van-ordens-name-was-used-on-without-permission/",
+      "date": "2020-12-01",
+      "date_precision": "day",
+      "passage": "“I am not involved in the lawsuit seeking to overturn the election in Wisconsin,” Van Orden wrote on Twitter.",
+      "note": "Van Orden's own post on Twitter, as reported by WIZM radio (La Crosse). He says he was not part of a federal suit that listed him as a plaintiff. This is about the suit only; it does not say what he believes about the result. Other pages that call him a fraud claimant were party or news summaries and are not evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.203Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/14cda951de8bdb99d5862de988b86519c96ec40294bc9d8a2f7721caa5f6c238",
+          "sha256": "14cda951de8bdb99d5862de988b86519c96ec40294bc9d8a2f7721caa5f6c238"
+        }
+      }
+    },
+    {
+      "id": "1a3a426d2ad6320944865e96f74f7e3929fdaf37e028d165dff82a4329aedf03",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-10",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-12-10): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "91cf51039e8f074dc4f532da2b28f6b93dc7ac9a2cbc3be9dbe0ec35155864df",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-04",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-04): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a9ae6f2b95d7cd4cab6606b204a462649ccdb35396c8cba45fc446b3905e5b43",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2023/jun/01/derrick-van-orden/van-orden-half-flips-opinion-on-abortion-ban",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "passage": "We should have a law in the state of Wisconsin right now that says we have exceptions for the life of the mother, rape and incest and we need to talk about a pain-capable, 15-week limit on abortion.",
+      "note": "Said in an April 13, 2023 radio interview about Wisconsin's abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/40c950e4de2795072ded1418f6664c07fc0b77c6308103b77d988cabec6e15c8",
+          "sha256": "40c950e4de2795072ded1418f6664c07fc0b77c6308103b77d988cabec6e15c8"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security and agents",
+        "legal immigration"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extraction found no appearances)",
+        "search 1 \"Derrick Van Orden\" asylum: nothing on the subject; results were a profile page and unrelated psychiatric-asylum material",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing on the subject; no result named him",
+        "search 3 Title 42 border: no statement by him on Title 42; led to his press releases on border visits",
+        "search 4 border bill asylum 2024: a news editorial quoting his post rejecting the 2024 Senate border deal (saved); House roll-call vote on H.R. 2 not confirmed",
+        "search 5 immigration issues border: his House press releases and issue page (read and saved), plus news coverage",
+        "search 6 site:vanorden.house.gov asylum border: returned no pages from his site; read his Border Security issue page and press releases directly",
+        "his official House site: Border Security issue page and three press releases read; no mention of asylum",
+        "congress.gov sponsorships: not reviewed",
+        "blocked: https://clerk.house.gov/evs/2023/roll209 (no usable vote list returned, so his H.R. 2 vote is unconfirmed)",
+        "Ballotpedia: not reviewed",
+        "the saved text of H.R. 2 (2023) was downloaded but his vote could not be confirmed, so it is not saved as a record"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.213Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derrick Van Orden \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Derrick Van Orden January 6 2021 electoral votes statement objection",
+        "search: Derrick Van Orden \"2020 election\" interview OR debate",
+        "search: Van Orden says Biden won OR legitimately OR stolen 2023 OR 2024",
+        "search: Van Orden voter fraud 2020 Ron Kind concede Daily Beast",
+        "opened: https://www.washingtonexaminer.com/?p=159194 (no direct quotes on result)",
+        "opened: https://www.yahoo.com/news/van-orden-declines-answer-questions-040100954.html (only quote: 'This doesn't come up' about Jan 6 hearings; reporter says he declined to answer questions about Jan 6)",
+        "opened: https://www.wispolitics.com/?p=112759 (party press release, no quotes from him)",
+        "opened: https://wpr.org/wisconsin-us-reps-tiffany-fitzgerald-object-some-biden-electors (does not mention him)",
+        "search: Derrick Van Orden Sidney Powell lawsuit Kind 2020 election new election complaint",
+        "opened: https://www.wizmnews.com/2020/12/02/la-crosse-gop-chair-feehan-confirms-hes-part-of-wi-election-lawsuit-van-ordens-name-was-used-on-without-permission/",
+        "opened: https://www.yahoo.com/news/van-orden-declines-answer-questions-040100954.html (about Jan. 6 whereabouts, not the result; not saved)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Derrick Van Orden\" Wisconsin Congress campaign website issues abortion life reproductive rights; \"Derrick Van Orden\" Wisconsin Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Derrick Van Orden\" Wisconsin Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    }
+  ]
 }

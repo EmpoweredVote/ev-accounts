@@ -996,25 +996,47 @@
       }
     },
     {
-      "id": "bfef096977806fe747de2a5355bad4a9e35f327dfbb3e69c924a2c006580415b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/25249/race/24237/election/1357",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Convicted felons are already banned from owning firearms.  Law-abiding citizens have the right to own firearms.",
-      "note": "His iVoterGuide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' He also answered Yes to 'Should teachers be allowed to carry guns at school?' The page lists several elections; the exact election of this profile was not shown, so only the year is given (page carries a 2026-05-05 date).",
+      "id": "0e8e0c4b40a8a073b1b635a07a6517ae89382cc204acc14928450f8b747c6ff0",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House - House concurred in Senate amendments",
+      "note": "IN House, LegiScan IN 2023 Regular Session HB1334, roll call 1298526 (House, 2023-04-11, \"House - House concurred in Senate amendments\"): Bruce Borders voted Yea.",
       "subjects": [
-        "limits on who may have a gun",
-        "teachers carrying guns at school",
-        "general statement on gun rights"
+        "voter identification"
       ],
       "topic_keys": [
-        "gun-policy"
+        "voting-rights"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:33:56.664Z",
-        "method": "webfetch"
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dd24fccc002b36afc2d65c87dae7c3bd375efa342aea2eb53b33a0ff3fe26621",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1258600",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "note": "IN House, LegiScan IN 2023 Regular Session HB1334, roll call 1258600 (House, 2023-02-22, \"House - Third reading\"): Bruce Borders voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1080,6 +1102,34 @@
       "found": 1,
       "at": "2026-10-31T20:33:56.664Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "bfef096977806fe747de2a5355bad4a9e35f327dfbb3e69c924a2c006580415b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/25249/race/24237/election/1357",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Convicted felons are already banned from owning firearms.  Law-abiding citizens have the right to own firearms.",
+        "note": "His iVoterGuide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' He also answered Yes to 'Should teachers be allowed to carry guns at school?' The page lists several elections; the exact election of this profile was not shown, so only the year is given (page carries a 2026-05-05 date).",
+        "subjects": [
+          "limits on who may have a gun",
+          "teachers carrying guns at school",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:33:56.664Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.358Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989",
+          "sha256": "bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989"
+        }
       }
     },
     {
@@ -38,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.358Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989",
+          "sha256": "bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989"
+        }
       }
     },
     {
@@ -81,6 +89,177 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.358Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "7cb78324c750c000a0e6df1755e30e42428df039f9b7cb93a41548ea09dd6e2d",
+      "kind": "own-words",
+      "url": "https://dailycallernewsfoundation.org/?p=274084",
+      "date": "2022-04-19",
+      "date_precision": "day",
+      "passage": "There needs to be a plan, and right now it doesn’t look like the administration has one. Until there is a plan, for the safety of our citizens and those seeking asylum, they should not lift it",
+      "note": "As a candidate for the U.S. Senate and state treasurer, on the end of Title 42.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1515b177a564906d7852af1ff2b1ae6a80c97f7322410f21d6f9f9e5188c6d5d",
+          "sha256": "1515b177a564906d7852af1ff2b1ae6a80c97f7322410f21d6f9f9e5188c6d5d"
+        }
+      }
+    },
+    {
+      "id": "1ef68cabc93d68f94529eb119392267b98621a5e4dc7199277080861ce803170",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/minnesota/news/wisconsin-senate-candidate-sarah-godlewski-slams-ron-johnson-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Overturning Roe v Wade. Reinstating Wisconsin's cruel abortion ban. And putting doctors in jail.",
+      "note": "Line in her own Senate campaign ad, spoken at the Supreme Court, about a possible Roe reversal and the state's 1849 ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9f00581e6210e3609fb5afa1b774ef98bb4a35185c8bf25a859ef88de2f8c82",
+          "sha256": "e9f00581e6210e3609fb5afa1b774ef98bb4a35185c8bf25a859ef88de2f8c82"
+        }
+      }
+    },
+    {
+      "id": "5c6aae348b1f400757f4e1ff52fe8effb2251a7c154376b75ab5d59c09819597",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/?p=656571",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "passage": "We have had almost 50 years to codify Roe into law. Enough is enough.",
+      "note": "Her statement as a U.S. Senate candidate (then state treasurer) on codifying Roe.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/09d3427d7e58ebc2ae883058d8b92f990f276683028b5e58f9aa961041179dc5",
+          "sha256": "09d3427d7e58ebc2ae883058d8b92f990f276683028b5e58f9aa961041179dc5"
+        }
+      }
+    },
+    {
+      "id": "6abd25ec1fa5fb65324b23beb33ce42a8e1ba3ff709eead9ed73388599cc3dc8",
+      "kind": "own-words",
+      "url": "https://www.wispolitics.com/2022/godlewski-campaign-statement-on-texas-school-shooting-tragedy/",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "passage": "If we want to combat this public health crisis and keep weapons of war out of the hands of domestic abusers, criminals, and terrorists, then we need comprehensive background checks, red flag laws, and a ban on high-capacity magazines. These are commonsense solutions supported by the vast majority of Americans",
+      "note": "Statement released by the person's own campaign for U.S. Senate, the day after the Uvalde school shooting; first person throughout. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "background checks",
+        "red flag laws",
+        "ban on high-capacity magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/19-wispolitics-com-2022-godlewski-campaign-statement-on-texas-school-shoo.txt",
+          "sha256": "6f42d970676e1f0042ede20da8dfb4921a31e2b64b2398fa55e2d441ec5deb98"
+        }
+      }
+    },
+    {
+      "id": "c8fbedab9c5996f7ef58c7ccd45f11b6a960a3f335a7cd4016d680d3bca80c84",
+      "kind": "own-words",
+      "url": "https://www.wispolitics.com/2022/godlewski-campaign-statement-on-texas-school-shooting-tragedy/",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "passage": "We cannot tolerate destructive weapons designed for the battlefield to be so readily available in our domestic, civilian life. We cannot accept the easy acquisition of weapons of mass carnage that are used to shoot up our schools, businesses, and places of worship.",
+      "note": "Same statement of the person's own campaign for U.S. Senate. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "access to military-style weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/19-wispolitics-com-2022-godlewski-campaign-statement-on-texas-school-shoo.txt",
+          "sha256": "6f42d970676e1f0042ede20da8dfb4921a31e2b64b2398fa55e2d441ec5deb98"
+        }
+      }
+    },
+    {
+      "id": "bb6deaa753c99d78ef40697ccec6e8c59f3865e983b2bff182c4d187a2900344",
+      "kind": "own-words",
+      "url": "https://www.wispolitics.com/2022/sarah-for-wisconsin-sarah-godlewski-urges-senate-to-pass-commonsense-gun-legislation/",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Today, the U.S. House passed the Protecting Our Kids Act, which would raise the age limit for purchasing a semi-automatic rifle to 21 and address gun trafficking and untraceable firearms. On the heels of the devastating Uvalde school shooting and a gun scare at a middle school here in Wisconsin, State Treasurer and candidate for U.S. Senate Sarah Godlewski today called on the Senate to quickly pass this commonsense legislation that would protect Wisconsin communities and families.",
+      "note": "Press release of the person's own campaign for U.S. Senate, on the day the House passed H.R. 7910. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "Protecting Our Kids Act",
+        "age 21 for semi-automatic rifles"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/02-wispolitics-com-2022-sarah-for-wisconsin-sarah-godlewski-urges-senate.txt",
+          "sha256": "6993d091ff88fdc52eaf55b50a31e28e680739b979f8cd151dadbf0def02c8eb"
+        }
+      }
+    },
+    {
+      "id": "77b90a638f50e51510a0179939909b9248223b010a1089af75913c72ffcc9c8c",
+      "kind": "own-words",
+      "url": "https://www.wispolitics.com/2022/godlewski-campaign-applauds-senate-passage-of-bipartisan-gun-safety-legislation-slams-johnson-for-voting-no/",
+      "date": "2022-06-23",
+      "date_precision": "day",
+      "passage": "This bipartisan legislation is a critical first step towards safeguarding our communities",
+      "note": "Press release of the person's own campaign for U.S. Senate, on the day the Senate passed the Bipartisan Safer Communities Act (background checks, money for state red flag laws, mental health, school safety). Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "Bipartisan Safer Communities Act"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/03-wispolitics-com-2022-godlewski-campaign-applauds-senate-passage-of-bip.txt",
+          "sha256": "ca3a52b26067570f66b20967e3d7a1ff386d63d710a9dd3ef9ece8fae524e6cd"
+        }
       }
     }
   ],
@@ -135,6 +314,96 @@
       "found": 4,
       "at": "2026-11-10T22:15:40.358Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sarah Godlewski Wisconsin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sarah Godlewski Wisconsin 2020 presidential election results certified statement January 6 treasurer",
+        "search: Godlewski Wisconsin \"2020 election\" Biden won treasurer OR secretary of state statement attempt to overturn",
+        "opened: https://www.wispolitics.com/2023/secretary-of-state-godlewski-calls-on-sen-lemahieu-to-remove-robert-spindell-jr-from-wec-for-submitting-a-fraudulent-certificate-of-votes/?pdf=315508",
+        "opened: https://www.wispolitics.com/?p=93640",
+        "opened: https://sosdocs.wi.gov/pdf/SOS-2020-Documents.pdf (PDF unreadable to the fetch tool)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.057Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sarah Godlewski\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Sarah Godlewski\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Sarah Godlewski\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sarah Godlewski\" Wisconsin Secretary of State asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sarah Godlewski\" Wisconsin Lieutenant Governor campaign website issues abortion life reproductive rights; \"Sarah Godlewski\" Wisconsin Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Sarah Godlewski\" Wisconsin Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sarah Godlewski\" Wisconsin Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sarah Godlewski\" Wisconsin Lieutenant Governor candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

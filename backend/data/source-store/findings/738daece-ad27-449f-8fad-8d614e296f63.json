@@ -861,7 +861,188 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:57:46.176Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ed6f465b0b5333cf0beca54bfee56463cc3855e18e04505194636e22661f7082",
+          "sha256": "ed6f465b0b5333cf0beca54bfee56463cc3855e18e04505194636e22661f7082"
+        }
+      }
+    },
+    {
+      "id": "b115c8fc0f7864f8252786e959276937238e729f3484c2d593445b4530d47f4b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "In 2012, Minnesotans decisively rejected a voter ID constitutional amendment, recognizing it for what it was: a discriminatory barrier to the ballot box",
+      "note": "A joint letter to Congress by members of the Minnesota Legislature, sent in February 2026, says the state's voters were right to reject the 2012 voter ID amendment, which would have required photo ID. Liz Boldon is one of the senders. The letter says: \"In 2012, Minnesotans decisively rejected a voter ID constitutional amendment, recognizing it for what it was: a discriminatory barrier to the ballot box\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/18f2da253c1fd9eb2d0ba21b3f56b890557662aa65f1067ad976ad96de9e40cb",
+          "sha256": "18f2da253c1fd9eb2d0ba21b3f56b890557662aa65f1067ad976ad96de9e40cb"
+        }
+      }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
+    },
+    {
+      "id": "d1a38f2d89e85032d6c99f1ac2c41559fe011172552fcc1f43e9fbc4b9a2ff45",
+      "kind": "record",
+      "url": "https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "We have seen Donald Trump incite an insurrection on January 6, pardon the violent convicted criminals who attempted to overturn a free and fair election, pressure elected officials in Georgia to illegally ‘find’ him more votes after losing the 2020 election, fire cybersecurity workers who safeguard our elections, and be convicted of 34 felony counts for misusing campaign funds to illegally influence the 2016 election.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, March 26, 2025",
+      "note": "Joint statement of three legislators, each named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/173d6db3622fe3f360290ff85c009f4afde64556c9a6b9e592a335da6e91e972",
+          "sha256": "173d6db3622fe3f360290ff85c009f4afde64556c9a6b9e592a335da6e91e972"
+        }
+      }
+    },
+    {
+      "id": "c6dab82d5cccddaf2d090d2be6809ce8104747cc85e1a2fe34862262e56a47ed",
+      "kind": "record",
+      "url": "https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Four years ago, the country watched in shock as then-President Trump and his allies incited a violent insurrection at our nation’s Capitol with the goal of overturning an election that he lost.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, January 6, 2025",
+      "note": "Joint statement of the leaders of a caucus.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f6fa1ab0f65c6f2b4212737c9c792b163a80303cd311438aaf9eb15d6b23808",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "nay",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: nay (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "5639ad1b13b0706f810069ba761716730332b47a44ec1d438d4a197393552a76",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/25-Liz-Boldon.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have done some work on this front and need to protect it. We should continue to protect educators and schools to provide a wide variety of books for students that reflect our history accurately and allow kids to see themselves in the pages. I expect we'll continue to see attacks on this from the federal level, we need to be very clear about upholding these rights at the state level.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on students' freedom to read.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:13.742Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59201bec82f0846284cce880a25d70a41a77fa60bc418ffd06e423d0d2b89f89",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: yea (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -891,6 +1072,158 @@
       "found": 1,
       "at": "2026-12-03T23:57:46.176Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily",
+        "https://www.house.mn.gov/members/profile/news/15398/41208",
+        "https://www.house.mn.gov/dflpdf/9-18-25%20Legislative%20Letter%20to%20MN%20Federal%20Delegation.pdf",
+        "https://www.house.mn.gov/members/profile/news/15548/41379",
+        "https://www.house.mn.gov/members/profile/news/15548/40457",
+        "https://www.house.mn.gov/members/profile/news/15552/40456",
+        "https://www.house.mn.gov/members/Profile/News/15548/41381",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/",
+        "https://www.house.mn.gov/members/profile/news/15548/41381",
+        "https://www.house.mn.gov/members/profile/news/15548/40347",
+        "https://www.house.mn.gov/members/profile/news/15548/40840",
+        "https://www.house.mn.gov/members/Profile/News/15548/41176",
+        "https://www.house.mn.gov/members/profile/news/15548/41531",
+        "https://www.house.mn.gov/members/profile/news/15552/41175",
+        "https://www.house.mn.gov/members/profile/news/15552/40831",
+        "https://www.house.mn.gov/members/Profile/News/15552/41533",
+        "https://www.startribune.com/minnesota-critics-see-new-hurdles-to-voting-in-us-house-measure/601328822",
+        "https://www.cbsnews.com/minnesota/news/save-act-minnesota-voter-fraud-few-cases-study"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Liz Boldon\" Minnesota state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+        "opened by script: https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Liz Boldon\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Liz Boldon\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Liz Boldon\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Liz Boldon\" Minnesota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Liz Boldon\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56804/race/12104/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56804/race/34332/election/1498 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

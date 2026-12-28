@@ -682,6 +682,916 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "78fc6cca52df3950bf041d398563fa392d952411abb39275d1b83fee2ad2cfba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-171-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-27",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-06-27): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "357030d05b7a6261b51b8862b4308b38f02ac517810c2946c29fd138dad79231",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-02",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2023-11-02): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "20f76431e22642ba2b189ad5e0fbc3132cfd1c4841172827efc19b067cad2a37",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-slams-president-biden-house-floor-over-border-crisis",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "But here’s the truth: It was President Biden who ended the Remain in Mexico policy. It was President Biden who ended Title 42. It was President Biden who instructed CBP agents to cut the razor wire at the border.",
+      "note": "In a House floor speech (released 2024-01-12), he lists the end of Remain in Mexico and of Title 42 among the causes of the border situation, and says the border stays open because the president and Senate will not shut it down.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c368f1fc60c6e26f2045574191571ffc21bd31294f2aae02556831d432e95ca9",
+          "sha256": "c368f1fc60c6e26f2045574191571ffc21bd31294f2aae02556831d432e95ca9"
+        }
+      }
+    },
+    {
+      "id": "69c69dc43e7fdf76958b2ced1e8ebdf76f93bbf09d663011ef3656e38f408ff2",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-slams-president-biden-house-floor-over-border-crisis",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "Our southern border remains open for one reason and one reason only…because President Biden and Senate Democrats are purposefully refusing to shut it down.",
+      "note": "Same floor speech: he calls for the border to be shut down and says more funding for processing is not the answer.",
+      "subjects": [
+        "stopping claims at the border",
+        "border shutdown"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c368f1fc60c6e26f2045574191571ffc21bd31294f2aae02556831d432e95ca9",
+          "sha256": "c368f1fc60c6e26f2045574191571ffc21bd31294f2aae02556831d432e95ca9"
+        }
+      }
+    },
+    {
+      "id": "d146b2363b9ff840fb0da8718ddeb98fef8ad2767931bc6731d06d18a4ad5053",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/southern-border-turnstile-crime-cartels-drugs",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "Our southern border remains open for one reason and one reason only: because President Biden and Senate Democrats will not shut it down. House Republicans have a plan—H.R. 2, the Secure the Border Act. To end the chaos at the border, we must enforce the law and protect the American citizens we serve",
+      "note": "Statement after his second Eagle Pass trip, backing H.R. 2 as the plan to close the border.",
+      "subjects": [
+        "stopping claims at the border",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b68331402af9f835a0fe457d2fe2271434fdd2a27f90a60ee252357f177b135a",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-votes-secure-border-and-fix-our-broken-asylum-system",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Here Are the Top Solutions in H.R. 2, Secure the Border Act: Force the Biden Administration to restart construction of the border wall. Deploy technology to the southern and northern border. Increase the number of Border Patrol agents and provide bonus pay. Require transparency regarding illegal crossings from the Department of Homeland Security. Strengthen current law to protect unaccompanied children from human trafficking. End catch and release. End abuse of executive immigration authority. Strengthen and streamline the asylum process.",
+      "note": "His office's list of what H.R. 2 does, including a streamlined and stronger asylum process, a wall, more agents and an end to catch and release.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/70d7f05ad3219057e216b25345c85a8b89eb8c128ea660f1637d8eb4a66aec71",
+          "sha256": "70d7f05ad3219057e216b25345c85a8b89eb8c128ea660f1637d8eb4a66aec71"
+        }
+      }
+    },
+    {
+      "id": "aaf9010d20e5c358bd4b8662bc6b4b9e7d0ad5b8b94f93ab60d5c2abb98d1611",
+      "kind": "record",
+      "url": "https://bean.house.gov/media/press-releases/bean-votes-secure-border-and-fix-our-broken-asylum-system",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act",
+      "note": "His own release says he voted to pass H.R. 2, which covers asylum changes, a wall and more Border Patrol agents.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be1ed71f612e47c1c4404e82e8687e46bd3f795cdae8a5717a74714880f90097",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#4",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#4, 2022-03-10: yea (tally 24–15); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56898a6db752358e66976da57c71ddc92b6e946d7f3c2a327e4d5cdb399c617e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-10",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-05-10): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "f384527f34919963f2551707e494937f40c95bb2d2bca216e11522f6bd35040c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Third Reading (final passage of House bill)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, CS/HB 5 Third Reading (final passage of House bill), 2022-03-03: yea (tally 23–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "da46597988f6b8788f64216c940bb641daa5ac81c0f96855fdadbaa7f1a8cf12",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-06",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#2",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#2, 2020-02-06: yea (tally 23–17); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93dd150ee485e6e64dfe1a561c32ff7e999e9b15c7450a954e64128e87810c21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/431/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-431-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-431-2023 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-431-2023/US-HR-431-2023.introduced.txt",
+          "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
+        }
+      }
+    },
+    {
+      "id": "d098f95b614ee37213918b78650807376d6bde2c6362cc20e1e754059d29ebc0",
+      "kind": "own-words",
+      "url": "https://www.news4jax.com/voters-guide/2022/07/28/floridas-4th-congressional-district/",
+      "date": "2022-07-28",
+      "date_precision": "day",
+      "passage": "I will work for energy independence by prohibiting our strategic oil reserve to go to any country but the USA, expand drilling leases and open oil pipelines.",
+      "note": "News4Jax voters guide answer, as candidate for Florida's 4th Congressional District, on drilling leases and pipelines.",
+      "subjects": [
+        "drilling leases",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84",
+          "sha256": "ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84"
+        }
+      }
+    },
+    {
+      "id": "e5f2a901bf6dc65ca956009bae532882a17d47435fefb442509d9f01a6fc3bd4",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/florida-residents-voice-opposition-potential-024755723.html",
+      "date": "2025-06-07",
+      "date_precision": "day",
+      "passage": "While I support responsible investments in American energy, I remain opposed to opening Florida's Atlantic Coast to offshore drilling. We must continue to safeguard our beautiful beaches and coastal waters that drive our state's economy",
+      "note": "Statement to Action News Jax, via Yahoo News, on offshore drilling off Florida’s Atlantic coast, as a representative.",
+      "subjects": [
+        "offshore drilling",
+        "Florida Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/779fb11c746642fdcc52cc6e6a618e1d45eca1e1e602e008b2e31f83175640e9",
+          "sha256": "779fb11c746642fdcc52cc6e6a618e1d45eca1e1e602e008b2e31f83175640e9"
+        }
+      }
+    },
+    {
+      "id": "981a8ea7cbea506b209cf153bec33cfab64cbb3466c7a2a5482d698937d8ee90",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing",
+      "act": "signed",
+      "motion": "Letter of the Florida members of Congress to the President on offshore drilling",
+      "note": "Signed as a member of Congress from Florida; the whole Florida delegation signed. It asks the President to keep the waters off Florida closed to oil and gas leasing.",
+      "subjects": [
+        "keep the Florida coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469",
+          "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
+        }
+      }
+    },
+    {
+      "id": "e904ed044d35856e483cb4d6a35360842c1deb80dd5350d13591319aba228d8e",
+      "kind": "own-words",
+      "url": "https://www.news4jax.com/voters-guide/2022/07/28/floridas-4th-congressional-district/",
+      "date": "2022-07-26",
+      "date_precision": "day",
+      "passage": "While I know Florida’s election was fairly and competently administered, I cannot speak to the other states. Joe Biden is the President now, though, and we all know that every time we go to the gas station or grocery store.",
+      "note": "Written answer in the 2022 voters guide of News4Jax, a Jacksonville TV station, as a candidate for the U.S. House in Florida. The question was: \"Do you believe Joe Biden is the legitimately elected president of the United States?\" Page read in the browser with Chris on 2026-12-26.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "page opened in the browser with Chris Andrews (2020-election steps 60 and 62)",
+        "fetched_at": "2026-12-27T03:11:46.941Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84",
+          "sha256": "ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84"
+        }
+      }
+    },
+    {
+      "id": "5d1f01f078fbd1d927c397e1f660b26186d4192307cfd0d8db8ecee7681b6a6f",
+      "kind": "own-words",
+      "url": "https://www.news4jax.com/voters-guide/2022/07/28/floridas-4th-congressional-district/",
+      "date": "2022-07-26",
+      "date_precision": "day",
+      "passage": "Florida is the model for the nation in voting systems and election integrity. I encourage all states to examine what we learned from our past challenges, the reforms we implemented – including banning ballot harvesting, and join us in restoring faith in voting to all the states and localities.",
+      "note": "Answer in the same 2022 voters guide of News4Jax, under the heading \"Voter rights/election integrity\". It does not name the 2020 election. Page read in the browser with Chris on 2026-12-26.",
+      "subjects": [
+        "election integrity"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "page opened in the browser with Chris Andrews (2020-election steps 60 and 62)",
+        "fetched_at": "2026-12-27T03:11:46.941Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84",
+          "sha256": "ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84"
+        }
+      }
+    },
+    {
+      "id": "d3308875b593553f8a8519d64b41fdbdae991d8c0b6e04d024d4b7d801493eb1",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/chairman-bean-hold-hearing-combating-graphic-explicit-content-school-libraries",
+      "date": "2023-10-17",
+      "date_precision": "day",
+      "passage": "It’s parents, not the Biden administration or the Left, who should have a say in this matter. This hearing is focused on empowering parents to enact the change they want to see at the state and local level.",
+      "note": "Quoted in press release announcing hearing on explicit content in school libraries, as subcommittee chairman (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:06.991Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42da570dfeb2c2e5d42428eafd7a5813dcf09bf6f48643c0cdee7cceefb90e3c",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Today, the Committee will set the record straight for the American people: inappropriate books are in school libraries, and local communities are within their rights to remove them.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on explicit content in school libraries, as subcommittee chairman (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "30c40c06bdf9a617d3bc4f3c0cdba4e314149f37e13061f5b74cb16f23db596c",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Then, the Committee must ask ourselves today, do communities have the right to remove inappropriate content from library shelves? Of course, they do. School boards, communities, and parents constantly set standards of decency.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on explicit content in school libraries (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "72f599cd3dddbf0c15609f5aa46953230ce1e4171099d6b6302d1948b8b81309",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "But removing a book from a library shelf is not akin to pouring gasoline on it and setting it ablaze. It’s not criminalizing the ownership of the book. It’s not even making them less accessible.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on school library content (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e17e51fb0f8af2df72492132b5ead77c54ef4dd243988e7e87acba3de4eed9fd",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Age-appropriate content moderation by local school districts is a right deeply engrained in the principles of localism and federalism. Federalizing the book review process by putting it in the hands of DC bureaucrats, thereby taking parents out of the equation, would be the worst possible solution.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on school library content (bean.house.gov).",
+      "subjects": [
+        "book review",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -707,6 +1617,81 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents",
+        "streamlined asylum process"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-11-17 House floor day): only a tribute to a state House speaker, nothing on the subject",
+        "search 1 \"Aaron Bean\" asylum: returned only pages about psychiatric asylums, nothing about this person",
+        "search 2 \"Aaron Bean\" Remain in Mexico / Migrant Protection Protocols: returned general pages on the program, none naming him; his own January 2024 floor speech (found elsewhere) mentions it",
+        "search 3 \"Aaron Bean\" Title 42 border: returned three of his own press releases on border trips and general Title 42 pages; his January 2024 floor speech mentions Title 42",
+        "search 4 \"Aaron Bean\" border bill asylum 2024: returned his May 2023 press release on H.R. 2, an April 2024 floor record page for H.R. 3602 (his vote there not confirmed on the page, so not saved), and Senate bill analyses",
+        "search 5 \"Aaron Bean\" immigration issues border: returned his press releases and several Floridian news stories; read his releases",
+        "search 6 site:bean.house.gov asylum border: the site filter returned no pages from his site; read his own press-release pages found via other searches instead",
+        "his official House site (press releases of 2023-03-07, 2023-05-11, 2024-01-04, 2024-01-12): read",
+        "blocked: https://floridianpress.com/2024/05/bean-rips-biden-for-allowing-chinese-fentanyl-over-border/ (page returned only a bot challenge)",
+        "blocked: https://ballotpedia.org/Aaron_Bean (403)",
+        "blocked: https://www.congress.gov/member/aaron-bean/B001314 (403)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:31:19.433Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aaron Bean \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Aaron Bean Florida senator congressman January 6 2021 electoral votes Biden president statement",
+        "search: Aaron Bean \"2020 election\" interview OR debate"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aaron Bean\" Florida Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Bean\" Florida Congress school library books book ban: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://floridaphoenix.com/2023/10/20/u-s-house-republicans-target-explicit-books-in-school-libraries/ (NOT OPENED bars Claude by name)",
+        "blocked: https://www.marylandmatters.org/2023/10/21/u-s-house-republicans-target-explicit-books-in-school-libraries/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

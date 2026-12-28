@@ -711,6 +711,582 @@
           "sha256": "149d7474ae33f3558091f1e7fe97dba59780ef5e4f731e28d14e5c174b5aaa12"
         }
       }
+    },
+    {
+      "id": "53d96b79e90aef414882af7ba60493bfc6f26e51a7c6b4d56ae9560ee33ba6b1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "nay",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: nay (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "d251933d685a103895849d532820b8f8e259b173cfb7cdbba1055c7081c58144",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HB2492/id/1175320",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2492-2022",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (16-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3e7256569fd6e6aaf6ffdb4fa2b0f36e443f4e32f6af21d3676c859697314e19",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/SB1713/id/1023456",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1713-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (16-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a886cffb76090df3b9c0899edba2ae139d00a944d0d5ef9492306466553fb032",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-25: nay (tally 36–23); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "e7269c746acea4ac15e85a0ae0f992f5be9ab112072fb04e556702377e13f344",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2018-03-05: nay (tally 33–22); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "50c547ba8011f6d5bd44ddfbf74c0ed55fed5d5383a7ea09c27d3d8d4b09b428",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "ed2cd48910706a568fcb11570411667f8306d54815a53972092e54a43e5022a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-06-12: nay (tally 16–11); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "1716de53b4766e885c616d6e14d6fe462d51e124248dbc3c1340ed84aad463ac",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82850",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCR-1018-2025",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2025-03-06: nay (tally 17–9); census gate: none.",
+      "subjects": [
+        "Supports disposal of federal BLM lands, citing limits on mining and energy development",
+        "Opposes the federal 30x30 land conservation goal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:28:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCR-1018-2025.engrossed.txt",
+          "sha256": "ea84022352ae10f0481bfc32d63a4ca73a691b1626cbc93548151c98738a7f75"
+        }
+      }
+    },
+    {
+      "id": "4aafb25298ab13443de63ae33e7da06830592391ce00a87574f521834a94f403",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-03-10: nay (tally 16–13); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "3047f04a97fad23dd4bc1bd00d0a0e8efc668c94921535662c10393b09a6a1ed",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-06-12: yea (tally 28–0); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "21f2ff6bf5afe1cdfa7d8bb7dcbec9838a0e0d368e4fa33fcfd5848a1d2832e0",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=HB2625",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2625-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2625-2015 (LegiScan sponsor list): Mining; severance tax; TPT; rates.",
+      "subjects": [
+        "Raises the mining classification tax rate from three and one-eighth to four and one-eighth percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:30:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2625-2015.introduced.txt",
+          "sha256": "ad98d0aa853273e51cc8fdf5b3e1c81107bbcdc18f0c3ea7252cb7619e02e60b"
+        }
+      }
+    },
+    {
+      "id": "12b3e9b80abc856be52344df50f462db41ea0640752b26f5db1bdad832283209",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79020",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1354-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1354-2023 (LegiScan sponsor list): Horizontal hydraulic fracturing; prohibition.",
+      "subjects": [
+        "Prohibits horizontal fracking by making its oil and gas illegal and setting daily penalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1354-2023.introduced.txt",
+          "sha256": "f43594e6e6007635abb4a16641ff5afe173e655fb29664e8d1b81b1f85cc37e1"
+        }
+      }
+    },
+    {
+      "id": "c5f3fb9e0fb037e7d0d4f4feb14357e1f67695e6f0ee9abe68cac0b1a48a4c9e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: nay (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8b37bbbd6194bd12200e06a95539e5cf9d31d96451a54b2537cadb74c6a03cd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: yea (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca46b00bca7778d2b699b90ec809cae8e0cbc83d56ca8f0ab58a15a289d1ca37",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-23: nay (tally 33–24); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f95b51e7705a3cc160f10af9991b18173a269bd891a551d718b917f8360e11a",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2016-03-24: nay (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cb61a53195dc963826da9fab9a4f5cd77f6cf15fc2b300c553a3bdc988ce2826",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2017-03-29: nay (tally 34–22); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7c65a7d71f35124020af0585362845f10705a9499f77504d1bb2df67a8c43ac",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79247",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1567-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1567-2023 (LegiScan sponsor list): Abortion prohibition; repeal.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1567-2023/AZ-SB-1567-2023.introduced.txt",
+          "sha256": "d41401c54dc867e434faac2ee71505e54cb87952e5174b50b97413c38e67ae2c"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.258Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b48e9e132da63aa727c180e3048a9aeb1fc21f68e32f049b2f59f676644413f",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "“Each time that I was stopped, I asked why. Majority of the time, they said, ‘no, prove your citizenship,’ or something like that,” she said. “They didn’t tell me how I broke the law. To me, I believe they didn’t have probable cause, stopping me because of what I looked like.”",
+      "note": "Arizona Senate debate on a ballot measure making illegal border crossing a state crime; on her experience under SB 1070",
+      "subjects": [
+        "state border arrest law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545",
+          "sha256": "70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545"
+        }
+      }
+    },
+    {
+      "id": "65acfd748534b5f8b07365166d71cc40250bbc88d5b6a18fca4e12fb522d7a12",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-03-21/content-1874843-arizona-democratic-lawmakers-walk-out-vote-controversial-immigration-bills",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Sens. Rosanna Gabaldón (D-Green Valley) and Flavio Bravo (D-Phoenix) said there was no need to debate the bills again after Hobbs’ veto.",
+      "note": "ACT: named among party senators who walked out of a committee vote on HB 2748 and HB 2821, which make illegal border crossing a state crime; reason paraphrased by reporter",
+      "subjects": [
+        "state border arrest law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6ba8ca13bfc7461c53d82d808c382e56c301df83be1aaf8e1a2c4fb383c381dc",
+          "sha256": "6ba8ca13bfc7461c53d82d808c382e56c301df83be1aaf8e1a2c4fb383c381dc"
+        }
+      }
     }
   ],
   "searches": [
@@ -782,6 +1358,149 @@
       "found": 0,
       "at": "2026-11-11T04:10:04.018Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Arizona legislative candidates voter guide Vote411 voter ID questionnaire 2024",
+        "search: Arizona legislature candidates questionnaire voter ID proof of citizenship azcentral voter guide",
+        "search: Alexander Kolodin voter ID proof of citizenship statement",
+        "search: Arizona Democratic legislators SAVE Act statement proof of citizenship oppose",
+        "search: Arizona state senator candidate debate election integrity voter ID early ballot",
+        "search: Arizona legislative district candidates forum voter ID answers KJZZ/Mirror/Capitol Times",
+        "search: Arizona Republican legislators SAVE America Act support letter state lawmakers",
+        "search: Janae Shamp/Justin Olson/Selina Bliss/Matt Gress voter ID early ballot ID bill",
+        "search: Arizona Votebeat legislators proof of citizenship federal-only voters bill quote",
+        "search: Arizona Senate Democrats Sundareshan Ortiz Diaz voter ID bill statement",
+        "search: Arizona candidate campaign website issues election integrity voter ID state representative",
+        "search: Arizona legislators early ballot affidavit ID requirement ballot measure legislators say",
+        "search: Arizona Prop 144 voter ID legislators Gillette/Kolodin/Bliss/Heap/Keshel quoted",
+        "search: Arizona House Democrats De Los Santos Stahl Hamilton voter ID mail ballot SCR 1001 statement",
+        "search: Prop 309 2022 Arizona legislators voter ID Capitol Times Allen Farnsworth Gillette",
+        "search: Arizona Freedom Caucus legislators SAVE America Act Hoffman letter signed",
+        "search: Arizona Capitol Times Republicans bring back Florida-style election measure voter ID Shamp Gillette",
+        "search: Arizona legislator op-ed voter ID mail ballots proof of citizenship 2026",
+        "search: Arizona legislators voter ID mail ballot bill floor debate Kolodin",
+        "search: Arizona proof of citizenship voting bill Senate Democrats said Hobbs veto",
+        "search: Arizona Early Ballot ID SB 1485 HB 2243 legislators quoted voter ID",
+        "search: Arizona legislature SAVE Act resolution Republicans Democrats statement Hildy Angius Janae Shamp",
+        "search: Arizona ballot measure 2026 voter ID Prop referral legislature Republicans mail ballot ID",
+        "search: Arizona House committee hearing voter ID Democrats Analise Ortiz Flavio Bravo Priya Sundareshan",
+        "search: Arizona federal-only voters proof of citizenship legislature bill Gress Olson Heap Carbone",
+        "search: azleg.gov voter identification bill 2025 Senate Elections Committee minutes",
+        "search: Arizona Mirror voter ID bill lawmakers Sylvia Allen Selina Bliss Lisa Fink",
+        "search: Arizona Capitol Times ID early ballot drop off bill Epstein Alston Gabaldon Sundareshan",
+        "search: Arizona Native American voters ID bill tribal ID Peshlakai Tsosie Hatathlie testimony",
+        "search: Arizona SB1011 SB1012 HB2492 proof of citizenship Kolodin Hobbs veto statement",
+        "search: Prop 144 Arizona voter ID legislative council arguments for against legislators",
+        "search: Prop 309 2022 Arizona voter ID legislators Senate vote arguments",
+        "search: Arizona House passes HCR 2001 voter ID amendment floor vote quoted",
+        "search: Arizona married women proof of citizenship birth certificate bill legislators",
+        "search: Arizona Senate SAVE Act committee SAVE checks agencies bill ACLU legislators",
+        "search: Arizona 2026 voter guide candidates legislature voter ID photo ID questionnaire answer",
+        "search: Arizona legislators SAVE Act proof of citizenship statement Kolodin",
+        "search: Arizona Senate Democrats press release voter ID early ballot SB1011 senator quoted",
+        "search: Arizona House Democrats caucus statement SAVE America Act proof of citizenship voters",
+        "search: Arizona Republican legislators letter Congress pass SAVE Act signed",
+        "search: Arizona lawmaker op-ed voter ID early ballot drop-off ID requirement",
+        "search: Arizona legislature federal-only voters proof of citizenship bill Hobbs veto legislator said",
+        "search: Arizona Mirror voter ID bill Senate committee lawmakers testimony 2026",
+        "search: Arizona Capitol Times proof of citizenship ballot measure legislature referral voter ID 2026",
+        "search: Alexander Kolodin voter ID newsletter OR op-ed OR post",
+        "search: Arizona legislators amicus brief lawsuit proof of citizenship Mi Familia Vota RNC",
+        "search: Arizona Democratic legislators Native American voters ID tribal ID polling SAVE Act Peshlakai Hatathlie Tsosie",
+        "search: azleg.gov Arizona voter ID bill 2026 sponsors Shamp Werner Farnsworth Gress Olson",
+        "search: Arizona Navajo Nation voter ID bill legislators Hatathlie Peshlakai Tsosie chaos rural Navajo",
+        "search: Arizona Senate Republicans press release election bill voter ID Shamp OR Werner OR Farnsworth OR Hoffman OR Bolick",
+        "search: Prop 144 HCR 2001 voter ID Arizona legislators arguments for sign names",
+        "search: Arizona House Democrats press release voter suppression ID early ballot Rep. quoted Sandoval OR Contreras OR Gutierrez OR Villegas",
+        "search: Votebeat Arizona voter ID ballot measure Kolodin Democrats lawmakers say",
+        "search: Arizona Republican state lawmakers sign letter Senate SAVE America Act Arizona state legislators",
+        "search: Arizona legislator Facebook OR X post voter ID proof of citizenship Rep. Sen. Arizona 2026 campaign",
+        "search: Arizona legislature HB2806 SAVE program voter registration Hobbs veto House Democrats Senate Democrats statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rosanna Gabaldón\" Arizona state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.258Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 9 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rosanna Gabaldón\" Arizona state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/13772/race/9848/election/980"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rosanna Gabaldón\" Arizona state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/13772/race/30466/election/1455 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/13772/race/9756/election/794 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/13772/race/9848/election/980 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

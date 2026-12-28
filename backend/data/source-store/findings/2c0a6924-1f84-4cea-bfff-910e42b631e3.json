@@ -1,0 +1,130 @@
+{
+  "politician_id": "2c0a6924-1f84-4cea-bfff-910e42b631e3",
+  "findings": [
+    {
+      "id": "a48e5123f0c574d7a6eea7a075cf6d50aa9a777e882e78bce64e3f31a319da31",
+      "kind": "own-words",
+      "url": "https://mirrorindy.org/govpack_profiles/denise-hatch/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In a state that outlaws safe and legal abortions, pregnant women are being denied Medicaid. I would fight to make sure the State of Indiana protects all pregnant women by giving all women health care.",
+      "note": "Her answer in a Mirror Indy voter guide, on Medicaid for pregnant women and Indiana's abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6ded4e0cf061d7f0ab6b49e89547a02b23e3816cd7f5fd356f49997d54d1b05a",
+          "sha256": "6ded4e0cf061d7f0ab6b49e89547a02b23e3816cd7f5fd356f49997d54d1b05a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Center Township Marion County Indianapolis \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" trustee board"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Denise Hatch\" Center Township Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Denise Hatch\" Center Township Indiana guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Denise Hatch\" Center Township Marion County: Center Township Small Claims Court Constable Indiana campaign website issues abortion life reproductive rights; \"Denise Hatch\" Center Township Marion County: Center Township Small Claims Court Constable Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Denise Hatch\" Center Township Marion County: Center Township Small Claims Court Constable Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 2 opened, 12 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Denise Hatch\" Center Township Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Denise P Hatch Marion County: Center Township Small Claims Court Constable Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:47:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Denise Hatch\" Center Township Indiana candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

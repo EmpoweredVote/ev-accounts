@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:28:08.093Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/878bf3bfc1065fbb3697e5ba83cbffeacd2eec19bb88dfa9ac145b93fe9e06d0",
+          "sha256": "878bf3bfc1065fbb3697e5ba83cbffeacd2eec19bb88dfa9ac145b93fe9e06d0"
+        }
       }
     },
     {
@@ -460,7 +464,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:18:10.395Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed",
+          "sha256": "239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed"
+        }
       }
     },
     {
@@ -481,7 +489,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:18:10.395Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed",
+          "sha256": "239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed"
+        }
       }
     },
     {
@@ -502,7 +514,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:18:10.395Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed",
+          "sha256": "239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed"
+        }
       }
     },
     {
@@ -523,7 +539,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:18:10.395Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed",
+          "sha256": "239333a43a3358c0ecd124f6d1eec8039f1dfaf162082c2fd7454b4a5994ceed"
+        }
       }
     },
     {
@@ -568,6 +588,307 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:18:10.395Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "632c73c6c9441b91b2828031308c8cddc3c11966818b32bfeb1b79472488023b",
+      "kind": "own-words",
+      "url": "https://virginiahouse.gop/2026/01/19/house-republicans-roll-out-affordability-done-right-agenda-to-lower-costs-for-virginians/",
+      "date": "2026-01-19",
+      "date_precision": "day",
+      "passage": "“Power bills are out of control in Virginia, and it’s not hard to see why,” said Del. Tim Griffin, R-Bedford. “The Virginia Clean Economy Act put Virginians on the hook for billions of dollars in mandates and subsidies for energy sources that only produce power intermittently, while forcing the closure of power plants that can run 24/7.",
+      "note": "Quoted in a House caucus news release on an affordability package. He speaks about electric power bills and the clean-energy law, not about drilling or mining. He also says his legislation would suspend these requirements when prices spike or reliability is threatened. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "power plant closures",
+        "electric bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:00.825Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4dac0644d6dff99dc5e88ffbf2996d2172d07a7394c8ea0f766cac32728cada4",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Read third time and passed House (64-Y 35-N 0-A), 2026-01-29: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "dd0ec400e888ec00da4ee21b8d0af0d16ac4f5342aab43743479a45f76be8485",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "nay",
+      "motion": "Passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House (64-Y 35-N 0-A), 2026-02-02: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "8f279638617a0cada5cba635506c047c4d51252d3c9eb0577c8aeb98cb3916ea",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-13: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "095bc05ec282a67b831eea879beb5d980e5c15e0db8b666eeeae44fab119cf09",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "nay",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d3acf558700af1eae84477fdb2c90742fc55d3f7cd5555e5777c017439232dd2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-20: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2e3b5496636ad476172484363c3091689a1ea41757e7539a7b87ac4ea143854f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1364-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-HB-1364-2024 (LegiScan sponsor list): Abortion; prohibited, exception, saving life of the mother, penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-1364-2024/VA-HB-1364-2024.introduced.txt",
+          "sha256": "8f767304d8dbcce92d94122b635c0b04dbb27c9ff0e9669039b6ee5208fa7b83"
+        }
+      }
+    },
+    {
+      "id": "5e5125455cff8798024b4db7c9ef4a25b0e720712ac134a1ea8a1ab126f23f5c",
+      "kind": "own-words",
+      "url": "https://www.politico.com/news/2023/10/25/virginia-tim-griffin-00123313",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "It's just not fair",
+      "note": "Said at the counting centre in Detroit on election night 2020, as the page quotes another newspaper. The page does not say what \"it\" is. Griffin did not answer the page. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "2fcdf700cb778109780232f2ad2269b78db06e09c439bb323efca4e3114bd267",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (62-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Read third time and passed House (62-Y 35-N 0-A), 2026-02-10: nay (tally 62–35); census gate: none.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67af338f0e7763d4ea9654820bcb6c7d982d47692ad46324165a6522b56ebc58",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB571",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-571-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (55-Y 40-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (55-Y 40-N), 2024-02-13: nay (tally 55–40); census gate: none.",
+      "subjects": [
+        "HB 571 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c49d9269f7ba2bd43958d5de465a3aa76438a9ed22fb6cf833c5d93b722409c3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB19",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-19-2026",
+      "act": "nay",
+      "motion": "Passed House (62-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Passed House (62-Y 34-N 0-A), 2026-02-23: nay (tally 62–34); census gate: none.",
+      "subjects": [
+        "SB 19 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explicit "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a65385a29d69b020e3bdea368318262d2ef3234c23a9241e079f7c8149e2cf1f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (53-Y 46-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (53-Y 46-N), 2024-02-19: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "SB 235 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -618,6 +939,79 @@
       "found": 6,
       "at": "2026-10-30T23:18:10.395Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "moving to clean energy",
+        "electric power plant closures"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name, oil gas drilling): nothing on the subject; results were general Virginia gas and oil law pages",
+        "search 2 (offshore drilling / oil and gas leasing, Virginia): nothing on the subject; only general offshore-ban stories that do not name him",
+        "search 3 (fracking or coal mining): nothing on the subject",
+        "search 4 (energy issues): only a caucus release on electric power costs; a campaign-issue listing showed no answer from him on fracking",
+        "search 5 (fossil fuels, natural gas, coal statement): nothing on drilling or mining; other results were different people with similar names",
+        "search 6 (House caucus site, drilling oil gas energy): only the same electric power costs release",
+        "official House member page https://house.vga.virginia.gov/members/H0364: confirms the office and lists his campaign site; nothing on the subject",
+        "campaign site https://www.griffinforvirginia.com/: opened; page text had nothing on drilling, mining or energy",
+        "https://ivoterguide.com/candidate/75833/race/18980/election/1312: voter guide shows he did not answer the fracking question",
+        "https://ballotpedia.org/Tim_Griffin_(Virginia): returned an empty response to my fetch, so not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:34:00.825Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Timothy Griffin\" Virginia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.politico.com/news/2023/10/25/virginia-tim-griffin-00123313"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.098Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Timothy Griffin\" Virginia state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75833/race/18980/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/75833/race/18980/election/1054 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

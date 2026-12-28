@@ -1,0 +1,50 @@
+{
+  "politician_id": "73910b70-ef7d-4c6e-8ece-d3914594ba71",
+  "findings": [
+    {
+      "id": "75a569596f0a93a4547d7ee56888948da310ed032e0a64f04fea863ca79278b6",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/elizabeth-eldridge-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Mass 2025 municipal questionnaire. The text is the group's question; the candidate's answer is the final word YES. Source type: questionnaire.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:42.693Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-elizabeth-eldridge.txt",
+          "sha256": "5532c5c07062ab4c7c95c7eebda1b7d48aa8d6351071ff5b675c5544424536ba"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.progressivemass.com/elizabeth-eldridge-2025-questionnaire",
+        "search: \"Somerville School Committee\" book bans OR freedom to read",
+        "search: Somerville school committee candidates 2023 2025 questionnaire book bans libraries"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

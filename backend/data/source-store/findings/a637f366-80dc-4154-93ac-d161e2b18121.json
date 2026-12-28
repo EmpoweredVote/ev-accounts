@@ -139,18 +139,24 @@
       "date": "2026-07-17",
       "date_precision": "day",
       "passage": "This was an attempt to defraud our elections system with thousands of bogus registration forms, and we need to prosecute these acts and provide clear deterrents when they occur.",
-      "note": "Statement issued in his name on the 2020 Muskegon voter-registration forms case. He calls for prosecution and clear deterrents.",
+      "note": "Own statement on voter registration forms handed in at Muskegon in October 2020.",
       "subjects": [
         "voter registration fraud",
-        "election integrity in general"
+        "election integrity in general",
+        "the result of the 2020 presidential election"
       ],
       "topic_keys": [
-        "voting-rights"
+        "voting-rights",
+        "2020-election"
       ],
       "provenance": {
-        "fetched_by": "source-collector-wave3",
-        "fetched_at": "2026-10-28T22:53:44.432Z",
-        "method": "webfetch"
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/867872ebb9d737eb58097e85f3756e1bbeea43aa1b81ba08011d9098519c0493",
+          "sha256": "867872ebb9d737eb58097e85f3756e1bbeea43aa1b81ba08011d9098519c0493"
+        }
       }
     },
     {
@@ -744,6 +750,293 @@
           "sha256": "96d0283a3e715e1a3006df62bba160b53aa2466488f3398b7ec39de223074b26"
         }
       }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Joined as a sponsor of Michigan House Resolution 244 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9568729d4f2bd2c2d4dad3311830e83a883bace607455133abbb720fb64a5cfa",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/bill/HR0244/2025",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-244-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Joined as a sponsor of Michigan House Resolution 244 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b7589e888b44c55bbe32e0e697b9e5c9369cf754fd8026b7b02e56acd81885e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "270694f029cd1fd6ea74402e4cd61a650ebe6574d72768e6ff20943f71feaca5",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "830108f98bbe5ffbf47ad35412ede75889e2a92450aafd46d471e9d96dd985ef",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: nay (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b4fb9a29942987eef11417fe51f0c97ce7ac00440cbf46ede9db1cbebc40f8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe97d9cd597a7b47167a39e0cb592353d74e4f06d6d67880dc9deda8ac27f034",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb4af10a6946d31463d4a14730a039c078bfba386eb3422be91ed491a6e6e5b6",
+      "kind": "own-words",
+      "url": "https://michiganadvance.com/2026/09/15/a-constitutional-convention-to-limit-abortion-rights-democrats-push-back-on-deboyer-suggestion/",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "passage": "Sometimes, you have to say to yourself, ‘This might be our only way,’",
+      "note": "Said at an event as nominee for lieutenant governor, about using a state constitutional convention to change the abortion part of the Michigan constitution. The story adds that DeBoyer later told another paper that the issue was \"settled\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c",
+          "sha256": "7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c"
+        }
+      }
+    },
+    {
+      "id": "a073a8c2b370a717824cf24e122cfcfdb6f31bc1755502096d3051099b16f95c",
+      "kind": "own-words",
+      "url": "https://michiganadvance.com/2026/09/15/a-constitutional-convention-to-limit-abortion-rights-democrats-push-back-on-deboyer-suggestion/",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "passage": "It might be, and I don’t know that I’m going to vote yes on it. I’m just giving you the argument that it might be our only way to make some of these modifications.",
+      "note": "Said at an event as nominee for lieutenant governor, about using a state constitutional convention to change the abortion part of the Michigan constitution. The story adds that DeBoyer later told another paper that the issue was \"settled\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c",
+          "sha256": "7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c"
+        }
+      }
+    },
+    {
+      "id": "d7638f8cd02fb3eb590ce0f208b31bfadd7be62df3bfe60b47439e74c56aa381",
+      "kind": "own-words",
+      "url": "https://michiganadvance.com/2026/09/15/a-constitutional-convention-to-limit-abortion-rights-democrats-push-back-on-deboyer-suggestion/",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "passage": "If I could get that pulled off today and get it reeled back to 12 weeks, would you support me?",
+      "note": "Said at an event as nominee for lieutenant governor, about using a state constitutional convention to change the abortion part of the Michigan constitution. The story adds that DeBoyer later told another paper that the issue was \"settled\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c",
+          "sha256": "7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c"
+        }
+      }
+    },
+    {
+      "id": "adf247e7dde2b7274a873c365c18b1b65d0ac94b24e8a21c58d474aea7cc733f",
+      "kind": "own-words",
+      "url": "https://michiganadvance.com/2026/09/15/a-constitutional-convention-to-limit-abortion-rights-democrats-push-back-on-deboyer-suggestion/",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "passage": "a staunch pro-life guy",
+      "note": "Said at an event as nominee for lieutenant governor, about using a state constitutional convention to change the abortion part of the Michigan constitution. The story adds that DeBoyer later told another paper that the issue was \"settled\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c",
+          "sha256": "7486d96985c59aeaa3e2b17c3dc4a845f44d44add1ef9b241f3b060ba4b6711c"
+        }
+      }
+    },
+    {
+      "id": "8cece325a40733ce07daba6dd6a28fa18fe42c9320ca43d379f3089ffaa25912",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0196.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "we urge the Governor of Michigan to express her full support for the Governor of Texas as he continues to fight for his state’s right to sovereignty and self-determination […] we call on the federal government to reverse course and enforce federal immigration law",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 196 (2024), which urged the governor of Michigan to support the governor of Texas, and called on the federal government to \"enforce federal immigration law\"",
+      "note": "ACT: sponsor of Michigan House Resolution 196 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -785,6 +1078,94 @@
       "found": 3,
       "at": "2026-10-28T22:53:44.432Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/rep-deboyer-president-referencing-muskegon-voter-registration-case-shows-need-for-reforms-election-security"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jay DeBoyer\" Michigan state representative asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jay DeBoyer\" Michigan state representative campaign website issues abortion life reproductive rights; \"Jay DeBoyer\" Michigan state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jay DeBoyer\" Michigan state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 4 opened, 11 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jay DeBoyer\" Michigan state representative oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/976",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/898"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jay DeBoyer\" Michigan state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/898 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66259/race/8556/election/1117 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

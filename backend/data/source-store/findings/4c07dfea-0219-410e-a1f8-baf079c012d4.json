@@ -43,7 +43,11 @@
       "provenance": {
         "fetched_by": "sc-newton-verified",
         "fetched_at": "2026-11-10T21:21:25.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e",
+          "sha256": "8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e"
+        }
       }
     },
     {
@@ -64,7 +68,11 @@
       "provenance": {
         "fetched_by": "sc-newton-verified",
         "fetched_at": "2026-11-10T21:21:25.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e",
+          "sha256": "8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e"
+        }
       }
     },
     {
@@ -85,7 +93,11 @@
       "provenance": {
         "fetched_by": "sc-newton-verified",
         "fetched_at": "2026-11-10T21:21:25.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e",
+          "sha256": "8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e"
+        }
       }
     },
     {
@@ -106,7 +118,11 @@
       "provenance": {
         "fetched_by": "sc-newton-verified",
         "fetched_at": "2026-11-10T21:21:25.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e",
+          "sha256": "8d62a8b8752dd753056d15561115857276343d1b3fcafde5b19a63cb295d734e"
+        }
       }
     },
     {
@@ -376,6 +392,124 @@
           "sha256": "4a314e3d09621139b520a82a5e3ca268376a998ee14af832caafef28fe026c81"
         }
       }
+    },
+    {
+      "id": "8faede99e46e63c9d0d849a8dfb59c2ad7ba5f148bd3a983e3e0a4961ddcaa74",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "Senate: 3rd Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: 3rd Reading, 2023-02-09: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "10a26ee4b3cac32d7f90a492e22121cc3c2d5b96a2db8b7a6ffcfac5d096e183",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2021",
+      "act": "yea",
+      "motion": "3rd Reading (Senate Roll Call Vote Number 9)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, 3rd Reading (Senate Roll Call Vote Number 9), 2021-01-28: yea (tally 30–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97859e85a6b54f5fb2376a7530dd633ffc978d4eac568998bc3d6e04659f3e03",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1-2021 (LegiScan sponsor list): S.1 (2021-22), SC Fetal Heartbeat and Protection from Abortion Act, Act No. 1 of 2021 (124th (2021-2022)) — Ban on abortion after a fetal heartbeat is detected; rape/incest (<20 weeks post-fertilization), fetal anomaly, life/physical-health exceptions; ultrasound and heartbeat test; civil action; cr.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6a9cd2cbdbdb233adc278d1d989c34789f636c90382151ab2f6ae8fb43e10497",
+      "kind": "own-words",
+      "url": "https://wesclimer.com/pillars/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "3. Fix the Border or Shut It Down The open border is a national crisis. Wes supports building the wall, reinstating Remain in Mexico, defunding sanctuary cities, and stopping fentanyl and human trafficking at the source.",
+      "note": "Pillars page of the own site of the campaign for the U.S. House in 2026. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d5e51f512e73793fc3fdb63b02fc862c7ece146469486a8ff6b194d2d236fd79",
+          "sha256": "d5e51f512e73793fc3fdb63b02fc862c7ece146469486a8ff6b194d2d236fd79"
+        }
+      }
+    },
+    {
+      "id": "dd84d5823de6089696292f4d12bda9b1efa160640b8028769a2433fa1c5c0b3b",
+      "kind": "record",
+      "url": "https://legiscan.com/SC/bill/S1327/2021",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1327-2021",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "note": "LegiScan sponsor list: \"David Climer\", the first name of Wes Climer. What the bill does: It bans abortion entirely, with exceptions only for medical emergency and fetal anomaly, not rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -415,6 +549,122 @@
       "found": 3,
       "at": "2026-11-10T23:17:03.823Z",
       "by": "identity-sc-2026-11-10"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Wes Climer\" South Carolina Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Wes Climer\" South Carolina Congress abortion position ban weeks exceptions Roe viability: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 2 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wes Climer\" South Carolina Congress oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/49310/race/21236/election/1229?culture=en-us"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wes Climer\" South Carolina Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
     }
   ]
 }

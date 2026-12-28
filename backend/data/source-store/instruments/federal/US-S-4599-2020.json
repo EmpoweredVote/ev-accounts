@@ -1,0 +1,38 @@
+{
+  "id": "US-S-4599-2020",
+  "scope": "federal",
+  "title": "S 4599 (116th Congress): Pecos Watershed Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/senate-bill/4599",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/2/s/BILLS-116s4599is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 S4599 IS: Pecos Watershed Protection Act U.S. Senate 2020-09-16 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II116th CONGRESS2d SessionS. 4599IN THE SENATE OF THE UNITED STATESSeptember 16, 2020Mr. Heinrich introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo withdraw certain Federal land in the Pecos Watershed area of the State of New Mexico from mineral entry, and for other purposes.1.Short titleThis Act may be cited as the Pecos Watershed Protection Act.2.Withdrawal of Federal land in Pecos Watershed area, New Mexico(a)Definition of Federal landIn this section, the term Federal land means the Federal land depicted as Pecos Withdrawal on the map entitled Pecos Watershed, upstream of I–25 Mineral Withdrawal and dated September 1, 2020. (b)WithdrawalSubject to valid rights in existence on the date of enactment of this Act, the Federal land is withdrawn from all forms of—(1)entry, appropriation, or disposal under the public land laws;(2)location, entry, and patent under the mining laws; and (3)disposition under all laws pertaining to mineral and geothermal leasing or mineral materials.",
+  "sponsors": [
+    {
+      "name": "Martin Heinrich",
+      "politician_id": "4fa06009-8f67-40f6-a8b3-d2d62712240d",
+      "role": "prime",
+      "version": "introduced 2020-09-16"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:29:17.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4599-2020.introduced.txt",
+      "sha256": "3cc0821fb7c082e5e0f571def77f196c1c11308b93f2d534557255cc6249dc22"
+    }
+  }
+}

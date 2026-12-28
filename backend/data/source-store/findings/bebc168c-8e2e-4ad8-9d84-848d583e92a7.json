@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:42:56.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8cee5aa8db7460a778b226cacabf0f0e2f73927928ffb29184ececd1469c9793",
+          "sha256": "8cee5aa8db7460a778b226cacabf0f0e2f73927928ffb29184ececd1469c9793"
+        }
       }
     },
     {
@@ -82,7 +86,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:42:56.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c8a1298e18de2b78c4060c98a6ed5de9b234752730d77498688622fe5e403ccd",
+          "sha256": "c8a1298e18de2b78c4060c98a6ed5de9b234752730d77498688622fe5e403ccd"
+        }
       }
     },
     {
@@ -122,7 +130,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:42:56.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e776948c229fefff0e462420342df43602ffe527f75f1b6c3e8ed74e8ba15408",
+          "sha256": "e776948c229fefff0e462420342df43602ffe527f75f1b6c3e8ed74e8ba15408"
+        }
       }
     },
     {
@@ -142,7 +154,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:42:56.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e776948c229fefff0e462420342df43602ffe527f75f1b6c3e8ed74e8ba15408",
+          "sha256": "e776948c229fefff0e462420342df43602ffe527f75f1b6c3e8ed74e8ba15408"
+        }
       }
     },
     {
@@ -249,6 +265,102 @@
         "fetched_at": "2026-11-18T03:07:22.211Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "664aaf3a3a4223d86776f5731d14de9b5f6d5313f3949e99d4fd9cb0d8a83415",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/fact-check-free-voter-ids-available-for-mississippians-under-state-law/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The provision requiring a free Voter ID card is provided for in state law",
+      "note": "Only corrects what the law says.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c8a1298e18de2b78c4060c98a6ed5de9b234752730d77498688622fe5e403ccd",
+          "sha256": "c8a1298e18de2b78c4060c98a6ed5de9b234752730d77498688622fe5e403ccd"
+        }
+      }
+    },
+    {
+      "id": "dd22d70ac31dc4214d7d618cc95965cbcfcd8c4d75fb4b90f0683736d003bca6",
+      "kind": "own-words",
+      "url": "https://delberthosemann.com/miss-right-to-life-backs-hosemann-for-lieutenant-governor/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I unequivocally support the Heartbeat Bill and have always supported pro-life legislation.",
+      "note": "Campaign statement while running for Lieutenant Governor, as Secretary of State, on the Heartbeat Bill. (Mississippi's heartbeat law, SB 2116 of 2019, bans abortion after a detected heartbeat, with only life and major-bodily-function exceptions.)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f243b014b8fa60037cce023a4c6f7cbcb51ee0062016603d12e1d691398029b5",
+          "sha256": "f243b014b8fa60037cce023a4c6f7cbcb51ee0062016603d12e1d691398029b5"
+        }
+      }
+    },
+    {
+      "id": "da5db4e16796eb34546e1fcd031e858c36400a1d52e264441cf19c59b4cf9957",
+      "kind": "own-words",
+      "url": "https://delberthosemann.com/delbert-hosemann-receives-right-to-life-endorsement-in-re-election-campaign-for-ltg/",
+      "date": "2023-06-25",
+      "date_precision": "day",
+      "passage": "Mississippi led in overturning Roe and our leadership on this issue will not end at birth,",
+      "note": "Statement as Lieutenant Governor on his reelection campaign site, on Roe being overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c11cb5d775b069d6c9fd48e6258da8ac12780c3136ed15f33582a97ac8334905",
+          "sha256": "c11cb5d775b069d6c9fd48e6258da8ac12780c3136ed15f33582a97ac8334905"
+        }
+      }
+    },
+    {
+      "id": "9295f9010f21a5e631f007796458d76bd87873430e5b8e30548abe138396cbc3",
+      "kind": "own-words",
+      "url": "https://delberthosemann.com/protecting-life/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Delbert Fights to Protect the Unborn.",
+      "note": "Text of his campaign site, as Lieutenant Governor, on his pro-life stance.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6da975df7bc10c22538b18b354e1f08c93173dc378a9cf3a3cd37efea387774d",
+          "sha256": "6da975df7bc10c22538b18b354e1f08c93173dc378a9cf3a3cd37efea387774d"
+        }
+      }
     }
   ],
   "searches": [
@@ -309,6 +421,107 @@
       "found": 2,
       "at": "2026-11-18T03:07:22.211Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Delbert Hosemann \"2020 election\" Biden won OR stolen OR fraud Mississippi",
+        "search: Delbert Hosemann Mississippi 2020 presidential election results Biden statement lieutenant governor January 6",
+        "opened: https://www.mississippifreepress.org/6813/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/ (reporter says he stayed silent; no quote from him; not saved as evidence)",
+        "blocked: https://mississippitoday.org/2020/12/14/mississippi-electors-vote-trump-top-officials-cast-doubt-about-election-results-in-other-states/ (403)",
+        "search: \"Delbert Hosemann\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Delbert Hosemann\" Mississippi 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Delbert Hosemann\" Mississippi \"2020 election\" interview OR debate",
+        "search: Hosemann Mississippi lieutenant governor Biden legitimately OR certified OR won the election 2020 statement",
+        "opened: https://www.mississippifreepress.org/6813/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/ (reporter's account only; no words by Hosemann on the result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.047Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Delbert Hosemann \"voter ID\" OR \"photo ID\"",
+        "search: Delbert Hosemann \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Delbert Hosemann voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.mississippifreepress.org/hosemann-give-voter-id-facts-straight/",
+        "https://cdispatch.com/news/2014-04-15/hosemann-forecasts-successful-voter-id-rollout/",
+        "https://www.mississippifreepress.org/hosemanns-voter-id-subterfuge/",
+        "https://www.mississippifreepress.org/updated-hosemann-brennan-center-deceptive/",
+        "https://mississippitoday.org/2016/11/07/five-questions-for-secretary-of-state-delbert-hosemann/",
+        "https://magnoliatribune.com/2012/03/06/hosemann_wants_voter_id_in_place_by_november",
+        "https://magnoliatribune.com/2007/06/13/hosemann_backs_voter_id_decision",
+        "https://www.mississippifreepress.org/fact-check-free-voter-ids-available-for-mississippians-under-state-law/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Delbert Hosemann\" Mississippi Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Delbert Hosemann\" Mississippi Lieutenant Governor campaign website issues abortion life reproductive rights; \"Delbert Hosemann\" Mississippi Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Delbert Hosemann\" Mississippi Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 17 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Delbert Hosemann\" Mississippi Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Delbert Hosemann\" Mississippi Lieutenant Governor candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

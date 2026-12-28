@@ -506,7 +506,127 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T20:40:55.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f3fc6323d4d380c9aba4a69988fef5eaaf376464ecba66bc68aec7115677c0f0",
+          "sha256": "f3fc6323d4d380c9aba4a69988fef5eaaf376464ecba66bc68aec7115677c0f0"
+        }
+      }
+    },
+    {
+      "id": "e4ed6cafd5e2a49b682027e13a3349601290f5aa648939a2d6f5d6ba90cd2299",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2026/07/the-real-fight-for-hawai%CA%BBi-congressional-district-2-is-still-to-come/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "If your numbers don’t show up as the winner, you lost,” he said. “Accept it.",
+      "note": "Told to Honolulu Civil Beat. The news site writes, in its own words, that Awa believes Joe Biden won the 2020 election and says so openly; these are the words it quotes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/476901cdcf9f1159f7d85fb9d494bec8a05a0a1ee9686436e04ada1c9af90cdb",
+          "sha256": "476901cdcf9f1159f7d85fb9d494bec8a05a0a1ee9686436e04ada1c9af90cdb"
+        }
+      }
+    },
+    {
+      "id": "38a8bcc3806c2eaf746b87673423667bc643c354b15620bfb7fc3feb81afd59c",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-08/hawaii-state-senate-votes-to-protect-abortion-rights",
+      "date": "2023-03",
+      "date_precision": "unknown",
+      "act": "nay",
+      "motion": "voted no on SB 1 (2023), which protects abortion care and out-of-state patients and providers, in the Senate floor vote.",
+      "note": "voted no on SB 1 (2023), which protects abortion care and out-of-state patients and providers, in the Senate floor vote. The page says: Democratic Sen. Mike Gabbard and the only two Republicans, Sens. Kurt Fevella and Brenton Awa, voted no.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c81d70fe6ce8c5f0943f6c5689c7953498aea63f8d59f3fbc50c877be93486ee",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-02-02/senate-advances-bill-that-would-protect-out-of-state-patients-seeking-abortions",
+      "date": "2023-02",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "lone no vote in committee on SB 896 and SB 1 (2023), bills protecting abortion providers and out-of-state patients.",
+      "note": "lone no vote in committee on SB 896 and SB 1 (2023), bills protecting abortion providers and out-of-state patients. The page says: Both bills passed the committee hearing with amendments, with four votes in favor and one in opposition. First-term Republican Sen. Brenton Awa of Oʻahu was the lone \"no\" vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ccad62113b4bcf9a5360aba0ba025d17798fc6c5010bcb23b55cf4af371f189",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2023/bills/SB1_.PDF",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "nay",
+      "motion": "Third Reading of SB 1 SD 2 (Stand. Com. Rep. No. 1079)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI Senate, Third Reading of SB 1 SD 2 (Stand. Com. Rep. No. 1079), 2023-03-07: nay (tally 22–3); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "033be8c1f313809d910ebaad9d2bc6da07586b8e5be54ab6bb7e39213f11bd99",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2026/09/candidate-qa-us-house-district-2-brenton-awa/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "In principle, we’re solving dependency with dependency. Hawai’i families are promised cheap energy, yet bills keep climbing. Investing billions to rely on foreign corporations importing another fuel is what I think the youth would call “sus.” I’m less interested in meeting a renewable energy deadline than building real energy independence.",
+      "note": "Honolulu Civil Beat candidate Q&A, US House District 2, answering on liquefied natural gas as a bridge fuel, as candidate.",
+      "subjects": [
+        "liquefied natural gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/611a436688d94d6a25d58b1c9721f9137326aa5b45f4307a17e23fe9aea4bd23",
+          "sha256": "611a436688d94d6a25d58b1c9721f9137326aa5b45f4307a17e23fe9aea4bd23"
+        }
       }
     }
   ],
@@ -593,6 +713,146 @@
       "found": 1,
       "at": "2026-11-21T20:40:55.156Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Hawaii voter ID legislators testimony SAVE Act",
+        "search: Vote411 Hawaii candidate questionnaire voter ID",
+        "search: Hawaii Civil Beat candidate survey photo ID polls legislature",
+        "search: Bob McDermott voter ID Hawaii bill",
+        "search: Hawaii Republican legislators SAVE America Act proof of citizenship statement",
+        "search: Hawaii vote by mail signature verification ID number Chris Lee Michael Lee Elefante statement",
+        "search: Brenton Awa voter ID election integrity Hawaii",
+        "search: Hawaii Tribune-Herald candidate questionnaire voter ID 2024",
+        "search: Hawaii Public Radio legislature election bill voter registration proof citizenship Trump executive order",
+        "search: Samantha DeCorte Diamond Garcia Elefante election integrity voter ID Hawaii",
+        "search: Hawaii lawmakers react Trump mail ballots voter ID order Hawaii all-mail elections",
+        "search: Hawaii Office of Elections voter ID legislature hearing measure testimony capitol.hawaii.gov",
+        "search: Jarrett Keohokalole SAVE America Act Ed Case primary voter ID attestation",
+        "search: HB2132 2026 Hawaii proof of citizenship voter registration introducers",
+        "search: Hawaii state senator OR representative voter ID Republican caucus statement mail-in voting 2026 Civil Beat",
+        "search: Civil Beat candidate Q&A state house Republican voter ID Hawaii 2026",
+        "search: Hawaii legislators letter Trump executive order elections citizenship mail ballots lawmakers sign",
+        "search: Hawaii legislature voter ID bill testimony senator representative",
+        "search: Hawaii SAVE Act proof of citizenship Hawaii lawmakers react",
+        "search: Hawaii mail ballot ID bill Bob McDermott voter ID",
+        "search: Hawaii Civil Beat voter ID legislators SAVE America Act mail voting",
+        "search: Brenton Awa voter ID bill Hawaii Senate",
+        "search: Diamond Garcia OR Elijah Pierick OR Kanani Souza voter ID Hawaii House bill",
+        "search: Hawaii Office of Elections Scott Nago voter ID legislature hearing Chris Lee Jarrett Keohokalole",
+        "search: capitol.hawaii.gov measure voter identification polling place photo ID HB SB",
+        "search: Hawaii Tribune-Herald OR Star-Advertiser voter ID Hawaii vote by mail lawmaker says",
+        "search: Hawaii Republican caucus voter ID citizenship proof legislation DeCorte Awa McDermott",
+        "search: Hawaii Public Radio Executive order Trump elections voter ID Hawaii legislators Tarnas Lee",
+        "search: Hawaii legislature proof of citizenship voter registration bill Hawaii noncitizen voting",
+        "search: Hawaii lawmakers say voting by mail is here to stay Elections Commission in-person voting legislators",
+        "search: Keohokalole Case spar over voting security SAVE America Act Garcia",
+        "search: Hawaii Capitol briefing election process Tarnas Nago Star-Advertiser lawmakers USPS ballots",
+        "search: Hawaii SB2239 automatic voter registration citizenship House floor debate Shimizu Hashem Garcia testimony",
+        "search: Hawaii legislators SAVE Act proof of citizenship voting statement",
+        "search: Hawaii voter ID bill legislature testimony photo ID polls",
+        "search: Hawaii Republican caucus voter ID press release",
+        "search: Hawaii Senator Brenton Awa voter ID",
+        "search: Bob McDermott voter ID citizenship elections Hawaii",
+        "search: Hawaii Democrats SAVE America Act vote by mail ID op-ed",
+        "search: Hawaii Civil Beat voter ID mail ballot legislators say",
+        "search: Hawaii Trump executive order elections citizenship proof Hawaii lawmakers react",
+        "search: capitol.hawaii.gov voter identification bill photo ID polling place",
+        "search: Hawaii Senator Chris Lee OR Mike Gabbard OR Samantha DeCorte election integrity ID",
+        "search: Hawaii state legislators letter Congress SAVE Act oppose voters disenfranchise",
+        "search: Hawaii Rep Diamond Garcia OR Elefante OR Kim Coco Iwamoto voter ID election",
+        "search: HB1761 Hawaii House Minority Caucus election reform voter ID 2026",
+        "search: Jarrett Keohokalole SAVE America Act Congress campaign statement",
+        "search: Hawaii lawmakers voting by mail here to stay Elections Commission legislators quoted",
+        "search: Hawaii HB322 SB2239 documentary proof of citizenship voter registration bill sponsor",
+        "search: Hawaii House Republicans Garcia Iwamoto election integrity bills press conference",
+        "search: Hawaii officials defend local election security legislators mail voting July 2026",
+        "search: Hawaii Senate Republican Awa DeCorte resolution voter ID mail-in ballots election",
+        "search: Hawaii state senator candidate questionnaire voter ID photo ID 2026 voter guide",
+        "https://www.civilbeat.org/2026/09/candidate-qa-us-house-district-2-brenton-awa/",
+        "https://civilbeat.org/2025/08/reducing-access-to-voting-is-not-the-way-to-deal-with-ballot-problems/",
+        "https://civilbeat.digitaldemocracy.org/bills/hi_20250sb2239",
+        "https://www.staradvertiser.com/2024/06/10/hawaii-news/senator-rising-in-lone-dissent/",
+        "https://civilbeat.org/2026/01/house-gop-caucus-wants-voters-to-pick-chief-election-officer/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brenton Awa\" Hawaii state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.civilbeat.org/2026/07/the-real-fight-for-hawai%CA%BBi-congressional-district-2-is-still-to-come/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brenton Awa\" Hawaii state senator campaign website issues abortion life reproductive rights; \"Brenton Awa\" Hawaii state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brenton Awa\" Hawaii state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 9 opened, 7 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brenton Awa\" Hawaii state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brenton Awa\" Hawaii state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

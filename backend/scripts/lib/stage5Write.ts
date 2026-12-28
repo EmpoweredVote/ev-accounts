@@ -18,13 +18,19 @@
  *   - `notInCsv` — blanks whose Stage 5 detail maps to no single codebook V6 reason: their outcome row is
  *     written, but the research.csv row is left for the runner to add by hand.
  *
+ *   - `rungCarriers` — for each seat, the bills and pages that carry its rung, for the dry run's rung-page check.
+ *
+ * With `opts.rungs` (stage5RungCheck.loadRungContext) a seat whose rung no longer agrees with the bills it cites is refused.
+ *
  * Rows carry `topic_key`; the CLI (topic-stage5-write.ts) resolves topic ids and writes in one transaction.
  * Pure.
  */
 import { stringify } from 'csv-stringify/sync';
 import type { BlankReason } from '../../src/lib/blankReasons.js';
 import { checkCode, type Stage5Code } from './stage5Code.js';
+import { isBareRoot } from './bareSource.js';
 import { bracketEditProblem, namesParty, pageText, passageOnPage, shownSha256, type QuoteCheck } from './stage5QuoteCheck.js';
+import { rungCarrier, rungProblem, type RungCarrier, type RungContext } from './stage5RungCheck.js';
 import type { SeasonTarget } from './seasonTarget.js';
 import type { Finding, PersonFindings } from './sourceStore.js';
 
@@ -64,6 +70,7 @@ export type BatchPlan = {
   researchCsv: string;
   refused: Refusal[];
   notInCsv: { politician_id: string; reason: string }[];
+  rungCarriers: ({ full_name: string; topic_key: string; value: number } & RungCarrier)[];
 };
 
 /** Stage 5 writes only to the draft season (Global Constraints). */
@@ -116,13 +123,15 @@ export function planBatch(
   codes: Stage5Code[],
   findingsByPerson: Map<string, PersonFindings>,
   checks: QuoteCheck[],
-  opts: { seasonId: string; names: Map<string, string> },
+  /** `bareAllowed`: `<politician_id> <topic_key>` of the one-page sites recorded in stance-source-baseline.json. */
+  opts: { seasonId: string; names: Map<string, string>; bareAllowed?: Set<string>; rungs?: RungContext },
 ): BatchPlan {
   const outcomes: OutcomeRow[] = [];
   const passages: PassageRow[] = [];
   const refused: Refusal[] = [];
   const notInCsv: { politician_id: string; reason: string }[] = [];
   const csvRows: { full_name: string; topic_key: string; value: number; reasoning: string; evidence_type: string; blank_reason: string; urls: string[] }[] = [];
+  const rungCarriers: BatchPlan['rungCarriers'] = [];
   const seen = new Set<string>();
 
   for (const code of codes) {
@@ -138,10 +147,18 @@ export function planBatch(
     if (problems.length) { refuse(problems.join('; ')); continue; }
     const name = opts.names.get(pid);
     if (!name) { refuse('not on the roster (no name for research.csv)'); continue; }
-    seen.add(key);
 
     const byId = new Map(pf.findings.map((f) => [f.id, f]));
     const cited = code.finding_ids.map((id) => byId.get(id)!);
+    // CI's check:stance-sources fails such a row on master (PRIMARY_SITE_NO_PATH), after the write; refuse it before.
+    if (code.outcome === 'seated' && cited.length > 0 && cited.every((f) => isBareRoot(f.url)) && !opts.bareAllowed?.has(key)) {
+      refuse(`every source is a bare home page (${[...new Set(cited.map((f) => f.url))].join(', ')}); cite the page or section that carries the words. `
+        + 'If the site has only one page, add the row to data/stance-source-baseline.json (PRIMARY_SITE_NO_PATH) through a PR first');
+      continue;
+    }
+    const rung = opts.rungs ? rungProblem(code, cited, opts.rungs) : null;
+    if (rung) { refuse(rung); continue; }
+    seen.add(key);
     const searches = pf.searches.filter((s) => s.topic_key === code.topic_key && s.season === code.season);
     const lastSearch = searches.map((s) => s.at).sort().at(-1);
     const researchedOn = day(lastSearch ?? code.coded_at);
@@ -193,6 +210,8 @@ export function planBatch(
 
     const citedUrls = [...new Set(cited.map((f) => f.url))];
     if (code.outcome === 'seated') {
+      const carrier = opts.rungs ? rungCarrier(code, cited, opts.rungs) : null;
+      if (carrier) rungCarriers.push({ full_name: name, topic_key: code.topic_key, value: code.value!, ...carrier });
       const record = cited.some((f) => f.kind === 'record' && !f.local_record);
       csvRows.push({ full_name: name, topic_key: code.topic_key, value: code.value!, reasoning: code.reasoning, evidence_type: record ? 'record' : 'statement', blank_reason: '', urls: citedUrls });
     } else {
@@ -213,7 +232,7 @@ export function planBatch(
     csvRows.map((r) => [r.full_name, r.topic_key, String(r.value), r.reasoning, r.evidence_type, r.blank_reason, ...urlCols.map((_, i) => r.urls[i] ?? '')]),
     { header: true, columns: ['full_name', 'topic_key', 'value', 'reasoning', 'evidence_type', 'blank_reason', ...urlCols] },
   );
-  return { outcomes, passages, researchCsv, refused, notInCsv };
+  return { outcomes, passages, researchCsv, refused, notInCsv, rungCarriers };
 }
 
 type Query = (sql: string, params?: unknown[]) => Promise<{ rows: any[] }>;

@@ -1,0 +1,233 @@
+{
+  "politician_id": "bab3379b-d64e-423b-b62e-4efa04cee750",
+  "findings": [
+    {
+      "id": "23497bdadca4fd4232255907702aa011d82a5d093d4f72d328c575bdc83cc7dd",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB320 Leyva",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB320 Leyva, 2018-01-29: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "e70e38dcfc3457d5bd2fc0dfe57d43261c9a3962dc10ae9187e40d1fb47b2eb9",
+      "kind": "own-words",
+      "url": "https://www.gaysonoma.com/2019/04/25/eqca-leads-delegation-of-lgbtq-elected-officials-activists-to-tijuana-to-meet-with-lgbtq-asylum-seekers/",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "passage": "I am inspired by the brave humanitarian leaders on both sides of the border who are helping to reunite families and protect the rights of asylum seekers fleeing homophobia, transphobia and racism.",
+      "note": "Said as California insurance commissioner, on a visit of a delegation to Tijuana to meet asylum seekers, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/705296c188e8061fe434338c8c9c69fe1fd1a66be00092009c143351cbe3df12",
+          "sha256": "705296c188e8061fe434338c8c9c69fe1fd1a66be00092009c143351cbe3df12"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Ricardo Lara\" asylum: returned only general asylum pages and an unrelated asylum-seeker profile; nothing on this person",
+        "search 2 \"Ricardo Lara\" Remain in Mexico / Migrant Protection Protocols: returned only general policy pages; nothing on this person",
+        "search 3 \"Ricardo Lara\" Title 42 border: returned only pages about other officials and the policy; nothing on this person",
+        "search 4 \"Ricardo Lara\" border bill asylum 2024: returned only federal border bill analyses; nothing on this person",
+        "search 5 \"Ricardo Lara\" immigration issues border: surfaced a 2017 news story about his state Senate bill on a border wall; the page returned 403 to curl, and the fetch tool gave only a summary, so no passage could be copied: blocked: https://capitalandmain.com/state-senator-ricardo-laras-bill-says-no-to-wall-in-california-0130",
+        "search 6 site:insurance.ca.gov asylum border: nothing on the subject from the department site (consumer alerts and code pages only)",
+        "official department site, press release index (https://www.insurance.ca.gov/0400-news/0100-press-releases/): index only, nothing on the subject",
+        "blocked: https://leginfo.legislature.ca.gov (bill text for the 2017 border wall bill refused by robots rules, via bill-text tool)",
+        "blocked: https://ballotpedia.org/Ricardo_Lara (page came back empty)",
+        "Wikipedia page for the person: not found at the address tried (404)",
+        "He holds statewide insurance regulator office, which does not touch asylum; no asylum or border material found anywhere"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:31:49.350Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ricardo Lara \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Insurance Commissioner Ricardo Lara statement January 6 2021 Capitol Trump election Biden (only a namesake, a NALEO president, surfaced; not used; no pages opened)",
+        "search: Ricardo Lara California 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Ricardo Lara \"2020 election\" interview OR debate",
+        "search: Insurance Commissioner Ricardo Lara statement Capitol attack January 6 2021 Trump election",
+        "search: Ricardo Lara insurance commissioner Trump stolen OR insurrection OR election tweet statement Biden"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ricardo Lara Insurance Commissioner California \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ricardo Lara\" California Commissioner of Insurance oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ricardo Lara\" California Commissioner of Insurance campaign website issues abortion life reproductive rights; \"Ricardo Lara\" California Commissioner of Insurance candidate questionnaire voter guide answers abortion exceptions weeks; \"Ricardo Lara\" California Commissioner of Insurance abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 18 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 22 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ricardo Lara\" California Commissioner of Insurance official campaign website issues priorities",
+        "search: \"Ricardo Lara\" California Commissioner of Insurance candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ricardo Lara\" California Commissioner of Insurance \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://vigarchive.sos.ca.gov/2022/general/candidates/insurance-commissioner-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2022/primary/candidates/insurance-commissioner-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2018/general/candidates/insurance-commissioner-candidate-statements.htm",
+        "https://nuhw.org/wp-content/uploads/2017/11/Ricardo-Lara-nuhw-2017-state-constitutional-offices.pdf",
+        "https://insurancenewsnet.com/oarticle/nov-2022-election-qa-with-ricardo-lara-candidate-for-california-insurance-commissioner-the-san-diego-union-tribune",
+        "https://calmatters.org/california-voter-guide-2022/insurance-commissioner/ricardo-lara/",
+        "https://consumerwatchdog.org/wp-content/uploads/2026/05/IC-Candidate-Responses_FINAL-V3.pdf",
+        "https://ballotpedia.org/Ricardo_Lara",
+        "https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release040-2024.cfm",
+        "https://www.insurance.ca.gov/0500-about-us/01-commissioner",
+        "https://www.insurance.ca.gov/0400-news/0102-alerts/2025/Letter-from-Insurance-Commissioner-Ricar.cfm",
+        "https://www.insurance.ca.gov/0400-news/0102-alerts/2025/upload/Insurance-Commissioner-Ricardo-Lara-2025-2026-letter-and-look-ahead-signed.pdf",
+        "https://www.insurance.ca.gov/01-consumers/180-climate-change/upload/Insurance-Commissioner-Ricardo-Lara-2025-2026-letter-and-look-ahead-ADA.pdf",
+        "https://www.insurance.ca.gov/01-consumers/180-climate-change/Sustainable-Insurance-Strategy-Updates.cfm?ref=ivn.us",
+        "https://insurancejournal.com/news/west/2021/10/21/638468.htm",
+        "https://www.insurance.ca.gov/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    }
+  ]
+}

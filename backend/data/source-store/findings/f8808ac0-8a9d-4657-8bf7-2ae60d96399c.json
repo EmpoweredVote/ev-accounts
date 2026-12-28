@@ -1,0 +1,243 @@
+{
+  "politician_id": "f8808ac0-8a9d-4657-8bf7-2ae60d96399c",
+  "findings": [
+    {
+      "id": "031c6ba3109156f7adf764cc99146130886ed4173e16174f4e3425da2b59baaf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "SB 320 Leyva Senate Third Reading By CARRILLO",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 320 Leyva Senate Third Reading By CARRILLO, 2018-08-29: yea (tally 52–25); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d386c5ce540eb766f01cbfa8753348c945a7e98a87203b8f839df464fb98c63",
+      "kind": "own-words",
+      "url": "https://www.cde.ca.gov/nr/ne/yr22/yr22rel34.asp",
+      "date": "2022-06-20",
+      "date_precision": "day",
+      "passage": "“At a time where we see constitutional rights being undermined at a federal level, and with the fall of Roe v. Wade now imminent, we, as Californians, must secure these rights for our state, leading the way and setting an example for the nation,” Thurmond said.",
+      "note": "Release of the office of the State Superintendent, announcing support of Senate Constitutional Amendment 10, \"which would protect the right to abortion and contraception in California\". The release names no point in pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "old source pages, read again (abortion step 12)",
+        "fetched_at": "2026-12-24T16:23:16Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9d74cc6f2cf0ea5c68ef625abedbd4cf266626b17a9318e4b30b806757e2223",
+          "sha256": "e9d74cc6f2cf0ea5c68ef625abedbd4cf266626b17a9318e4b30b806757e2223"
+        }
+      }
+    },
+    {
+      "id": "e82bbb11981439615ae70d45d668aaca741e4fd2ea35720f7f0e6c2333113a10",
+      "kind": "own-words",
+      "url": "https://www.capradio.org/216462",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "And in that way, I can work with the members of Congress to ultimately come up with a way to abolish ICE [and] replace it with a program that’s reasonable for protecting our borders and for promoting immigration.",
+      "note": "Interview during governor campaign on immigration policy and protecting borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c76ad3c6b82ffb2857a2a2dbef1784d728454ff7a850b433454d61b3ca9c593f",
+          "sha256": "c76ad3c6b82ffb2857a2a2dbef1784d728454ff7a850b433454d61b3ca9c593f"
+        }
+      }
+    },
+    {
+      "id": "3570cf387a53bf3c216eac6e439a054ed847c8fbf52f03ddcff40eaeac8f587f",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/tony-thurmond-makes-his-case-for-governor-of-california-political-breakdown-zi6asl/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yes. We have to have immigration enforcement and we can keep our borders safe and we can create a pathway to citizenship.",
+      "note": "PBS Political Breakdown interview, governor campaign, on immigration and borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a8d65f8350e792be0fb528bca430378b700b7ef30b7e668bf8e149f21b82106f",
+          "sha256": "a8d65f8350e792be0fb528bca430378b700b7ef30b7e668bf8e149f21b82106f"
+        }
+      }
+    },
+    {
+      "id": "e1314683fd82747dc5310a0fcc0db7c18a577e31bb0d2ce1cd5d6dad229a9a2e",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kearth101/news/beer-with-a-candidate-tony-thurmond",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "build out a function for supporting border control.",
+      "note": "Radio interview quote on replacing ICE with a border control function",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c493426a93bebfc6fe11d01b4cd73697f1e4ff4e1c9d05b2410f082ff320ac2b",
+          "sha256": "c493426a93bebfc6fe11d01b4cd73697f1e4ff4e1c9d05b2410f082ff320ac2b"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tony Thurmond \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tony Thurmond statement January 6 Capitol attack Trump election (no relevant results; no pages opened)",
+        "search: Tony Thurmond California 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Tony Thurmond \"2020 election\" interview OR debate",
+        "search: Tony Thurmond statement January 6 2021 Capitol insurrection superintendent Trump election",
+        "search: Tony Thurmond Biden won 2020 Trump election lies democracy superintendent statement Nov 2020"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tony Thurmond Superintendent of Public Instruction California \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tony Thurmond\" California Superintendent of Public Instruction asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tony Thurmond\" California Superintendent of Public Instruction oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Tony Thurmond\" California Superintendent of Public Instruction abortion position ban weeks exceptions candidate questionnaire: finished; 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 13 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tony Thurmond\" California Superintendent of Public Instruction official campaign website issues priorities",
+        "search: \"Tony Thurmond\" California Superintendent of Public Instruction candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Tony Thurmond\" California Superintendent of Public Instruction \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://tonythurmond.com",
+        "https://vigarchive.sos.ca.gov/2022/general/candidates/superintendent-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2018/general/candidates/superintendent-candidate-statements.htm",
+        "https://keyt.com/news/california/2026/05/15/from-educator-to-governor-candidate-tony-thurmond-outlines-vision-for-california/",
+        "https://www.cbsnews.com/sanfrancisco/news/california-school-superintendent-tony-thurmond-2026-run-for-governor/?ftag=CNM-00-10aab4i",
+        "https://calmatters.org/california-voter-guide-2022/superintendent-of-public-instruction/tony-thurmond/",
+        "https://ballotpedia.org/Tony_Thurmond",
+        "https://www.cft.org/california-teacher/qa-get-know-tony-thurmond",
+        "https://www.cde.ca.gov/",
+        "https://tonythurmond.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    }
+  ]
+}

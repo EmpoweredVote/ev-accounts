@@ -1,0 +1,190 @@
+{
+  "politician_id": "ce2be866-a3aa-493b-8475-4a051bcc2461",
+  "findings": [
+    {
+      "id": "3d819085d07161d3f477ea5220d3247daef7cd5a783e4db2cafead0ba1dbd28d",
+      "kind": "own-words",
+      "url": "https://alextimes.com/2021/04/candidate-profile-sarah-bagley-2021/",
+      "date": "2021-04",
+      "date_precision": "month",
+      "passage": "For me, it felt like an area in which we could do better and that regular people like myself and the other volunteer members of Moms could make an impact and could reduce the presence of guns in our society,",
+      "note": "Newspaper profile, as a candidate for city council, on speaking to the council the year before in favor of a ban on guns on city property.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:40Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31e8e7051643dc4525d534e1ee1c57719102edca14b5a8bfe3e96dc553b6d106",
+          "sha256": "31e8e7051643dc4525d534e1ee1c57719102edca14b5a8bfe3e96dc553b6d106"
+        }
+      }
+    },
+    {
+      "id": "55ae4150c73f4ec59ded3c79789aa07b34603b88b964be6276335e66255bb12d",
+      "kind": "record",
+      "url": "https://alextimes.com/2021/04/candidate-profile-sarah-bagley-2021/",
+      "date": "2021-04",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Spoke to the Alexandria City Council in 2020, as a volunteer, for a ban on guns on city property",
+      "local_record": true,
+      "note": "The same profile. The page says: Last year, Bagley spoke before Alexandria’s City Council, encouraging them to pass the ban on guns on city property, which City Council ultimately ended up adopting.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:40Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a83499cabca28f67e27bd3967d4137d951efa3bdcda8fd162d9941ff1208f624",
+      "kind": "own-words",
+      "url": "https://actheogony.com/7940/news/election-2024-city-council/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "The three main tenets of my campaign and first term have been gun violence prevention, the environment and housing. Your generation has been and will be most impacted by those things — You have grown up doing school shooter drills and you go to school through metal detectors. I have been advocating for years at the local, state and federal levels to reduce gun violence in our communities, and I think that’s an issue that young people are fed up with.",
+      "note": "Student newspaper interview, as a city council member running again.",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:24Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8ebc84d2a656b6ebffbc8beb948e052db08a4e6d1012a2ffcca31a29b2adfa1d",
+          "sha256": "8ebc84d2a656b6ebffbc8beb948e052db08a4e6d1012a2ffcca31a29b2adfa1d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Alexandria Virginia city council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" mayor Gaskins"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sarah Bagley\" Alexandria Virginia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sarah Bagley\" Alexandria Virginia guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sarah Bagley\" Alexandria Council Member Virginia campaign website issues abortion life reproductive rights; \"Sarah Bagley\" Alexandria Council Member Virginia candidate questionnaire voter guide answers abortion exceptions weeks; \"Sarah Bagley\" Alexandria Council Member Virginia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sarah Bagley Council Member City of Alexandria Virginia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 2 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:59:28.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sarah Bagley\" Alexandria Virginia oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page: none found, or the site refused; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 0,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sarah Bagley\" Alexandria Virginia candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83385/race/22319/election/1227 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

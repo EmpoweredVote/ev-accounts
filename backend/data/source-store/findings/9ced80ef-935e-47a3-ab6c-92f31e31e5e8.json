@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:15:00.640Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1043a33ad34fa4984f298531413375caaf08e9aa269753ae86fd768e7354131a",
+          "sha256": "1043a33ad34fa4984f298531413375caaf08e9aa269753ae86fd768e7354131a"
+        }
       }
     },
     {
@@ -327,6 +331,380 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "68fc7d3be8ccfde0f72b9129817df2e13964cd7d793ea98484e206efc7180a5c",
+      "kind": "own-words",
+      "url": "https://freestonecountytimesonline.com/?p=74510",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "passage": "That’s why I support Governor Abbott’s call for 100% operational control of the Texas border — and I believe with President Trump back in office and Texas leading the charge, that goal is within reach.",
+      "note": "In her weekly column in the Freestone County Times, signed by her, she backs the governor's goal of full operational control of the Texas border. It says nothing about asylum terms; it is about enforcement.",
+      "subjects": [
+        "border enforcement",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.291Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/de34f03c962fadb27258bcead6e62ddbfc49db50ac1801db98a30c0a145f0415",
+          "sha256": "de34f03c962fadb27258bcead6e62ddbfc49db50ac1801db98a30c0a145f0415"
+        }
+      }
+    },
+    {
+      "id": "7dd6cad3c64530858de912503108ee51fb5abdea69c8af434f9d77254544cde8",
+      "kind": "own-words",
+      "url": "https://freestonecountytimesonline.com/?p=74510",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "passage": "As a member of the Appropriations Committee, I helped allocate an additional $6.5 billion to secure the border. That includes $1 billion for repairs to the border wall, funding to hire additional DPS troopers, long-term support for surveillance systems, and grants for anti-gang operations.",
+      "note": "In her signed weekly column she describes her budget role in funding border wall repairs, state troopers, surveillance and anti-gang grants. Nothing on asylum terms.",
+      "subjects": [
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.291Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/de34f03c962fadb27258bcead6e62ddbfc49db50ac1801db98a30c0a145f0415",
+          "sha256": "de34f03c962fadb27258bcead6e62ddbfc49db50ac1801db98a30c0a145f0415"
+        }
+      }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "8fbaeec610d5083377ba0b39b633f36a72c0bd3388ef513bb43512b712537821",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "0d440a441ec23d6f2f1dae05f58162683bc76027d690cdb9faba1cba0b86a8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB3058",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3058-2023",
+      "act": "yea",
+      "motion": "concur in Senate amendments, Record 2177 (final vote)",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, concur in Senate amendments, Record 2177 (final vote), 2023-05-26: yea (tally 128–12); census gate: near-unanimous.",
+      "subjects": [
+        "exception clarification: ectopic and PPROM treatment"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5cd93a6fbbd82d215d32dfce1424a10580d25d59b475ad2855085393ea6db85a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-31-2025 (LegiScan sponsor list): Relating to exceptions to otherwise prohibited abortions based on a physician's reasonable medical judgment..",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70a03b974fc33a5b09a6b34efa2334a94f9bf0296d3e8c3adf4d1ce3bd1b2443",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#206",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#206, 2023-04-14: yea (tally 141–1); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "610875e712148691fb29af21b0df6af0b132b7557bbfb7f02492e90b5d5741ab",
+      "kind": "own-words",
+      "url": "https://www.angeliaorr.com/post/the-fight-for-our-kids-isn-t-over",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "As a Christian, mother, and conservative, I believe parents should have the final say in what their kids are exposed to. That’s just common sense. But right now, in taxpayer-funded public libraries across Texas, sexually explicit books are being placed in the children’s section—often without parents ever knowing. This session, I co-authored House Bill 3225, a straightforward bill that would’ve required municipal libraries to move explicit materials out of children’s sections and prevent kids from checking out those books without a parent’s permission. It’s not a book ban—it’s about restoring parental rights and protecting kids.",
+      "note": "Post on Orr's own campaign site, as a state representative, about a bill on public library children's sections and parental permission.",
+      "subjects": [
+        "public library books",
+        "parental permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:27.674Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b72ce021ca6e1867484fc8be4c162877d580f28688e76e8d59fa78d93963c2b",
+      "kind": "own-words",
+      "url": "https://www.angeliaorr.com/post/the-fight-for-our-kids-isn-t-over",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "We passed SB 13 to give parents access to school library catalogs and establish local Library Advisory Councils.",
+      "note": "Post on Orr's own campaign site, as a state representative, about SB 13 on school library catalogs.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:27.674Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8ecf975f67f732e96909c2272d4c10dec84b98e28de7b9949517b6c34c7dca2",
+      "kind": "own-words",
+      "url": "https://www.angeliaorr.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a Christian, mother, and conservative, Angelia Orr believes parents must have the final say in what their kids are exposed to. She has passed strong laws that: Give parents full access to school library catalogs and establish local advisory councils to oversee content.",
+      "note": "Priorities page of Orr's campaign site, Texas House, on parents' say over school library content.",
+      "subjects": [
+        "school library books",
+        "parental rights"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:19:49.581Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -392,6 +770,96 @@
       "found": 0,
       "at": "2026-10-30T23:52:02.387Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "border wall",
+        "agents or troops",
+        "state border enforcement",
+        "federal reimbursement for border costs"
+      ],
+      "places": [
+        "On the Record (0 meetings, none linked or found by name)",
+        "search 1 (name + asylum): nothing about this person; results were other people and general asylum pages",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person",
+        "search 5 (name + immigration issues border): found her weekly column in the Freestone County Times (fetched and read) and a second column link on Rosebud News",
+        "search 6 (official site search on house.texas.gov for asylum border): no official page about the subject returned; only third-party bill trackers",
+        "blocked: https://www.rosebudnews.net/node/205603 (page returned Not Found when fetched)",
+        "blocked: https://app.legiplex.com/profile/angelia-orr-123/tx/legislatures/2023/88-3/legislation (web firewall refused the fetch)",
+        "blocked: https://ballotpedia.org/Angelia_Orr (fetch returned empty)",
+        "Texas Legislature bill text store: TX-HB-109-2023 is ambiguous across sessions and was not confirmed as hers, so not saved",
+        "Office check: she won the March 3, 2026 primary outright for Texas House District 13 and is on the November 2026 ballot (Branch, ATPE, Texas Tribune result pages; not fetched)",
+        "her own column page read: https://freestonecountytimesonline.com/?p=74510"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:36:42.291Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Angelia Orr\" Texas state representative campaign website issues abortion life reproductive rights; \"Angelia Orr\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Angelia Orr\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Angelia Orr Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:37:01.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angelia Orr\" Texas state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Angelia Orr\" Texas state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60263/race/15113/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60263/race/15113/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60263/race/23622/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60263/race/15113/election/943 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

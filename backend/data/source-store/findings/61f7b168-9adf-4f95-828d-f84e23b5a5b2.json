@@ -1,0 +1,50 @@
+{
+  "politician_id": "61f7b168-9adf-4f95-828d-f84e23b5a5b2",
+  "findings": [
+    {
+      "id": "672d036e985da53a05ecc7185ad476418a3ebf5163602e24137f60d997dba6a8",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2024/10/bhusd-board-candidates-weigh-in-on-key-issues/",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "“Whether I’m going to ban a book or not – if it’s topics that are adult, that cross the line into pornography, that cross the line into topics that have no educational value … to me, if you have a book that gets into graphical sexual content, then why would anyone support that book being in a kids’ library?",
+      "note": "Candidate (now a member), on book bans and school libraries. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:19:30.463Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/bh-2024.txt",
+          "sha256": "a6b70c56b19064954db8b6042ebe07644076a3fb50e572c0fb5e857251d2ac15"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://beverlypress.com/2024/10/bhusd-board-candidates-weigh-in-on-key-issues/",
+        "search: Beverly Hills Unified school board candidates 2024 banning books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:22:10.000Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

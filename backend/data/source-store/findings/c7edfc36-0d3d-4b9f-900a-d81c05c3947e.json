@@ -1,0 +1,178 @@
+{
+  "politician_id": "c7edfc36-0d3d-4b9f-900a-d81c05c3947e",
+  "findings": [
+    {
+      "id": "43f6efa8ef8ccffe006986df3f367db0f884ef196a089b40344f57b7a3fcef74",
+      "kind": "record",
+      "url": "https://mansfieldtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1298,plainText=false)",
+      "date": "2025-05-27",
+      "date_precision": "day",
+      "passage": "Modification of a Specific Use Permit for Gas Well Drilling and Production",
+      "act": "yea",
+      "motion": "Mansfield gas drilling permits: changes to existing gas drilling permits, 2025-05-27",
+      "local_record": true,
+      "note": "Mansfield City Council, 2025-05-27: yea (7-0 on each approval shown). A vote on single permits, not on the city's drilling rules.",
+      "subjects": [
+        "single gas drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6a7613612314e6cbb9209da5a50ca6a2702bb9c969e0c1663273f34847983fbe",
+          "sha256": "6a7613612314e6cbb9209da5a50ca6a2702bb9c969e0c1663273f34847983fbe"
+        }
+      }
+    },
+    {
+      "id": "8480e9e2eeb4f0a8833dc467b3b8ea404bcfb219c252437c1f626301e0d2b5a1",
+      "kind": "record",
+      "url": "https://mansfieldtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=387,plainText=false)",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "passage": "Specific Use Permit (SUP) for Gas Well Drilling and Production",
+      "act": "nay",
+      "motion": "Mansfield gas drilling permits: SUP#22-003, gas well drilling at 500 Mouser Way",
+      "local_record": true,
+      "note": "Mansfield City Council, 2022-08-22: nay (6-1). A vote on single permits, not on the city's drilling rules.",
+      "subjects": [
+        "single gas drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dd79fa6bf414e5d64bd4f959ff9e034f4714c72b83d267d76407dbf5f7166839",
+          "sha256": "dd79fa6bf414e5d64bd4f959ff9e034f4714c72b83d267d76407dbf5f7166839"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Mansfield, Texas city council mayor \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tamera Bounds\" Mansfield Texas asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tamera Bounds\" Mansfield Texas guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 11 pages listed, 6 opened and read, 5 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tamera Bounds\" Mansfield Council Member Place 2 Texas campaign website issues abortion life reproductive rights; \"Tamera Bounds\" Mansfield Council Member Place 2 Texas candidate questionnaire voter guide answers abortion exceptions weeks; \"Tamera Bounds\" Mansfield Council Member Place 2 Texas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tamera Bounds Council Member City of Mansfield Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:56:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tamera Bounds\" Mansfield Texas oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://webarchive.library.unt.edu/dentonfracking/20141022165627/http://mansfieldgaswellawareness.weebly.com/a-point-of-view.html",
+        "blocked: https://webarchive.library.unt.edu/dentonfracking/20141205234932/http://mansfieldgaswellawareness.weebly.com/inside-mansfield.html"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tamera Bounds\" Mansfield Texas candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/87299/race/22856/election/1272 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

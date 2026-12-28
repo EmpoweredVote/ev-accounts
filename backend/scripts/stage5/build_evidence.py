@@ -81,6 +81,7 @@ def text_of(url):
     f = f'{B}/pages/{hashlib.sha1(url.encode()).hexdigest()}.txt'
     if not os.path.exists(f):
         if not FETCH: return None
+        if is_barred(url): return None  # a page a person saved is read from pages/, never fetched
         if is_iga(url): return iga_text(url, f'{B}/pages')
         if is_congress(url): return congress_text(url, f'{B}/pages')
         time.sleep(1)
@@ -154,7 +155,8 @@ def roll_lines(pid, fs):
 norm = lambda s: re.sub(r'\s+', ' ', s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace('–', '-').replace('—', '-')).strip().lower()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _party.py sits beside this file
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
-from _window import verifiable_window  # a passage the verifier itself accepts (window-check.ts)
+from _window import menu_like, verifiable_window  # a passage the verifier itself accepts; the website-menu test (window-check.ts)
+from _barred import is_barred  # a site that bars our tools: never requested
 from _iga import is_iga, iga_text  # iga.in.gov through the official API, never the browser UA
 from _congress import is_congress, congress_text  # congress.gov through api.congress.gov, never the browser UA
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)
@@ -167,8 +169,18 @@ def window(t, i, j, n=30):
         for a in dict.fromkeys(starts):
             if a > pos or a + size < end: continue
             x = ' '.join(w[a:a + size])
-            if len(x.split()) >= 25 and not names_party(x): return x
+            if len(x.split()) >= 25 and not names_party(x) and '\ufffd' not in x: return x
     return None
+def name_window(t, nt, sur):
+    """(passage, is a menu): around the first place the page prints the surname in real text. The first place of all is
+    usually the page title and the site's menu (DE-256: 1,011 draft passages); a menu is returned only when no real text
+    names the person. It still ties the page to them for the verifier, and accumulateEvidence never publishes it."""
+    menu = None; i = nt.find(sur.lower())
+    while i >= 0:
+        x = window(t, i, i + len(sur))
+        if x and not menu_like(x): return x, False
+        menu = menu or x; i = nt.find(sur.lower(), i + len(sur))
+    return menu, bool(menu)
 def _cites(num, u):
     # Federal: the old substring test. State: the bill number must stand alone in the URL ("Bill=SB1", "/SB00001F.htm"),
     # so SB 1 is not taken as cited by a URL for SB 14.
@@ -177,7 +189,7 @@ def _cites(num, u):
 INST = re.compile(r'\b(Senate Bill|House Bill|H\.?\s?R\.?|S\.|SB|HB|H\.R\.|SJR|HJR)\s?(\d{1,5})\b', re.I)
 if STATE == 'NC':  # NC prints bills as "S 921" / "H 958" (nc-01)
     INST = re.compile(r'\b(Senate Bill|House Bill|S\.|SB|HB|SJR|HJR|S|H)\s?(\d{1,5})\b')
-ev = []; out = []; miss = []; edits = []
+ev = []; out = []; miss = []; edits = []; menus = []
 REPL = set(json.load(open(f'{B}/blank-replaces-chair.json'))) if os.path.exists(f'{B}/blank-replaces-chair.json') else set()
 REQ = json.load(open(f'{B}/blank-required-urls.json')) if os.path.exists(f'{B}/blank-required-urls.json') else {}
 OVR = json.load(open(f'{B}/overrides.json')) if os.path.exists(f'{B}/overrides.json') else {}
@@ -215,13 +227,16 @@ for r in rows:
             snip = verifiable_window(None, r['full_name'], text=t)
             if not snip:
                 nt = norm(t); i = nt.find(norm(r['full_name']))
-                if i < 0: i = nt.find(sur.lower())
                 snip = window(t, i, i + len(sur)) if i >= 0 else None
+                if not snip or menu_like(snip): snip = name_window(t, nt, sur)[0] or snip
             if not snip: miss.append((r['full_name'], u, 'blank fallback: no name window')); continue
             k += 1; r[f'source_url_{k}'] = u; idx += 1
             ev.append({'full_name': r['full_name'], 'topic_key': r['topic_key'], 'source_url': u, 'snippet': snip, 'snippet_index': idx})
         out.append(r); continue
     fs = json.load(open(f'{FIND}/{pid}.json'))['findings'] if pid and os.path.exists(f'{FIND}/{pid}.json') else []
+    # This topic's findings only (a finding with no topic_keys is kept). Without it, roll_lines cited each House member's
+    # voting-rights roll calls on their 2020-election row: 173 rows of federal-01 (2026-12-22).
+    fs = [f for f in fs if not f.get('topic_keys') or r['topic_key'] in f['topic_keys']]
     sur = _surname(ro.get(pid, {}).get('full_name') or r['full_name'])
     # Split a quote that holds an ellipsis into its exact parts ("a ... b" -> "a" ... "b"); log each change.
     def _split(m):
@@ -289,14 +304,17 @@ for r in rows:
         for q in anchors:
             i = nt.find(q[:100])
             if i >= 0: got.append(window(t, i, i + len(q)))
-        i = nt.find(sur.lower())
-        if i >= 0: got.append(window(t, i, i + len(sur)))
+        nw, is_menu = name_window(t, nt, sur)
+        if nw: got.append(nw)
+        if is_menu: menus.append((r['full_name'], u))
         for m in INST.finditer(r['reasoning']):
             num = m.group(2)
             # Utah prints "H.B. 89" / "S.B. 50" (ut-01, 2026-11-15): [HS]\.\s?B\. first, or "S." would take the S and stop.
             # Mississippi prints "HOUSE BILL NO. 1502" (ms-01, 2026-11-18): an optional "No." between the kind and the number.
+            # Texas PDFs print "H.B.ANo.A1515", an "A" for each space (abortion tx-01, 2026-12-24): [\sA].
             # Maryland's bill page heads itself "Legislation - HB0083" (md-01, 2026-11-18): zero padding before the number.
-            for mm in re.finditer(r'\b([HS]\.\s?B\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill)\s?(?:No\.?\s?)?0*' + num + r'\b', t, re.I):
+            # Ohio's page heads itself "House Joint Resolution 5" (abortion oh-01, 2026-12-24).
+            for mm in re.finditer(r'\b([HS]\.\s?B\.|[HS]\.\s?J\.\s?R\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill|(?:Senate|House) Joint Resolution)[\sA]?(?:No\.?[\sA]?)?0*' + num + r'\b', t, re.I):
                 got.append(window(t, mm.start(), mm.end())); break
         got = [x for x in got if x]
         if not got: miss.append((r['full_name'], u, 'no anchor')); continue
@@ -327,4 +345,14 @@ for r in out:
             if len(sur) >= 4 and sur in host.replace('-', '') and 'ballotpedia' not in host: own.append({'url': u, 'source_kind': 'own-site'})
 json.dump({'sources': own}, open(f'{B}/sources.json', 'w'), indent=1)
 print('own-site urls', len(own))
+if menus:
+    print(len(menus), 'page(s) where only a menu names the person: that passage is never published. Check the quote verifies, or approve with --hand-quote:')
+    for n, u in menus: print('  ', n, u)
 print('edits', len(edits), 'rows', len(out), 'snippets', len(ev), 'missing', len(miss))
+# The cited pages go to the shared store of saved pages with their address (saved_pages.py); they are sent with its next save or sync.
+import saved_pages  # noqa: E402
+_pid = {v: k for k, v in bname.items()}; _cited = {}
+for x in ev:
+    p = f"{B}/pages/{hashlib.sha1(x['source_url'].encode()).hexdigest()}.txt"
+    if os.path.exists(p): _cited.setdefault((p, x['source_url']), (set(), set())); _cited[p, x['source_url']][0].add(_pid.get(x['full_name'], '')); _cited[p, x['source_url']][1].add(x['topic_key'])
+for (p, u), (who, topics) in _cited.items(): saved_pages.keep([(p, u, who)], topics, 'the text of a cited page (or of its archive.org copy), read by build_evidence.py')

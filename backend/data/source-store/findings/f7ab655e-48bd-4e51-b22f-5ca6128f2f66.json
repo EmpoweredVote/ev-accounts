@@ -24,7 +24,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T22:20:13.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe",
+          "sha256": "a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe"
+        }
       }
     },
     {
@@ -44,7 +48,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:56:27.135Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe",
+          "sha256": "a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe"
+        }
       }
     },
     {
@@ -67,7 +75,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T22:20:13.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe",
+          "sha256": "a3dd03f4c254690a67fcfcabe5ed6728704fe12ead3114207f89b56376fc3ffe"
+        }
       }
     },
     {
@@ -89,7 +101,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T22:20:13.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8e559ef3a6ef553bb27b4f215a89fd0991083841a6340399e853365207511dc8",
+          "sha256": "8e559ef3a6ef553bb27b4f215a89fd0991083841a6340399e853365207511dc8"
+        }
       }
     },
     {
@@ -156,7 +172,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T22:20:13.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6b27a9492e09403994cc0404c36e98471a0c99bc58b8e05d1dca5a00ec54a3a5",
+          "sha256": "6b27a9492e09403994cc0404c36e98471a0c99bc58b8e05d1dca5a00ec54a3a5"
+        }
       }
     }
   ],
@@ -236,6 +256,21 @@
       "found": 0,
       "at": "2026-10-31T20:38:53.382Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 9 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

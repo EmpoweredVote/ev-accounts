@@ -1,0 +1,168 @@
+{
+  "politician_id": "8cc1c412-fe14-4bc6-b1e2-02d95997fd47",
+  "findings": [
+    {
+      "id": "ee85341bac6de46873350cd3ed232c2bed3c3255c3d311ac68917d87a4ebeb69",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-03-10%20Annotated%20Agenda%20-%20Council.pdf",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "CA-BERKELEY-RES-72156-2026",
+      "act": "sponsor",
+      "local_record": true,
+      "note": "City resolution to the federal government against new oil and gas leasing on about 1.6 million acres of public land in California, and for an end to new lease sales on California public lands. Added as co-sponsor at the meeting. Adopted on the consent calendar, so only the authors and sponsors have a record. The full resolution was not read, only the agenda text.",
+      "subjects": [
+        "new oil and gas leasing on public land in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "660dbf57016ff3d1ee48865f3f660f17451e0f737d66b1d2b5133a027693f900",
+      "kind": "own-words",
+      "url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-03-10%20Annotated%20Agenda%20-%20Council.pdf",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "passage": "urging withdrawal of the Draft Supplemental Environmental Impact Statements and cessation of all new oil and gas lease sales on California public lands",
+      "note": "Co-sponsor of a city council resolution, CA-BERKELEY-RES-72156-2026. A resolution that states a position is its sponsors' own words (ruling LR5).",
+      "subjects": [
+        "new oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head), from the stored resolution text",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f82a9e0566269449f1ce5b23a675ce5e9648c6cfdeb91a892e4ee00338a9eb42",
+          "sha256": "f82a9e0566269449f1ce5b23a675ce5e9648c6cfdeb91a892e4ee00338a9eb42"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Berkeley California city council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" resolution mayor",
+        "search: Berkeley city council SAVE America Act oppose letter Ishii OR Tregub OR Bartlett OR Kesarwani voter ID"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shoshana O'Keefe\" Berkeley California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shoshana O'Keefe\" Berkeley California guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shoshana O'Keefe\" Berkeley Council Member California campaign website issues abortion life reproductive rights; \"Shoshana O'Keefe\" Berkeley Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Shoshana O'Keefe\" Berkeley Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Shoshana O'Keefe Council Member City of Berkeley California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 1 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:45:56.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 10 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shoshana O'Keefe\" Berkeley California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shoshana O'Keefe\" Berkeley California candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

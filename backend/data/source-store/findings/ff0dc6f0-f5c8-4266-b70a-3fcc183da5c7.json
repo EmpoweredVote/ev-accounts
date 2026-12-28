@@ -1,0 +1,225 @@
+{
+  "politician_id": "ff0dc6f0-f5c8-4266-b70a-3fcc183da5c7",
+  "findings": [
+    {
+      "id": "fe2887b146712924cacbee51da8d6a104ccb21c9fc0ff435de9eb08509637a1d",
+      "kind": "own-words",
+      "url": "https://www.maiforus.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reproductive freedom is non-negotiable. I will fight to codify abortion rights into federal law and oppose any national ban or restrictions on contraception.",
+      "note": "Text of her congressional campaign platform page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133",
+          "sha256": "8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133"
+        }
+      }
+    },
+    {
+      "id": "4711caf97d780426e12c6b2bbc34a3329044eab6924f9a8e7ec568051b5cd574",
+      "kind": "own-words",
+      "url": "https://www.maiforus.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need federal protections that guarantee the right to choose for everyone, no matter what state they live in.",
+      "note": "Text of her congressional campaign platform page, under Reproductive Freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133",
+          "sha256": "8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133"
+        }
+      }
+    },
+    {
+      "id": "947ee37aedb8f53ef5adad81f88f7d64ac1949ce602169cc6b2ecbbedba7134d",
+      "kind": "own-words",
+      "url": "https://www.maiforus.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The SAVE Act would disenfranchise millions of women who changed their names through marriage or divorce.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own campaign page of the 2026 race for the U.S. House. The next words are \"I will vote against it.\" The SAVE Act is a federal bill to require proof of citizenship to register to vote.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133",
+          "sha256": "8c7d4054df98e57a4014f70fd4636d6d0c05fa48379b54284540d2746a27d133"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Sacramento city council mayor McCarty \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mai Vang\" Sacramento California asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mai Vang\" Sacramento California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mai Vang\" Sacramento Council Member California campaign website issues abortion life reproductive rights; \"Mai Vang\" Sacramento Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Mai Vang\" Sacramento Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 29 pages listed, 25 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mai Vang Council Member City of Sacramento California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:53:41.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 33 pages listed, 29 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 33 pages listed, 29 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 33 pages listed, 29 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mai Vang\" Sacramento California oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mai Vang\" Sacramento California candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/90208/race/25568/election/1385 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

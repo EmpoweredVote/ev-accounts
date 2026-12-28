@@ -1,0 +1,50 @@
+{
+  "id": "AZ-SB-1218-2026",
+  "scope": "state:az",
+  "title": "Abortion; repeals",
+  "urls": [
+    "https://apps.azleg.gov/BillStatus/BillOverview/84403",
+    "https://www.azleg.gov/legtext/57leg/2r/bills/sb1218p.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "REFERENCE TITLE: abortion; repeals State of Arizona Senate Fifty-seventh Legislature Second Regular Session 2026 SB 1218 Introduced by Senators Ortiz: Gonzales, Sears AN ACT repealing sections 1-219, 13-3603.01, 13-3603.02, 13-3605, 15-115, 15-115.01 and 15-1630, Arizona Revised Statutes; amending section 15-1637, Arizona Revised Statutes; repealing section 20-121, Arizona Revised Statutes; amending sections 32-1401, 32-1408, 32-1451.04, 32-1601, 32-1606, 32-1607, 32-1807, 32-1854, 32-1901, 32-2501, 32-2508, 32-2531, 32-2532 and 32-3217, Arizona Revised Statutes; repealing sections 32-3246 and 35-196.02, Arizona Revised Statutes; amending sections 35-196.04, 35-196.05, 36-301, 36-402, 36-404 [...] capacity and termination of specific services, procedures, practices or facilities. D. The director may rescind, in whole or in part, sanctions imposed pursuant to this section on correction of the violation or violations for which the sanctions were imposed. END_STATUTE Sec. 25. Repeal A. Title 36, chapter 4, article 10, Arizona Revised Statutes, is repealed. B. Title 36, chapter 20, Arizona Revised Statutes, is repealed. Sec. 26. Heading change The chapter heading of title 36, chapter 23, Arizona Revised Statutes, is changed from \"Protection of Fetus or Embryo\" to \"Embryos\". Sec. 27. Repeal Title 36, chapter 23, articles 1 and 3, Arizona Revised Statutes, are repealed. Sec. 28. Section 36-2907, Arizona Revised Statutes, is amended to read: START_STATUTE36-2907. Covered health and medical services; modifications; related delivery of service requirements; rules; definitions A. Subject to the limits and exclusions specified in this section, contractors shall provide the following medically necessary health and medical services: 1. Inpatient hospital services that are ordinarily furnished by a hospital to care for and treat inpatients and that are provided under the direction of a physician or a primary care practitioner. For the purposes of this section, inpatient hospital services exclude services in an institution for tuberculosis or mental diseases unless authorized under an approved section 1115 waiver. 2. Outpatient health services that are ordinarily provided in hospital",
+  "sponsors": [
+    {
+      "name": "Analise Ortiz",
+      "politician_id": "bb540c4b-e5d2-40b9-bdaf-e41a721572f8",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Sally Gonzales",
+      "politician_id": "82f31f9c-754b-4417-bc21-af295b2b4d2b",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Kiana Sears",
+      "politician_id": "fef8eb85-8360-418d-8239-ccf3a823608b",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T15:57:14.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1218-2026/AZ-SB-1218-2026.introduced.txt",
+      "sha256": "f663c2de22de13a2c3ffc50794a2c810db98c1aca12e8532da69ad363dcc7e14"
+    }
+  }
+}

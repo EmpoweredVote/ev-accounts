@@ -1,0 +1,56 @@
+{
+  "politician_id": "ff597603-de64-5469-86ce-49c2cecf632f",
+  "findings": [
+    {
+      "id": "e76072b683c1b97fb6f75c67bc158ce93d590dfae2fb4d17d3c0c597b7e5ce0b",
+      "kind": "own-words",
+      "url": "https://www.click2houston.com/news/local/2024/08/20/debate-over-gender-fluidity-book-ban-takes-center-stage-at-katy-isd-meeting",
+      "date": "2024-08-20",
+      "date_precision": "day",
+      "passage": "“There isn’t a label or like a tag for gender fluidity that will be on those books. So each of these books, so material in elementary, junior high, or those have to be challenged then at that point for them to be removed.”",
+      "note": "On how 'gender fluidity' books would be found and removed. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:25:37.286Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/katy_c2h.txt",
+          "sha256": "8b8f7674350487fb988235058f7cec6872d648b96454bca738bfa23a2e7501e4"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.click2houston.com/news/local/2024/08/20/debate-over-gender-fluidity-book-ban-takes-center-stage-at-katy-isd-meeting",
+        "search: Katy ISD July 31 2023 EFB (LOCAL) minutes",
+        "search: Katy ISD EFB(LOCAL) policy text",
+        "search: Katy ISD July 31 2023 trustee vote",
+        "search: Katy ISD trustees 2025 2026 library books vote SB 13",
+        "search: Katy ISD board 2025 2026 trustee library books said vote policy",
+        "search: Katy ISD March 2026 library titles pulled for review",
+        "search: Katy ISD trustee Taylor OR Davidson OR Shipley OR Cross library books 2026"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

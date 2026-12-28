@@ -1,0 +1,155 @@
+{
+  "politician_id": "a40a32cd-6d1f-43d4-aac3-f5b730b7ebb0",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "right to asylum"
+      ],
+      "places": [
+        "Office check: she is a member of the Texas State Board of Education, District 12 (official board page https://sboe.texas.gov/node/105717, fetched and read); an education-only office that does not touch the asylum subject, so searches 1 and 5 suffice, though all six were run",
+        "Search 1 (name + Texas asylum): returned only pages about historic mental-health asylums; nothing about her",
+        "Search 2 (Remain in Mexico / Migrant Protection Protocols): returned general policy pages; nothing naming her",
+        "Search 3 (Title 42 border): returned general policy pages; nothing naming her",
+        "Search 4 (border bill asylum 2024): returned coverage of state border bills; nothing naming her",
+        "Search 5 (immigration issues border, campaign or issue page): returned other officials' pages; nothing naming her",
+        "Search 6 (site search of the state board site for asylum border): returned only board agendas and rosters listing her as vice chair; nothing on the subject",
+        "On the Record: 0 appearances for her",
+        "Ballotpedia: fetch returned no usable text, so not reviewed: https://ballotpedia.org/Pam_Little",
+        "Texas Tribune directory: not reviewed: https://directory.texastribune.org/pam-little (redirect not followed)",
+        "Legislature bill pages: not applicable, she is a board member not a legislator"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:19:01.916Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Pam Little Texas State Board of Education District 12 voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://voterguide.dallasnews.com/2024-general/candidates/4314"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Pam Little\" Texas State Board of Education Member, District 12 guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 20 pages listed, 9 opened and read, 11 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pam Little\" Texas State Board of Education Member campaign website issues abortion life reproductive rights; \"Pam Little\" Texas State Board of Education Member candidate questionnaire voter guide answers abortion exceptions weeks; \"Pam Little\" Texas State Board of Education Member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Pam Little State Board of Education Member Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 0 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:43:47.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 8 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Pam Little Texas State Board of Education Member campaign website issues abortion; Pam Little Texas candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education Member Pam Little of Texas said about abortion?); 17 pages listed or crawled, 10 opened, 6 barred by the site's robots file, 1 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pam Little\" Texas State Board of Education Member candidate questionnaire library book bans: finished",
+        "12 pages listed, 2 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/3733/race/15112/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3733/race/21560/election/1192 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3733/race/15112/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3733/race/15112/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3733/race/15112/election/871 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

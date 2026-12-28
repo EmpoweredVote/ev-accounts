@@ -251,7 +251,1547 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "b3225d675e666cc0d316643af20c96bdd9931b5741deb9521b7722559de5aed8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4022-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-S-4022-2022 (cosponsor 2022-04-06): S 4022 (117th Congress): A bill to codify in statute the CDC title 42 expulsion order, which suspends the right for certain aliens to enter the United States along United States land borders, until February 1, 2025.",
+      "subjects": [
+        "Keeps the Title 42 expulsion policy until February 1, 2025, so covered people cannot be admitted",
+        "Applies the policy to people without proper documents who come to ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4022pcs.txt",
+          "sha256": "3c1cc9249b44296b7bd54c92c3e8f4c6002301e08756d0c80e9848ecda08695c"
+        }
+      }
+    },
+    {
+      "id": "21c589ccedecee5e1669e6725dd318912b0847abea2db7f9aea0895287c73d56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1757",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1757-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-09-18",
+      "note": "co sponsor of US-S-1757-2017 (cosponsor 2017-09-18): S 1757 (115th Congress): Building America's Trust Act.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, who are removed without further hearing unless they claim asylum or fear",
+        "Removes children who fail a credible fear interview without a further hearing, subject to a prompt judge review on request",
+        "Bars asylum for people tied to criminal gangs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s1757pcs.xml",
+          "sha256": "d77ea26fa8c01745cc9dbef8c134f4eafc05b1dd99f1fd20265f81f88f5f04e3"
+        }
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-76-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-01-28): S 76 (117th Congress): POWER Act of 2021.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
+          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
+        }
+      }
+    },
+    {
+      "id": "c25fd3a2cc593b9078bf8f90c7500605ee89e16e2528ea963dbb2916c8a57261",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-09): S 319 (118th Congress): POWER Act.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
+          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "d8fca55338b7ea6592cf1b278690ae6e8c784228423a96e3f0c9373214ecf288",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/31",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-31-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-14",
+      "note": "co sponsor of US-S-31-2023 (cosponsor 2023-02-14): S 31 (118th Congress): SPR Act.",
+      "subjects": [
+        "Requires a plan to increase oil and gas production on federal land before most drawdowns of the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-31-2023.introduced.txt",
+          "sha256": "2cf2fecc757065deaf767139c8ce7be40456a0accb38790fb741e4058e9a8b16"
+        }
+      }
+    },
+    {
+      "id": "12480b52b90ae2541df53009b0ca203bda1c0b1f8b637b95532e519a9d14df93",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4041",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4041-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-06-23",
+      "note": "co sponsor of US-S-4041-2020 (cosponsor 2020-06-23): S 4041 (116th Congress): SAVE Jobs Act.",
+      "subjects": [
+        "Requires a temporary royalty cut on federal onshore and offshore leases",
+        "Lets leaseholders get lease extensions or suspensions on request during the COVID-19 emergency",
+        "Gives temporary tax relief for drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4041-2020.introduced.txt",
+          "sha256": "aa1d356a6c8446a11655868765a757989f6db1fef7285c577b2bb0b1ec5ef3a8"
+        }
+      }
+    },
+    {
+      "id": "0aebedd39a3132c7433dccbf267cf1266997f91b6530cadc92317a68a6742b91",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2986",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2986-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-28",
+      "note": "co sponsor of US-S-2986-2023 (cosponsor 2023-09-28): S 2986 (118th Congress): WHALE Act.",
+      "subjects": [
+        "Bars vessel speed or operating limits in Gulf oil and gas leases, plans and well permits until a study is done"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2986-2023.introduced.txt",
+          "sha256": "2ccae6fc8259cb48be437628b2b40b95dd6474d6ad524db28c3740470df4230a"
+        }
+      }
+    },
+    {
+      "id": "ced1edad596dbb6a77606411798d87fef5c682a650d3a709b40eec02573a1d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/69",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-69-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-27",
+      "note": "co sponsor of US-S-69-2021 (cosponsor 2021-01-27): S 69 (117th Congress): Conservation Funding Protection Act.",
+      "subjects": [
+        "Requires at least two Gulf of Mexico lease sales every year",
+        "Requires offshore permits to be granted unless there are clear grounds for denial"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-69-2021.introduced.txt",
+          "sha256": "53b4ff9af53ae7a0ca78e1afbc87c3d9d1d825dbb9ff444a549fae7c713c66a3"
+        }
+      }
+    },
+    {
+      "id": "0d704189d0eaf631c208d9b0b50d140d2041b87b6ba41a336c8dccd7999049dc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4947",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4947-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-02",
+      "note": "co sponsor of US-S-4947-2020 (cosponsor 2020-12-02): S 4947 (116th Congress): Conservation Funding Protection Act.",
+      "subjects": [
+        "Requires at least two Gulf of Mexico lease sales every year",
+        "Requires offshore permits to be granted unless there are clear grounds for denial"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4947-2020.introduced.txt",
+          "sha256": "03de48a0835259d40d6763b6ea2dc5590a5878cf90a20c3e75428bff28da5643"
+        }
+      }
+    },
+    {
+      "id": "d38ee3081719b9cb8f83503716272263884b77bb1fc17dc264c3a8537303955e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/109",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-109-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-S-109-2025 (cosponsor 2025-01-16): S 109 (119th Congress): Offshore Energy Security Act of 2025.",
+      "subjects": [
+        "Requires at least 20 Gulf oil and gas lease sales over ten years",
+        "Extends the Eastern Gulf leasing moratorium through 2035",
+        "Adds the South Atlantic to the leasing moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-109-2025.introduced.txt",
+          "sha256": "fe7da6de28a3e82b634482237621ce645fb4345b31f5161ca79b7e1e261ed3d5"
+        }
+      }
+    },
+    {
+      "id": "59c94a48d73e4cc40e4fc0317e52353486ffe478565c7619314b0604f8f0414f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4784-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-06-15",
+      "note": "prime sponsor of US-S-4784-2026 (introduced 2026-06-15): S 4784 (119th Congress): National Defense Authorization Act for Fiscal Year 2027.",
+      "subjects": [
+        "withdraws about 4,288 acres of federal land near Placitas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:49:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4784-2026.rs.txt",
+          "sha256": "8b10d4a7b301baa3c551338ee35c1882be822579a0bb602d8f1b013a9e35a4e2"
+        }
+      }
+    },
+    {
+      "id": "8407031c7bff09b23ef06e471829c093314afc12463445e6f70c54e90288c541",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2022/4/wicker-calls-for-sane-approach-to-the-border",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "Ending Title 42 would not be so harmful if President Biden had simply kept in place President Trump’s “Remain in Mexico” policy. This policy required all asylum seekers south of the border to wait in Mexico while their applications were being reviewed. This removed a major incentive for migrants to come in the first place.",
+      "note": "In his weekly report he describes waiting in Mexico during asylum review as removing an incentive to come, and faults the president for ending it.",
+      "subjects": [
+        "waiting in Mexico",
+        "stopping claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35b219e2b6cffa2c630a7e5e34e1e884d076f1666c1b0bbd94c1aea02ba0e13c",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2023/5/wicker-responds-to-the-end-of-title-42",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "passage": "This week, President Biden ended the use of Title 42, a pandemic-era policy used to prevent illegal crossings. This action handicaps the Border Patrol and increases the incentives for illegal immigration.",
+      "note": "Weekly report criticising the end of Title 42; also faults ending Remain in Mexico and the wall.",
+      "subjects": [
+        "stopping claims at the border (Title 42)",
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b0d5e1f5d56997cc73843ae4f0462a7ae96b2fe75ad0daa0329d3c42e4bd352",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2023/8/wicker-biden-s-border-remains-in-crisis",
+      "date": "2023-08-28",
+      "date_precision": "day",
+      "passage": "Republicans have proposed reinstating the Remain in Mexico policy, finishing the wall, and ending catch and release.",
+      "note": "Weekly report listing reinstating Remain in Mexico among the policies he says should be returned to.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "ending release of migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/45d1a47eda375a7a0aa4fa98465c2727f00b97974c72a8551ecb31a0963d210b",
+          "sha256": "45d1a47eda375a7a0aa4fa98465c2727f00b97974c72a8551ecb31a0963d210b"
+        }
+      }
+    },
+    {
+      "id": "4f49b1915e83ec6f1a22c3a36c55a021bd8cde17e0fdc6fd440a2cb9ad577631",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/9/wicker-to-biden-do-your-job-on-border",
+      "date": "2021-09-27",
+      "date_precision": "day",
+      "passage": "President Biden invited these trends by reversing core Trump policies that were working – for example, by ending asylum agreements with key Central American countries and halting construction of the border wall. He also made Haitian refugees once again eligible for asylum, paving the way for the latest border surge.",
+      "note": "Weekly report faulting the end of agreements with Central American countries on asylum and renewed asylum eligibility for Haitians.",
+      "subjects": [
+        "asylum agreements with other countries",
+        "refusing asylum to people who passed through another country",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ce9d36c102a41b0481432d415c36d11a5ce6ace792998e8ae0d40ec4b8abcb46",
+          "sha256": "ce9d36c102a41b0481432d415c36d11a5ce6ace792998e8ae0d40ec4b8abcb46"
+        }
+      }
+    },
+    {
+      "id": "82407aaef0ba9635030f029b3529fa171b513008efa30cb9e19601755610e92f",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2022/4/wicker-rubio-colleagues-fight-for-border-security",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "“Strong countries need strong borders, and President Biden’s consistent disregard for the crisis at our border is gravely damaging our country,” Wicker said. “The latest decision to end Title 42 is no exception. Incentivizing additional illegal immigration could bring untold crime, drug trafficking, and economic disruption to our country.",
+      "note": "Statement in a release on the bill to extend Title 42 authority to February 2025.",
+      "subjects": [
+        "stopping claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19d2d587a187b3c934d7f29112480cd904c4c90c3cc206aea354aa32601b1c5c",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2023/3/icymi-wicker-blasts-border-catastrophe",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "passage": "The Biden Administration could not have created a more serious border crisis than we have if they had tried. The signal was absolutely sent out to anyone who wanted to hear, that people should come to the border.",
+      "note": "Remarks at the Texas border; the release notes he has repeatedly called out ending Remain in Mexico.",
+      "subjects": [
+        "border wall, agents or troops",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "40661381b7da0c755c9a2674fe948cbd43ec05a0e3e6ffd0e57727b54b36d3ca",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2025/1/wicker-votes-to-advance-border-security",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "Her assailant entered the country in violation of the law, and Biden administration policy allowed him to remain in the United States until his asylum hearing.",
+      "note": "Weekly report supporting the Laken Riley Act (detention of those charged with theft); criticises letting people stay until an asylum hearing.",
+      "subjects": [
+        "release while asylum case pending",
+        "detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d08f978e50829efb424b21619a1e14e016e3abee439a96f7fcf950f8f78d8dc7",
+          "sha256": "d08f978e50829efb424b21619a1e14e016e3abee439a96f7fcf950f8f78d8dc7"
+        }
+      }
+    },
+    {
+      "id": "472a8d283cadc72cfe95f8cb70af8b6bc1baaddf99430c416fba611ab8b55dfe",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=7313",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "passage": "February marked the tenth consecutive month with zero illegal aliens released at the border.",
+      "note": "Weekly report praising current border enforcement and the end of releases at the border.",
+      "subjects": [
+        "ending release of migrants",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d6cedb6906d8799dcb69bf00a715e19cd0dd731e54cb02b0db4fa043619f2bf",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/3666",
+      "date": "2021-11-04",
+      "date_precision": "day",
+      "passage": "We must enforce our immigration laws as we do any other laws and ensure migrants in this caravan with nonexistent asylum claims will not be released into the United States.",
+      "note": "Letter signed by Wicker among 99 members to DHS about a migrant caravan; asks about expedited removal and Title 42 expulsions. Hosted on a colleague's site; he is named as a signer.",
+      "subjects": [
+        "expedited removal of weak asylum claims",
+        "stopping claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0afca4230066830298e2cd8bd952986d0ceb9d120e0de6ae54f9a0955357af3e",
+      "kind": "record",
+      "url": "https://www.hydesmith.senate.gov/node/4192",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to DHS Secretary opposing rescinding the Title 42 Order",
+      "note": "One of 21 senators signing a letter led by another senator asking DHS about its plan to rescind Title 42 expulsions and handle a surge.",
+      "subjects": [
+        "stopping claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31a1119466dfeceb047e9fe7d51e404e0275f2835e38f8a678a1bc24b5a4e43f",
+      "kind": "record",
+      "url": "https://www.wicker.senate.gov/2024/2/senator-wicker-statement-on-supplemental-vote",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Announced a no vote on proceeding to the 2024 border and security supplemental",
+      "note": "Statement saying he would vote no on proceeding to the supplemental bill, saying the border proposal was not strong enough. The release does not discuss asylum terms.",
+      "subjects": [
+        "2024 border package"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44e2ae2a7b0fac692cd227cbcb5b1753f05ab1e2e80758ae21ee6fc26c972fbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3091",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3091-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-S-3091-2018 (cosponsor 2018-06-19): S 3091 (115th Congress): Protect Kids and Parents Act.",
+      "subjects": [
+        "Puts asylum applicants covered by the bill on a very fast timetable while they are detained with their children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3091is.xml",
+          "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
+        }
+      }
+    },
+    {
+      "id": "328991b82c6b2c4b32314c77d30dd0e358fc83c8e3f84f5f6de0a198840cd784",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“However, our campaign lost a close election, and it is time to acknowledge that.",
+      "note": "Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c",
+          "sha256": "05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c"
+        }
+      }
+    },
+    {
+      "id": "a8b5781bffe4ac17f3eb361cc0ebe60c7a33ff7eb6f118801188d44ea819f3b3",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“Congress cannot — and should not — get into the business of deciding the results of our elections.",
+      "note": "Same release; his stated reason for voting to certify. The page also cites findings that there was not enough evidence to change the outcome in any state.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c",
+          "sha256": "05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c"
+        }
+      }
+    },
+    {
+      "id": "0b5768e214b8bf99333426cddd31881ce7a4ec229648fff3bb0443c0ffa342ab",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "“Nevertheless, we must respect the constitutional process and move on,” Wicker said.",
+      "note": "Wicker's statement after the December 2020 Electoral College vote, as quoted by the Mississippi Free Press. The page also quotes him saying Biden \"will be the next President of the United States\" and that he was \"disappointed\" in the outcome. It has no statement from him on whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4218a4bc9582062deb5d88da21bf971d9e531e65196eed0d8f4dc39d71de669e",
+          "sha256": "4218a4bc9582062deb5d88da21bf971d9e531e65196eed0d8f4dc39d71de669e"
+        }
+      }
+    },
+    {
+      "id": "750aae06e301cd51fe8466d6bf36b6b3df9e98f30a67da80aab6ab29f36eb910",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“Today I will vote to accept the results of the December 14 Electoral College vote, which resulted in the election of Joe Biden as President. I am disappointed in the outcome of the 2020 election.",
+      "note": "More of the same source: Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c",
+          "sha256": "05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c"
+        }
+      }
+    },
+    {
+      "id": "908302bb1253764a2fa3181724bd656d038479c999259b267417127bb8e1eca6",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“However, our campaign lost a close election, and it is time to acknowledge that. The President’s own Attorney General, his head of election security, and a number of Trump-appointed, conservative federal judges all have found that, despite widespread allegations of fraud, there simply was not enough evidence to change the outcome of the election in any state. This is also the conclusion of every Republican Secretary of Defense from the past two decades.",
+      "note": "More of the same source: Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c",
+          "sha256": "05dce799ba54aab482300d0e50b60732a0ca52b9c097a59060e85e3d94861e8c"
+        }
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18c0ad170546f34100067c27472c09a7730d3751d3ffaef6f39eac58f9e6e959",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-118s214pcs/html/BILLS-118s214pcs.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-214-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-214-2023 (cosponsor 2023-02-01): S 214 (118th Congress): Constitutional Concealed Carry Reciprocity Act of 2023.",
+      "subjects": [
+        "national concealed-carry reciprocity for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 federal-06-finish fallback read (orchestrating session): the govinfo PCS text lists Mr. Hawley among the cosponsors; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-03T02:36:31.380476Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d9a797d2ebab97c888a8444589017049b8f269d7418322c358b480c387564ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-02-28: nay (tally 46–48); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ad83ac920e54b6e2038c1dfd000093683a7847ae0d45fb2e73eeb3f66d7d0b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2311-2017",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 25",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 25, 2018-01-29: yea (tally 51–46); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "ab2cbd03cdf926659e6fc2c71b0b6311484657ddca4ce67f7004aa8a5a5b0ee3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-S-3275-2019",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 57",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 57, 2020-02-25: yea (tally 53–44); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "0b3680a06ed14db86697e4a4baf05c7470ac87624f7df5ea13ffb6385708c7bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4132/all-info",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-4132-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-05-11: nay (tally 49–51); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4132-2021/US-S-4132-2021.pcs.txt",
+          "sha256": "5cb9b3b68945406d689580cca7f88cb2736bbd69898d52e703e49642e3f63d39"
+        }
+      }
+    },
+    {
+      "id": "aa4e115f0bf43b0fd891d51c00a49e561f8103b5635700c342dde63f57685ea8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: nay (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f64a31b560da1a283cf8ec1bd862ac4b594c10e0f75943d7fc731f2755ef832e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/160/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-160-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-160-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-160-2019/US-S-160-2019.introduced.txt",
+          "sha256": "35168a2938ac5a2bca489105f3c749d721fa890c3880b49f36a38ae0d9dd0599"
+        }
+      }
+    },
+    {
+      "id": "3fb326aee7105b33e5baee5efddefe1488bb2150d5945009a7a5d905fdb64c92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1922/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1922-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1922-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1922-2017/US-S-1922-2017.introduced.txt",
+          "sha256": "63746aca470aaac735b66cbc8cb480d716d9938365f03a8f2717b7156ea84b58"
+        }
+      }
+    },
+    {
+      "id": "ff878e896b79dfad4b69aa9c26e290626f94175cd78d293d684550b5c30dd8ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2311-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2311-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "7dea0446346a21d689e04ad22e23958657fa504af4a38f4497e000cfbff601b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3275-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-3275-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "809d60bee11e895cfcaf1b71f35999a2d20bf8e55d56bf08d344aa423497d133",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/61/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-61-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-61-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-61-2021/US-S-61-2021.introduced.txt",
+          "sha256": "fba0e1eeb37a851be33101b25826eca176ad6d86d25df74cc7f123d8ff3d14fa"
+        }
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e21dcc6bb2dabee9c182fc8706ae6cbcc0e8423a08d034fd6de3904116ee230c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/10/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-SJRES-10-2023 (LegiScan sponsor list): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Veterans Affairs relating to \"Reproductive Health Services\"..",
+      "subjects": [
+        "veto of agency rule allowing abortion (veterans health care)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99de5123f5935a1d1c3faf5297ede1e3d9f5ef03a69c50cda7924d3781667656",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=6484",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "That is why we are encouraging 10 lease sales in the Gulf of Mexico and one lease sale in the Cook Inlet in the next five-year offshore leasing program.",
+      "note": "Letter to the Interior Secretary signed by Wicker and other senators, on offshore oil and gas lease sales; posted on their Senate site. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/33d9d4a6837c237b528bc8f6776cceeef66c10f7f264ab65282567b516c85a24",
+          "sha256": "33d9d4a6837c237b528bc8f6776cceeef66c10f7f264ab65282567b516c85a24"
+        }
+      }
+    },
+    {
+      "id": "b5db3057defb7d835ca46f34274574ff9e8a698447b9f325bb4e75b0d6e5547f",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=6484",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "One of the most effective ways we can do this is to increase future domestic oil and natural gas production through long-term leasing certainty.",
+      "note": "Same signed Senate letter, on oil and gas production and leasing. Signed paper.",
+      "subjects": [
+        "oil and gas production",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/33d9d4a6837c237b528bc8f6776cceeef66c10f7f264ab65282567b516c85a24",
+          "sha256": "33d9d4a6837c237b528bc8f6776cceeef66c10f7f264ab65282567b516c85a24"
+        }
+      }
+    },
+    {
+      "id": "a5178b7d78c3b737a1353389847284359d499743e85fd1f8d09feb10b33d8965",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=3789",
+      "date": "2011-05-19",
+      "date_precision": "day",
+      "passage": "The Offshore Production and Safety Act is a balanced measure that offers a timely way forward by presenting a path toward lower fuel prices, job creation, and energy independence.",
+      "note": "Wicker statement in a Senate press release on a vote for an offshore drilling bill.",
+      "subjects": [
+        "offshore drilling",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3f1ec3ddfa000196e0be440a11778c6289c4aeb479bf5ea48ab1c57cb3915a57",
+          "sha256": "3f1ec3ddfa000196e0be440a11778c6289c4aeb479bf5ea48ab1c57cb3915a57"
+        }
+      }
+    },
+    {
+      "id": "5b7fa18ff0414b3084300ae889cce34c6cfc6004e2379e3a5b6396199d9a7f2c",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=3787",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Energy independence — a goal we all share — can only be achieved through conservation, innovation, and domestic exploration, but domestic exploration must be a part of this in order for us to obtain independence.",
+      "note": "Wicker remarks on the Senate floor, as posted on their Senate site, on domestic energy exploration.",
+      "subjects": [
+        "domestic exploration",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9d1f5df24765259e65b43148b0b10b5041cd700a0122271bfb42d860a827be39",
+          "sha256": "9d1f5df24765259e65b43148b0b10b5041cd700a0122271bfb42d860a827be39"
+        }
+      }
+    },
+    {
+      "id": "e5bf0fd649058b29986c1338a8fd201961960b8c88823f7740d501616295e6e4",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2587",
+      "date": "2020-12-02",
+      "date_precision": "day",
+      "passage": "The Gulf of Mexico’s bountiful natural resources have been a cornerstone in the resurgence of American energy independence.",
+      "note": "Wicker statement in a joint Senate press release on offshore leasing legislation.",
+      "subjects": [
+        "Gulf of Mexico",
+        "offshore energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/141ca2d88c076c17425d634a2d4712e80acf5512fe0f151a6c184ccb18ce3712",
+          "sha256": "141ca2d88c076c17425d634a2d4712e80acf5512fe0f151a6c184ccb18ce3712"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border (Title 42)",
+        "asylum for illegal crossers",
+        "border wall, agents or troops",
+        "faster decisions",
+        "legal pathways",
+        "general right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 `\"Roger Wicker\" asylum`: his own press-release list pages and a votesmart page; no asylum-specific statement beyond the pages saved",
+        "search 2 Remain in Mexico/MPP: returned his 2023 releases and a 2022 weekly report that mention waiting in Mexico; no bill of his on it",
+        "search 3 Title 42: his April 2022 release, letters, and May 2023 response, all saved",
+        "search 4 border bill asylum 2024: his Feb 2024 supplemental-vote statement, June 2024 executive-order statement, Laken Riley Act cosponsorship; congressional record hit was a colleague's speech, not his words",
+        "search 5 immigration issues border: his immigration category pages and ontheissues (lead only)",
+        "search 6 site:wicker.senate.gov asylum border: his releases 2021-2026, several read",
+        "his official Senate site (read many pages)",
+        "Senate colleague site hydesmith.senate.gov (two joint letters)",
+        "govinfo Congressional Record 2024-02-07: words there are a colleague's, nothing saved",
+        "US-S-1757-2017 bill text via bill-text command (already on file, not collected)",
+        "blocked: https://ballotpedia.org/Roger_Wicker (403)",
+        "blocked: https://www.congress.gov/member/roger-wicker/W000437 (403)",
+        "his June 2024 statement on the executive order (read): no asylum terms, nothing saved"
+      ],
+      "found": 11,
+      "at": "2026-12-22T23:30:20.117Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Roger Wicker January 6 2021 electoral votes statement objection",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result (second read for wording)",
+        "blocked: https://mississippitoday.org/2020/11/25/wicker-searches-for-voter-fraud-as-mississippi-republicans-wont-acknowledge-trump-loss/",
+        "search: Roger Wicker 2020 election Biden won fair interview January 6 anniversary",
+        "search: Wicker statement Electoral College disappointed in the outcome December 2020",
+        "opened: https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Roger Wicker January 6 2021 electoral votes statement objection",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result (second read for wording)",
+        "blocked: https://mississippitoday.org/2020/11/25/wicker-searches-for-voter-fraud-as-mississippi-republicans-wont-acknowledge-trump-loss/",
+        "search: Roger Wicker 2020 election Biden won fair interview January 6 anniversary",
+        "search: Wicker statement Electoral College disappointed in the outcome December 2020",
+        "opened: https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.053Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roger Wicker\" Mississippi U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Roger Wicker\" Mississippi U.S. Senate school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

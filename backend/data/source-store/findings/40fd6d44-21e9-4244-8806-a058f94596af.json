@@ -26,6 +26,168 @@
       "found": 0,
       "at": "2026-11-11T04:13:41.559Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 11 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amelia Gallitano\" Arizona state senator campaign website issues abortion life reproductive rights; \"Amelia Gallitano\" Arizona state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Amelia Gallitano\" Arizona state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 11 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amelia Gallitano\" Arizona state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amelia Gallitano\" Arizona state senate official campaign website issues priorities",
+        "search: \"Amelia Gallitano\" Arizona state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amelia Gallitano\" Arizona state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ameliaforaz.com",
+        "https://secure.actblue.com/donate/amelia-gallitano-1",
+        "https://www.arizonalist.org/?p=14824",
+        "https://www.kjzz.org/elections/2026-10-06/2026-arizona-senate-2nd-legislative-district-race-the-candidates-elex",
+        "https://blogforarizona.net/dr-amelia-gallitano-hopes-to-win-arizonas-ld-two-senate-seat-running-on-the-affordability-agenda/",
+        "https://www.azfamily.com/2026/09/28/politics-unplugged-podcast-amelia-gallitano-her-legislative-race/",
+        "https://ballotpedia.org/Amelia_Gallitano",
+        "https://www.dlcc.org/candidates/amelia-gallitano/",
+        "https://www.ballotready.org/people/amelia-gallitano",
+        "https://bluevoterguide.org/AZ/candidate_Amelia_Gallitano/745227",
+        "https://goodparty.org/candidate/amelia-gallitano/arizona-state-senate-district-2",
+        "https://gallitanolab.medicine.arizona.edu/node/113",
+        "https://phoenixmed.arizona.edu/news/bio5-gallitano-keating-endowed",
+        "https://ameliaforaz.com/",
+        "https://ameliaforaz.com/about-amelia",
+        "https://ameliaforaz.com/amelias-priorities"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Amelia Gallitano Arizona state senator campaign website issues abortion; Amelia Gallitano Arizona candidate questionnaire forum abortion Roe v. Wade; What has state senator Amelia Gallitano of Arizona said about abortion?); 17 pages listed or crawled, 11 opened, 6 barred by the site's robots file, 0 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amelia Gallitano\" Arizona state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95864/race/30447/election/1455 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.196Z",
+      "by": "source-collector"
     }
   ]
 }

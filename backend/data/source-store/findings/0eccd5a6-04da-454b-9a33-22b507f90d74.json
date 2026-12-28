@@ -1,0 +1,108 @@
+{
+  "politician_id": "0eccd5a6-04da-454b-9a33-22b507f90d74",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: alcaldes Puerto Rico elecciones 2020 Biden ganó legítimamente alcalde",
+        "search: Puerto Rico municipio carta resolución demanda resultado elecciones presidenciales 2020 Trump fraude alcaldes",
+        "search: Puerto Rico candidatos alcaldía cuestionario guía votante elecciones 2020 Trump Biden fraude",
+        "search: Jaime Alverio Ramos San Lorenzo \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Jaime Alverio Ramos San Lorenzo \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:47:37.023Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Jaime Alverio Ramos alcalde Puerto Rico \"identificación electoral\" OR \"voter ID\" OR \"voto por correo\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jaime Alverio Ramos\" Puerto Rico alcalde San Lorenzo Mayor asilo frontera inmigrantes: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jaime Alverio Ramos\"  Puerto Rico armas de fuego Ley de Armas posición candidato: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jaime Alverio Ramos\" Mayor Puerto Rico página oficial campaña propuestas aborto vida; \"Jaime Alverio Ramos\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Jaime Alverio Ramos\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jaime Alverio Ramos\" Puerto Rico petróleo gas carbón perforación energía: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jaime Alverio Ramos\" Puerto Rico candidato libros bibliotecas escolares prohibir censura: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

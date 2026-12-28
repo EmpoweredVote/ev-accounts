@@ -280,7 +280,500 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "1b3ddb0a1f9bea38b0808efad5c013ee522cfcf2433e5c1a038ced49c91be5aa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2026-09-14): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-513-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "subjects": [
+        "Cancels presidential withdrawals that closed named offshore areas to leasing",
+        "Caps the size of future presidential offshore withdrawals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
+          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+        }
+      }
+    },
+    {
+      "id": "3eef35975957021cb445fc3ef42c98de2bf706549d961e8913e40be7447a2b4e",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreves-statement-house-passed-budget-reconciliation",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "passage": "It provides enhanced tools for our border patrol agents, who are working to secure our southern border. And they’re making great progress!",
+      "note": "Statement in his name on House passage of the budget reconciliation bill (HR1); he says he voted to advance it and praises its added tools for border patrol agents. Nothing on asylum terms.",
+      "subjects": [
+        "border agents",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:41.439Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/890d639c0e0c500b5de098c33750130eb1c06cb19e103db13e8f969d941aa8d0",
+          "sha256": "890d639c0e0c500b5de098c33750130eb1c06cb19e103db13e8f969d941aa8d0"
+        }
+      }
+    },
+    {
+      "id": "13e2d7fdfb64f3ec69ee6a8d12b8df87cfac18feb923220811fc13ac7524adfd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-03",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-06-03): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "aac95e1ab5c80cd676e20b46a71cec5f1f1a5e27231a05f30a68f8388286192e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-15",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-09-15): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f87d1be0fd7a5ea10741e061c6e5673004dd8ebc7218fe6e25bb2ff5f27d0b4",
+      "kind": "own-words",
+      "url": "https://www.therepublic.com/2024/08/31/6th-district-candidates-discuss-energy-transition-israel-palestine-conflict-gun-violence/",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "passage": "The federal government should support our law enforcement agencies in going after violent criminals and getting them off the streets.",
+      "note": "Answer to the question \"Should the federal government play a role in reducing gun violence? Why or why not? If so, what policies would you support to reduce gun violence?\", printed under the name in The Republic, as a candidate for U.S. House, Indiana District 6, 2024. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "enforcement against violent crime"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/09-therepublic-com-2024-08-31-6th-district-candidates-discuss-energy-tran.txt",
+          "sha256": "896b614c1c69ac239ee1212b29fed4666d45b26ee8925ea60e1b0d2580733ffc"
+        }
+      }
+    },
+    {
+      "id": "939a1fc38e88ced041df30dd50a29e8000704ed9c91ceb1d934a610d749da62e",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/issues/energy",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "passage": "U.S. Congressman Jefferson Shreve (IN-06) introduced the Protecting Domestic Mining Act of 2025 to protect American mining and restore domestic energy independence.",
+      "note": "Their office site energy page, press release on a mining bill, as U.S. representative.",
+      "subjects": [
+        "mining",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/15f1e2d4c03b5a952af1d623d6ffead812fa729ee592a68bb3a798a592592824",
+          "sha256": "15f1e2d4c03b5a952af1d623d6ffead812fa729ee592a68bb3a798a592592824"
+        }
+      }
+    },
+    {
+      "id": "8832e6542fd0ff8bf5beacf8ca6660ca98ab6df409388ce849b2c2d2139f42ca",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreve-delivers-conservative-promise-first-weeks-new-congress",
+      "date": "2025-01-15",
+      "date_precision": "day",
+      "passage": "This bill would lower energy prices by repealing President Biden's ban on offshore drilling, establishing US energy independence, and increasing oil and gas production in the US.",
+      "note": "Their office press release on the Restoring Executive Authority for Offshore Energy Leasing Act, as U.S. representative.",
+      "subjects": [
+        "offshore drilling",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8b876cf430873d4451561108e7eba58cf74438ade57c46c0aace1ceeb8437826",
+          "sha256": "8b876cf430873d4451561108e7eba58cf74438ade57c46c0aace1ceeb8437826"
+        }
+      }
+    },
+    {
+      "id": "695fb15e8424a91d25804ad4d1eb33c57c7a902856ddcfd89300137294019e07",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreve-introduces-bill-protecting-american-energy-production",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "passage": "My bill pushes back to protect American energy and eliminate reliance on our adversaries. It ensures critical mining projects can quickly receive the necessary permits and establish our nation as a prominent leader in energy production.",
+      "note": "Congressional press release on the Protecting Domestic Mining Act of 2025 (critical minerals), as representative.",
+      "subjects": [
+        "mining permits",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d661ca18259de03b1c48bdb8d74b0ab479d3acf831ad873ae7aa42cb32cdcf0d",
+          "sha256": "d661ca18259de03b1c48bdb8d74b0ab479d3acf831ad873ae7aa42cb32cdcf0d"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims",
+        "border agents",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 (name + asylum): only unrelated results about mental asylums; nothing on him",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): policy explainers only; none name him",
+        "search 3 (name + Title 42 border): policy coverage only; none name him",
+        "search 4 (name + border bill asylum 2024): 2024 Senate border bill coverage; none name him (he took office in 2025)",
+        "search 5 (name + immigration issues border): other members' issue pages; none name him",
+        "search 6 (site:shreve.house.gov asylum border): no pages from his site returned",
+        "official site https://shreve.house.gov/issues: no immigration or border issue page",
+        "official site https://shreve.house.gov/media/press-releases (first page): nothing on asylum or border",
+        "official site https://shreve.house.gov/about: member bio says he is working to advance border security",
+        "official site press release on the budget reconciliation bill: one sentence on border patrol agents",
+        "official site press release on reopening the government: nothing on the subject",
+        "bill text US-HR-551-2025 via bill-text tool: he is not in the introduced cosponsor list (cosponsored later, already on file)",
+        "extra news search on his immigration and border votes: no border or asylum vote of his found",
+        "not reviewed: https://ballotpedia.org/Jefferson_Shreve (fetch returned empty)",
+        "not reviewed: https://www.congress.gov (not fetched; sponsorship already on file)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:38:41.439Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jefferson Shreve \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jefferson Shreve 2020 election interview OR debate Biden legitimately won",
+        "search: Jefferson Shreve January 6 2021 electoral votes statement objection",
+        "search: Jefferson Shreve Biden 2020 election legitimate mayor OR congress candidate asked",
+        "no page about him opened; nothing found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jefferson Shreve\" Indiana Congress campaign website issues abortion life reproductive rights; \"Jefferson Shreve\" Indiana Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jefferson Shreve\" Indiana Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 11 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jefferson Shreve\" Indiana Congress oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jefferson Shreve\" Indiana Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

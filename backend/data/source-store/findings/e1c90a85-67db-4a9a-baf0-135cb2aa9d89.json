@@ -72,7 +72,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T00:57:16.070Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d4e0f3fe39436ea8e1c2eb6256149c58b114035dc3d1e94b77983400446a9434",
+          "sha256": "d4e0f3fe39436ea8e1c2eb6256149c58b114035dc3d1e94b77983400446a9434"
+        }
       }
     },
     {
@@ -1052,7 +1056,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:02:13.035Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d73a4805c77bc630cc8cfc4c554e443e9b136fac053e1d191e61ea11c1f81d02",
+          "sha256": "d73a4805c77bc630cc8cfc4c554e443e9b136fac053e1d191e61ea11c1f81d02"
+        }
       }
     },
     {
@@ -1073,7 +1081,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:02:13.035Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7559afa2a98649956febf67746e368128360bb961106a5d7a751ef2d5534d01",
+          "sha256": "d7559afa2a98649956febf67746e368128360bb961106a5d7a751ef2d5534d01"
+        }
       }
     },
     {
@@ -1093,7 +1105,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:02:13.035Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7559afa2a98649956febf67746e368128360bb961106a5d7a751ef2d5534d01",
+          "sha256": "d7559afa2a98649956febf67746e368128360bb961106a5d7a751ef2d5534d01"
+        }
       }
     },
     {
@@ -1125,6 +1141,750 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NC-H-206-2025.edition-2.html",
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
+      }
+    },
+    {
+      "id": "103ac5a9d25cd0d6f9665d3341a955f14beb1641a760de99676bb96ad912a05e",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-06-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2013-06-07: nay (tally 68–33); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "cc2325dc953614377092fb3d23d061bb7b28689fe7b10e7cc4f7a575460bcdc7",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-06-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2013-06-07: nay (tally 70–33); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "b0404e419a1eec976a300c8a71c34136a6416a82bc23d1248ef2e764ebe95bcc",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-07-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "C RPT Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, C RPT Adopted, 2013-07-22: nay (tally 70–40); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "66ad20918c2584102e84a82cddacd362739bec2654071fbc599e9772eef64490",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-28",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2014-05-28: nay (tally 63–52); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "0b395e8d02c9d85c8526cabdf84692aa282c171e13c716ad7abb2acba7ec1c61",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2014-05-29: nay (tally 64–50); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "635d86cb1aefcdce7814dc1f542def871994d8cb141e61259309d331d0d1ff32",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H773&votesToView=all",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "NC-H-773-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-773-2015 (LegiScan sponsor list): Fracking-Public Disclosure/Drilling Fluids.",
+      "subjects": [
+        "Requires public disclosure of fracking chemicals 15 days before fracking starts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:05:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-773-2015.introduced.txt",
+          "sha256": "cf4ebfff9972395c91eca105815b704684f811f2a0dfcd34eef4da9b4e434530"
+        }
+      }
+    },
+    {
+      "id": "02027eab1f99f71a18b1c9cdf66a18bd12a8e88b783f39c6758d36e3a967b72c",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H787&votesToView=all",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "NC-H-787-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-787-2015 (LegiScan sponsor list): Additional Rqmts. for Fracking Operations.",
+      "subjects": [
+        "Requires a third-party environmental audit of the site before an oil and gas permit is issued"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:05:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-787-2015.introduced.txt",
+          "sha256": "fe500e995e92f7ef1610336aa19e4951b704b21c2b9643e8afe9a3e80af17c17"
+        }
+      }
+    },
+    {
+      "id": "ea894c0134fca14f89dadc696ff9e7cab7bdb41b820777e30e6401d3a8487cb5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H632",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-632-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-632-2019 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "bans state permits for oil and gas work using horizontal drilling and fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-632-2019.introduced.txt",
+          "sha256": "64c8b3fd7f8ece358ea29824c4317a1f5908a0016d6ffee13e58f03bfa0934ee"
+        }
+      }
+    },
+    {
+      "id": "c9335159eb60e99e6274b98c4118930439d7379e5667f37136278205d4511858",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H635",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-635-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-635-2021 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "Bans state permits for oil and gas work using horizontal drilling and fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-635-2021.introduced.txt",
+          "sha256": "379c6242a0b61642fd7c10552f83e6a02bf041d30008006106b4bb13c0905eb0"
+        }
+      }
+    },
+    {
+      "id": "9cd786d916bf0a4983059e6a47eb729c972a935d6b324266e7b1028bd8e20b77",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-981-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-981-2021 (LegiScan sponsor list): Expressing Support for Ukraine.",
+      "subjects": [
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
+      }
+    },
+    {
+      "id": "442c88657b57642048e32916b6e890f68ef7cb9ae98a81ae6737e0e297a0f128",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H676",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-676-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-676-2023 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-676-2023.introduced.txt",
+          "sha256": "3b6db804845dd356e4f808a3884b5a8c44534c097ed835521a45da207dffa621"
+        }
+      }
+    },
+    {
+      "id": "4c2b341a219e806d83489bd7743ed2c830780f496126aa1d36f28434c9839731",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: nay (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6139f6cab5ee1424423cb5cef66ccef52c66a4052110cc4cc0fff51f37f13f94",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: nay (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d9be4620c4425898cd1639ecf4202144131842e12298cbb80da3b89022668",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: nay (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "792ac6195ff20e30f872f91109b6bc9fa01ed0da5145bdcfe6ad830f62974a02",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: nay (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30013b9d54c609aa05ecdc625148d0fdc95925a2b4764d46048dd09b12b9c546",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H1119",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1119-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-1119-2021 (LegiScan sponsor list): Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-1119-2021/NC-H-1119-2021.amended.txt",
+          "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
+        }
+      }
+    },
+    {
+      "id": "2a038981a2f495fdc554dbbc4f012ae24b4c119690d3225ed3ad845c94f78eac",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H509",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-509-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-509-2025 (LegiScan sponsor list): Right to Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-509-2025/NC-H-509-2025.amended.txt",
+          "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "6ee241e225324c71db33a11b6625a037b9061aa8ad4d7da4995927ddd4a6cbb5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2019/Bills/House/PDF/H86v1.pdf",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "NC-H-86-2019",
+      "act": "sponsor",
+      "note": "Printed on the bill: \"Sponsors: Representatives Clark, Morey, Harrison, and Willingham (Primary Sponsors).\"",
+      "subjects": [
+        "ban on types of guns or magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/NC-HB-86-2019.amended.txt",
+          "sha256": "21c1da79a95b0c4873e9c3158d44a8137331b1847d37a280f482f684ec3ccd3b"
+        }
+      }
+    },
+    {
+      "id": "73c6c76029f8042adcdf715b0e971399396cc9dc208c3907223cfec46c45ebff",
+      "kind": "own-words",
+      "url": "https://ncnewsline.com/2019/02/28/gun-violence-debate-renewed-with-introduction-of-competing-bills-in-the-nc-house/",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "passage": "This state has gone in the exact opposite direction we need to be going",
+      "note": "Quoted words in NC Newsline, in a story on House Bill 86 (2019), which names Harrison as a sponsor. The sentence around the quote, on laws that widen where guns may be carried, is the reporter's. Opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "direction of state gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/19-harrison.txt",
+          "sha256": "903dedf740325f396353cbf6807d47e5227ad62513c46b1096d2249d77583f67"
+        }
+      }
+    },
+    {
+      "id": "f1e8ee2a8274dae0df3d67f74c8437b92636070e12153c0e496036292ce2f946",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354",
+          "sha256": "52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354"
+        }
+      }
+    },
+    {
+      "id": "c22e59a4a52d230f3da535814a1c55f96e21a8b075e14f366a5fe82c8dc43b49",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2025/06/2025-Offshore-Oil-RFI-Letter-NCEL-Final.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We therefore respectfully request that no new lease sales in the 27 OCS Planning Areas are included in the 11th National OCS Program.",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Bureau of Ocean Energy Management on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 107 named in the letter. It asks that the next federal offshore program hold no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f",
+          "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "47049af6911b03f2a16f34a713ab62445f88cc841ccca0e09b525a6c9bf101d5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H902",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-902-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-04-10, sponsor list on file",
+      "note": "co sponsor of NC-H-902-2025 (introduced 2025-04-10, sponsor list on file): H 902 (2025-2026 North Carolina Regular Session): Free to Learn - Library Bill of Rights Act.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-28T04:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/NC-H902-2025",
+          "sha256": "a59a8cbd55e1bcd600d6b3c0136910ee8e93caa144a5a740214b0602bb12d84b"
+        }
+      }
+    },
+    {
+      "id": "4a219fcaa4899156fa385dfafd7e3b4acb91398fdd4f1b41b8c182b13b9f6c2b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: nay (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc954d56579736018be122c93cd8db3620662a4a685868a65d6627cadfe59bf8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: nay (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae7e34b6acbf5b98bdedecac235264d988556e5cd8692ad5d2b9e5422023155a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: nay (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -1208,6 +1968,170 @@
       "found": 3,
       "at": "2026-11-06T00:02:13.035Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 North Carolina General Assembly candidate voter ID photo ID answer",
+        "search: North Carolina House Democrats statement voter ID photo ID law representative says",
+        "search: NC legislators SAVE Act proof of citizenship state representative senator statement",
+        "search: NC candidate questionnaire voter ID General Assembly 2024 newspaper voter guide",
+        "search: Dan Blue voter ID statement",
+        "search: Pricey Harrison OR Deb Butler OR Robert Reives voter ID photo ID",
+        "search: Natalie Murdock OR Sydney Batch OR Lisa Grafstein voter ID",
+        "search: Mike Schietzelt OR Mark Hollo OR Jerry Tillett OR Brian Echevarria voter ID election integrity",
+        "search: NC Senate Democrats SAVE America Act proof of citizenship voter registration married women",
+        "search: NC photo ID veto override House vote 2018 Senate Bill 824",
+        "search: North Carolina candidate forum debate voter ID state house candidate 2024 2022",
+        "search: NC absentee ballot ID driver's license legislators 2025 SB 382 HB 958",
+        "search: NC Newsline voter ID constitutional amendment 2026 mail ballots House vote",
+        "search: PBS NC State Lines voter ID amendment legislators panel October 2026",
+        "search: Schietzelt candidate NC House District 35 answers our questions voter ID",
+        "search: Port City Daily 2024 voter guide candidate questionnaires General Assembly",
+        "search: Democracy NC voter guide 2024 NC House Senate candidates photo ID positions",
+        "search: Julie von Haefen OR Allen Buansi OR Vernetta Alston OR Marcia Morey voter ID amendment statement",
+        "search: Jay Chaudhuri OR Julie Mayfield OR Val Applewhite voter ID mail ballot amendment Senate debate",
+        "search: Ballotpedia Candidate Connection North Carolina House 2024 voter ID survey",
+        "search: North Carolina Senate Bill 82 voter ID legislators said",
+        "search: North Carolina photo voter ID constitutional amendment 2018 House Senate debate",
+        "search: North Carolina House Bill 589 voter ID 2013 debate legislators",
+        "search: North Carolina Senate Bill 824 voter ID 2018 House vote",
+        "search: NC Senate Bill 747 2023 voter ID absentee mail ballot debate",
+        "search: North Carolina legislators SAVE Act proof of citizenship statement",
+        "search: North Carolina General Assembly proof of citizenship voter registration bill 2025 House committee",
+        "search: NC legislators voter ID Griffin Supreme Court race missing ID numbers",
+        "search: NC Senate Bill 382 2025 voter ID registration quoted Democrats",
+        "search: North Carolina voter ID House Bill 1092 quoted",
+        "search: ncleg.gov voter ID bill House Elections Law committee testimony",
+        "search: NC Newsline voter ID bill Blue Murdock Mayfield",
+        "search: North Carolina 2026 ballot amendment photo ID mail voting legislature vote",
+        "search: NC House Bill 958 elections bill photo ID overseas voters June 2026",
+        "search: NC citizen-only voting amendment 2024 HB 1074 House vote",
+        "search: NC Senate Bill 88 / 326 / House Bill 1074 voter ID citizenship",
+        "search: Rep. Pricey Harrison / Butler / Reives voter ID bill said",
+        "search: Sen. Grafstein / Batch / Chaudhuri voter ID elections bill",
+        "search: NC House Democrats voter ID mail ballot bill quoted",
+        "search: NC legislature 2023 voter ID implementation bills quoted legislators",
+        "search: Citing security, Republicans push to exclude student ID cards North Carolina",
+        "search: NC House passes elections bill only GOP votes 2026",
+        "search: NC Democrats voter ID amendment lame duck Dec 2024 SB 921 floor debate",
+        "search: NC Democratic legislators statement voter ID photo ID Amendment lawsuit",
+        "search: NC House Democrats press release SAVE America Act proof of citizenship voting",
+        "search: Sen. Dan Blue voter ID statement North Carolina",
+        "search: Rep. Deb Butler voter ID op-ed",
+        "search: NC Senate Democrats Natalie Murdock voter ID photo ID quoted",
+        "search: Rep. Pricey Harrison voter ID newsletter",
+        "search: NC Republican legislators Schietzelt Campbell Scott voter ID bill statement",
+        "search: NC Legislative Black Caucus voter ID letter statement",
+        "search: NC lawmakers missing ID numbers HAVA statement legislators",
+        "search: NC legislator candidate questionnaire voter ID answer 2026",
+        "search: Mayfield OR Grafstein OR Batch voter ID proof of citizenship",
+        "search: NC General Assembly Democrats SAVE Act letter Congress",
+        "search: NC House voter ID mail ballots amendment 2026 Democrats debate floor",
+        "search: Voter ID NC Senate Dems ask What's the rush",
+        "search: NC HB 127 voter registration citizenship Democrats quoted",
+        "search: Leader Reives Leader Blue statement S747",
+        "search: NC voter ID amendment mail-in SB 921 Democrats quote",
+        "search: NC Republican lawmaker op-ed voter ID Hise Tillett Hollo Huneycutt",
+        "https://ncnewsline.com/2024/12/11/proposed-constitutional-amendment-to-require-photo-id-for-mail-voting-passes-legislature/",
+        "https://www.priceyharrison.org/voter-resources",
+        "https://ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2017/H/1354",
+        "https://ncnewsline.com/2018/12/06/house-approves-voter-id-after-long-debate-over-voter-fraud-student-ids/",
+        "https://www.wral.com/house-approves-voter-id/12376662/",
+        "https://democracync.org/wp-content/uploads/2024/09/VoterGuide2024_Guilford.pdf",
+        "https://www.wral.com/house-plans-go-slow-approach-for-voter-id-bill/12183528/",
+        "https://www.wral.com/house-panel-hears-more-pros-cons-to-voter-id/12217911/",
+        "https://www.wral.com/voter-id-assailed-backed-in-house-hearing/12213799/",
+        "https://abc11.com/post/nc-house-passes-voter-id-bill-67-40-with-a-change-that-sends-it-back-to-the-senate/4840651/",
+        "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2017/H/S824",
+        "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2017/H/H1092",
+        "https://abc11.com/politics/gop-proposal-gives-north-carolina-voters-final-say-on-voter-id/3574309/",
+        "https://www.wral.com/republicans-roll-out-voter-id-bill/18010240/",
+        "https://www.wral.com/story/12703982/",
+        "https://www.wral.com/amp/12213799/",
+        "https://news.yahoo.com/nc-republicans-pass-stricter-mail-010418213.html",
+        "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/H/809",
+        "https://ca.news.yahoo.com/citizens-only-voting-constitutional-amendment-191052321.html",
+        "https://www.wral.com/story/21500789/",
+        "https://legiscan.com/NC/votes/H1074/2023",
+        "https://ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/H/769",
+        "https://ncnewsline.com/2026/06/15/nc-house-elections-bill-adds-requirements-for-overseas-voters-allows-for-more-partisan-staff/",
+        "https://ncnewsline.com/2026/06/17/advocates-say-a-sweeping-elections-bill-moving-through-the-nc-house-undermines-voting-rights/",
+        "https://www.carolinajournal.com/nc-house-passes-election-bill-but-senate-path-remains-uncertain/",
+        "https://ncnewsline.com/2020/06/11/with-state-elections-bill-sleight-of-hand-gop-seeks-to-revive-enjoined-voter-id-law/",
+        "https://ncspin.com/elections-bill-slight-of-hand-seeks-to-revive-voter-id",
+        "https://www.wunc.org/politics/2021-11-18/gop-backed-elections-bills-alarm-democrats-voting-rights-advocates",
+        "https://www.wral.com/story/citing-gop-election-misinformation-nc-democrats-propose-sweeping-voting-rights-bill/20753483/",
+        "https://ivn.us/posts/nc-bill-combining-easier-mail-in-voting-with-voter-id-makes-its-way-to-governors-desk",
+        "https://ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/H/809"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Pricey Harrison\" North Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pricey Harrison\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pricey Harrison\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 2 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/9649/race/18229/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/9649/race/8399/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/9649/race/1669/election/72 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

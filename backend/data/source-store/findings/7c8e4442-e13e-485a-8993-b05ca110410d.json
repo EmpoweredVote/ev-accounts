@@ -140,6 +140,1013 @@
         "fetched_at": "2026-12-03T00:27:20.395Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "b4ad4ade09cad4f1a5e9b8b89ee793210f7113bbdb264b2ab10e827e7d5046ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4022-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-04-06",
+      "note": "prime sponsor of US-S-4022-2022 (introduced 2022-04-06): S 4022 (117th Congress): A bill to codify in statute the CDC title 42 expulsion order, which suspends the right for certain aliens to enter the United States along United States land borders, until February 1, 2025.",
+      "subjects": [
+        "Keeps the Title 42 expulsion policy until February 1, 2025, so covered people cannot be admitted",
+        "Applies the policy to people without proper documents who come to ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4022pcs.txt",
+          "sha256": "3c1cc9249b44296b7bd54c92c3e8f4c6002301e08756d0c80e9848ecda08695c"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "9fe3ef8cfd45b1bfd4bf8529ce83d355424a28d34324d473c3b54ead29e64ac4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/335",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-335-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-07",
+      "note": "co sponsor of US-S-335-2017 (cosponsor 2017-02-07): S 335 (115th Congress): Federal Land Freedom Act of 2017.",
+      "subjects": [
+        "Frees state-issued oil and gas leases and permits on federal land from federal environmental and procedural review laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-335-2017.introduced.txt",
+          "sha256": "d0ce4640c3857c10e5fd23d3b5fd47f05b6939b2442ae7a546bcdc66b58e575f"
+        }
+      }
+    },
+    {
+      "id": "f2b122e5c70dae20bdc7a9c480c5b89e37b9939393912f1a15defccb0d4fea99",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/13",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-13-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-03",
+      "note": "prime sponsor of US-S-13-2019 (introduced 2019-01-03): S 13 (116th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-13-2019.introduced.txt",
+          "sha256": "84300cb2f02b43a3df71940551d1ca8b66383bbcc4bb04ebce747f6c5c547c25"
+        }
+      }
+    },
+    {
+      "id": "4d8b4fec0ca4f6735b7547301fbb62df0e7d78934ceacc1e51a48f3706dd2d67",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2468",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2468-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-07-26",
+      "note": "prime sponsor of US-S-2468-2021 (introduced 2021-07-26): S 2468 (117th Congress): American Shores Protection Act.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2468-2021.introduced.txt",
+          "sha256": "370d795343867f4257ec709ed01957adae6bbaccfcaf192a4210c97815f91559"
+        }
+      }
+    },
+    {
+      "id": "1cd2346abed38e19611be454dccb81da99d3b3f615febdf06d8606db5627e4b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/279",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-279-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-07",
+      "note": "prime sponsor of US-S-279-2023 (introduced 2023-02-07): S 279 (118th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Bars energy leasing in the Gulf east of the Military Mission Line, and in other areas found to harm the military, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-279-2023.introduced.txt",
+          "sha256": "d9596defc534a4f799181bb15e16bba9769af6b7a7341052ff69ba7c708c8436"
+        }
+      }
+    },
+    {
+      "id": "e99a4e4930310d35c98f850cd30c9d75e0c7d645cd04b53cc1c8544884d85390",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/28",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-28-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-01-22",
+      "note": "prime sponsor of US-S-28-2021 (introduced 2021-01-22): S 28 (117th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-28-2021.introduced.txt",
+          "sha256": "80097048c9e181d2731fd76de6424fbe51573fcd7b3084fda3bb59fbc1ab83c4"
+        }
+      }
+    },
+    {
+      "id": "0479fdf3d3bb0f3556533ef63098a866c40af2b2c235214c09eeeccbf27392c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/49",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-49-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-24",
+      "note": "prime sponsor of US-S-49-2023 (introduced 2023-01-24): S 49 (118th Congress): American Shores Protection Act of 2023.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-49-2023.introduced.txt",
+          "sha256": "dd4a8e44656dee464a563f0ea35065c79fc3e45c48d9651413223f50f103fca7"
+        }
+      }
+    },
+    {
+      "id": "df607b0e56641154c946e2d0b04ab68ca4a37687f46e3bb3310d1ee1f42d1f88",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4943",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4943-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-09-22",
+      "note": "prime sponsor of US-S-4943-2022 (introduced 2022-09-22): S 4943 (117th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Pauses energy leasing east of the Military Mission Line, and in other areas if a defense report finds harm, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4943-2022.introduced.txt",
+          "sha256": "d29df9417e12e4dd8cda4cdbdd2ffd36deafbd400f578d53e2aa40191ab3561c"
+        }
+      }
+    },
+    {
+      "id": "02aadedc2ab600385a6477871f873f7eea6223628b9c31fa49e2a8d5ba2ec37e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1041",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1041-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-05-04",
+      "note": "prime sponsor of US-S-1041-2017 (introduced 2017-05-04): S 1041 (115th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1041-2017.introduced.txt",
+          "sha256": "1a134dc6fb78b4f47993004c2a93c2a9d74788d27cd3d4245cd3df348afa4ae5"
+        }
+      }
+    },
+    {
+      "id": "300591377a45b4f325658f1ac416a6d94879ff967e60186e16aa57bfdb78abbf",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2022/04/07/2022-4-wicker-rubio-colleagues-fight-for-border-security/",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Rescinding Title 42 may be Biden’s biggest mistake thus far, and that is a really long list,” Rubio said. “With this action, he is opening our borders and inviting a massive surge of illegal immigration – likely the biggest in U.S. history – that will inflict a lasting and avoidable crisis onto our nation. Ending Title 42 enforcement is reckless, dangerous, and puts our communities in harm’s way.",
+      "note": "Statement quoted in another senator's release announcing a bill to extend Title 42 authority until February 2025; he opposes ending the border expulsion policy.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/17110caad68b366e88565eaf421d34f7a27a9c235331537bd789ee8e51d62fe5",
+          "sha256": "17110caad68b366e88565eaf421d34f7a27a9c235331537bd789ee8e51d62fe5"
+        }
+      }
+    },
+    {
+      "id": "51d390a8e95584c6cd761c0d4997fc850c1273414f62b3a8a1604180a6ee4e05",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/marco-rubio-biden-border-overrun",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "passage": "It's a joke. The border has been overrun. It's as simple as that, and the reason why is because this administration is listening to radical left-wing activists that are basically arguing for an open border.",
+      "note": "TV interview transcript on a news site, after DHS released a plan for handling the border once Title 42 ends. He says the border is overrun and ties it to policy toward people arriving.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4d566a15e1143e48d9eaaaca583dd65d0ad30b9adc6b5a669a8e4f9d72d9f2d4",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/government-politics/2024-02-20/marco-rubio-senate-immigration-bills-asylum-corps",
+      "date": "2024-02-11",
+      "date_precision": "day",
+      "passage": "The bill basically creates an asylum corps … thousands of bureaucrats, asylum agents that would be empowered right at the border to either allow people into the country with an immediate work permit,\" Rubio said. \"Or they have the power to immediately release them and grant them asylum.",
+      "note": "Quoted in a fact-check story (WLRN/PolitiFact) from his Feb. 11, 2024 CNN interview, explaining why he rejected the Senate border bill that would have had asylum officers decide claims at the border.",
+      "subjects": [
+        "asylum officers deciding at the border",
+        "opposed Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0e2b8a8101742acfd9fadc6adc52f28a265da6796762a4e323a042be2ce38947",
+          "sha256": "0e2b8a8101742acfd9fadc6adc52f28a265da6796762a4e323a042be2ce38947"
+        }
+      }
+    },
+    {
+      "id": "094a6295f3b14c502a61503b7087f8ab0a55a86a755fb5a77920a308ad0d1c26",
+      "kind": "own-words",
+      "url": "https://uk.news.yahoo.com/rubio-writes-off-biden-southern-195929916.html",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Biden new border 'plan' is a joke,” Rubio said in a Tuesday post on social media platform X. “Even if Biden actually enforced it fully (which he won't) it would still allow close to a million people a year to cross illegally ON TOP OF the 10 million he has already allowed in over the last 3 years,",
+      "note": "News story quoting his post on X about the June 2024 executive order that bars asylum for people crossing between official crossings when daily numbers are high; he says it is too weak.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d3d983049d8dd7b662bff2948ac6cd6fd55b3b292f1260ed9013e7e37309e0bf",
+          "sha256": "d3d983049d8dd7b662bff2948ac6cd6fd55b3b292f1260ed9013e7e37309e0bf"
+        }
+      }
+    },
+    {
+      "id": "d997294368b8102cd0c8af8e2dacd36c6d9fb94984c5ce960fce926cf417e176",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/miami/news/senator-marco-rubio-questions-behavior-of-cuban-asylum-seekers/",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "passage": "If you come from Cuba, you are presumed to be fleeing political persecution, so you're automatically eligible for refugee cash, you're eligible for food stamps, and within a year you can apply for a green card, then you can travel to Cuba as often as you want,\" Rubio said during a Senate Appropriations Committee meeting.",
+      "note": "News story (published date) quoting his Senate Appropriations Committee remarks questioning how people from Cuba who are treated as fleeing persecution qualify for benefits and can travel back.",
+      "subjects": [
+        "terms for asylum claimants",
+        "Cuban asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/00641b43e37582191e6c2ba8ade1e893fe037f48d07fb5a2aaa86236e971b861",
+          "sha256": "00641b43e37582191e6c2ba8ade1e893fe037f48d07fb5a2aaa86236e971b861"
+        }
+      }
+    },
+    {
+      "id": "61d7f3ad8787e4bd11edd50079217c24671083856177a74ae3a486e75d23ae49",
+      "kind": "record",
+      "url": "https://www.wicker.senate.gov/2022/04/07/2022-4-wicker-rubio-colleagues-fight-for-border-security/",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Bill to extend Title 42 authority until February 2025",
+      "note": "Introduced a bill to extend Title 42 authority until February 2025, after the administration decided to rescind it. This release is a colleague's page; the bill number was not confirmed (the on-file US-S-4022-2022 may be the same bill).",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44e2ae2a7b0fac692cd227cbcb5b1753f05ab1e2e80758ae21ee6fc26c972fbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3091",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3091-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-S-3091-2018 (cosponsor 2018-06-19): S 3091 (115th Congress): Protect Kids and Parents Act.",
+      "subjects": [
+        "Puts asylum applicants covered by the bill on a very fast timetable while they are detained with their children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3091is.xml",
+          "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
+        }
+      }
+    },
+    {
+      "id": "aeb650d948bca5546885fad4636a8085f6bd9a6a1499d6acf339333d83705dfc",
+      "kind": "own-words",
+      "url": "https://www.oedigital.com/news/476028-sen-rubio-expects-trump-will-extend-drilling-ban-off-florida",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "passage": "I expect that the Trump Administration will not act to oppose or defeat my efforts to extend the offshore drilling moratorium in the Eastern Gulf of Mexico beyond its current expiration in 2022,",
+      "note": "Statement in his name, quoted by a trade news outlet (OE Digital, a wire story). He says he is working to extend the ban on oil and gas drilling in the Eastern Gulf of Mexico off Florida past 2022. The story adds that he sponsored a bill to extend it through 2027.",
+      "subjects": [
+        "keep coast closed to drilling",
+        "extend Gulf drilling moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:06.840Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cefd33971cad2df55e7e43eef90439998fb64b62cacfa6df60ba20bedf74404f",
+      "kind": "own-words",
+      "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "6, 2021, saying, “Democracy is held together by people’s confidence in the election and their willingness to abide by its results.”",
+      "note": "Rubio's words from a Jan 6, 2021 clip, played back on NBC's Meet the Press (May 2024) and quoted by FactCheck.org. It is general; it does not name the 2020 winner. He voted against objections that day (Congressional Record S38 roll call lists him among the 92 nays on the Pennsylvania objection), but I found no text of his own reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cc66d7a789a0ead94cf2187ab0dd52e8f08de1bfdbff5605e7ddf41800c32662",
+      "kind": "own-words",
+      "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+      "date": "2024-05-19",
+      "date_precision": "day",
+      "passage": "“They look at what happened in Arizona, 200,000 ballots that the signatures didn’t match,” he said.",
+      "note": "Rubio on NBC Meet the Press, May 19, 2024, on why people lose confidence in elections; quoted by FactCheck.org (which disputes the claim). He did not say in this piece who won in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4478e5bab3d5bcdc07bd66ef5757d2f065d425d153a827fa80d086cbe15ffdb0",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/national/2020-11-16/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "\"Ultimately that's what the results, the preliminary results, seem to indicate.",
+      "note": "Rubio to reporters on 16 Nov 2020 (NPR story) about Biden being president-elect. He called the results preliminary and added the president 'has legal claims in court and he'll continue to pursue those.' He does not say the election was fair or free of problems.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5c51032ea112b9cfd5e31c86542cd8799330d7e546fd7b2b8ecbe85460801cec",
+          "sha256": "5c51032ea112b9cfd5e31c86542cd8799330d7e546fd7b2b8ecbe85460801cec"
+        }
+      }
+    },
+    {
+      "id": "1fd55d7db40f25421b23da2ec5976654782059230702e2a39b61688c6c8292c8",
+      "kind": "own-words",
+      "url": "https://www.realclearpolitics.com/video/2022/01/12/rubio_youre_not_going_to_convince_people_that_voter_id_is_the_same_as_segregation.html",
+      "date": "2022-01-12",
+      "date_precision": "day",
+      "passage": "you're not going to convince people that having a state pass a law that says, for example, you have to produce identification [to vote] is the same as segregation.",
+      "note": "From the transcript of a U.S. Senate floor speech against a federal voting bill. The words defend state laws that ask for identification to vote and do not say what kind.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/425de00652ead548420221e36f39dcecadcd0d84872182df31f32e98cab02bf7",
+          "sha256": "425de00652ead548420221e36f39dcecadcd0d84872182df31f32e98cab02bf7"
+        }
+      }
+    },
+    {
+      "id": "18c0ad170546f34100067c27472c09a7730d3751d3ffaef6f39eac58f9e6e959",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-118s214pcs/html/BILLS-118s214pcs.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-214-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-214-2023 (cosponsor 2023-02-01): S 214 (118th Congress): Constitutional Concealed Carry Reciprocity Act of 2023.",
+      "subjects": [
+        "national concealed-carry reciprocity for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 federal-06-finish fallback read (orchestrating session): the govinfo PCS text lists Mr. Hawley among the cosponsors; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-03T02:36:31.380476Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d9a797d2ebab97c888a8444589017049b8f269d7418322c358b480c387564ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-02-28: nay (tally 46–48); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ad83ac920e54b6e2038c1dfd000093683a7847ae0d45fb2e73eeb3f66d7d0b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2311-2017",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 25",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 25, 2018-01-29: yea (tally 51–46); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "ab2cbd03cdf926659e6fc2c71b0b6311484657ddca4ce67f7004aa8a5a5b0ee3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-S-3275-2019",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 57",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 57, 2020-02-25: yea (tally 53–44); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "0b3680a06ed14db86697e4a4baf05c7470ac87624f7df5ea13ffb6385708c7bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4132/all-info",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-4132-2021",
+      "act": "nay",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-05-11: nay (tally 49–51); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4132-2021/US-S-4132-2021.pcs.txt",
+          "sha256": "5cb9b3b68945406d689580cca7f88cb2736bbd69898d52e703e49642e3f63d39"
+        }
+      }
+    },
+    {
+      "id": "aa4e115f0bf43b0fd891d51c00a49e561f8103b5635700c342dde63f57685ea8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: nay (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f64a31b560da1a283cf8ec1bd862ac4b594c10e0f75943d7fc731f2755ef832e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/160/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-160-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-160-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-160-2019/US-S-160-2019.introduced.txt",
+          "sha256": "35168a2938ac5a2bca489105f3c749d721fa890c3880b49f36a38ae0d9dd0599"
+        }
+      }
+    },
+    {
+      "id": "3fb326aee7105b33e5baee5efddefe1488bb2150d5945009a7a5d905fdb64c92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1922/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1922-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1922-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1922-2017/US-S-1922-2017.introduced.txt",
+          "sha256": "63746aca470aaac735b66cbc8cb480d716d9938365f03a8f2717b7156ea84b58"
+        }
+      }
+    },
+    {
+      "id": "ff878e896b79dfad4b69aa9c26e290626f94175cd78d293d684550b5c30dd8ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2311/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2311-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2311-2017 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2311-2017/US-S-2311-2017.pcs.txt",
+          "sha256": "cca1858f4eebb49e1a5e8ba469cfd71cd4905f499a1a008dcd4c04565ec82655"
+        }
+      }
+    },
+    {
+      "id": "7dea0446346a21d689e04ad22e23958657fa504af4a38f4497e000cfbff601b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3275-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-3275-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "8ef14ec3e07b94c72a82c95611d0279d2eb4e48c76b5965907712b2f40100e23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4840/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-4840-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-4840-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4840-2021/US-S-4840-2021.introduced.txt",
+          "sha256": "908205c35566a0a3da5b0e4fe83a8c10820c23b91b4eefe3a63d613ba4bbbdcf"
+        }
+      }
+    },
+    {
+      "id": "809d60bee11e895cfcaf1b71f35999a2d20bf8e55d56bf08d344aa423497d133",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/61/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-61-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-61-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-61-2021/US-S-61-2021.introduced.txt",
+          "sha256": "fba0e1eeb37a851be33101b25826eca176ad6d86d25df74cc7f123d8ff3d14fa"
+        }
+      }
+    },
+    {
+      "id": "e21dcc6bb2dabee9c182fc8706ae6cbcc0e8423a08d034fd6de3904116ee230c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/10/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-SJRES-10-2023 (LegiScan sponsor list): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Veterans Affairs relating to \"Reproductive Health Services\"..",
+      "subjects": [
+        "veto of agency rule allowing abortion (veterans health care)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3477eb5353cccb7c515e0ede7ce8f391ecc81ae74290de31877d410a075a1acb",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS32-2.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "They look at the media, and the media, they censored stories that might have been negative toward Joe Biden or were negative toward Joe Biden, and social media companies helped them out. And they saw how some States tinkered with and even mutilated State election laws, and they have doubts that the election was legitimate. It gives this country this extraordinary crisis of confidence",
+      "note": "On the Senate floor (Congressional Record). As a senator from Florida, speaking of supporters who wanted an objection. Rubio called the objection a terrible idea at this moment.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:25:45.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ec7bd302b9802856f583d53e999566e41f1f56e5881c71c1f82a1990dd0343ae",
+          "sha256": "ec7bd302b9802856f583d53e999566e41f1f56e5881c71c1f82a1990dd0343ae"
+        }
+      }
+    },
+    {
+      "id": "b7375feb623767795dda55d1e5f112970b0516af1994d6355443fd86db954975",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4292.xml",
+      "date": "2024-05-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-4292-2024",
+      "act": "sponsor",
+      "motion": "co-sponsor list",
+      "note": "The official status file of S. 4292 lists Marco Rubio, senator from Florida, as a co-sponsor since 2024-05-09.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -170,6 +1177,125 @@
       "found": 4,
       "at": "2026-12-03T00:27:20.395Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "Title 42 border expulsions",
+        "waiting in Mexico",
+        "third-country asylum processing",
+        "asylum officers deciding at the border",
+        "limits on asylum between crossings"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 (\"Marco Rubio\" asylum): returned a fact-check of his 2024 asylum-corps remarks, a 2023 bill to bar asylum for communist party members, Cuban asylum remarks, and 2025 State Department UN asylum-reform coverage",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him directly; only general program pages",
+        "search 3 (Title 42 border): returned his April 2022 bill to extend Title 42 and a 2022 TV interview on the border",
+        "search 4 (border bill asylum 2024): returned fact-check of his Feb 2024 opposition to the Senate border bill, and his June 2024 reaction to the asylum executive order",
+        "search 5 (immigration issues border): returned older coverage 2013-2024 and ontheissues.org (lead only); no campaign issue page since he holds no campaign",
+        "search 6 (official site only): the site operator returned no pages from his Senate site; it no longer loads for me (blocked: https://rubio.senate.gov)",
+        "blocked: https://floridianpress.com/2024/02/rubio-says-u-s-needs-third-country-asylum-processing-to-fixed-border-crisis/ (403; the search summary attributes a third-country / Remain in Mexico remark to him, not copied)",
+        "blocked: https://www.state.gov/secretary-rubio (403)",
+        "not reviewed: https://ballotpedia.org/Marco_Rubio (page did not return content)",
+        "congress.gov sponsorships: four already on file; the Title 42 extension bill came up in the April 2022 release (page read: https://www.wicker.senate.gov/2022/04/07/2022-4-wicker-rubio-colleagues-fight-for-border-security/)",
+        "not reviewed: https://www.breitbart.com/politics/2025/09/12/marco-rubio-tells-un-reform-asylum-rules-to-reduce-economic-migration (a spokesperson's framing relayed by wire report, not his own words)"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:20.114Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling ban kept off Florida",
+        "extend Gulf drilling moratorium",
+        "oil and gas drilling",
+        "fracking",
+        "coal mining",
+        "lease sales",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (oil gas drilling): mostly older news on the Florida offshore ban, a 2015 energy plan and the 2025 confirmation hearing; no 2026 drilling statement",
+        "search 2 (offshore drilling or public lands leasing): 2019-2020 news on a hold on an Interior nominee and the Florida ban; nothing from him on the current offshore leasing plan",
+        "search 3 (fracking or coal mining): campaign-era items and a 2025 hearing story; nothing in his own words on fracking or coal mining",
+        "search 4 (energy issues): quote compilations and 2015-2016 campaign coverage; leads only",
+        "search 5 (drilling permits, lease sale, Arctic refuge): Arctic refuge lease sale pages did not mention him; nothing on the subject",
+        "search 6 (official Senate site, drilling oil gas energy): the site filter returned no pages from his own site; only other outlets",
+        "https://www.rubio.senate.gov/ official site: connection failed, no page read (gap, not nothing)",
+        "blocked: https://hartenergy.com/news/marco-rubio-blocks-trump-interior-nominee-over-offshore-drilling-184476",
+        "blocked: https://www.eenews.net/articles/rubio-fossil-fuels-a-centerpiece-of-us-interests-2/",
+        "blocked: https://ballotpedia.org/Marco_Rubio_presidential_campaign,_2016/Natural_resources",
+        "blocked: https://www.rickscott.senate.gov/2019/3/sen-rick-scott-sen-marco-rubio-interior-department-stand-commitment-and-exclude-florida-offshore (page returned not found)",
+        "not reviewed: congress.gov bill pages (votes and sponsorships already on file)",
+        "Fox Business and Mother Jones 2015 stories read: they paraphrase his energy plan, no direct quote on drilling saved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:51:06.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marco Rubio \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Marco Rubio January 6 2021 electoral votes statement objection",
+        "search: Marco Rubio \"2020 election\" interview OR debate",
+        "search: Rubio Senate floor speech January 6 2021 text",
+        "opened: https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS38.htm (roll call only, no remarks)",
+        "opened: https://www.news4jax.com/news/local/2021/01/07/marco-rubio-rick-scott-vote-no-on-challenge-to-bidens-arizona-win (no reason given)",
+        "search: Marco Rubio 2020 election Biden won legitimately statement Senate",
+        "opened: https://www.npr.org/sections/biden-transition-updates/2020/11/16/935594118/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect (timed out)",
+        "opened: https://www.nhpr.org/national/2020-11-16/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect (same NPR story)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Marco Rubio \"voter ID\" OR \"photo ID\"",
+        "search: Marco Rubio \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Marco Rubio voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.thedailybeast.com/cheats/2012/04/23/mitt-marco-push-voter-id-laws.html",
+        "https://thenation.com/article/archive/marco-rubio-wants-you-to-wait-six-hours-to-vote",
+        "https://www.presidency.ucsb.edu/documents/rubio-campaign-press-release-everything-you-need-know-vote-for-marco-rubio-florida",
+        "https://justfacts.votesmart.org/candidate/public-statements/1601/marco-rubio/12/elections"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marco Rubio\" Secretary of State school library books book ban: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://floridianpress.com/2023/07/rubio-warns-libraries-are-violating-first-amendment/ (NOT OPENED not readable)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

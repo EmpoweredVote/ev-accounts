@@ -166,7 +166,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:02.261Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d496dff661dfa385d02209aaedfbff7cb25b7a1e27051176b385f54500c99634",
+          "sha256": "d496dff661dfa385d02209aaedfbff7cb25b7a1e27051176b385f54500c99634"
+        }
       }
     },
     {
@@ -219,6 +223,147 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-204-2025.enrolled.pdf",
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
+      }
+    },
+    {
+      "id": "0b7297f8d98f792966a76dd6b6702b211ba8e38157153f67fd81386bc16493b1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20261114175605/https://beardenforgeorgia.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Tim is proudly pro-life and remains committed to protecting the unborn and defending the sanctity of life.",
+      "note": "Own campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2454420b8a828a0b3687437b5a9c1356fda3fbdc27100556cb40457a5ed24354",
+          "sha256": "2454420b8a828a0b3687437b5a9c1356fda3fbdc27100556cb40457a5ed24354"
+        }
+      }
+    },
+    {
+      "id": "35735e3495c9f872df534e41ba4af5101e3aa6593d48743a58cfa1cc7b5b5536",
+      "kind": "own-words",
+      "url": "https://beardenforgeorgia.com/#priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Tim stands with President Trump in demanding a more secure southern border and stronger enforcement of our immigration laws.",
+      "note": "Own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 step 23",
+        "fetched_at": "2026-12-27T00:08:23Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d496dff661dfa385d02209aaedfbff7cb25b7a1e27051176b385f54500c99634",
+          "sha256": "d496dff661dfa385d02209aaedfbff7cb25b7a1e27051176b385f54500c99634"
+        }
+      }
+    },
+    {
+      "id": "d529568e95c5242b63ce085a6e1ab6c50be6b4e0fbb499de78c31752ee9e0ef8",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "Adoption Of Constitutional Amendment: Senate Vote #653",
+      "note": "GA Senate, LegiScan GA 2025-2026 Regular Session SR838, roll call 1656826 (Senate, 2026-03-06, \"Adoption Of Constitutional Amendment: Senate Vote #653\"): Timothy Bearden voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7215411088aff937633b7a010a889c222400397dd61eb03842f658f1ecf377c1",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SR838/2025",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan GA 2025-2026 Regular Session SR838: Timothy Bearden is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "565722757af1cd266efd9c702fb2f6c834f1c752b9b4c4e85dc93a0bbf8465c7",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "yea",
+      "motion": "Senate Senate Vote #125 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #125 - 2025-2026 Regular Session, 2025-03-03: yea (tally 32–23); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2b3c19fdc2dffa7ae07078576b6defaa049320da99ef4a62345c395b0bb9727",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -289,6 +434,75 @@
       "found": 2,
       "at": "2026-11-12T01:42:02.261Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Timothy Bearden\" Georgia state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Timothy Bearden\" Georgia state senator campaign website issues abortion life reproductive rights; \"Timothy Bearden\" Georgia state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Timothy Bearden\" Georgia state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 2 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Timothy Bearden Senator Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:21:31.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Timothy Bearden\" Georgia state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Timothy Bearden\" Georgia state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,0 +1,172 @@
+{
+  "politician_id": "e7f1ef44-c496-40b1-b6b3-246d154aa974",
+  "findings": [
+    {
+      "id": "7b362dd0e94b3b6e91367ee12ebf1d50533ceede805b28e13995c08cec5d5530",
+      "kind": "own-words",
+      "url": "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-applauds-trump-administration-decision-on-critical-minerals-list",
+      "date": "2025-11-07",
+      "date_precision": "day",
+      "passage": "Producing met coal domestically is crucial to bolstering the U.S. steel industry and lessening our reliance on foreign sources, especially China",
+      "note": "Statement on metallurgical coal being added to the federal critical minerals list.",
+      "subjects": [
+        "coal production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e4c3101cf85d433285f1c4a4e7dce71886502f91becd735634eaee49596478bb",
+          "sha256": "e4c3101cf85d433285f1c4a4e7dce71886502f91becd735634eaee49596478bb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Larry Pack West Virginia treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Larry Pack West Virginia 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Larry Pack treasurer \"2020 election\" interview OR debate",
+        "search: Larry Pack delegate West Virginia 2021 resolution OR bill election audit OR Electoral College OR election integrity"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.057Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Larry Pack West Virginia Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Larry Pack\" West Virginia Treasurer asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Larry Pack\" West Virginia Treasurer oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Larry Pack\" West Virginia Treasurer guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 14 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Larry Pack\" West Virginia Treasurer campaign website issues abortion life reproductive rights; \"Larry Pack\" West Virginia Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Larry Pack\" West Virginia Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Larry Pack\" West Virginia Treasurer official campaign website issues priorities",
+        "search: \"Larry Pack\" West Virginia Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Larry Pack\" West Virginia Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-releases-2026-legislative-priorities",
+        "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-adds-three-issues-to-2026-legislative-priorities",
+        "https://wvtreasury.gov/About/Press-Releases/details/taxes-teachers-and-term-limits-what-lawmakers-should-focus-on-this-next-session",
+        "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-reflects-on-accomplishments-during-first-year-in-office-looks-ahead-to-2026-goals",
+        "https://wvtreasury.gov/About/Meet-the-Treasurer",
+        "https://ballotpedia.org/Larry_Pack_(West_Virginia)",
+        "https://larrypackforwv.com/",
+        "https://stateside.com/sites/default/files/2024-08/Larry%20Pack_WV_Treasurer.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Larry Pack\" West Virginia Treasurer candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

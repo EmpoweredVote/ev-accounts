@@ -24,6 +24,166 @@
       "found": 0,
       "at": "2026-12-02T21:52:44.080Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings or appearances found for this person",
+        "search 1 (\"Paul Strauss\" asylum): returned only unrelated people with the same name (a historical refugee, an immigration judge named Straus, a law firm); nothing about this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general program coverage only; nothing naming this person",
+        "search 3 (Title 42 border): general coverage only; nothing naming this person",
+        "search 4 (border bill asylum 2024): coverage of the 2024 Senate border bills and Congressional Record pages; nothing naming this person",
+        "search 5 (immigration issues border): other members' issue pages only; nothing from this person",
+        "search 6 (their official site, asylum border): the site: filter returned no pages from the campaign domain; I then read https://paulstrauss.org/ , /about/ and /news-2/ directly and they contain no asylum, immigration or border content (the site is about DC statehood and opposing federal overreach in DC)",
+        "campaign site https://paulstrauss.org/ (home, about, news list): nothing on the subject; searching the site for asylum returned zero hits",
+        "Ballotpedia https://ballotpedia.org/Paul_Strauss: no asylum or immigration content; Ballotpedia 2026 race page for the shadow Senate seat returned no readable text via fetch, so the 2026 primary outcome is not confirmed by me (a search shows he was a listed candidate in the June 16, 2026 primary; results page https://51st.news/washington-dc-democratic-primary-election-results-2026/ had no mention of him)",
+        "congress.gov: not applicable, this is an unseated shadow office with no bills, votes or sponsorships",
+        "not reviewed: the two linked news items on the campaign site's news page (2021 statehood speech, Aug 2025 statehood interview), judged to be about DC statehood, not the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.482Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "offshore drilling and public lands leasing",
+        "fracking",
+        "energy issues",
+        "drilling permits and lease sales",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 oil gas drilling: only Texas lease listings for other people named Strauss; nothing on this person",
+        "search 2 offshore drilling or public lands leasing: only general policy pages, none name this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: results about this person cover only his shadow-senator role and statehood work; no energy page",
+        "search 5 drilling permits, lease sale, Arctic refuge: only advocacy and agency pages, none name this person",
+        "search 6 official site query: the search tool returned nothing from the site; fetched https://paulstrauss.org/ directly, its home, about and news pages, and its site search for drilling, oil and gas, energy and climate: nothing on the subject",
+        "Wikipedia page for this person: read, nothing on the subject",
+        "blocked: https://www.congress.gov (returned 403); the post is a non-voting shadow senator position for the District with no bill sponsorship or votes, so no bill record exists to search",
+        "Ballotpedia and the URL-pattern list not fetched separately; the post holds no authority over drilling or mining and nothing on the subject surfaced elsewhere"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:41:55.183Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Paul Strauss shadow senator \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Paul Strauss shadow senator January 6 2021 electoral votes statement Biden",
+        "search: Paul Strauss shadow senator DC stolen OR Big Lie OR insurrection OR Biden statement 2021",
+        "no page opened with his own words on the result; interview search not run separately"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Paul Strauss\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Paul Strauss\" shadow senator \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Paul Strauss\" shadow senator voter ID would support OR instead OR \"sworn statement\" OR \"utility bill\" interview OR questionnaire",
+        "https://www.ballotready.org/people/paul-strauss-e8c8d7da-f892-4860-a294-95051d9132d8"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul Strauss\" District of Columbia U.S. Senate campaign website issues abortion life reproductive rights; \"Paul Strauss\" District of Columbia U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul Strauss\" District of Columbia U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 4 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Paul Strauss District of Columbia senator campaign website issues abortion; Paul Strauss District of Columbia candidate questionnaire forum abortion Roe v. Wade; What has senator Paul Strauss of District of Columbia said about abortion?); 9 pages listed or crawled, 4 opened, 2 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Strauss\" District of Columbia U.S. Senate school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

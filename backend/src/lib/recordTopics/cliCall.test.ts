@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { batchPrompt, batchSchema, splitBatchAnswer } from './cliCall.js';
+import { batchPrompt, batchSchema, cliUsageSoFar, splitBatchAnswer } from './cliCall.js';
 
 describe('CLI batch caller', () => {
   it('wraps the one-bill schema in a numbered answers array', () => {
@@ -33,5 +33,18 @@ describe('CLI batch caller', () => {
   });
   it('fails every bill when there is no answers array', () => {
     expect(splitBatchAnswer({}, 2).every((x) => x instanceof Error)).toBe(true);
+  });
+});
+
+describe('cliUsageSoFar', () => {
+  const zero = { calls: 0, inputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0, outputTokens: 0, listPriceUsd: 0 };
+  it('says nothing before the first CLI call', () => {
+    expect(cliUsageSoFar(zero)).toBe('');
+  });
+  it('totals the four token kinds and names each, in millions', () => {
+    const u = { calls: 16582, inputTokens: 33_574, cacheReadTokens: 236_041_419, cacheWriteTokens: 62_130_405,
+      outputTokens: 56_127_348, listPriceUsd: 42.85 };
+    expect(cliUsageSoFar(u)).toBe(
+      '; tokens so far 354.3M (cache read 236.0M, cache write 62.1M, output 56.1M, fresh 0.0M) in 16582 calls');
   });
 });

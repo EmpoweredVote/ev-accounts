@@ -601,107 +601,1294 @@
       }
     },
     {
-      "id": "02679bbb6989d4eed51a90e03a2dca12ffb40faa507e42c0b4f8ccc575b7c77a",
+      "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: yea (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c484d4b6f40fed697634f89601fecc854cd044c6659438920c4e8c4a706906ad",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: yea (tally 71–25); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a695405aaa193c0e5a56060b119e85e0aa92ba2621353e1ce60553e808068439",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2021-02-22: yea (tally 67–29); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce62b481b4e7fbd2f2fb254ee5c56ff4d76bbcf93067ad9afd668b5c66fd158c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2020-02-27: yea (tally 78–13); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "dd42a6dacf93b9c6338846dfd70256535233bca16de55a0f38df4416fdbc4a68",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/HRESF/HR0047.html",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-47-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HR-47-2013 (LegiScan sponsor list): Urging national policy makers to increase U.S. energy security..",
+      "subjects": [
+        "urges federal tax, regulatory and access policies that support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-47-2013.introduced.txt",
+          "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
+        }
+      }
+    },
+    {
+      "id": "b93ba6261171f87b787ecbb76434d41d9ba841e846511531605c230a2c5e626a",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "In the House, I authored, co-authored, sponsored or co-sponsored bills that (1) voided city ordinances that restrict the right to carry in parks among other public spaces, (2) removed the ability of local government to dictate to private business the wage & benefits of their employees, (3) gave workers the right to chose whether to belong to a labor union, (4) protected natural marriage, (5) protected religious freedom, and (6) increased school choice for parents thereby increasing competition and performance for many public school districts.",
-      "note": "2016 voter-guide track-record answer for State House District 90. The gun part is the first item: bills that voided city ordinances limiting carrying in parks and other public places. The other items are off the subject.",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Congress should repeal the Affordable Care Act (Obamacare).\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "places where carry is allowed",
-        "local limits on carrying guns"
+        "repeal of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "0b77221bb61c03a50cef347c241a4b869e1888296c98ea42c777e7c0625e3f68",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "More restrictive gun control laws are needed to protect public safety.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on guns"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:37:11.270Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
       }
     },
     {
-      "id": "0c5b35e3386b4a0f7ebcb4bc65cedbcd005896f591b03103c0d5986df4bebf7a",
+      "id": "0d20965ac2f1bfb704d56e503fcdaaea10f8248daa35d30044c2ebaaa6b85754",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "On the Council, I voted against (1) multiple tax increases necessary to finance a stadium whose primary user is an NFL team, (2) two \"Human Rights Ordinances\", (3) sale of public open space to a corporate headquarters, and (4) an ordinance to virtually eliminate all target shooting by responsible gun owners.",
-      "note": "Same 2016 voter-guide answer. He says that on the city council he voted against an ordinance that would have nearly ended target shooting; the other items are off the subject.",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Government should enforce laws designed to protect the border and to prevent illegal entry into the country.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "local limits on target shooting"
+        "border enforcement"
       ],
       "topic_keys": [
-        "gun-policy"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:37:11.270Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
       }
     },
     {
-      "id": "4c34adfa2aa9830c9c2805e5b3382934b8ac43326096965a588c0fa372252945",
+      "id": "9497c87f6aff5433e19c7421ac981953ae1c62193c6da41ce959791ccc991ba5",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "Strongly Disagree",
-      "note": "2016 voter-guide answer to the statement 'More restrictive gun control laws are needed to protect public safety.'",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "more gun control laws",
-        "general statement on gun safety laws"
+        "voter ID at the polls"
       ],
       "topic_keys": [
-        "gun-policy"
+        "voting-rights"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:37:11.270Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
       }
     },
     {
-      "id": "e2186cb06ac04defc794087cae18d28b64226b22223021c99c528ad64884e160",
+      "id": "38beb04b469d9e5bc760ad4f3efdd9ca0fc77cb5bfbc713deaad83f3ba57751b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Religious liberty is at risk in the United States.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of religious liberty"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "fa195ec540e308fc4d7b763d9d2d5d2413979f91947d926582a0db1ed587ee74",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Human life begins at conception and deserves legal protection at every stage until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when life begins"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "68c428b09e4a2dabf099086c68cce3f8f6c3ea6eb994783d32913e3d19b92037",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "There should be a strict constitutional spending limit for state and local governments that would tie the rate of spending to the rate of population growth plus the rate of inflation.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on the growth of state spending"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "df5ade500af5a34fe7de050ac528456bd5fc34204302ea262efe9e1425b9be72",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Marijuana should be legalized and regulated like tobacco and alcohol.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "legal marijuana"
+      ],
+      "topic_keys": [
+        "cannabis-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "9ed808f52da3bca56044334fdd6b99dd66882f8c82a671adc0c3651b41c4fbed",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Judeo-Christian values established a framework of morality which permitted our system of limited government.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "religious values in government"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "1aaabf4fa9b49b35bb9a0fb70f9a74e54925d0b2364376589286baffe571fd12",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Free-market competition for education dollars, rather than a government monopoly, would create a better education for all students.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "competition for education money"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "4aa16c203be1e630a3e52740d357b1066e3970c6674deeee95d2f31b0dc04afc",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "The Ten Commandments should not be displayed in public school buildings.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "Ten Commandments in public buildings"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "210ebb1b88d8dd5ffdc5e50f1011ef44afb48c673832ea937d239a47302f8873",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Business owners should be required by law to bake cakes, provide flower arrangements, etc., for same-sex weddings, even when these activities would infringe on their sincerely-held religious beliefs.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services for same-sex weddings"
+      ],
+      "topic_keys": [
+        "religious-freedom",
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "010bdeb7c27fd87b5cd6c286dd380e9a0cac72bc59d22e5822f5b8036015fa88",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "The more people live by Judeo-Christian values, the less government is needed.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "religious values in government"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "e68296a3c08e410e991442771316321d4ab95a6c72d71ff66d2fef447970fa72",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Governments should define marriage as between one man and one woman; no other definition of marriage should be legalized or supported with public funds.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "10f7b40d6ba209299c875c8fa6a4d865b453744981a2e08ec71f772eb7ceba46",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "It is the government’s responsibility to be sure everyone has health care and a livable income.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "income guarantee"
+      ],
+      "topic_keys": [
+        "minimum-wage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "3965dbf36c5dd0a3265f6b844844caca88d548d0c25d726c5db4823d9b6ecfe7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Planned Parenthood should not receive funds from federal, state, or local governments.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "77ed1d6e11de8d8b027b189c4484a478d0c4b84f6df4ec083a4fc9f42aa65c5b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Under what circumstances should abortion be allowed?\nLife of mother",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "78c7fcb09072fc501ad8bdcf72980ca0cc521c1e432eba7cfb8f84857242f2d1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+      "date": "2016-11-08",
+      "date_precision": "day",
+      "passage": "Please defend your answer to the previous question by referencing your publicly available track record.\nOn the Council, I voted against (1) multiple tax increases necessary to finance a stadium whose primary user is an NFL team, (2) two \"Human Rights Ordinances\", (3) sale of public open space to a corporate headquarters, and (4) an ordinance to virtually eliminate all target shooting by responsible gun owners.\nIn the House, I authored, co-authored, sponsored or co-sponsored bills that (1) voided city ordinances that restrict the right to carry in parks among other public spaces, (2) removed the ability of local government to dictate to private business the wage & benefits of their employees, (3) gave workers the right to chose whether to belong to a labor union, (4) protected natural marriage, (5) protected religious freedom, and (6) increased school choice for parents thereby increasing competition and performance for many public school districts.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2016 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "the candidate's own account of council votes and House bills"
+      ],
+      "topic_keys": [
+        "gun-policy",
+        "taxes",
+        "civil-rights",
+        "minimum-wage",
+        "same-sex-marriage",
+        "religious-freedom",
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg21-29534.html",
+          "sha256": "d7168e75d6318dce1ed118fa9deaa31eea24de192576f16c9f8db59c2906122f"
+        }
+      }
+    },
+    {
+      "id": "12b7cd98cf40906f6ccc885351f601f0df1688e152ee643d9f15dc41a8c62678",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Restrictions on gun ownership is not nearly as important as enforcing existing laws",
-      "note": "2020 voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?' The page also says laws barring convicted violent felons from owning guns should be enforced most of all.",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Human life begins at conception and deserves legal protection at every stage until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "limits on gun ownership",
-        "enforcing existing gun laws"
+        "when life begins"
       ],
       "topic_keys": [
-        "gun-policy"
+        "abortion"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:37:11.270Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
       }
     },
     {
-      "id": "6583b5ccd9158bb3fc3764af46f1e8b578603a8beabce373fa34fad26ba6d0f0",
+      "id": "6ce4aa31855153f976a32716f3a067d00d37530168c0eb1915c122a48bea4d1b",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Yes",
-      "note": "2020 voter-guide answer to the question 'Should teachers be allowed to carry guns at school?'",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should not receive taxpayer funds or grants from federal, state, or local governments.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "45a884dcee2ccec771abce0eeb6a2497c1c3bd86c1c873fea124c09bd8374c42",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I support the Born Alive Abortion Survivors Protection Act, which requires health care providers to provide life-saving treatment for infants who survive an attempted abortion.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "care for infants born alive"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "a041b44cb195683dd80d1e3eccd23954029ae563eda2c5b14316e95cd4290974",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Under what circumstances should abortion be allowed?\nLife of mother",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "268ae1b82aa065d81cee8c02b147fdec459553a03c28e329c6a16a0a1de0ba35",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "It is the government’s responsibility to ensure everyone has a livable income.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "income guarantee"
+      ],
+      "topic_keys": [
+        "minimum-wage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "ced3cc6805a49ce1f1eebd1484a860936db12f0c7f86f3e7f1bd468f66b2b425",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "What government spending would you reduce in order to balance the budget?\nHard to say but thinking out loud: Foreign aid to certain countries and certain wasteful welfare programs come to mind.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts to balance the budget"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "f6a2c2fc1f8686e895b2747dd38a3c2bb70263a851b85eb585f56a3b646b1f8b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Governments should not discriminate against individuals, organizations or small businesses because of their belief that marriage is only a union of one man and one woman.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "beliefs about marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage",
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "8c5c3377423d7f5f060823c284fd29ae68bc6650473654b2a1af5a0cf5a30bef",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Governments should define marriage as between one man and one woman; no other definition of marriage should be legalized or supported with taxpayer or public funds.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "c0b9e9d97c1b784fe4096605d322848f3b359c189cd1be6869461bd451d50298",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Religious liberty is at risk in the United States and deserves the highest level of protection in the law.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of religious liberty"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "468796638401ef423f83c47d83b8764643d242747d21f7b93ac79fe6145ad0db",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I promise to protect the freedom of Christians to share the Gospel and to practice Biblical principles.\nYes",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "freedom to practice religion"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "176e2f8e854b377f64a71e992f98d1fd2b71d998a099acb3d51ccbb838fe1074",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nIt means what Thomas Jefferson meant it to mean in his letter to the Baptist Church in Danbury, Connecticut.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "46da46f3938afd7bfc317f988bacdbefec7781c9b11ceea42bb7a55fb450bc8e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "It is the government’s responsibility to ensure everyone has health insurance.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "government role in health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "29b18b8a9a5444dfd7f4514db3456ebfc587ecf2fc436e4922c93c1ca7ebf827",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "How would you promote healthcare coverage that is adequate, affordable and accessible for all?\nThe costs have got to become transparent so better market based decisions can be make on a household by household basis. Once costs are under control and the overall system becomes more efficient, I believe there will be an increase of affordability and accessibility.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "cb64242ffbd115d1fb65da78277a2bd356732f8c343c6b8567e241415411b73e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "The best way to maintain peace is through a strong military.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "strong military"
+      ],
+      "topic_keys": [
+        "defense-spending"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "d9de822d5d23beba784f9dd7e2f3cff2ffc515e881f56535bee914b6a848ac4b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "9836f79654a5fdf5979473898629e9f1451fa359d425cefb1027bbefbea40f02",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "State and federal funds should be denied to any public or private entity, including but not limited to sanctuary cities, that are not in compliance with immigration laws.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "5fab9d479137e4d58dd14fe2acf4cf517035baabe17706794545f5f2d14c048f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nLaw abiding people who can communicate in English and not need the US taxpayer to support them.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "19bb1687be212102ae142ca4ae18e7705e10c7af86f9a72a8af5a9cc2451dc07",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Judeo-Christian values established a framework of morality which is necessary for our system of limited government.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "religious values in government"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "68da864bb0c2030a9dec47d57eda39497509c0740c0fd94e9c234417e0eb19e3",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I support adding sexual orientation, gender identity and gender expression as protected classes in non-discrimination laws.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "gender identity in non-discrimination laws"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "018cbfd8873b03ec664b480c3527ffb443b0ed192b7f06a8dbdfeb9298e53279",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Should teachers be allowed to carry guns at school?\nYes",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "teachers carrying guns at school"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:37:11.270Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "4f860f964a0a9406c1951526da6a0ae2f5941217fe80e20f08282ed37c1950d6",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nRestrictions on gun ownership is not nearly as important as enforcing existing laws, especially those that prohibit convicted violent felons from ever owning them.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "9d431d37050fb998a97d3696041672dc32245853ffb3694a8cb7cb069944d905",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "9f6e5cc7754f3e2ee2a11787c97a62ecbaf555a68034497215fd5347bb7da0a8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I support the legalization of recreational marijuana.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "recreational marijuana"
+      ],
+      "topic_keys": [
+        "cannabis-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "980ac3a966c8c1f9ce417d9cb8eda030b8b482bad9ebc805523bc014c64302f7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Is racism a threat to domestic security in the United States? Why or why not?\nPerhaps the perception of racism remains a threat. I think we need to evaluate whether the process handling alleged law enforcement violations is objective and afforded due process. Secondly, we need more minority recruitment into law enforcement. Third, there needs to be a consensus on arresting technique. Hopefully with these, and other policy changes or reviews, we can educate and promote greater faith in the noble tradition of law enforcement.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2020 general election, Indiana House District 90, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "racism in the United States"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg22-29534.html",
+          "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
+        }
+      }
+    },
+    {
+      "id": "248f127cdbaa1687059baea0a051038131af0802833e28c4218fbb235f2b9fc1",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/bill/HB1334/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Listed as a sponsor of the bill; an author, with two other House members, on the committee version.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e90ddf0c9fbf23cd4dc29778021875fd5834edabb2d80f4d66b259d31a4597cd",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments",
+      "note": "Voted for Indiana House Bill 1334 (64-30) as a member of the Indiana House.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a8b5c92defd3406781503805d49b8c86ad2476c2325a0b6ae5386ae9a859822f",
+      "kind": "record",
+      "url": "https://www.indianahouserepublicans.com/clientuploads/2024/PDFs/Letter_to_Holcomb_National_Guard.pdf",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "We request you consider deploying soldiers of the Indiana National Guard to assist states on our country's southern border who are having difficulty not only maintaining the integrity of the border but also the resulting human impact on the immigrants, residents, law enforcement, and social services of those states.",
+      "act": "signed",
+      "motion": "Letter of Indiana House members to the governor on the National Guard and the southern border",
+      "note": "ACT: signed. Printed among the signers as a state representative for House District 90. The letter is dated January 2024; the file was made on 2024-02-09. A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, pages opened by hand with the runner present (step 41)",
+        "fetched_at": "2026-12-27T18:39:07Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8",
+          "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
+        }
+      }
+    },
+    {
+      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "165511a5088dbea23ad6c216372b9f7ace9e5c6b32bc23f72078b14fb9d5a3fc",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
       }
     }
   ],
@@ -780,6 +1967,271 @@
       "found": 5,
       "at": "2026-10-31T20:37:11.270Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Mike Speedy\" Indiana \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Speedy state representative Indiana 2020 presidential election results statement January 6",
+        "opened: https://ballotpedia.org/Mike_Speedy (page returned empty)",
+        "opened: https://ivoterguide.com/candidate/29534/race/4984/election/891 (questionnaire has only voter-ID and mail-ballot answers, nothing on the 2020 result)",
+        "search: \"Mike Speedy\" Indiana 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Mike Speedy\" Indiana \"2020 election\" interview OR debate",
+        "search: Mike Speedy Indiana House Biden election 2020 stolen OR legitimate OR fair"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "Remain in Mexico",
+        "Title 42",
+        "border bill",
+        "border immigration issues"
+      ],
+      "places": [
+        "search 1 \"Mike Speedy\" Indiana asylum border: nothing on him; Indiana border/Homan/Braun stories only",
+        "search 2 \"Mike Speedy\" immigration border issues campaign: nothing on him; other candidates' pages"
+      ],
+      "found": 0,
+      "at": "2026-12-23T19:15:00Z",
+      "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Mike Speedy Indiana Commissioner of Labor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mike Speedy\" Indiana Commissioner of Labor guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 2,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Speedy\" Indiana Commissioner of Labor oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "nine pages opened with the runner on 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:39:07Z",
+      "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Speedy\" Indiana Commissioner of Labor candidate questionnaire library book bans: finished",
+        "6 pages listed, 0 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29534/race/4984/election/392 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "02679bbb6989d4eed51a90e03a2dca12ffb40faa507e42c0b4f8ccc575b7c77a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "In the House, I authored, co-authored, sponsored or co-sponsored bills that (1) voided city ordinances that restrict the right to carry in parks among other public spaces, (2) removed the ability of local government to dictate to private business the wage & benefits of their employees, (3) gave workers the right to chose whether to belong to a labor union, (4) protected natural marriage, (5) protected religious freedom, and (6) increased school choice for parents thereby increasing competition and performance for many public school districts.",
+        "note": "2016 voter-guide track-record answer for State House District 90. The gun part is the first item: bills that voided city ordinances limiting carrying in parks and other public places. The other items are off the subject.",
+        "subjects": [
+          "places where carry is allowed",
+          "local limits on carrying guns"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:37:11.270Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "0c5b35e3386b4a0f7ebcb4bc65cedbcd005896f591b03103c0d5986df4bebf7a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "On the Council, I voted against (1) multiple tax increases necessary to finance a stadium whose primary user is an NFL team, (2) two \"Human Rights Ordinances\", (3) sale of public open space to a corporate headquarters, and (4) an ordinance to virtually eliminate all target shooting by responsible gun owners.",
+        "note": "Same 2016 voter-guide answer. He says that on the city council he voted against an ordinance that would have nearly ended target shooting; the other items are off the subject.",
+        "subjects": [
+          "local limits on target shooting"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:37:11.270Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "4c34adfa2aa9830c9c2805e5b3382934b8ac43326096965a588c0fa372252945",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29534/race/4984/election/480",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "Strongly Disagree",
+        "note": "2016 voter-guide answer to the statement 'More restrictive gun control laws are needed to protect public safety.'",
+        "subjects": [
+          "more gun control laws",
+          "general statement on gun safety laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:37:11.270Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "e2186cb06ac04defc794087cae18d28b64226b22223021c99c528ad64884e160",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Restrictions on gun ownership is not nearly as important as enforcing existing laws",
+        "note": "2020 voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?' The page also says laws barring convicted violent felons from owning guns should be enforced most of all.",
+        "subjects": [
+          "limits on gun ownership",
+          "enforcing existing gun laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:37:11.270Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "6583b5ccd9158bb3fc3764af46f1e8b578603a8beabce373fa34fad26ba6d0f0",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29534/race/4984/election/784",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Yes",
+        "note": "2020 voter-guide answer to the question 'Should teachers be allowed to carry guns at school?'",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:37:11.270Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

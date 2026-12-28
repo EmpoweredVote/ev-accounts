@@ -100,7 +100,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5",
+          "sha256": "22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5"
+        }
       }
     },
     {
@@ -121,7 +125,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5",
+          "sha256": "22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5"
+        }
       }
     },
     {
@@ -142,7 +150,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5",
+          "sha256": "22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5"
+        }
       }
     },
     {
@@ -163,7 +175,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5",
+          "sha256": "22021bd427976bf4726da6d532f77d62ea7f9668c36792ed62336e1f62dc71c5"
+        }
       }
     },
     {
@@ -632,6 +648,1480 @@
           "sha256": "dc2e63136aaa75fcc392af14f19bb2aae027e280992db65f70d454213a650e4e"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "0104f7646f2e7aa6635c837bc086cdfa656961387c3e09596a2f3f6ff0a1ca08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-30",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-09-30): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "3562ea8309d535be2a04691fd6767112431de808d4885d6e5f548a1f5a555fe9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6939",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6939-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-10",
+      "note": "co sponsor of US-HR-6939-2024 (cosponsor 2024-01-10): HR 6939 (118th Congress): REMAIN in Mexico Act of 2024.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6939ih.txt",
+          "sha256": "2b88b7b59d8e4f507c673aebbbdf3ae3f768ece25e8afe74e06b858bcfa80334"
+        }
+      }
+    },
+    {
+      "id": "93a0552f243c0ff4343e05dcad36a17e4d7ad67b60cbaf32d8093f5b62955ab1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8952",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8952-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-09-22",
+      "note": "co sponsor of US-HR-8952-2022 (cosponsor 2022-09-22): HR 8952 (117th Congress): JASON Act.",
+      "subjects": [
+        "Lets the Secretary suspend entry of all aliens for up to 60 days, with surges presumed to justify it"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8952ih.txt",
+          "sha256": "eeb0e9129d94b6bff65037ab3b940451a14ea806cffae8611a386d3896f705bf"
+        }
+      }
+    },
+    {
+      "id": "aaae6fa4b376b39d5d83b855a7e1b57810642f4ad86c4ad66c6e0385137ed889",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/698",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-698-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-698-2025 (cosponsor 2025-01-23): HR 698 (119th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr698ih.txt",
+          "sha256": "e888e8cab1841e735c328a402f2add15239593a3d4e8defc471c8ed35cd3eea4"
+        }
+      }
+    },
+    {
+      "id": "15f9ed05fb7d6bc06da7f021f62adf0695cecc0445981e537b1522c58c618240",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3591",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3591-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-HR-3591-2023 (cosponsor 2024-03-21): HR 3591 (118th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3591ih.txt",
+          "sha256": "68ce9ed6c1fc0670fb4c1ec06bd7b6477a84dcb1113315b681c4204b8ad088e4"
+        }
+      }
+    },
+    {
+      "id": "324442f594eac9680be43544edc730671fe930ccdf0712ed9a67a685062734c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-05",
+      "note": "co sponsor of US-HR-2-2023 (cosponsor 2023-05-05): HR 2 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Imposes an asylum application fee of at least $50",
+        "Widens crime-based bars to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2ih.xml",
+          "sha256": "a8a74952275419eb92cd1aef4542db61614dcaa467eab491626a50b06064383d"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "7ba7c5025ae4fa4d8002265671339e71e5b46f5f4a401511fc26b446943c037c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-17",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-04-17): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "912b8cfbabb884ae283016f040213a0eae67589be594b82b94f11678c2635447",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-01",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-01): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "826b556957c31c0507065a43262b166250dc56b25eface254dbfd4436ded2ece",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-10",
+      "note": "co sponsor of US-HR-21-2023 (cosponsor 2023-01-10): HR 21 (118th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "ac6f9a559351d302e24dbbba0cda01dcf23160d751559890a174ce9be2d53fa1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6927",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6927-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-27",
+      "note": "co sponsor of US-HR-6927-2022 (cosponsor 2022-05-27): HR 6927 (117th Congress): American Energy Security and Transparency Act.",
+      "subjects": [
+        "Orders onshore oil and gas lease sales to resume at once",
+        "Requires at least four lease sales a year in each listed State",
+        "Bars delaying drilling permits because of a pending lawsuit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6927-2022.introduced.txt",
+          "sha256": "2b0ae005eba2aa5ec210b9ef9d06ff650b3c49ccf0056a7963ad7e62e0bf1cc2"
+        }
+      }
+    },
+    {
+      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "2259eb5ab6d8290c19a1fe6075ca06b8954b69eee56534e4ec9c6bc55f576b11",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5838",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5838-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-03",
+      "note": "co sponsor of US-HR-5838-2023 (cosponsor 2023-10-03): HR 5838 (118th Congress): SAFER Act.",
+      "subjects": [
+        "Raises the credible fear standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5838ih.xml",
+          "sha256": "f93f3002af66450a42de4891b02178f750099cbbecd7f7a6cae10699ddc0db27"
+        }
+      }
+    },
+    {
+      "id": "c00dd15cdb86caa7bd5d8841c0da8fe25fbcf0f27db345d47b864edebdc21138",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-manufactured-border-crisis-can-be-stopped-today",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "It's incredibly important that we differentiate between individuals who qualify for asylum and those who don't, and we do that by hiring more immigration judges and asylum officers at the border.",
+      "note": "From a press-conference release: she says more immigration judges and asylum officers at the border are needed to sort valid asylum claims from others.",
+      "subjects": [
+        "more judges and asylum officers",
+        "faster asylum decisions",
+        "asylum screening at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf",
+          "sha256": "f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf"
+        }
+      }
+    },
+    {
+      "id": "6b0e43f6a9a719b180c68e2c7f4e0f5f129aa79ba9fb04dd08e900a496b398cf",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-manufactured-border-crisis-can-be-stopped-today",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "They should have been able to stay in Mexico while they awaited to see if they had a rightful claim to asylum.",
+      "note": "Says migrants should have waited in Mexico while their asylum claims were decided.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf",
+          "sha256": "f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf"
+        }
+      }
+    },
+    {
+      "id": "107472911a9515b4c6008ef20bc0380bd42a17e62da9d9de56cc36523ed75f9d",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-manufactured-border-crisis-can-be-stopped-today",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "Malliotakis has also called on President Biden to add more immigration judges to quickly decide asylum cases, end catch and release, reinstate Remain in Mexico, and push migrants to apply for asylum in the first safe country they enter instead of traveling through several countries to get to the U.S.",
+      "note": "Release text in the third person from her office: lists her asks of the president, including more judges for fast decisions, ending catch and release, Remain in Mexico, and applying in the first safe country.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum in first safe country",
+        "faster asylum decisions",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf",
+          "sha256": "f171c2765c8ba283d66b627e73b0fbf7ad50a89229aba4475e75142554e32dbf"
+        }
+      }
+    },
+    {
+      "id": "6b1052efef939ed0aae8d8a9f37f9851fcee5b147d5357edb859fef5a0db4387",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/rep-malliotakis-why-hasnt-biden-resumed-remain-mexico-supreme-court-ordered",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "passage": "This Administration said it would reinstate the 'Remain in Mexico' policy by mid-November. We are now in December, and no such action has been taken,",
+      "note": "House floor remarks pressing the administration to restore Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ffaa7fd8c742539722c397632321de314dc8a6c5061c1c43f556643c1c7d33f8",
+          "sha256": "ffaa7fd8c742539722c397632321de314dc8a6c5061c1c43f556643c1c7d33f8"
+        }
+      }
+    },
+    {
+      "id": "583866214f296b80771ee01ccddfa19df34aead7f484c3dc918dee05435d75d5",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/bidens-resistance-remain-mexico-shows-his-contempt-law-american-people",
+      "date": "2021-12-06",
+      "date_precision": "day",
+      "passage": "The administration's repeated attempts to get rid of Remain in Mexico and its other poor national-security decisions show it has no respect for law and order, the Supreme Court or the American citizens who are bearing the brunt of the chaos and cost it has created.",
+      "note": "Her opinion piece (carried by a New York paper, posted on her site) criticizing efforts to end Remain in Mexico; she calls the restart 'a start, but not nearly enough'.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7c20ad0ebea6a2bcf5f6ba9676edab30f06c04c0773e85ca486f569ed0581083",
+          "sha256": "7c20ad0ebea6a2bcf5f6ba9676edab30f06c04c0773e85ca486f569ed0581083"
+        }
+      }
+    },
+    {
+      "id": "b2910057648a23c801f0638c428583af6279bebf3412746e50de27c2ef60d126",
+      "kind": "own-words",
+      "url": "https://noticias.foxnews.com/media/u-s-lawmakers-weigh-end-title-42-bidens-border-crisis-need-something.print",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "Rep. Nicole Malliotakis, R-N.Y., simply said \"Yes\" to codifying Title 42.",
+      "note": "A news outlet reports she answered yes when asked whether Title 42 border expulsions should be made law. The sentence is the reporter's description; her word is 'Yes'.",
+      "subjects": [
+        "Title 42",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5",
+          "sha256": "56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5"
+        }
+      }
+    },
+    {
+      "id": "8360baa16cd70cf761e2686de72e8f4718014967d2fd8c3f55e42cea9eeb0dc7",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-11/html/CREC-2023-05-11-pt1-PgH2249-5.htm",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "In New York City, Immigration and Customs Enforcement is now saying that they are fully booked through October 2032 because two-thirds, at least, of the individuals crossing into our country claiming asylum do not qualify, and they are clogging up the system for those who truly are eligible for asylum.",
+      "note": "House floor speech urging passage of H.R. 2; says many asylum claimants do not qualify and slow the system for others.",
+      "subjects": [
+        "asylum claims clogging the system",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f4ba064da491d457d167c927803b968fa8ebbd5eabab67164145123fb18691fa",
+          "sha256": "f4ba064da491d457d167c927803b968fa8ebbd5eabab67164145123fb18691fa"
+        }
+      }
+    },
+    {
+      "id": "fda0ee90e3470261781ea1f84d3f56abd6a45fbf0cda07b87053977f0dc65139",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-01-26/html/CREC-2023-01-26-pt1-PgH346.htm",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "We have not only seen over 4.7 million people cross illegally, many of whom are claiming asylum despite not qualifying for asylum, but we are also seeing record levels of fentanyl killing so many Americans each and every single day.",
+      "note": "House floor speech saying many who cross illegally claim asylum without qualifying.",
+      "subjects": [
+        "asylum claims after illegal crossing",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f515e39b214d230f213ae25b36a4d10e6c1da1f999e121ec54686527811511cb",
+          "sha256": "f515e39b214d230f213ae25b36a4d10e6c1da1f999e121ec54686527811511cb"
+        }
+      }
+    },
+    {
+      "id": "8ee798b90252ddb996f700635ad936ee48bbffb2927a804da1095f20036f9ad7",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-09-14/html/CREC-2023-09-14-pt1-PgH4301-5.htm",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "Not all of these individuals are innocent asylum seekers. Let's be honest and let's be clear.",
+      "note": "House floor speech; says many asylum seekers are denied in court, and urges the Senate to pass H.R. 2.",
+      "subjects": [
+        "asylum claims",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/49992fdb4622cdc1e10592d2368bc1697ef18395b0f041dcf05e2b2506d792de",
+          "sha256": "49992fdb4622cdc1e10592d2368bc1697ef18395b0f041dcf05e2b2506d792de"
+        }
+      }
+    },
+    {
+      "id": "1914328a6c23d1848f7b63ca41c91f34795ac3d8c0698d865ee2761afddbb611",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-highlights-migrant-crime-national-security-concerns-house-gop",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "But you're seeing that not all of them are innocent 'asylum seekers' as our mayor claims.",
+      "note": "Remarks quoted in a press release, tying some asylum claimants to crime and calling for deportation of those involved.",
+      "subjects": [
+        "asylum claims",
+        "border agents and security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36fe4a69c1d3b0009ab6568ab43a5329e6ea3603c3c17e8b70a90314f8018685",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-newsmax-biden-border-order-window-dressing",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "The reason it won't is because it would just simply limit to 2,500 individuals a day before any type of shutdown occurs,",
+      "note": "Quoted by Newsmax: she says President Biden's order to pause asylum at the border once crossings pass 2,500 a day would not fix the border, calling it 'window dressing'; she wants his earlier executive orders undone.",
+      "subjects": [
+        "stopping asylum at the border when crossings are high",
+        "border shutdown threshold"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.233Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/48a52cf7d1403442277bf2f530bb9b2884305d1866620ea66d4faf26c4aaa895",
+          "sha256": "48a52cf7d1403442277bf2f530bb9b2884305d1866620ea66d4faf26c4aaa895"
+        }
+      }
+    },
+    {
+      "id": "4d8ea34cd4d52ff265daeba6486f14e7c418829e51ac62cb4f62b5e404c9e194",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 10 (objection to Arizona electoral votes, Jan 6 2021): Malliotakis voted Yea. Published by the Clerk of the House.",
+      "note": "House Clerk Roll Call 10 (objection to Arizona electoral votes, Jan 6 2021): Malliotakis voted Yea. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3922d39a0da2ff9a157e62bef64e0c593f31f7a9db9081f1508e3da54a1086b5",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202111",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 11 (objection to Pennsylvania electoral votes, vote at 3:08 AM Jan 7 2021): Malliotakis voted Yea. Published by the Clerk of the",
+      "note": "House Clerk Roll Call 11 (objection to Pennsylvania electoral votes, vote at 3:08 AM Jan 7 2021): Malliotakis voted Yea. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1bf73161f037c95b23bb88daa9e0b04033006688cc12855a467ab9997763ab7",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "It is not our duty to simply serve as rubber stamps.",
+      "note": "Her op-ed in the Staten Island Advance, republished on her House website, explaining her objection. Also says party have objected to electoral votes of every elected party President since 1989, and that Biden would still have 275 electoral votes had the objections succeeded (paraphrased by the page reader; not verbatim).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1",
+          "sha256": "195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1"
+        }
+      }
+    },
+    {
+      "id": "7ef264a904b980d418a5fdf61db18ce8a43eff4c8bec5aeaeeb4e48ddc0e46f5",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Americans, including our editor of the Staten Island Advance, acknowledge that election fraud exists.",
+      "note": "Same op-ed; reason given for objecting is concern over fraud and irregularities.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1",
+          "sha256": "195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1"
+        }
+      }
+    },
+    {
+      "id": "421e818a6f0fb7f9b0b93ebf878d5506c42f7437492e46b83ec49bf57ff9ed89",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "We need to erase these irregularities and make the system better.",
+      "note": "Same op-ed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1",
+          "sha256": "195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1"
+        }
+      }
+    },
+    {
+      "id": "32322ed2090c1bd9ef019598a1a945f693d7c47673a96bf4214f717ba5d4b5d7",
+      "kind": "own-words",
+      "url": "https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "passage": "“I believe that he is within his legal right to be questioning any irregularities that may have surfaced.”",
+      "note": "Quoted by City & State; she is speaking of Trump's challenges. Also quoted there: \"Here in my district, we found two dead party that voted,\" and \"We want to make sure that all the ballots are counted, but that they're legitimate.\" Her words as quoted by the outlet.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ec818dd97f682255442e2fa1f700fa0c3a94b4de6e5a5ceb4cc11f12a4b5d1be",
+          "sha256": "ec818dd97f682255442e2fa1f700fa0c3a94b4de6e5a5ceb4cc11f12a4b5d1be"
+        }
+      }
+    },
+    {
+      "id": "b5aa76f38e3b49636cd776817073d5f747581f012c1c38e18e78553dcf0c89b1",
+      "kind": "own-words",
+      "url": "https://www.amny.com/news/staten-islands-malliotakis-echoes-trumps-refusal-to-admit-biden-won-election",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "“There are states where the margin is smaller than [New York’s 11th Congressional District] and they called it for Biden,” said Malliotakis in a Tuesday phone interview.",
+      "note": "Phone interview of Nov 10 2020 as reported by THE CITY and republished by amNY. She does not say who won; also said Trump wants \"legal ballots are counted and those that are illegitimate are not.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f060231ddbb4c5996e629ad7bcf8989aa560727a51165d3c4a64bb7429ab2e9",
+          "sha256": "3f060231ddbb4c5996e629ad7bcf8989aa560727a51165d3c4a64bb7429ab2e9"
+        }
+      }
+    },
+    {
+      "id": "914e2a62a11cde84fdd6841eca3009e6bfc88ec606c610ebf6e389bd7f3341b8",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "In the current case, the results from Arizona and Pennsylvania were contested, and as precedent has set, the objective was not to overturn the election. In fact, had the objections of these two states’ passed, President-Elect Joe Biden would still have 275 electoral votes, five votes over the threshold to clinch electoral victory.",
+      "note": "More of the same source: Her op-ed in the Staten Island Advance, republished on her House website, explaining her objection. Also says party have objected to electoral votes of every elected party President since 1989, and that Biden would still have 275 electoral votes had the objections succeeded (paraphrased by the page reader; not verbatim).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1",
+          "sha256": "195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1"
+        }
+      }
+    },
+    {
+      "id": "ad4e4b2d231c7238f435f05a93f1a53059fa54d2a923d8088dca248e1bc06edf",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Americans, including our editor of the Staten Island Advance, acknowledge that election fraud exists. I reject the thought that we should just accept it as part of the American electoral system. Our elections are the single most sacred thing in our Democratic Republic. We need to erase these irregularities and make the system better.",
+      "note": "More of the same source: Her op-ed in the Staten Island Advance, republished on her House website, explaining her objection. Also says party have objected to electoral votes of every elected party President since 1989, and that Biden would still have 275 electoral votes had the objections succeeded (paraphrased by the page reader; not verbatim).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1",
+          "sha256": "195d3d76a94d48e7e50725755cb9ad3a854ed4deb1c3680de5104fe24abe13a1"
+        }
+      }
+    },
+    {
+      "id": "8834dec7380bb750164d520878c2e3c886c30cebef469bfdaf28e285e01610fd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/25/text",
+      "date": "2025-01-09",
+      "date_precision": "day",
+      "passage": "Whereas President Trump received approximately 10,100,000 more votes than in the 2016 Presidential election, making President Trump the first incumbent President in 132 years, since Grover Cleveland's failed bid for reelection in 1888, to have increased his vote from his initial election and seemingly still not won reelection in the subsequent cycle;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 25, 119th Congress: Expunging the January 13, 2021, impeachment of President Donald John Trump.",
+      "note": "The measure they sponsored, dated 2025-01-09; the same text was read once for every signer. It also says: Whereas public officials in key swing States ignored, and took great steps to resist, calls for accountability and transparency in election administration and the counting and recounting of ballots in their respective States, further sowing the seed of doubt in the electorate as to the legitimacy and fairness in the final result; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.272Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4206db901d7dc9d9c910bd4ff874d49614cf04c9f9dbd3af8ab78a00511b648",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/662",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-662-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-662-2025 (cosponsor 2025-01-23): HR 662 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-662-2025.introduced.txt",
+          "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
+        }
+      }
+    },
+    {
+      "id": "66cc27fd677899ee8c70bd626a31ec006cd86067f1331a788698a7083543547e",
+      "kind": "own-words",
+      "url": "https://www.fox5ny.com/news/rep-nicole-malliotakis-slams-max-roses-criticism-of-her-abortion-record",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Certainly I support exceptions, rape, incest, life of the mother, there needs to be limits to abortion.",
+      "note": "Said in an October 2022 TV interview about her abortion position.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/37fbba1dcf261e2fc0ce6fbb8be45c9255a9576a5209983afcc1657230317a61",
+          "sha256": "37fbba1dcf261e2fc0ce6fbb8be45c9255a9576a5209983afcc1657230317a61"
+        }
+      }
+    },
+    {
+      "id": "ba8a64a8aacd4c2417e14fef36d17607e889716d07c5e360698d2ffc65ee8c83",
+      "kind": "record",
+      "url": "https://indypendent.org/2022/10/21-controversial-votes-by-nycs-maga-congresswoman/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against H.R. 8296, Women's Health Protection Act of 2022, on 7/15/22, per the page.",
+      "note": "voted against H.R. 8296, Women's Health Protection Act of 2022, on 7/15/22, per the page. The page says: HR 8296 – Women’s Health Protection Act of 2022 Voted: Against 7/15/22",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ddfa25531cac20f5b447879081a54607f2e9d94c5078d49cea1608cc793e3caf",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-biden-ramp-energy-production-ease-pain-pump",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "President Biden must lift his executive orders, restart construction of the Keystone XL Pipeline, end the federal freeze on new oil and gas projects, fast track pending LNG permits to assist our allies, and stop the regulatory assault on domestic energy production.",
+      "note": "Press conference quoted in their office's press release on energy production and gas prices, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "energy independence",
+        "LNG permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5dd1b39a920598e754449f1b35a0f7c53238112ecba424baefe8a796c37d56a",
+          "sha256": "a5dd1b39a920598e754449f1b35a0f7c53238112ecba424baefe8a796c37d56a"
+        }
+      }
+    },
+    {
+      "id": "bbe56e459942390c4112182a66c30d04f0bee6ad3839af847a71d2a9848d7858",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-biden-ramp-energy-production-ease-pain-pump",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "We have the capability to become energy independent, and it would provide immediate relief for families all across America.",
+      "note": "Press conference quoted in their office's press release on domestic energy production, as a U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5dd1b39a920598e754449f1b35a0f7c53238112ecba424baefe8a796c37d56a",
+          "sha256": "a5dd1b39a920598e754449f1b35a0f7c53238112ecba424baefe8a796c37d56a"
+        }
+      }
+    },
+    {
+      "id": "97a24cb078af2c644173473821362ab44415e0e26d531641dab873f25f467c7f",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-biden-must-reverse-anti-energy-policies",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "On day one of his presidency, President Biden canceled the Keystone XL Pipeline while approving Putin's Nord Stream 2 Pipeline and placed a ban on new oil and gas leases.",
+      "note": "Their statement in a press release on the ban on Russian oil imports, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6b59b388acbe9023e1e602d43b461fc5ef4272c46ae1d2d8412b1bcf7a6ba80a",
+          "sha256": "6b59b388acbe9023e1e602d43b461fc5ef4272c46ae1d2d8412b1bcf7a6ba80a"
+        }
+      }
     }
   ],
   "searches": [
@@ -661,6 +2151,132 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter first interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or passing through another country",
+        "stopping asylum claims at the border",
+        "asylum after illegal crossing",
+        "border wall, agents, troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 asylum: returned her House site releases, floor speeches in the Congressional Record, NY1, and news stories on migrant housing and asylum claims; opened several",
+        "search 2 Remain in Mexico: returned her 2021 floor-speech release, her 2021 opinion piece and a 2022 release; opened all three",
+        "search 3 Title 42: returned a 2023 Fox story saying she backed codifying it, plus her site pages; opened the Fox story; the 2022 letter and 2021 DHS letter were only seen as snippets",
+        "search 4 border bill asylum 2024: returned her June 2024 Newsmax interview, H.R. 2 pages, and migrant-housing bills; opened the Newsmax page",
+        "search 5 immigration issues border: returned her site press releases and news items 2021-2024; no separate issue page for immigration",
+        "search 6 site:malliotakis.house.gov asylum border: returned the October 2022 release and Congressional Record speeches; opened them",
+        "her official site https://malliotakis.house.gov (read)",
+        "Congressional Record speeches of 2023-01-26, 2023-05-11, 2023-09-14 (read at govinfo)",
+        "extra search for 2025 statements: nothing on asylum terms; ICE-raid and sanctuary pages seen only as headlines, not reviewed: https://malliotakis.house.gov/media/press-releases/malliotakis-statement-new-york-city-ice-raids",
+        "blocked: https://ballotpedia.org/Nicole_Malliotakis (403)",
+        "blocked: https://www.congress.gov/member/nicole-malliotakis/M001209 (403); bill votes and cosponsorships already on file",
+        "not reviewed: https://ny1.com/nyc/all-boroughs/mornings-on-1/2023/08/30/malliotakis-calls-for-migrant-vetting-possible-staten-island-secession (video)"
+      ],
+      "found": 11,
+      "at": "2026-12-23T00:33:48.233Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicole Malliotakis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nicole Malliotakis January 6 2021 electoral votes statement objection",
+        "opened: https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+        "opened: https://www.amny.com/news/staten-islands-malliotakis-echoes-trumps-refusal-to-admit-biden-won-election",
+        "opened: https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111"
+      ],
+      "found": 7,
+      "at": "2026-12-22T23:50:45.251Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicole Malliotakis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nicole Malliotakis January 6 2021 electoral votes statement objection",
+        "opened: https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+        "opened: https://www.amny.com/news/staten-islands-malliotakis-echoes-trumps-refusal-to-admit-biden-won-election",
+        "opened: https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111"
+      ],
+      "found": 9,
+      "at": "2026-12-23T03:26:29.077Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.272Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nicole Malliotakis\" New York Congress campaign website issues abortion life reproductive rights; \"Nicole Malliotakis\" New York Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Nicole Malliotakis\" New York Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nicole Malliotakis\" New York Congress oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nicole Malliotakis\" New York Congress school library books book ban: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

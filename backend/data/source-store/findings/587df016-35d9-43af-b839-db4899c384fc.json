@@ -643,6 +643,802 @@
         "fetched_at": "2026-12-03T00:46:01.385Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "64eed777c48445f5fd654f31ebabac10be80f227277586a5744b10711638e14a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-14",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-04-14): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-676-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
+      "subjects": [
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "2690d7a6a0d381b862dcf362d526a0a0b7e8b69efeeedf4bdb904b1df2782460",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-15",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-15): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "3ce14bc5b03110bf5ef8f98904351de86934dc6f6541dacb6f87d3190f82500d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6960",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6960-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-09",
+      "note": "co sponsor of US-HR-6960-2022 (cosponsor 2022-03-09): HR 6960 (117th Congress): REFUSE PUTIN Act.",
+      "subjects": [
+        "rescinds the order that halted Arctic refuge leasing activity and restored Arctic offshore withdrawals",
+        "rescinds the order that paused new federal oil and gas leasing",
+        "directs agencies to ease rules on energy producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6960-2022.introduced.txt",
+          "sha256": "1e52fa128c54367b77290cd9e507daa4009b03924df27bb8f8562c8a553ca97b"
+        }
+      }
+    },
+    {
+      "id": "896f2dc2a748c517ce2b3c13e992bed3a90e740c3c095f59c01e63b97a42b588",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-28",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-05-28): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "842eac658a38fd193c00ee609d3ddb643e55974a9186ad36d5f62e4330fc3d63",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-homeland-republicans-president-biden-stop-ignoring-border-crisis",
+      "date": "2021-10-06",
+      "date_precision": "day",
+      "passage": "Mr. President, it is time to admit that the Trump Administration’s border policies such as deploying the border wall and MPP worked.",
+      "note": "From a letter to the President signed by Garbarino and other members of the House homeland security committee, posted on his official site. It says the earlier border wall and the Migrant Protection Protocols (waiting in Mexico) worked and the border is neither closed nor secure.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9306d783426d51f1a21b2e7712a8222c226f9f61c8cae2e70893a7af7677cc8c",
+      "kind": "own-words",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "We urge you to reverse course and keep Title 42 in place.",
+      "note": "A letter to the President signed by Garbarino among other members. It opposes ending the Title 42 expulsion authority and says the administration dismantled the Migrant Protections Protocols (MPP), leaving Title 42 as the only means left to deter illegal immigration.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0176bc830725d3d692d94f3d2249a3ac21e7723b1fcab0f051d26d1590ada279",
+          "sha256": "0176bc830725d3d692d94f3d2249a3ac21e7723b1fcab0f051d26d1590ada279"
+        }
+      }
+    },
+    {
+      "id": "a513809c992e6deda01afff35aa1aa969bd7ed3c8ad9b7d94c10a0c04d206c0f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "Voted yea on passage of H.R. 2, Secure the Border Act of 2023. Its text adds a safe third country asylum bar (Sec. 101), a harder credible fear standard in the first asylum interview (Sec. 102), and bars funds for processing people who arrive between ports of entry.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum bar for third country",
+        "asylum bar for crossing between crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3035e54724d622f198b13dc62dcf21badaf2db7edb6fa11207a230a07b209d47",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "While I join many Long Islanders in wishing the results were different, Congress does not have the constitutional authority to overturn the election.",
+      "note": "Statement on his official House site about the Jan 6, 2021 joint session. Page summary also says he would not object, citing his oath and that all 50 states had certified.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.637Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2",
+          "sha256": "a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2"
+        }
+      }
+    },
+    {
+      "id": "abcec1a0a549e66f911561f857f25b6faabaf4a3b56fb7d5fd757ad02ccb1f57",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Because of this oath, I will not object the certification of the 2020 presidential election.",
+      "note": "His tweet, quoted by WSHU (public radio), Jan 7, 2021. Reason given: his oath to support and defend the Constitution. WSHU also quotes him: \"While I join many Long Islanders in wishing the results were different,\" and that Congress cannot overturn an election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.637Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7d96ab721d8982bcb795bf05c646ec754f0eb4df51aade6a3cff468ab52e2b2d",
+          "sha256": "7d96ab721d8982bcb795bf05c646ec754f0eb4df51aade6a3cff468ab52e2b2d"
+        }
+      }
+    },
+    {
+      "id": "d5e2f7f8b9a2a4196f4006e0ab29b5ddbbc08665188e73b80fbd8213e867e28f",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "In many states, including in my home state of New York, election laws were changed without the consent of those states’ respective legislatures. Governors, Secretaries of States, election workers, and judges usurped the legislatures’ role and implemented unconstitutional changes to the election process.",
+      "note": "More of the same source: Statement on his official House site about the Jan 6, 2021 joint session. Page summary also says he would not object, citing his oath and that all 50 states had certified.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.637Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2",
+          "sha256": "a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2"
+        }
+      }
+    },
+    {
+      "id": "54677f5d39720a1e5b8425b46bf55e7de37ddc92fbfe5c73eabf4df5b6d2cfe2",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It is because of these changes that millions of Americans and many Long Islanders have lost faith in the electoral system. My number one priority is to restore trust and integrity to our democratic process. However, the role of Congress is not to overturn the election or to take actions that silence voters. The Constitution is clear, the votes must be counted and certified by the states and Congress has the constitutional obligation to accept those electors and certify each states’ elections. All 50 states have certified their elections and the majority of electors have cast their votes for President-Elect Joe Biden. While I join many Long Islanders in wishing the results were different, Congress does not have the constitutional authority to overturn the election.",
+      "note": "More of the same source: Statement on his official House site about the Jan 6, 2021 joint session. Page summary also says he would not object, citing his oath and that all 50 states had certified.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.637Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2",
+          "sha256": "a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2"
+        }
+      }
+    },
+    {
+      "id": "a3fe369831c3f8c56e880f764c46bfde464ddb10278de9bc3a4f62fde28e1e94",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It is because of these changes that millions of Americans and many Long Islanders have lost faith in the electoral system.",
+      "note": "More of the same statement; \"these changes\" are the 2020 changes to election rules he names just before.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.637Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2",
+          "sha256": "a484d1342bee5fdc60d94ad48f38d9a75c89bfb9d771d1f089106e6872d863d2"
+        }
+      }
+    },
+    {
+      "id": "567dafec5ad1291baf4ab66c887c3ec6fc261bb808ebc1520b9576c3463ef969",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB22/2025",
+      "date": "2025-01-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-22-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbaff009eb2630fec7e907df555dbe5e3fbf178f87019cba74c597b8c45333c3",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-kiggans-valadao-newhouse-amodei-fight-secure-americas-energy-future",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "Certainty for the energy industry is essential to securing American energy dominance, driving innovation, and lowering costs for consumers",
+      "note": "Quoted in their office's press release on the Certainty for Our Energy Future Act, as a U.S. Representative, about energy dominance.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9522e68dcb8f91c3c564ba5c9d39e7393a68351ab08a1243ffac91d05e003190",
+          "sha256": "9522e68dcb8f91c3c564ba5c9d39e7393a68351ab08a1243ffac91d05e003190"
+        }
+      }
+    },
+    {
+      "id": "03cc43d45708af0729623c13f650efa11464b9a8f6dc497d6b7f2fec7302aa7b",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-kiggans-valadao-newhouse-amodei-fight-secure-americas-energy-future",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "I look forward to working with my colleagues to responsibly deliver on the President’s energy agenda and meet our nation’s growing energy demand with a stronger, more secure energy future.",
+      "note": "Quoted in their office's press release on the Certainty for Our Energy Future Act, about energy supply.",
+      "subjects": [
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9522e68dcb8f91c3c564ba5c9d39e7393a68351ab08a1243ffac91d05e003190",
+          "sha256": "9522e68dcb8f91c3c564ba5c9d39e7393a68351ab08a1243ffac91d05e003190"
+        }
+      }
     }
   ],
   "searches": [
@@ -670,6 +1466,134 @@
       "found": 3,
       "at": "2026-12-03T00:46:01.385Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for third country",
+        "Title 42 expulsions",
+        "border wall",
+        "unaccompanied minors vetting"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 (name + asylum): returned only his unaccompanied-minors vetting press release and unrelated asylum pages; no asylum statement by him",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned a 2021 House hearing roster listing him as a member; no statement of his own",
+        "search 3 (Title 42 border): returned his border-security issue page and a 2022 letter to the President that he signed",
+        "search 4 (border bill asylum 2024): returned House floor records and Senate border-bill pages; no 2024 asylum bill of his own found",
+        "search 5 (immigration issues border): returned his press releases and the House homeland security committee site, covering migrant relocation, minors vetting and 2026 border funding; nothing on who may ask for asylum",
+        "search 6 (site: his official site, asylum border): returned his border-security issue page and committee hearing transcripts; nothing on asylum",
+        "his official site: read the October 6, 2021 press release at https://garbarino.house.gov/media/press-releases/garbarino-homeland-republicans-president-biden-stop-ignoring-border-crisis; blocked: https://garbarino.house.gov/issues/border-security (403 to every fetch)",
+        "not reviewed: https://garbarino.house.gov/media/press-releases/garbarino-introduces-bill-increase-vetting-requirements-unaccompanied-minors (lead only, allowance used on closer sources)",
+        "House Clerk roll calls for the 2023 border bill (H.R. 2); bill text of H.R. 2 from the repo's bill-text tool",
+        "congress.gov: not reviewed, bill record taken from the clerk roll call and the stored bill text instead",
+        "Ballotpedia: fetch returned an empty page, nothing read"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:33:52.757Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andrew Garbarino January 6 2021 electoral votes statement objection",
+        "search: Garbarino \"2020 election\" interview OR debate Biden won legitimate",
+        "opened: https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+        "opened: https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+        "search: Garbarino Biden won 2020 election legitimate",
+        "search: Garbarino candidate questionnaire OR interview 2022 Biden legitimately won",
+        "opened: https://www.yahoo.com/news/ny-republicans-objected-2020-election-091723204.html (Journal News, 2022-10-20; does not mention Garbarino)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andrew Garbarino January 6 2021 electoral votes statement objection",
+        "search: Garbarino \"2020 election\" interview OR debate Biden won legitimate",
+        "opened: https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+        "opened: https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+        "search: Garbarino Biden won 2020 election legitimate",
+        "search: Garbarino candidate questionnaire OR interview 2022 Biden legitimately won",
+        "opened: https://www.yahoo.com/news/ny-republicans-objected-2020-election-091723204.html (Journal News, 2022-10-20; does not mention Garbarino)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.069Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andrew Garbarino January 6 2021 electoral votes statement objection",
+        "search: Garbarino \"2020 election\" interview OR debate Biden won legitimate",
+        "opened: https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+        "opened: https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+        "search: Garbarino Biden won 2020 election legitimate",
+        "search: Garbarino candidate questionnaire OR interview 2022 Biden legitimately won",
+        "opened: https://www.yahoo.com/news/ny-republicans-objected-2020-election-091723204.html (Journal News, 2022-10-20; does not mention Garbarino)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:40:53.637Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Andrew Garbarino\" New York Congress campaign website issues abortion life reproductive rights; \"Andrew Garbarino\" New York Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Andrew Garbarino\" New York Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrew Garbarino\" New York Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://webharvest.gov/congress117th/20220919231611/https://garbarino.house.gov/issues/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Andrew Garbarino\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

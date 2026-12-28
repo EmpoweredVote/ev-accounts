@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:43:47.246Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8f69756164ac35afea3fb9beee22a4e159239e36f1173787a1d5ae4aad60c4bf",
+          "sha256": "8f69756164ac35afea3fb9beee22a4e159239e36f1173787a1d5ae4aad60c4bf"
+        }
       }
     },
     {
@@ -38,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:43:47.246Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8f69756164ac35afea3fb9beee22a4e159239e36f1173787a1d5ae4aad60c4bf",
+          "sha256": "8f69756164ac35afea3fb9beee22a4e159239e36f1173787a1d5ae4aad60c4bf"
+        }
       }
     }
   ],
@@ -92,6 +100,21 @@
       "found": 0,
       "at": "2026-10-31T17:22:57.121Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 7 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

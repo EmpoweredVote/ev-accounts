@@ -1,0 +1,50 @@
+{
+  "id": "US-SJRES-11-2025",
+  "scope": "federal",
+  "title": "SJRES 11 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\"",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/11",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/1/sjres/BILLS-119sjres11is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 SJ 11 IS: Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to “Protection of Marine Archaeological Resources”. U.S. Senate 2025-02-04 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. IIA 119th CONGRESS 1st Session S. J. RES. 11 IN THE SENATE OF THE UNITED STATES February 4, 2025 Mr. Kennedy (for himself and Mrs. Hyde-Smith) introduced the following joint resolution; which was read twice and referred to the Committee on Energy and Natural Resources JOINT RESOLUTION Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to Protection of Marine Archaeological Resources. That Congress disapproves the rule submitted by the Bureau of Ocean Energy Management relating to Protection of Marine Archaeological Resources (89 Fed. Reg. 71160 (September 3, 2024)), and such rule shall have no force or effect.",
+  "sponsors": [
+    {
+      "name": "John Kennedy",
+      "politician_id": "ffe3816f-4923-4e10-b71c-8b2590a8f377",
+      "role": "prime",
+      "version": "introduced 2025-02-04"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8",
+      "role": "co",
+      "version": "cosponsor 2025-02-04"
+    },
+    {
+      "name": "Mike Crapo",
+      "politician_id": "2971d4f9-1433-4dcd-aaa7-193241ef3c95",
+      "role": "co",
+      "version": "cosponsor 2025-02-24"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:46:28.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-11-2025.introduced.txt",
+      "sha256": "35d01ce574ab810b0690ffb4a7c33fdee46c314dfbfe96eb917e2480f40e8c4d"
+    }
+  }
+}

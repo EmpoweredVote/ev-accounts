@@ -1,0 +1,58 @@
+{
+  "id": "US-HR-6008-2018",
+  "scope": "federal",
+  "title": "HR 6008 (115th Congress): Defend our Coast Act",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/house-bill/6008",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/2/hr/BILLS-115hr6008ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 HR 6008 IH: Defend our Coast Act U.S. House of Representatives 2018-06-05 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I115th CONGRESS2d SessionH. R. 6008IN THE HOUSE OF REPRESENTATIVESJune 5, 2018Mr. McEachin (for himself and Mr. Jones) introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo amend the Outer Continental Shelf Lands Act to withdraw the outer Continental Shelf in the Mid-Atlantic planning area from disposition, and for other purposes. 1.Short titleThis Act may be cited as the Defend our Coast Act. 2.Withdrawal from disposition of Mid-Atlantic outer Continental ShelfSection 12 of the Outer Continental Shelf Lands Act (43 U.S.C. 1341) is amended by adding at the end the following: (g)Withdrawal from disposition of Mid-Atlantic outer Continental ShelfThe Secretary may not issue a lease for the exploration, development, or production of oil or gas on the outer Continental Shelf in the Mid-Atlantic planning area..",
+  "sponsors": [
+    {
+      "name": "A. McEachin",
+      "role": "prime",
+      "version": "introduced 2018-06-05"
+    },
+    {
+      "name": "WALTER JONES",
+      "role": "co",
+      "version": "cosponsor 2018-06-05"
+    },
+    {
+      "name": "Gerald Connolly",
+      "role": "co",
+      "version": "cosponsor 2018-06-14"
+    },
+    {
+      "name": "Bobby Scott",
+      "politician_id": "cc499c9a-d165-4cd7-831d-51611339ac29",
+      "role": "co",
+      "version": "cosponsor 2018-06-15"
+    },
+    {
+      "name": "DAVID PRICE",
+      "role": "co",
+      "version": "cosponsor 2018-06-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:37:21.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6008-2018.introduced.txt",
+      "sha256": "07f84d6c1a77c16e98cd64ef27671490fff5f83eb8f880e0de6c2e79e8770737"
+    }
+  }
+}

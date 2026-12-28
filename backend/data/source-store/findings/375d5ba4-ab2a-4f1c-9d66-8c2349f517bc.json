@@ -858,6 +858,278 @@
         "fetched_at": "2026-11-05T22:05:20.540Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "66e9a320f74c4ddb1bd3e8276d7866db036bc46dc7955ec14e3cbb731cbb3b68",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0283.pdf",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "A resolution to urge the President of the United States to reinstate the Migrant Protection Protocols, also known as the Remain in Mexico program, for processing migrants, including asylum-seekers, attempting to enter the United States from Mexico.",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 283 (2024)",
+      "note": "Listed as a sponsor in the text as introduced, and matched by member id. The resolution was read once for all its sponsors.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Sponsored Michigan HJR B (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1efcc85921694266e76a459e351c6b1579bb8a0ab3a401c428ca27aaf58f17b7",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-slagh-calls-upon-attorney-general-to-take-legal-action-on-election-fraud",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "“Any sense of unresolved improprieties in an election undermines the results and public trust in our government. The integrity of the November 2020 election and future elections requires determined, judicious enforcement of the law.”",
+      "note": "Own statement on a resolution to ask for legal action over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2ebf0d2f12b95a0a37b36c35940b2bfdeb60b502d657f1ca04e123e42f45f091",
+          "sha256": "2ebf0d2f12b95a0a37b36c35940b2bfdeb60b502d657f1ca04e123e42f45f091"
+        }
+      }
+    },
+    {
+      "id": "1d19201697e512264b4550d65523b628b0d5e0c14a474fc0d0f77d74015872be",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-slagh-reacts-to-u-s-capitol-violence",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We are a nation of freedoms, bound together by laws, and while many may be disappointed by the outcome of the election, it can’t be changed by violating those laws. If there are needed changes that will make our election process better, then we must go through the normal channels to make those changes and have a civil debate.",
+      "note": "Own statement on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4ca47f4708704a7470efbc5b46dff0b175a4a85c5e25263f26a99e3dc3679f91",
+          "sha256": "4ca47f4708704a7470efbc5b46dff0b175a4a85c5e25263f26a99e3dc3679f91"
+        }
+      }
+    },
+    {
+      "id": "ba556912788ee45550d5d93e33b64a10848d29ff8127cda4c939c8c02b26bf5f",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-HR-0250",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-250-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 101",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 101, 2022-03-09: yea (tally 62–40); census gate: none.",
+      "subjects": [
+        "calls for policies that increase domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HR-250-2021.enrolled.txt",
+          "sha256": "283b13843c4b5b46c46d7f0ddbab032d4efa8dde4a078192d61553e0081f3ba8"
+        }
+      }
+    },
+    {
+      "id": "0b7589e888b44c55bbe32e0e697b9e5c9369cf754fd8026b7b02e56acd81885e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "270694f029cd1fd6ea74402e4cd61a650ebe6574d72768e6ff20943f71feaca5",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "830108f98bbe5ffbf47ad35412ede75889e2a92450aafd46d471e9d96dd985ef",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: nay (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b4fb9a29942987eef11417fe51f0c97ce7ac00440cbf46ede9db1cbebc40f8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe97d9cd597a7b47167a39e0cb592353d74e4f06d6d67880dc9deda8ac27f034",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "515c7ca2b56047b314cca48c59d9a1977f3f33188576cc361a068dce9474afe2",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-4664",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4664-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-4664-2019 (LegiScan sponsor list): Health; abortion; fetal heartbeat protection act; enact. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-4664-2019/MI-HB-4664-2019.introduced.txt",
+          "sha256": "bd0056668c0018763ca900f903fdc7dbd25bf1161f9b05ee2034ee7abb82863a"
+        }
+      }
     }
   ],
   "searches": [
@@ -920,6 +1192,67 @@
       "found": 1,
       "at": "2026-11-05T22:05:20.540Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/rep-slagh-calls-upon-attorney-general-to-take-legal-action-on-election-fraud",
+        "opened by script: https://gophouse.org/posts/rep-slagh-reacts-to-u-s-capitol-violence"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bradley Slagh\" Michigan state representative asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bradley Slagh\" Michigan state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bradley Slagh\" Michigan state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/49029/race/8546/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49029/race/27643/election/1420 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49029/race/8546/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49029/race/8607/election/688 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49029/race/8607/election/799 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

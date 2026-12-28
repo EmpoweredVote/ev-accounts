@@ -1,0 +1,78 @@
+{
+  "id": "US-HR-5936-2020",
+  "scope": "federal",
+  "title": "HR 5936 (116th Congress): California’s Land Preservation and Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/5936",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/2/hr/BILLS-116hr5936ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 HR 5936 IH: California’s Land Preservation and Protection Act U.S. House of Representatives 2020-02-21 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I116th CONGRESS2d SessionH. R. 5936IN THE HOUSE OF REPRESENTATIVESFebruary 21, 2020Mr. Carbajal (for himself and Ms. Brownley of California) introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo require a new supplemental environmental impact statement for oil and gas development in the Bakersfield Field Office planning area, and for other purposes.1.Short titleThis Act may be cited as the California’s Land Preservation and Protection Act.2.Delay of oil and gas development in the Bakersfield Field Office planning area(a)New supplemental environmental impact statement requiredNotwithstanding any other provision of law, the Record of Decision for the Bakersfield Field Office Hydraulic Fracturing published on December 12, 2019, shall have no force or effect until the Director of the Bureau of Land Management completes and circulates for public comment a new supplemental environmental impact statement under section 102 of the National Environmental Policy Act of 1969 (42 U.S.C. 4332) that considers the environmental effects of all oil and gas development in the Bakersfield Field Office planning area, as such area is described by the Director of the Bureau of Land Management, including considering the effects on—(1)air quality;(2)greenhouse gas emissions and the climate;(3)groundwater quality and availability;(4)surface water quality and availability;(5)seismicity;(6)wildlife and plant species, including threatened species and endangered species; and(7)low-income communities, communities of color, and indigenous communities, including federally- and State-recognized Indian Tribes.(b)Environmental Protection Agency review(1)In generalNot later than 180 days after the date on which the supplemental environmental impact statement required by subsection (a) is published, the Administrator of the Environmental Protection Agency shall review and publish comments regarding such statement, including by—(A)identifying whether there would be any significant environmental impacts of oil and gas leasing in the Bakersfield Field Office planning area that should be avoided to adequately protect the natural resources of such area; or(B)making a determination whether the new supplemental environmental impact statement required by subsection (a) contains sufficient information to assess the environmental impacts of all oil and gas development in the Bakersfield Field Office planning area.(2)Effect of determination of insufficient informationIf the Administrator of the Environmental Protection Agency identifies a significant impact under paragraph (1)(A) or determines there is insufficient information under paragraph (1)(B), the Director of the Bureau of Land Management shall consult with the Administrator before taking any action to proceed with Federal oil and gas leasing in the Bakersfield Field Office planning area.",
+  "sponsors": [
+    {
+      "name": "Salud Carbajal",
+      "politician_id": "565438e0-04f1-4d2d-87cf-44df42ac1173",
+      "role": "prime",
+      "version": "introduced 2020-02-21"
+    },
+    {
+      "name": "Julia Brownley",
+      "politician_id": "01147c2b-0f40-4255-b09e-b5a19a45fd31",
+      "role": "co",
+      "version": "cosponsor 2020-02-21"
+    },
+    {
+      "name": "Jimmy Panetta",
+      "politician_id": "29a4c8f8-67a4-45a1-b4e8-ea708523cf3f",
+      "role": "co",
+      "version": "cosponsor 2020-08-22"
+    },
+    {
+      "name": "Mark Takano",
+      "politician_id": "0af35a49-9908-474a-a3b6-f0f0ad1e85a0",
+      "role": "co",
+      "version": "cosponsor 2020-09-11"
+    },
+    {
+      "name": "Alan Lowenthal",
+      "role": "co",
+      "version": "cosponsor 2020-09-11"
+    },
+    {
+      "name": "Jared Huffman",
+      "politician_id": "960e5acd-c847-4c8b-9a00-980483647849",
+      "role": "co",
+      "version": "cosponsor 2020-09-11"
+    },
+    {
+      "name": "GRACE NAPOLITANO",
+      "role": "co",
+      "version": "cosponsor 2020-09-11"
+    },
+    {
+      "name": "Nanette Diaz Barragán",
+      "politician_id": "5bd54ac0-c8b9-486c-844c-ecc4313e5de7",
+      "role": "co",
+      "version": "cosponsor 2020-09-11"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:26:42.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5936-2020.introduced.txt",
+      "sha256": "450c0147b66bd6ae3c5a7534b2ee98679afaf8173e2f0145578bc81b3f099273"
+    }
+  }
+}

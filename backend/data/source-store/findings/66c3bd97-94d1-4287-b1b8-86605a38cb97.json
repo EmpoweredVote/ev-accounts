@@ -170,6 +170,295 @@
         "fetched_at": "2026-11-21T17:23:54.563Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "af3802752330009d2ad7d9be6c2a52bc3bed72d02998bf007832ea1113d5a7d0",
+      "kind": "own-words",
+      "url": "https://www.tinafororegon.com/news/governor-tina-kotek-joins-democratic-governors-in-response-to-president-trumps-address/",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "“It’s deeply alarming that President Trump continues to try to undermine free and fair elections. No amount of lies and conspiracy theories can change the fact that our country’s elections have repeatedly been proven to be safe and secure.",
+      "note": "joint statement of party governors, joined by Tina Kotek. Statement dated July 16, 2026 reacting to a presidential address, published on a Kotek campaign site. It does not name the 2020 election or say who won; general statement on election security.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/97e1c117b08dda0bcd31795856933f512e29a9302421e3673866856cb3dce821",
+          "sha256": "97e1c117b08dda0bcd31795856933f512e29a9302421e3673866856cb3dce821"
+        }
+      }
+    },
+    {
+      "id": "85b04fe0eb4600f1b22968d5f9ebe18a218f330359f5b97fe779440b637cc24b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2711",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2711-2017",
+      "act": "yea",
+      "motion": "Third reading. Carried by Helm. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Helm. Passed., 2017-04-25: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "Pauses fracking for oil and gas statewide until the end of 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2711-2017.engrossed.txt",
+          "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
+        }
+      }
+    },
+    {
+      "id": "fddc1b29292fba3f14d6082ebda144e2cbbd9e46d3aa4e449ab81d2bb0b2b7be",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Fahey. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Fahey. Passed., 2019-03-18: yea (tally 42–12); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "d68bfc76691a7b7475f93d18fff52d46314e8ae8a94cb55b83e56264683fbfee",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments and repassed bill.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, House concurred in Senate amendments and repassed bill., 2019-06-05: yea (tally 40–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "73a2014a9aab9905ce0d8468c5a4b22d2d7dbc33f81735ba0081bdc5622b4617",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Gomberg, Smith DB. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Gomberg, Smith DB. Passed., 2019-03-19: yea (tally 47–8); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "7da3823eb4a30c2d3e21f76a98ef162dfc863d205eae7facfd306966ee66b61c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Reardon. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Reardon. Passed., 2020-08-10: yea (tally 34–23); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "3608e52a30119051b2d68ea1e90597e89baba913e0058ff76ab4f82925df9fa5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-HB-4302-2020 (Open States sponsor list): Relating to geological permits..",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "f0c3953089186940ccdcf30045f97c167b839bbbe9d5baa55578dac01c2d188d",
+      "kind": "own-words",
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/01/CA-OR-WA-Offshore-Drilling-Letter_1.23.26.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "we strongly urge BOEM to remove all proposed oil and gas lease sales from the Pacific Region in the 11th National OCS Leasing Program.",
+      "note": "Joint letter of the governors of California, Oregon and Washington; signed by name. About waters off the West Coast only.",
+      "subjects": [
+        "offshore oil and gas leasing off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c7fd08d8a29b469cbf270defb3451f5062431698ed78600c275bf89ea3f37c3a",
+          "sha256": "c7fd08d8a29b469cbf270defb3451f5062431698ed78600c275bf89ea3f37c3a"
+        }
+      }
+    },
+    {
+      "id": "f31d6755237ed17d70d7ac8fc63905a3ef53b4e1594b86d2d4b773e9af4b58ae",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/10/01/oregon-governor-race-kotek-drazan-debate/",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "That risk would entail banning abortion, cutting the Oregon Health Plan, eliminating vote by mail, and when it comes to protecting our cities, when Oregon National Guard troops are deployed, no one would stand up for them.",
+      "note": "Governor debate; warning that electing the opponent would risk an abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T08:14:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/67a618b5059f1d3eae07ebed92709d13783df2929df0b8e86abd23da1ccb3c41",
+          "sha256": "67a618b5059f1d3eae07ebed92709d13783df2929df0b8e86abd23da1ccb3c41"
+        }
+      }
+    },
+    {
+      "id": "1b860d73c402795e4bc4d760f41b8e5b916e0b70436fbd85940e012cd6c94002",
+      "kind": "own-words",
+      "url": "https://www.tinafororegon.com/news/governor-tina-kotek-joins-democratic-governors-in-response-to-president-trumps-address/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Over the last three years, Governor Kotek has expanded access to affordable childcare, created thousands of new shelter beds, protected abortion access and vote-by-mail, and funded early literacy and summer learning programs.",
+      "note": "Campaign site biography of the governor; states that abortion access was protected.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T13:31:20Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/97e1c117b08dda0bcd31795856933f512e29a9302421e3673866856cb3dce821",
+          "sha256": "97e1c117b08dda0bcd31795856933f512e29a9302421e3673866856cb3dce821"
+        }
+      }
+    },
+    {
+      "id": "43dbaa72a7994cf455da1c57706483f1c701c2d429fd593ada426d3ed575a8f9",
+      "kind": "record",
+      "url": "https://www.ijpr.org/health-and-medicine/2026-05-14/oregon-governor-signs-laws-to-backfill-planned-parenthood-funding-strengthen-shield-law",
+      "date": "2026-03",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed HB 4127 (2026) using state funds to replace Planned Parenthood's lost Medicaid funding.",
+      "note": "signed HB 4127 (2026) using state funds to replace Planned Parenthood's lost Medicaid funding. The page says: Kotek in March signed into law House Bill 4127, which would use state dollars to backfill funding Planned Parenthood has lost since July 2025",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -198,6 +487,101 @@
       "found": 2,
       "at": "2026-11-21T17:23:54.563Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Tina Kotek\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Kotek Oregon 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Tina Kotek \"2020 election\" interview OR debate Drazan Biden won",
+        "opened: https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-responds-to-president-trumps-attacks-on-us-elections",
+        "opened: https://www.tinafororegon.com/news/governor-tina-kotek-joins-democratic-governors-in-response-to-president-trumps-address/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tina Kotek \"voter ID\" OR \"photo ID\"",
+        "search: Tina Kotek \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Tina Kotek voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.yahoo.com/news/articles/particularly-horrendous-truly-god-awful-141500196.html",
+        "https://katu.com/news/local/oregon-officials-clash-over-voter-registration-reforms-amid-save-act-debate",
+        "https://www.oregonlegislature.gov/senaterepublicans/Documents/2024-9-16%20Letter%20to%20GK%20re%20Election%20Integrity.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon governor oil gas drilling permits statement: finished",
+        "search 2 \"Tina Kotek\" offshore drilling fracking governor said: finished",
+        "3 pages listed, 2 opened, 1 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 2 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon Governor candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/oregon-freedom-read-library-bill-231048285.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/ban-book-bans-oregon-bill-130047167.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

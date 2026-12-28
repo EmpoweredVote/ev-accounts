@@ -1,0 +1,205 @@
+{
+  "politician_id": "125d89b1-3764-465f-8eb8-807c965dd278",
+  "findings": [
+    {
+      "id": "2de4ad124bc9fdc0c99790baf18c8301321d7ee36a0d1d103740ce30ff15eeba",
+      "kind": "own-words",
+      "url": "https://www.fox6now.com/news/wisconsin-election-congress-steil-berman-102626",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "We need a safe and secure border, period. Violent criminals who are in the country illegally should be deported,",
+      "note": "Statement of the campaign for the U.S. House, as quoted in a news story on the election.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b1be88d0aa7b176ba03a7b370976d4b54638fa07c58f6dfcf879e61ee9dfcdb7",
+          "sha256": "b1be88d0aa7b176ba03a7b370976d4b54638fa07c58f6dfcf879e61ee9dfcdb7"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mitchell Berman\" Wisconsin Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 3 opened and read, 11 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mitchell Berman\" Wisconsin Congress campaign website issues abortion life reproductive rights; \"Mitchell Berman\" Wisconsin Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mitchell Berman\" Wisconsin Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 1 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 4 opened and read, 18 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mitchell Berman\" Wisconsin Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://wispolitics.com/2026/league-of-conservation-voters-action-fund-endorses-mitchell-berman"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mitchell Berman\" Wisconsin Congress official campaign website issues priorities",
+        "search: \"Mitchell Berman\" Wisconsin Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mitchell Berman\" Wisconsin Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.yahoo.com/news/articles/meet-mitchell-berman-democratic-challenger-100254040.html",
+        "https://www.wpr.org/news/mitchell-berman-bryan-steil-dccc-red-to-blue",
+        "https://www.pbs.org/video/2026-candidate-statement-mitchell-berman-us-house-1st-congressional-district-lkdsls/",
+        "https://www.wispolitics.com/2026/berman-campaign-er-nurse-and-democrat-mitchell-berman-launches-first-ad-in-wisconsins-first-district-congressional-race/",
+        "https://www.localcandidates.org/politicians/mitchell-berman",
+        "https://wisconsinexaminer.com/2026/10/19/in-wisconsins-1st-district-steils-history-of-easy-wins-faces-a-tougher-accounting-of-his-record/",
+        "https://wisconsinexaminer.com/2025/08/12/former-va-nurse-is-second-democrat-to",
+        "https://spectrumnews1.com/wi/milwaukee/news/2025/08/12/democrat-mitchell-berman-challenge-republican-bryan-steil",
+        "https://wisconsinexaminer.com/voter-guides/contests/2026-general-1st-cd/",
+        "https://bluevoterguide.org/fr/WI/candidate_Mitchell_Berman/680174",
+        "https://www.ballotready.org/people/mitchell-berman",
+        "https://www.wispolitics.com/2026/berman-campaign-defend-the-vote-endorses-mitchell-berman-for-congress/?pdf=407269",
+        "https://www.wpr.org/news/steil-berman-key-issues-wisconsins-1st-congressional-district-election"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Mitchell Berman Wisconsin U.S. representative campaign website issues abortion; Mitchell Berman Wisconsin candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Mitchell Berman of Wisconsin said about abortion?); 21 pages listed or crawled, 11 opened, 7 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.864Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mitchell Berman\" Wisconsin Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
+    }
+  ]
+}

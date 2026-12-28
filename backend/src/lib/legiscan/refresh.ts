@@ -43,7 +43,7 @@
  * `guard_*` fields count them; `guard_stale` lists a correction row the dataset no longer matches (still refused; read it).
  */
 import { pool } from '../db.js';
-import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
+import { DatasetRefused, MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { archiveMetrics, drainHeld, newArchiveTally } from './archive.js';
 import { emptyResult, importState, statesWithLegislators, type AddOnlyTally } from './importer.js';
@@ -86,6 +86,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   console.info(`[legiscan] ${states.length} states${dryRun ? ' (dry run)' : ''}: ${states.join(' ')}`);
   const total = emptyResult();
   const failed: string[] = [];
+  const datasetRefusals: string[] = [];
   let loaded = 0;
   // Shared by every state, so a state that throws after its save failed still has the failure counted.
   const archiveTally = newArchiveTally();
@@ -112,6 +113,8 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
     } catch (err) {
       failed.push(state);
       console.error(`[legiscan] ${state} failed: ${(err as Error).message}`);
+      // A refused dataset download (CA_0753) is the one failure a person must act on: job-health rule (m) emails it.
+      if (err instanceof DatasetRefused) datasetRefusals.push(`${state} ${err.sessionId} ${err.kind}`);
       if ((err as Error).message.includes('budget nearly exhausted')) break;
     }
   }
@@ -125,7 +128,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       states: states.length, loaded, failed_states: failed,
       sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
       carry_repeats_skipped: total.carryRepeatsSkipped,
-      queries_this_month: used, ...archiveMetrics(archiveTally),
+      queries_this_month: used, ...archiveMetrics(archiveTally), dataset_refusals: datasetRefusals,
       held_saved: held.saved, held_still: held.stillHeld,
       specials_not_in_crosswalk: total.specialsNotInCrosswalk,
       add_only_sessions: total.addOnly.sessions, add_only_roll_calls: total.addOnly.rollCallsWritten,

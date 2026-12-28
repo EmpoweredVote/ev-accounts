@@ -1,0 +1,136 @@
+{
+  "politician_id": "557b3439-d19f-4a5c-98d8-d84768d4adf6",
+  "findings": [
+    {
+      "id": "6200c5f5ceba314bed81ff154fc3f95a92fdd8fc469a336e9d36faa60a617fac",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=84570",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I want voters to understand the harm that would be caused by passing the SAVE Act",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/deacb56e07feeee7416eb6fc52579f2ba0430041f0f4b06eabc697fd48550261",
+          "sha256": "deacb56e07feeee7416eb6fc52579f2ba0430041f0f4b06eabc697fd48550261"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Contra Costa County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk-recorder OR sheriff OR supervisors",
+        "search: Contra Costa County Clerk-Recorder Kristin Connelly voter ID OR citizenship OR \"SAVE Act\" statement",
+        "https://www.padilla.senate.gov/?p=84570",
+        "https://www.redwoodvoice.org/wp-content/uploads/2025/04/HR-22-Letter-of-Concern.pdf",
+        "https://issueone.org/wp-content/uploads/2025/03/IO-SAVE-Act-Sign-on-Letter.pdf",
+        "https://localnewsmatters.org/2026/11/01/contra-costa-county-voter-records-doj/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kristin Connelly\" Contra Costa County California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kristin Connelly\" Contra Costa County California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kristin Connelly\" Contra Costa County County Clerk-Recorder/Elections California campaign website issues abortion life reproductive rights; \"Kristin Connelly\" Contra Costa County County Clerk-Recorder/Elections California candidate questionnaire voter guide answers abortion exceptions weeks; \"Kristin Connelly\" Contra Costa County County Clerk-Recorder/Elections California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kristin B. Connelly County Clerk-Recorder/Elections Contra Costa County California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 1 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:12:58.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kristin Connelly\" Contra Costa County California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kristin Connelly\" Contra Costa County California candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

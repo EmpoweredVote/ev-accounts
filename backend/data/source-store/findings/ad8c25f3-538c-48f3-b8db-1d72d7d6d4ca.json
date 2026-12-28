@@ -44,6 +44,244 @@
         "fetched_at": "2026-10-28T22:53:15.885Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5a63b484087400f34e1ae5dbc23b78f0c2b344ba7360a6489845d8363d894134",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-25: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb6af494af8756a2d48cdfebe7f0341d2b9fe898c3928683e5636f5ee9b03570",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2016-02-25: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8211462c7deefeb2e951f34c0de635c296d9ba14b51f65f6b4d32ada18ebf5ad",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2017-03-29: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3eca74e35071d39cfeffa794be7b302934689e9ce4c01dc6406bb67170de9c13",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1318-2015 (LegiScan sponsor list): Abortion; health care exchange; licensure.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a590b2e8117c0d3381d343b4a3fd18b289d32911040bfc0fd6dd976791bd7351",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1324-2016 (LegiScan sponsor list): Abortion clinics; medication abortions.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4482016a11e905777195a53352c662ac1200cd0e3face0f162ed83eb1a282a70",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1367-2017 (LegiScan sponsor list): Abortion; live delivery; report; definition.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "382310d6714a9ddc7e537b2e6b2d89ac16f2b2d8fb9273acf00b55f501e7aa9c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/50leg/2r/bills/hb2036.hfinal.1.asp",
+      "date": "2012-04-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2036-2012",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, final passage, 2012-04-10: yea (tally 37–22); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "65f21a9192b663821bd6c3817857a7bd19467bd5b463f39e5329c07535283559",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220813032029/https://www.azvoterguide.com/candidate/state-treasurer/yee-kimberly/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state treasurer in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/32e51013bdab9f95c7166d4fce9119234b89944fd69b40f55ece59cd5b64ed94",
+          "sha256": "32e51013bdab9f95c7166d4fce9119234b89944fd69b40f55ece59cd5b64ed94"
+        }
+      }
+    },
+    {
+      "id": "e2dc181b8009ca09f41b5a0257f17114ae634e069afcdfea8831a6217db76622",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/yee-kimberly/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expanding state-level enforcement efforts to deter illegal border crossings. S",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9b47869cb73433d8880ba134d17c1b927f343036f864e5a1bd8d72aaf554183f",
+          "sha256": "9b47869cb73433d8880ba134d17c1b927f343036f864e5a1bd8d72aaf554183f"
+        }
+      }
+    },
+    {
+      "id": "96a76e20afa46077eadd3be0c81c455e29f3df02863d939517ff74f251d50f1b",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/arizona-treasurer-kimberly-yee-throws-hat-into-2022-governors-race,234431",
+      "date": "2021-05-17",
+      "date_precision": "day",
+      "passage": "I'll continue President Trump's fight to secure our southern border,",
+      "note": "Said in a video announcing a run for governor of Arizona, as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/16b571f4a80463e731f90a37870d2e0f05f8c2d3085847bfcfe3709374fa8b5e",
+          "sha256": "16b571f4a80463e731f90a37870d2e0f05f8c2d3085847bfcfe3709374fa8b5e"
+        }
+      }
     }
   ],
   "searches": [
@@ -84,6 +322,124 @@
       "found": 0,
       "at": "2026-10-28T23:13:55.080Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Kimberly Yee\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kimberly Yee Arizona 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Kimberly Yee\" \"2020 election\" interview OR debate",
+        "search: Kimberly Yee treasurer Arizona Biden election stolen OR legitimate OR certify governor candidate 2022",
+        "search: Kimberly Yee Arizona treasurer 2020 election results Yee said Maricopa audit",
+        "search: Treasurer Yee statement Maricopa County audit areas of concern",
+        "opened: https://ballotpedia.org/Kimberly_Yee (empty content)",
+        "blocked: https://kyma.com/?p=582782 (403) - lead only: a Sept 24, 2021 statement by Yee on the Maricopa Senate audit; not saved because the page could not be opened",
+        "blocked: https://www.axios.com/local/phoenix/2022/08/15/republican-candidates-arizona-statewide-offices-questioned-2020-election (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kimberly Yee\" Arizona Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kimberly Yee\" Arizona Treasurer asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kimberly Yee\" Arizona Treasurer campaign website issues abortion life reproductive rights; \"Kimberly Yee\" Arizona Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Kimberly Yee\" Arizona Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kimberly Yee\" Arizona Treasurer official campaign website issues priorities",
+        "search: \"Kimberly Yee\" Arizona Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Kimberly Yee\" Arizona Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.aztreasury.gov/treasurer-kimberly-yee",
+        "https://www.azcleanelections.gov/arizona-elections/voter-education-guide/general-text-state-treasurer",
+        "https://coppercourier.com/news/arizona-treasurer-candidate-profile-kimberly-yee/",
+        "https://cronkitenews.azpbs.org/2022/10/13/arizona-state-treasurer-kimberly-yee-republican-stresses-transparency/",
+        "https://www.chandlerchamber.com/kimberly-yee-2022-chandler-chamber-of-commerce-questionnaire",
+        "https://local.aarp.org/news/aarp-asks-state-treasurer-candidates-martnquezada-kimberly-yee-questions-vital-to-voters-50-az-2022-10-14.html",
+        "https://ballotpedia.org/Kimberly_Yee",
+        "https://www.ballotready.org/people/kimberly-yee-8678853a-0cfe-4fe5-af45-d20d4aa1e3d8",
+        "https://cronkitenews.azpbs.org/2018/10/26/state-treasurer-kimberly-yee-pledges-to-push-for-lower-taxes-financial-education/",
+        "https://news.yahoo.com/arizona-state-treasurer-candidate-kimberly-150027951.html"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

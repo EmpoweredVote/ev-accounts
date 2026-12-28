@@ -1,0 +1,166 @@
+{
+  "politician_id": "1525668c-1324-40c3-893a-8763cc968abb",
+  "findings": [
+    {
+      "id": "f8fb9ac9d57d8d741bc3c3ef749a99c61a3b58485dd14a2047b6d1a1a2a2a562",
+      "kind": "record",
+      "url": "https://boulderbeat.news/2023/10/10/tara-winer-reelection/",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Boulder council vote on gun ordinances including purchase age 21 and assault weapons ban, per Boulder Beat vote record",
+      "local_record": true,
+      "note": "Boulder council vote on gun ordinances including purchase age 21 and assault weapons ban, per Boulder Beat vote record The page says: June 7, 2022 — Winer voted to approve a suite of gun control legislation, including raising the age of purchase from 18 to 21 and banning assault weapons.",
+      "subjects": [
+        "assault weapons ban",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "76160cc95975077754467859e2e3a341dfd75c44ff2878d7b7d1ca662caba461",
+      "kind": "record",
+      "url": "https://documents.bouldercolorado.gov/WebLink/ElectronicFile.aspx?dbid=0&docid=180234&repo=LF8PROD2",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Boulder City Council member, voted for Ordinance 8494 (carried 9 to 0), which bans the sale and possession of assault weapons and large-capacity magazines and raises the age to buy firearms, and in the same vote for ordinances on guns in public places and other gun rules (minutes of June 7, 2022, in the council packet of September 15, 2022).",
+      "local_record": true,
+      "note": "as a Boulder City Council member, voted for Ordinance 8494 (carried 9 to 0), which bans the sale and possession of assault weapons and large-capacity magazines and raises the age to buy firearms, and in the same vote for ordinances on guns in public places and other gun rules (minutes of June 7, 2022, in the council packet of September 15, 2022). The official record says: banning the sale and possession of assault weapons, large-capacity magazines and rapid-fire trigger activators, raising the age to purchase firearms, … Carried 9:0",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "age to buy a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: City of Boulder Colorado council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" mayor"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tara Winer\" Boulder Colorado asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tara Winer\" Boulder Colorado guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tara Winer\" Boulder Council Member Colorado campaign website issues abortion life reproductive rights; \"Tara Winer\" Boulder Council Member Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Tara Winer\" Boulder Council Member Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tara Winer Council Member City of Boulder Colorado 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:53:36.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tara Winer\" Boulder Colorado oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tara Winer\" Boulder Colorado candidate questionnaire library book bans: finished",
+        "9 pages listed, 7 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

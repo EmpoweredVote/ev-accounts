@@ -19,7 +19,36 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T16:41:47.293Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/844f0f2aad0e5193d2c70117c5dd281fcfe985ba3fb7934dce3f23836fa4a862",
+          "sha256": "844f0f2aad0e5193d2c70117c5dd281fcfe985ba3fb7934dce3f23836fa4a862"
+        }
+      }
+    },
+    {
+      "id": "a4f2eb99678137656060d826bc4e7c0495bad3a7f1fc362424270202bb6e1fe3",
+      "kind": "own-words",
+      "url": "https://baileyforindiana.com/#:~:text=As%20Porter%20County%20Clerk%2C%20she%20has%20spent",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As Porter County Clerk, she has spent two terms keeping records accurate, elections secure, and essential services running the way working families expect.",
+      "note": "Campaign site copy issued in her name (third person, undated, read 2026-10-27). A general claim about her record on secure elections as county clerk. It names no ID rule, citizenship check or ballot law.",
+      "subjects": [
+        "election security (general)",
+        "election administration record as county clerk"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T16:41:47.293Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/844f0f2aad0e5193d2c70117c5dd281fcfe985ba3fb7934dce3f23836fa4a862",
+          "sha256": "844f0f2aad0e5193d2c70117c5dd281fcfe985ba3fb7934dce3f23836fa4a862"
+        }
       }
     }
   ],
@@ -103,6 +132,91 @@
       "found": 0,
       "at": "2026-10-31T20:37:48.528Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Porter County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jessica Bailey\" Porter County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jessica Bailey\" Indiana Comptroller campaign website issues abortion life reproductive rights; \"Jessica Bailey\" Indiana Comptroller candidate questionnaire voter guide answers abortion exceptions weeks; \"Jessica Bailey\" Indiana Comptroller abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 8 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jessica Bailey Circuit Court Clerk Porter County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T15:12:30.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jessica Bailey\" Porter County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jessica Bailey\" Indiana Comptroller candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95794/race/30596/election/1456 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

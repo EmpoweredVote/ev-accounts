@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { checkStanceRow, checkBatch, toStanceRows, PARTY_NAMES, PARTY_NOUNS_ANY_CASE, GATE_CHECK_IDS,
-  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId,
+  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId, officialBillPageIdentifiers, PHOTO_PAGE_NOTE,
   type ResearchRow, type BundleTopic, type BundlePolitician } from './stanceGate.js';
 
 const SNIP = 'Representative Jane Doe voted yes on HB 1001 in 2025 because she believes every '
@@ -60,6 +60,15 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
   it('snippet-too-short', () => {
     expect(ids(good, { evidence: [{ ...ev[0], snippet: 'Jane Doe voted yes on HB 1001.' }] })).toEqual(['snippet-too-short']);
   });
+  it('a page that is now only a photo: the exact note, on a blank, on the two ruled addresses only', () => {
+    const url = 'https://prochoicecalifornia.org/endorsement/fiona-ma/';
+    const blank: ResearchRow = { ...good, value: 0, evidence_type: 'blank', blank_reason: 'direction-only', reasoning: 'These words name no rung.', source_urls: [url] };
+    const at = (row: ResearchRow, source_url: string, snippet: string) => ids({ ...row, source_urls: [source_url] }, { evidence: [{ ...ev[0], source_url, snippet }] });
+    expect(at(blank, url, PHOTO_PAGE_NOTE)).toEqual([]);
+    expect(at(blank, url, `${PHOTO_PAGE_NOTE}.`)).toContain('snippet-too-short');
+    expect(at(blank, 'https://prochoicecalifornia.org/endorsement/other/', PHOTO_PAGE_NOTE)).toContain('snippet-too-short');
+    expect(at(good, url, PHOTO_PAGE_NOTE)).toContain('snippet-too-short');
+  });
   it('snippet-page-code: a snippet of page markup or of unreadable characters is not a passage', () => {
     // Hawaii hi-01 (2026-11-21): a bill text saved from Word was read raw, the placed quote was style code
     // ("mso-..."), and then text in the wrong character set. Both passed every check; a person saw them.
@@ -82,6 +91,47 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
     expect(ids(row, { evidence: [{ ...ev[0], source_url: url, snippet: line }] })).toEqual([]);
     // The same short line on any other page is still too short.
     expect(ids(good, { evidence: [{ ...ev[0], snippet: line }] })).toContain('snippet-too-short');
+  });
+  describe('a saved official record line', () => {
+    const url = 'https://legislature.idaho.gov/sessioninfo/2023/legislation/h1001/';
+    const line = 'Official record ID 67th Legislature 1st Regular Session 2023 H1001 (House, 2023-03-07): "Doe" (Jane Doe, District 33A) voted Yea.';
+    const at = (u: string, snippet: string) => ids({ ...good, source_urls: [u] }, { evidence: [{ ...ev[0], source_url: u, snippet }] });
+    it('is checked field by field by the verifier, not by length', () => { expect(at(url, line)).toEqual([]); });
+    it('is still held to the length on a site that is not official', () => {
+      expect(at('https://example.com/votes/1', line)).toContain('snippet-too-short');
+    });
+    it('names the address as the fault when a canonical line sits on an http address, and only then', () => {
+      const what = (u: string, snippet: string) => checkStanceRow({ ...good, source_urls: [u] },
+        { topic: HEALTH, politician: JANE, evidence: [{ ...ev[0], source_url: u, snippet }] })
+        .filter((f) => f.check_id === 'snippet-too-short').map((f) => f.what);
+      expect(what(url.replace('https:', 'http:'), line)).toEqual([expect.stringContaining('must be https')]);
+      expect(what(url, 'Jane Doe voted yes on HB 1001.')).toEqual([expect.not.stringContaining('must be https')]);
+    });
+    it("is checked by the verifier when it is a governor's signature", () => {
+      const signed = 'Official record ID 2023 Regular Session H1001: Signed by the Governor on 2023-03-07.';
+      expect(at(url, signed)).toEqual([]); expect(at('https://example.com/votes/1', signed)).toContain('snippet-too-short');
+    });
+    it('is still held to the length when it is not in the canonical form', () => {
+      expect(at(url, line.replace('voted Yea', 'liked it'))).toContain('snippet-too-short');
+    });
+    it('names its bill for the reasoning, by its own bill field', () => {
+      const short = line.replace('H1001', 'H179');
+      const say = (n: string, l = short, u = url) => ids({ ...good, source_urls: [u], reasoning: `Voted YES on HB ${n} (2023).` },
+        { evidence: [{ ...ev[0], source_url: u, snippet: l }] });
+      expect(say('179')).toEqual([]);
+      expect(say('17')).toContain('instrument-not-cited');
+      expect(say('1790')).toContain('instrument-not-cited');
+      expect(say('179', short, 'https://example.com/votes/1')).toContain('instrument-not-cited');
+    });
+    it('reads a Massachusetts docket number, and never a bare "HD 815", which is also a House district', () => {
+      const ma = 'Official record MA 191st General Court HD815 (House): "Jane Doe" (Jane Doe, First Essex, District 1) is listed as a sponsor.';
+      const u = 'https://malegislature.gov/Bills/191/HD815';
+      const say = (reasoning: string) => ids({ ...good, source_urls: [u], reasoning }, { evidence: [{ ...ev[0], source_url: u, snippet: ma }] });
+      expect(say('Sponsored House Docket No. 815 (2019).')).toEqual([]);
+      expect(say('Sponsored House Docket No. 816 (2019).')).toContain('instrument-not-cited');
+      expect(say('Sponsored Senate Docket No. 815 (2019).')).toContain('instrument-not-cited');
+      expect(say('Represents HD 815 and backs it.')).toContain('record-no-instrument');
+    });
   });
   it('a canonical LegiScan line on a LegiScan bill URL is not held to the snippet length', () => {
     const url = 'https://legiscan.com/IN/bill/HB1001/2025';
@@ -414,10 +464,67 @@ describe('federal bills written without dots (2026-12-02)', () => {
     for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
       expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
   });
+  it('reads a court or rulemaking paper the same in the reasoning and on the page (border-security)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(ids('No. 26-239 In the Supreme Court of the United States'));
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(['no26239']);
+    expect(ids('No. 26-239')).toEqual([]);
+    expect(ids('Indiana v. Mayorkas, No. 1:23-cv-00106')).toEqual(ids('Case 1:23-cv-00106-CRH Document 1'));
+    expect(ids('88 Fed. Reg. 11,704')).toHaveLength(1);
+    expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+  });
+  it('reads a federal order, docket and rule the same in the reasoning and on the page (fossil-fuels step 30)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('withdraw Executive Order 14008')).toEqual(ids('EXECUTIVE ORDER NO. 14008'));
+    expect(ids('withdraw Executive Order 14008')).toEqual(['14008']);
+    expect(ids('withdraw Executive Order 14008')).not.toEqual(ids('Executive Order 14153'));
+    expect(ids('(Docket no. BOEM-2025-0015)')).toEqual(ids('docket BOEM-2025-0015'));
+    expect(ids('docket BOEM-2025-0015')).not.toEqual(ids('docket BOEM-2025-0483'));
+    expect(ids('89 Fed. Reg. 38712')).toEqual(ids('89 Fed. Reg. 38,712'));
+  });
+  it('reads South Dakota\'s enrolled heading "House Bill No. 1215" (abortion step 29)', () => {
+    const ids = (s: string) => extractInstrumentIdentifiers(s).map(canonicalizeInstrumentId);
+    expect(ids('Secretary of the Senate House Bill No. 1215 File No. ____')).toEqual(ids('House Bill 1215'));
+    expect(ids('Senate Bill No. 72 File No. ____')).toEqual(['sb72']);
+    expect(ids('Bill No. 1215')).toEqual([]);
+  });
+  it('reads a Nebraska bill, with or without the space', () => {
+    expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
+    expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
+    expect(extractInstrumentIdentifiers('150 lb 5 of them, and the LB passed')).toEqual([]);
+    expect(extractInstrumentIdentifiers('sponsored AJR 10 (2023)')).toEqual(['AJR 10']);
+    expect(canonicalizeInstrumentId('AJR10')).toBe(canonicalizeInstrumentId('AJR 10'));
+  });
+  it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {
     for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])
       expect(ids({ ...good, reasoning: r }), r).not.toContain('record-no-instrument');
+  });
+  it('matches the Clerk vote line "S J RES 80" and a LegiScan US roll call of HJR38 (fossil-fuels fed-01, 2026-12-23)', () => {
+    const clerk = [{ ...ev[0], source_url: 'https://clerk.house.gov/evs/2025/roll296.xml', snippet: 'House roll call 296 (2025), S J RES 80, On Passage: Craig (MN) voted Nay.' }];
+    expect(ids({ ...good, source_urls: [clerk[0].source_url], reasoning: 'Voted No on S.J.Res. 80 (2025).' }, { evidence: clerk })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, source_urls: [clerk[0].source_url], reasoning: 'Voted No on S.J.Res. 8 (2025).' }, { evidence: clerk })).toContain('instrument-not-cited');
+    const ls = [{ ...ev[0], source_url: 'https://legiscan.com/US/rollcall/HJR38/id/575979', snippet: 'LegiScan US 115th Congress HJR38, roll call 575979 (Senate, 2017-02-02, "Passed Senate without amendment RC# 43"): Ron Johnson voted Yea.' }];
+    expect(ids({ ...good, source_urls: [ls[0].source_url], reasoning: 'Voted Yes on H.J.Res. 38 (2017).' }, { evidence: ls })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, source_urls: [ls[0].source_url], reasoning: 'Voted Yes on S.J.Res. 38 (2017).' }, { evidence: ls })).toContain('instrument-not-cited');
+    // a House bill is HB at LegiScan and H.R. in Congress; LegiScan's HR is a simple resolution
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HB1121/id/1').map(canonicalizeInstrumentId)).toEqual(['hr1121']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HR5/id/1').map(canonicalizeInstrumentId)).toEqual(['hres5']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/MI/rollcall/HJR38/id/1')).toEqual([]);
+    // the bill's own page, for a sponsorship (abortion step 16, 2026-12-24)
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HB784/2019').map(canonicalizeInstrumentId)).toEqual(['hr784']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/SB160/2019').map(canonicalizeInstrumentId)).toEqual(['s160']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HR36/2017').map(canonicalizeInstrumentId)).toEqual(['hres36']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/MI/bill/HB784/2019')).toEqual([]);
+  });
+  it('reads the bill from a Massachusetts bill page or PDF address (2026-12-23), and no other page there', () => {
+    const at = (p: string) => officialBillPageIdentifiers(`https://malegislature.gov/${p}`).map(canonicalizeInstrumentId);
+    expect(at('Bills/193/S2528.pdf')).toEqual(['s2528']);
+    expect(at('Bills/194/H3598')).toEqual(['h3598']);
+    expect(at('Bills/194/H3598/Cosponsor')).toEqual([]);
+    expect(at('RollCall/193/HouseRollCall135.pdf')).toEqual([]);
   });
   it('matches the Clerk\'s "H. J. RES. 44" to a reasoning\'s "HJRES 44", and still flags HJRES 45', () => {
     const j = [{ ...ev[0], snippet: 'Roll Call 102 | Bill Number: H. J. RES. 44 | 118th Congress Vote Question: On Passage' }];
@@ -469,6 +576,12 @@ describe('instrument-not-cited: South Dakota 2018-2019 text headings (2026-11-17
   it('reads "HOUSE BILL NO. 1041" / "SENATE BILL NO. 47" as HB 1041 / SB 47', () => {
     expect(ids({ ...good, reasoning: 'Sponsored HB 1041 (2019).' }, { evidence: snip('HOUSE BILL NO. 1041') })).not.toContain('instrument-not-cited');
     expect(ids({ ...good, reasoning: 'Sponsored SB 47 (2019).' }, { evidence: snip('SENATE BILL NO. 47') })).not.toContain('instrument-not-cited');
+  });
+  it('reads "HOUSE BILL No. 1675" (Pennsylvania, Indiana) and "H.B. NO. 1704" (Hawaii), and tells other numbers apart', () => {
+    expect(ids({ ...good, reasoning: 'Sponsored HB 1675 (2013).' }, { evidence: snip('HOUSE BILL No. 1675') })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored House Bill 1704 (2024).' }, { evidence: snip('H.B. NO. 1704') })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored HB 167 (2013).' }, { evidence: snip('HOUSE BILL No. 1675') })).toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored HB 170 (2024).' }, { evidence: snip('H.B. NO. 1704') })).toContain('instrument-not-cited');
   });
   it('still tells HB 104 from "HOUSE BILL NO. 1041"', () =>
     expect(ids({ ...good, reasoning: 'Sponsored HB 104 (2019).' }, { evidence: snip('HOUSE BILL NO. 1041') })).toContain('instrument-not-cited'));
@@ -738,5 +851,50 @@ describe('instrument-not-cited: South Carolina bare bill numbers (2026-11-10)', 
     expect(ids({ ...row, source_urls: [other] }, { evidence: [{ ...ev[0], source_url: other, snippet: sponsors }] })).toContain('instrument-not-cited');
     const vote = 'https://leg.colorado.gov/bill_votes/22181#HB25-1164';
     expect(ids({ ...row, source_urls: [vote] }, { evidence: [{ ...ev[0], source_url: vote, snippet: sponsors }] })).toContain('instrument-not-cited');
+  });
+  it('congress.gov: a sponsorship cited on the bill page cites the number the page never prints (border-security)', () => {
+    const list = 'Rep. Fitzpatrick, Brian K. [PA-1], Rep. Rose, John W. [TN-6], Rep. Doe, Jane [TX-31], Rep. Reschenthaler, Guy [PA-14], '
+      + 'Rep. Meuser, Daniel [PA-9], Rep. Smith, Jason [MO-8], Rep. Long, Billy [MO-7]';
+    const at = (reasoning: string, url: string) => ids({ ...good, reasoning, source_urls: [url] },
+      { evidence: [{ ...ev[0], source_url: url, snippet: list }] });
+    const B = 'https://www.congress.gov/bill/117th-congress';
+    expect(at('Co-sponsored H.R. 1259 (2021).', `${B}/house-bill/1259`)).toEqual([]);
+    expect(at('Co-sponsored S. 4022 (2022).', `${B}/senate-bill/4022/cosponsors`)).toEqual([]);
+    expect(at('Co-sponsored H.Res. 676 (2021).', `${B}/house-resolution/676`)).toEqual([]);
+    expect(at('Co-sponsored S.J.Res. 41 (2021).', `${B}/senate-joint-resolution/41`)).toEqual([]);
+    // Another number, the other chamber, another kind of measure, and another host are not that bill.
+    expect(at('Co-sponsored H.R. 125 (2021).', `${B}/house-bill/1259`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored S. 1259 (2021).', `${B}/house-bill/1259`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored H.R. 676 (2021).', `${B}/house-resolution/676`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored H.R. 1259 (2021).', 'https://example.org/bill/117th-congress/house-bill/1259')).toEqual(['instrument-not-cited']);
+  });
+});
+
+describe('state resolutions headed in capitals with "NO." (2020-election, 2026-12-23)', () => {
+  const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+  it('reads the Michigan and Pennsylvania headings as the short form a coder writes', () => {
+    expect(ids('HOUSE RESOLUTION NO. 325 Reps. Arbit')).toContain('hr325');
+    expect(ids('HOUSE RESOLUTION No. 7 Session of 2021')).toContain('hr7');
+    expect(ids('SENATE RESOLUTION NO.3 Senators Hollier')).toContain('sr3');
+    expect(ids('SENATE CONCURRENT RESOLUTION NO. 3 Senators')).toContain('scr3');
+    expect(ids('2021 SENATE RESOLUTION 3 January 21, 2021')).toContain('sr3');
+    expect(ids('HOUSE CONCURRENT RESOLUTION 2033')).toContain('hcr2033');
+    expect(ids('House Resolution No. 2 100TH GENERAL ASSEMBLY')).toContain('hr2');
+  });
+  it('never reads a House resolution without "No." as the federal bill H.R.', () => {
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+    expect(ids('HOUSE RESOLUTION 5')).not.toContain('hr5');
+    expect(ids('H. RES. 5')).not.toContain('hr5');
+  });
+});
+
+describe('Wisconsin page titles: "2025 Assembly Bill 325"', () => {
+  const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+  it('reads the spelled-out Assembly bill as the AB number', () => {
+    expect(ids('2025 Assembly Bill 325 Skip navigation Home')).toContain('ab325');
+  });
+  it('keeps a longer number apart, and reads no bill without a number', () => {
+    expect(ids('2025 Assembly Bill 3250')).not.toContain('ab325');
+    expect(ids('the Assembly Bill Drafting Manual')).toEqual([]);
   });
 });

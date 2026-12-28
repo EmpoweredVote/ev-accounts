@@ -1,6 +1,31 @@
 {
   "politician_id": "7c8dea94-8ba3-4f11-b9cb-28ead6724977",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36d7c451c2300b4c1309adde8feec8e6fe2bb7c269cfc2594b2387d4c431e3f2",
+      "kind": "own-words",
+      "url": "https://www.amyforwi.com/why",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Women must be trusted to manage their own reproductive health care needs.",
+      "note": "Own campaign website as a candidate for the Wisconsin Assembly, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c8f068f36d1230a10e9b9c4b12ae51de3ce0f00ae6edba0e245b9c03d514b62",
+          "sha256": "3c8f068f36d1230a10e9b9c4b12ae51de3ce0f00ae6edba0e245b9c03d514b62"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +51,133 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.183Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 7 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amy Zimmerman\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Amy Zimmerman\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Amy Zimmerman\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 8 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amy Zimmerman\" Wisconsin state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amy Zimmerman\" Wisconsin assembly official campaign website issues priorities",
+        "search: \"Amy Zimmerman\" Wisconsin assembly candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amy Zimmerman\" Wisconsin assembly \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://amyforwi.com",
+        "https://bluevoterguide.org/WI/candidate_Amy_Zimmerman/680184",
+        "https://www.wuwm.com/Wisconsin-State-Assembly-District-13-candidates",
+        "https://gunsensevoter.org/candidates/c96befece89d1eae33f93d9414501813c04b14f9ed52e2d7aba175cb37e3af8f/",
+        "https://www.ballotready.org/people/amy-zimmerman-a80f9d9d-16b6-4806-8278-f038d3ccaca5",
+        "https://www.wispolitics.com/2025/rep-zimmerman-votes-for-constitutional-amendment-to-require-voter-id/",
+        "https://amyforwi.com/",
+        "https://amyforwi.com/meet-amy"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Zimmerman\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/96228/race/34206/election/1497 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.199Z",
       "by": "source-collector"
     }
   ]

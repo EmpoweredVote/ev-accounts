@@ -1,0 +1,38 @@
+{
+  "id": "US-S-1817-2025",
+  "scope": "federal",
+  "title": "S 1817 (119th Congress): Expedited Removal Expansion Act of 2025",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/1817",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s1817is/xml/BILLS-119s1817is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Expedited Removal Expansion Act of 2025 .\n2.\nInspection of aliens for admission\nSection 235(b)(1) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b)(1) ) is amended—\n(1)\nin subparagraph (A)—\n(A)\nin clause (i)—\n(i)\nby striking (other than an alien described in subparagraph (F)) ; and\n(ii)\nby striking section 212(a)(6)(C) or 212(a)(7) and inserting paragraph (6) or (7) of section 212(a) ;\n(B)\nin clause (ii)—\n(i)\nby striking (other than an alien described in subparagraph (F)) ; and\n(ii)\nby striking section 212(a)(6)(C) or 212(a)(7) and inserting paragraph (6) or (7) of section 212(a) ; and\n(C)\nby amending clause (iii) to read as follows:\n(iii)\nApplication to certain other aliens\nThe Secretary of Homeland Security may apply clauses (i) and (ii) to any alien who is inadmissible under paragraph (6) or (7) of section 212(a), without limitation. Such application shall be in the sole and unreviewable discretion of the Secretary and may be modified by the Secretary at any time.\n;\n(2)\nin subparagraph (B)—\n(A)\nby striking Attorney General each place such term appears and inserting Secretary of Homeland Security ; and\n(B)\nin clause (v), by striking a significant possibility and inserting clear and convincing evidence ;\n(3)\nin subparagraph (C), by striking Attorney General and inserting Secretary of Homeland Security ;\n(4)\nby striking subparagraph (F); and\n(5)\nby redesignating subparagraph (G) as subparagraph (F).",
+  "sponsors": [
+    {
+      "name": "Eric Schmitt",
+      "politician_id": "274c286d-a292-4e3f-b570-6c2d7ae9c209",
+      "role": "prime",
+      "version": "introduced 2025-05-20"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:55.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s1817is.xml",
+      "sha256": "dee8b4d64384d763361a625c3b359ab31bd5db148d7f25c0bd8977336297da8c"
+    }
+  }
+}

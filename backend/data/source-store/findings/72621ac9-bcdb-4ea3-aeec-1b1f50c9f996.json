@@ -1,0 +1,216 @@
+{
+  "politician_id": "72621ac9-bcdb-4ea3-aeec-1b1f50c9f996",
+  "findings": [
+    {
+      "id": "70d1ce8eae084096dad88d8d147fb409c0973b7f25b1f483b88d416c32b45331",
+      "kind": "own-words",
+      "url": "https://growsf.org/voter-guide/questionnaires/nov-2024/myrna-melgar/",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "There are too many guns. San Francisco's rate of firearm-related homicides has almost doubled since 2015, with rates increasing each year since 2019.",
+      "note": "Own answer to the GrowSF questionnaire for the November 2024 supervisor election, on the top public safety issue",
+      "subjects": [
+        "number of guns",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6066ddf8a2292436bf65b98c9362504cff799647af2101ec421e44364f9ed95b",
+          "sha256": "6066ddf8a2292436bf65b98c9362504cff799647af2101ec421e44364f9ed95b"
+        }
+      }
+    },
+    {
+      "id": "f607f447db3a011bdb6f2d93963b7094ad8c115c0d8183ce358a859cf5b9ce70",
+      "kind": "own-words",
+      "url": "http://sfgreens.org/questionnaires/2020/melgar_d7.html",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "What are your thoughts on Instant Runoff Voting, and District Elections? Instant run-off voting works for single office races like mayor or governor but for District level and local legislative ranked choice voting is more appropriate.",
+      "note": "As a candidate for county supervisor, written answer to a local party group.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T12:31:15Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bf17c360b46fa6b0ecc97c2940a45550dd2a148cf0b257d66b57b4572fc52c32",
+          "sha256": "bf17c360b46fa6b0ecc97c2940a45550dd2a148cf0b257d66b57b4572fc52c32"
+        }
+      }
+    },
+    {
+      "id": "c9132d47d5c2bf5a26e60b2e5574b96067c49e4f360db4cb307e0ae7160f89f8",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news/mayor-breed-announces-san-francisco-reproductive-freedom-act-safeguard-access-abortions-and",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "with the fall of Roe vs. Wade, this means we must make sure our City is open and welcoming to people facing prosecution for seeking basic reproductive healthcare within our own country",
+      "note": "Said in a city press release announcing a San Francisco ballot measure on access to abortion, as Supervisor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a737073c5194ba1dcbadc773be5118a23d322133728f4289d8b2ab0c8edba1fe",
+          "sha256": "a737073c5194ba1dcbadc773be5118a23d322133728f4289d8b2ab0c8edba1fe"
+        }
+      }
+    },
+    {
+      "id": "90627bf797c26a364f86de312ca2549624836b524675fc0477a7cab9db15e21e",
+      "kind": "record",
+      "url": "https://www.sf.gov/news-mayor-daniel-lurie-san-francisco-department-on-the-status-of-women-and-reproductive-justice-leaders-commit-to-reproductive-freedom",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Sponsored a San Francisco Board of Supervisors resolution to recognize the anniversary of Roe v. Wade.",
+      "note": "Sponsored a San Francisco Board of Supervisors resolution to recognize the anniversary of Roe v. Wade. The page says: Supervisor Myrna Melgar, who sponsored the resolution to recognize the anniversary of Roe v. Wade, which passed unanimously at the Board of Supervisors last week",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: San Francisco \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors mayor Lurie city attorney Chiu",
+        "search: San Francisco Board of Supervisors resolution SAVE Act OR \"voter ID\" Lurie statement"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Myrna Melgar\" San Francisco California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Myrna Melgar\" San Francisco California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Myrna Melgar\" San Francisco Supervisor California campaign website issues abortion life reproductive rights; \"Myrna Melgar\" San Francisco Supervisor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Myrna Melgar\" San Francisco Supervisor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Myrna Melgar Supervisor City and County of San Francisco California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:30:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Myrna Melgar\" San Francisco California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Myrna Melgar\" San Francisco County California candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

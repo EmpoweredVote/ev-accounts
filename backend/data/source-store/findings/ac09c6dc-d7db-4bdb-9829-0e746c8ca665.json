@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-01T22:34:45.260Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604",
+          "sha256": "c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604"
+        }
       }
     },
     {
@@ -40,7 +44,59 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-01T22:34:45.260Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604",
+          "sha256": "c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604"
+        }
+      }
+    },
+    {
+      "id": "37a0341346e86be2c1d09ac4a33a3a0457f8add87ebc1d6fed7eba107dacf754",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2026/07/23/politics/elections/maine-election-governor-hannah-pingree-planned-parenthood-endorsement/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I have lived it. I saw people who had nowhere else to go walk in and get treated like they mattered. I saw patients access critical preventative care screenings that literally saved their lives, and that’s why this fight is personal to me. It always has been, and right now it could not be more urgent,",
+      "note": "Her statement on Planned Parenthood's endorsement of her for governor; speaks of Planned Parenthood care, does not name a point in pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c54c3486c60c8a3095bd4635786621b9aa4bf2c10eb4b4510d0f25bd7db34526",
+          "sha256": "c54c3486c60c8a3095bd4635786621b9aa4bf2c10eb4b4510d0f25bd7db34526"
+        }
+      }
+    },
+    {
+      "id": "3df51f6eb2a69d09c9248b811014deff06ccd64653156db3f2fd82be8eab7341",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/accomplishments/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a legislator, Hannah cosponsored early ranked choice voting legislation, helping lay the groundwork for the system we use today.",
+      "note": "Campaign website as a candidate for governor, on earlier work in the state House. The bill is not named. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3",
+          "sha256": "a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3"
+        }
       }
     }
   ],
@@ -68,6 +124,151 @@
       ],
       "found": 2,
       "at": "2026-12-01T22:34:45.260Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine governor oil gas drilling permits statement: finished",
+        "search 2 \"Hannah Pingree\" offshore drilling fracking governor said: finished",
+        "2 pages listed, 1 opened, 1 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine candidate for governor abortion position ban weeks exceptions Roe viability: finished; 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 13 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Hannah Pingree\" Maine Governor official campaign website issues priorities",
+        "search: \"Hannah Pingree\" Maine Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Hannah Pingree\" Maine Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.dailysignal.com/2026/07/15/democrats-search-new-nominee-maine/",
+        "https://hannahforgovernor.com/affordability/",
+        "https://hannahforgovernor.com/climate/",
+        "https://www.pressherald.com/voter-guide/?p=1279",
+        "https://www.bangordailynews.com/2026/11/10/news/maine-election-2026-hannah-pingree-budget-gap/",
+        "https://www.bangordailynews.com/2026/10/02/opinion/maine-candidates-for-governor-answer-your-questions-joam40zk0w/",
+        "https://www.yahoo.com/news/articles/elected-hannah-pingree-pledges-100m-201657010.html",
+        "https://bangordailynews.com/2025/06/10/politics/elections/hannah-pingree-enters-maine-gubernatorial-race-2025-joam40zk0w/",
+        "https://www.pressherald.com/2026/05/31/compassionate-pragmatic-pingree-the-right-choice-for-governor-letter/",
+        "https://usmfreepress.org/1039/news/voting-rights-forum-and-november-election/",
+        "https://observer-me.com/?p=55192",
+        "https://ballotpedia.org/Hannah_Pingree",
+        "https://www.yahoo.com/news/hannah-pingree-announces-run-maine-163700591.html",
+        "https://hannahforgovernor.com/",
+        "https://hannahforgovernor.com/meet-hannah-pingree/",
+        "https://hannahforgovernor.com/housing-plan/",
+        "https://hannahforgovernor.com/your-vote-2026-maine-calling-candidate-interview-hannah-pingree-democrat-for-governor/",
+        "https://hannahforgovernor.com/hannah-pingree-casts-early-ballot-on-north-haven-as-campaign-enters-final-week-with-commanding-lead/",
+        "https://hannahforgovernor.com/hannah-pingree-issues-statement-on-the-anniversary-of-the-lewiston-tragedy/",
+        "https://hannahforgovernor.com/hannah-in-the-news/",
+        "https://hannahforgovernor.com/media/",
+        "https://hannahforgovernor.com/hannah-pingree-reserves-1-8-million-in-tv-advertising-for-general-election/",
+        "https://hannahforgovernor.com/letter-why-hannah-pingree-has-my-vote/",
+        "https://hannahforgovernor.com/letter-hannah-pingree-gets-our-vote-as-maines-next-governor/",
+        "https://hannahforgovernor.com/hannah-pingree-attends-long-list-of-events-on-saturday-in-last-push-before-election-day/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.pressherald.com/voter-guide/?p=1279 Hannah Marie Pingree (the site asks our tools to stay out)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.newsfromthestates.com/article/pingree-bellows-and-jackson-band-together-ranked-choice-pitch-voters Pingree, Bellows and Jackson band together with ranked-choice pitch to voters (the site refused our request)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.188Z",
       "by": "source-collector"
     }
   ]

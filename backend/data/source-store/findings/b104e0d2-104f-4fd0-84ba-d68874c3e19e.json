@@ -20,7 +20,59 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T15:09:09.383Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fe7a5da4a0c4a88c3d402839dd9be19b23aac2261c8c3fe1b6c2a82e8f00ff44",
+          "sha256": "fe7a5da4a0c4a88c3d402839dd9be19b23aac2261c8c3fe1b6c2a82e8f00ff44"
+        }
+      }
+    },
+    {
+      "id": "dd295b3bca3570d6dbace8c87feff24167cd0971d6f43cbab0c26bf59b6bb6c5",
+      "kind": "own-words",
+      "url": "https://jimforcongress.com/#:~:text=I%27ll%20stand%20with%20President%20Trump%20to",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'll stand with President Trump to secure our border, enforce our immigration laws and deport those who are here illegally.",
+      "note": "Campaign home page, border security priority",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/167ec32181cd810ae213b96f9412a25f8dd2269283d994d99fdeb61e87e2042c",
+          "sha256": "167ec32181cd810ae213b96f9412a25f8dd2269283d994d99fdeb61e87e2042c"
+        }
+      }
+    },
+    {
+      "id": "919fe2617f910233d5d8d19f01578efc3a90afb8e4deaf7174b96e11428a1dd6",
+      "kind": "own-words",
+      "url": "https://jimforcongress.com/#priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I'll work to extend the ban on oil drilling off Florida's coast.",
+      "note": "Campaign site, as candidate for Congress.",
+      "subjects": [
+        "keep the Florida coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 31",
+        "fetched_at": "2026-12-27T20:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/167ec32181cd810ae213b96f9412a25f8dd2269283d994d99fdeb61e87e2042c",
+          "sha256": "167ec32181cd810ae213b96f9412a25f8dd2269283d994d99fdeb61e87e2042c"
+        }
       }
     }
   ],
@@ -71,6 +123,136 @@
       "found": 1,
       "at": "2026-10-27T15:09:09.383Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jim Schwartzel\" Florida Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim Schwartzel\" Florida Congress campaign website issues abortion life reproductive rights; \"Jim Schwartzel\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim Schwartzel\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 8 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Schwartzel\" Florida Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Jim_Schwartzel"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jim Schwartzel Florida U.S. representative campaign website issues abortion; Jim Schwartzel Florida candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Jim Schwartzel of Florida said about abortion?); 11 pages listed or crawled, 4 opened, 5 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jim Schwartzel\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,0 +1,154 @@
+{
+  "politician_id": "1018a81d-652c-46bb-9e18-3adf91d1f474",
+  "findings": [
+    {
+      "id": "05b00cb8be69136c920754679c29cc227fb8814891eb47c0f1310fd24fc7a27e",
+      "kind": "own-words",
+      "url": "https://electerikaevans.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stand up to attacks on the rights of immigrants and asylum seekers",
+      "note": "Issues page of the own campaign site, a goal for the office of city attorney.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T05:10:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ecc4df400272237f4a055993cfb6f6d069734980bd04197f18eb3fac09a218a4",
+          "sha256": "ecc4df400272237f4a055993cfb6f6d069734980bd04197f18eb3fac09a218a4"
+        }
+      }
+    },
+    {
+      "id": "6f4a21a55b15f1425f47074f24770e9721e9d0b0113c76ad2a8a137bb965b1db",
+      "kind": "own-words",
+      "url": "https://electerikaevans.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Lead the fight against Trump’s war on reproductive rights and gender-affirming care.",
+      "note": "Campaign site issues page, City Attorney race; pledge on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:10:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ecc4df400272237f4a055993cfb6f6d069734980bd04197f18eb3fac09a218a4",
+          "sha256": "ecc4df400272237f4a055993cfb6f6d069734980bd04197f18eb3fac09a218a4"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Seattle \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council OR mayor Katie Wilson OR city attorney Erika Evans"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Erika Evans\" Seattle Washington asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Erika Evans\" Seattle Washington guns gun safety gun rights position candidate questionnaire: finished; 6 pages listed, 5 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erika Evans\" Seattle City Attorney Washington campaign website issues abortion life reproductive rights; \"Erika Evans\" Seattle City Attorney Washington candidate questionnaire voter guide answers abortion exceptions weeks; \"Erika Evans\" Seattle City Attorney Washington abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 19 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Erika Evans City Attorney City of Seattle Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:00:45.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Erika Evans\" Seattle Washington oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erika Evans\" Seattle Washington candidate questionnaire library book bans: finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

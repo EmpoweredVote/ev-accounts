@@ -321,6 +321,153 @@
           "sha256": "3b949985292bb4052e0fe02a297025caf9d6737429ca3748bb75bc8b6ebf3d5e"
         }
       }
+    },
+    {
+      "id": "24f0d3889819f449d0d3d2f2d22906dfb54b2e5431b3dea3a659b956ffdbf31a",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2019-03-26: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8706dbf43d505c93739a1df06905e09f6563e02ba63ff325a341470294df73b8",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/hb2319/",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2319-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2017-03-30: yea (tally 87–37); census gate: none.",
+      "subjects": [
+        "informed consent: physician information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fdfa7f500f0f8263adcd7f6cb86e2018c7977c7a6ff787b86934421bd19b3b9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/sb83/",
+      "date": "2017-04-04",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2017-04-04: yea (tally 125–0); census gate: near-unanimous.",
+      "subjects": [
+        "informed consent: physician information disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d677b9f80cba01542b08862e0e001372ea27a48483e18be0f6eb8917963841d3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/scr1613/",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1613-2019",
+      "act": "yea",
+      "motion": "Final Action - Not adopted by required 2/3 majority;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Not adopted by required 2/3 majority;, 2020-02-07: yea (tally 80–43); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f38872b8aa50746aa401573008f4dea793aeec4e2648fa8c7dc6331a4410f6f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2274-2019 (Open States sponsor list): Requiring notification to patients that the effects of a medication abortion may be reversible..",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b42e4776714f5a292b709ef63bcd8decb58e5de6bb608252fe7637bb93036912",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2012/b2011_12/measures/odt_view/je_20110329142259_835685.odt",
+      "date": "2011-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2218-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, final passage, 2011-03-29: yea (tally 94–28); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -405,6 +552,86 @@
       "found": 0,
       "at": "2026-11-18T21:46:39.444Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Steven Johnson\" Kansas Treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steven Johnson Kansas treasurer candidate 2022 asked whether Biden legitimately won 2020 election",
+        "search: \"Steven Johnson\" Kansas state representative Biden legitimate OR certified OR election integrity treasurer",
+        "opened: https://insurancenewsnet.com/oarticle/what-ks-candidates-for-attorney-general-treasurer-secretary-of-state-say-on-key-issues-the-kansas-city-star-2",
+        "opened: https://www.pbs.org/video/your-voice-your-vote-2022-kansas-state-treasurer-forum-v3m2dk (no 2020 election talk)",
+        "opened: https://en.wikipedia.org/wiki/Steven_C._Johnson_(Kansas_politician) (nothing)",
+        "opened: https://www.kcur.org/politics-elections-and-government/2026-09-22/kansas-treasurer-election-steven-johnson (nothing)",
+        "opened: https://ballotpedia.org/Steven_C._Johnson_(Kansas_state_treasurer) (empty)",
+        "blocked: https://www.aol.com/ks-candidates-attorney-general-treasurer-102100100.html (HTTP 404)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "Remain in Mexico",
+        "Title 42",
+        "border bill",
+        "border immigration issues"
+      ],
+      "places": [
+        "search 1 \"Steven Johnson\" Kansas asylum border: nothing on him; Kobach and other Kansas items",
+        "search 2 \"Steven Johnson\" immigration border issues campaign: nothing on him; other Johnsons"
+      ],
+      "found": 0,
+      "at": "2026-12-23T19:15:00Z",
+      "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steven Johnson\" Kansas Treasurer campaign website issues abortion life reproductive rights; \"Steven Johnson\" Kansas Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Steven Johnson\" Kansas Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 18 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steven Johnson\" Kansas Treasurer oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steven Johnson\" Kansas Treasurer candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

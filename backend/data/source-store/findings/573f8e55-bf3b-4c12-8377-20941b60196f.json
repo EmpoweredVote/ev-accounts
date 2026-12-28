@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f",
+          "sha256": "11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f"
+        }
       }
     },
     {
@@ -39,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f",
+          "sha256": "11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f"
+        }
       }
     },
     {
@@ -59,7 +67,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f",
+          "sha256": "11d3debf4585f65a73cb7755cb26994148e4a835299143acd4adcbcdab8c1a4f"
+        }
       }
     },
     {
@@ -80,7 +92,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7acf2906f94a6d0c7085ec039572d8f67119d3472a58ca902d870327e939b6b8",
+          "sha256": "7acf2906f94a6d0c7085ec039572d8f67119d3472a58ca902d870327e939b6b8"
+        }
       }
     },
     {
@@ -101,7 +117,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7acf2906f94a6d0c7085ec039572d8f67119d3472a58ca902d870327e939b6b8",
+          "sha256": "7acf2906f94a6d0c7085ec039572d8f67119d3472a58ca902d870327e939b6b8"
+        }
       }
     },
     {
@@ -123,7 +143,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/42bb18891d8edf33023d8054a45dc0a8814e3b887c7ba95a61915059d4641638",
+          "sha256": "42bb18891d8edf33023d8054a45dc0a8814e3b887c7ba95a61915059d4641638"
+        }
       }
     },
     {
@@ -144,7 +168,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:33:59.608Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/42bb18891d8edf33023d8054a45dc0a8814e3b887c7ba95a61915059d4641638",
+          "sha256": "42bb18891d8edf33023d8054a45dc0a8814e3b887c7ba95a61915059d4641638"
+        }
       }
     },
     {
@@ -186,7 +214,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T19:12:26.237Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a490991751d952d5994c332c8f323d4389080ce9fa50916cb04c40751e6fe497",
+          "sha256": "a490991751d952d5994c332c8f323d4389080ce9fa50916cb04c40751e6fe497"
+        }
       }
     },
     {
@@ -208,7 +240,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T19:12:26.237Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a490991751d952d5994c332c8f323d4389080ce9fa50916cb04c40751e6fe497",
+          "sha256": "a490991751d952d5994c332c8f323d4389080ce9fa50916cb04c40751e6fe497"
+        }
       }
     },
     {
@@ -313,6 +349,21 @@
       "found": 0,
       "at": "2026-10-31T20:39:52.107Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 8 opened and read, 8 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

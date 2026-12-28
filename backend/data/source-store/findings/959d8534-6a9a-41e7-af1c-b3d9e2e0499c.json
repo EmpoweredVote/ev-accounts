@@ -447,7 +447,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:57:40.080Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5bfbbdd9340e5c70431d2aae5791640292a17407f19071cc8066328d41575c3a",
+          "sha256": "5bfbbdd9340e5c70431d2aae5791640292a17407f19071cc8066328d41575c3a"
+        }
       }
     },
     {
@@ -490,7 +494,187 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader; signed by name.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "86ef15f1f9d0e82e9ec5c158d6847daf8caf3ef7306eb4486a3c1b7e916c9040",
+      "kind": "record",
+      "url": "http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Considering the totality of the circumstances, we believe that Minnesota Secretary of State Steve Simon knowingly and deliberately conducted an illegal election by virtue of his manipulation of the law.",
+      "act": "signed",
+      "motion": "Signed: letter of Minnesota legislators to the Attorney General of Texas, December 10, 2020",
+      "note": "Letter of 15 Minnesota legislators to the Attorney General of Texas, who had asked the Supreme Court to set aside four states' results. The live page is gone; this is a saved copy. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "670a75862e72fc56d88b45e446e346d048ad295b94e4e9260aa65be35c6fdd09",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37475",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "It allows abortions with zero restrictions. Third-trimester abortions. Partial-birth abortions. Abortions up to the moment of birth.",
+      "note": "His Capitol Update column describing the PRO Act passed by the Senate, January 2023",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd",
+          "sha256": "8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd"
+        }
+      }
+    },
+    {
+      "id": "7dddb0a44cf17974b1ac876baeb467c0ec4f77c15206e432d471b56c7f506753",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37475",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "They claim it is putting Roe v. Wade in state statute, but it is much, much worse.",
+      "note": "His column on the PRO Act and Roe v. Wade in state law",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd",
+          "sha256": "8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd"
+        }
+      }
+    },
+    {
+      "id": "1d329898e1cf905cbb9749e669b8d79a7d73ef0d33dd8840b09c9dcd6f5e7f83",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37475",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "I’ll fight these bills as hard as I can",
+      "note": "His column on the abortion bills in the Minnesota Senate",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd",
+          "sha256": "8e4a8f833f5fe3b973091896b123d56449c3164f9325367e30c113ddcaa913bd"
+        }
+      }
+    },
+    {
+      "id": "f3dd0fbeb4847f07ca67a563890d3ede767b97e67f39fed0735b5f1be6196801",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: nay (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
       }
     }
   ],
@@ -547,6 +731,78 @@
       "found": 3,
       "at": "2026-12-03T23:57:40.080Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Jasinski\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Jasinski\" Minnesota state senator campaign website issues abortion life reproductive rights; \"John Jasinski\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"John Jasinski\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Jasinski\" Minnesota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Jasinski\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50482/race/34326/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50482/race/12288/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50482/race/28958/election/1437 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50482/race/12103/election/801 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

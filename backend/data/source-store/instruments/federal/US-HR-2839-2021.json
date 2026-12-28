@@ -1,0 +1,86 @@
+{
+  "id": "US-HR-2839-2021",
+  "scope": "federal",
+  "title": "HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+    "https://www.govinfo.gov/content/pkg/BILLS-117hr2839ih/xml/BILLS-117hr2839ih.xml"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Henry Cuellar",
+      "politician_id": "b28df80b-5302-4016-9274-8f8320b5b9a9",
+      "role": "prime",
+      "version": "introduced 2021-04-26"
+    },
+    {
+      "name": "Tony Gonzales",
+      "role": "co",
+      "version": "cosponsor 2021-04-26"
+    },
+    {
+      "name": "Ed Case",
+      "politician_id": "649b2735-de39-459b-8ec5-b2b4923fb51d",
+      "role": "co",
+      "version": "cosponsor 2021-05-18"
+    },
+    {
+      "name": "Bill Johnson",
+      "role": "co",
+      "version": "cosponsor 2021-06-08"
+    },
+    {
+      "name": "Young Kim",
+      "politician_id": "504a0b06-6729-4fc5-93cd-7c43b1e153fe",
+      "role": "co",
+      "version": "cosponsor 2021-07-02"
+    },
+    {
+      "name": "Mariannette Miller-Meeks",
+      "politician_id": "ba88f088-54a4-4c9c-96cd-91fb26556d3e",
+      "role": "co",
+      "version": "cosponsor 2021-07-21"
+    },
+    {
+      "name": "Jared Golden",
+      "politician_id": "c420f946-332c-46ed-be88-4cd11aa47543",
+      "role": "co",
+      "version": "cosponsor 2022-05-13"
+    },
+    {
+      "name": "Elissa Slotkin",
+      "politician_id": "ebe10065-0025-46e5-897e-7a81e4c77ecf",
+      "role": "co",
+      "version": "cosponsor 2022-05-16"
+    },
+    {
+      "name": "Chris Pappas",
+      "politician_id": "36c07696-c330-45c8-aad9-eac9ee560cf1",
+      "role": "co",
+      "version": "cosponsor 2022-07-01"
+    },
+    {
+      "name": "Maria Elvira Salazar",
+      "politician_id": "7fba1fee-9053-4a51-9f02-2f72997eafa6",
+      "role": "co",
+      "version": "cosponsor 2022-07-11"
+    },
+    {
+      "name": "Elaine Luria",
+      "role": "co",
+      "version": "cosponsor 2022-07-11"
+    }
+  ],
+  "single_subject": [],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+    "fetched_at": "2026-12-04T21:25:44.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+      "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+    }
+  }
+}

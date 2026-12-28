@@ -1,0 +1,213 @@
+{
+  "politician_id": "e6682850-601f-4017-b4e7-d9cd4be47aea",
+  "findings": [
+    {
+      "id": "ec8b0fa7ba6781a66717e8ac7d7afe50bb4508dda45aa166ac90b362cd1e251a",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/02/20/portland-councilor-loretta-smith-open-carry",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "It’s a defensive mechanism,” Smith told OPB Thursday. “If people know that you’re a serious person and you’re going to protect yourself they’re not going to be as quick to mess with you.",
+      "note": "Told OPB why councilors should be allowed to openly carry firearms at City Hall",
+      "subjects": [
+        "open carry",
+        "carry in government buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f48b77e370b93b2a8ea4fea5255793cd2b02563dfa67ab5586ea8ad15ae1f782",
+          "sha256": "f48b77e370b93b2a8ea4fea5255793cd2b02563dfa67ab5586ea8ad15ae1f782"
+        }
+      }
+    },
+    {
+      "id": "92d79198ba32b53b763ea38f7375bdc0e2254d854058f539a0ade8c33b1e343f",
+      "kind": "record",
+      "url": "https://www.opb.org/article/2026/02/20/portland-councilor-loretta-smith-open-carry",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "withdrew a drafted proposal to let councilors openly carry firearms on city business",
+      "local_record": true,
+      "note": "withdrew a drafted proposal to let councilors openly carry firearms on city business The page says: Portland City Councilor Loretta Smith has rescinded a proposal that would have allowed city councilors to openly carry a firearm while conducting city business.",
+      "subjects": [
+        "open carry",
+        "carry in government buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83a374613b468cdf190fcff7f373aaa3155a8644f1b5f11e91e866aa6ecd50fc",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/documents/ordinance/passed/192245",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Portland city councilor, voted for Ordinance 192245 (passed as amended, 12 Ayes), which ends the exception that let people with a concealed handgun license have a gun in certain city buildings.",
+      "local_record": true,
+      "note": "as a Portland city councilor, voted for Ordinance 192245 (passed as amended, 12 Ayes), which ends the exception that let people with a concealed handgun license have a gun in certain city buildings. The official record says: to disallow affirmative defense for persons with concealed handgun licenses … Aye (12): Clark Green Zimmerman Avalos Smith",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1112b33b379feb74f76ecc416453acfac0a70d986e87f499a0c69c0a21483f86",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/1/loretta-smith/news/2026/2/19/councilor-smith-denounces-violence-city-hall",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "passage": "improving our security protocols is the best first action rather than an open carry ordinance",
+      "note": "In Smith's own news release as a Portland city councilor",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cc5d79e18a07afca129ba5ef10091649d190d93cde751e4c44beb4e22499fd79",
+          "sha256": "cc5d79e18a07afca129ba5ef10091649d190d93cde751e4c44beb4e22499fd79"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Portland Oregon city council mayor \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Loretta Smith\" Portland Oregon asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Loretta Smith\" Portland Oregon guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Loretta Smith\" Portland City Councilor Oregon campaign website issues abortion life reproductive rights; \"Loretta Smith\" Portland City Councilor Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Loretta Smith\" Portland City Councilor Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 15 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Loretta Smith City Councilor City of Portland Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:55:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Loretta Smith\" Portland Oregon oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Loretta Smith\" Portland Oregon candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

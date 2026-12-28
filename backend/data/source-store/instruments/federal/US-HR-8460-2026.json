@@ -1,0 +1,74 @@
+{
+  "id": "US-HR-8460-2026",
+  "scope": "federal",
+  "title": "HR 8460 (119th Congress): Territorial Protection and Sovereignty Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/8460",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr8460ih/html/BILLS-119hr8460ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Territorial Protection and \nSovereignty Act''.\nSEC. 2. REPEAL OF TEMPORARY PROTECTED STATUS.\n (a) Repeal.--Section 244 of the Immigration and Nationality Act (8 \nU.S.C. 1254a) is repealed.\n (b) Existing Grants.--\n (1) In general.--Any grant of temporary protected status \n that is in effect on the date of enactment of this Act shall \n terminate on the date of enactment of this Act.\n (2) Departure.--An alien whose temporary protected status \n is terminated under paragraph (1) shall depart the United \n States not later than 60 days after the date of enactment of \n this Act, and shall cease to be considered lawfully present in \n the United States on and after the date that is 60 days after \n the date of enactment of this Act.",
+  "sponsors": [
+    {
+      "name": "Andrew S. Clyde",
+      "politician_id": "94d6a044-7a03-400d-8092-00aac9859c9b",
+      "role": "prime",
+      "version": "introduced 2026-04-23"
+    },
+    {
+      "name": "Randy Fine",
+      "politician_id": "a5a58bc3-e654-4a35-8418-84e1ba57506f",
+      "role": "co",
+      "version": "cosponsor 2026-04-23"
+    },
+    {
+      "name": "Earl L. \"Buddy\" Carter",
+      "politician_id": "4bf58192-5208-4c5f-93f1-ac0a7e6b162d",
+      "role": "co",
+      "version": "cosponsor 2026-04-23"
+    },
+    {
+      "name": "Nancy Mace",
+      "politician_id": "096ba968-82d5-46ce-86ab-4b387973978d",
+      "role": "co",
+      "version": "cosponsor 2026-04-23"
+    },
+    {
+      "name": "Troy Nehls",
+      "politician_id": "a0bc977b-71c6-4973-9082-3cc009445a02",
+      "role": "co",
+      "version": "cosponsor 2026-04-23"
+    },
+    {
+      "name": "Brandon Gill",
+      "politician_id": "4b7c5474-9a09-4e12-8f74-17d5748909b3",
+      "role": "co",
+      "version": "cosponsor 2026-06-09"
+    },
+    {
+      "name": "Ralph Norman",
+      "politician_id": "1d7c7221-54de-4b0d-92df-6c4290fe39e1",
+      "role": "co",
+      "version": "cosponsor 2026-08-27"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:05.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8460ih.txt",
+      "sha256": "18bcf01b124582cc37398d4eeface48e524d191017bde43099d5488538cfd26b"
+    }
+  }
+}

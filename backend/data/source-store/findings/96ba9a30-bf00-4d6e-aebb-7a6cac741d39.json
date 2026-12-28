@@ -1,0 +1,80 @@
+{
+  "politician_id": "96ba9a30-bf00-4d6e-aebb-7a6cac741d39",
+  "findings": [
+    {
+      "id": "f2f24348c39781e9c8fba2b299ca1e6f9e216439e516bdde383b3b20a6627cc0",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/two-moms-for-liberty-allies-joining-the-clark-county-school-board-what-happens-now",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "\"This is about protecting children and ensuring our libraries remain appropriate spaces for students of all ages,\" Dominguez said in a Wednesday written statement.",
+      "note": "Lydia Dominguez, trustee-elect, written statement on an audit of library books. Reporter's words beside the quote: Dominguez calls for an audit of all CCSD library books to identify any materials containing sexually explicit content. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:22.154Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-ai2.txt",
+          "sha256": "67cc1181bf2e97d71b6c43f85593c34c5d2cdd224c583f925e9c241ae09b69ab"
+        }
+      }
+    },
+    {
+      "id": "04ac8a09cbd494a1101bddc3893facc3c47ab3f6cd142014750d98ab236153f3",
+      "kind": "own-words",
+      "url": "https://preview.reviewjournal.com/local/education/ccsd-to-consider-revising-book-review-policy-2993174/amp",
+      "date": "2024-11-14",
+      "date_precision": "day",
+      "passage": "“The board’s decision to keep sexually explicit material accessible during the review process is a clear example of prioritizing politics over children’s safety,” Dominguez wrote in a message after Thursday’s meeting.",
+      "note": "Lydia Dominguez, trustee-elect, message after the vote to revise the book-review regulation. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "sexual content in school library books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:10.426Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-rj1.txt",
+          "sha256": "4bbf0c754ae25226c56a01d9302889d6c3e5d2705f7d46a536e971d55dc3258a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://thenevadaindependent.com/article/two-moms-for-liberty-allies-joining-the-clark-county-school-board-what-happens-now",
+        "https://preview.reviewjournal.com/local/education/ccsd-to-consider-revising-book-review-policy-2993174/amp",
+        "search: \"Clark County School District board of trustees library book removal vote policy\"",
+        "search: \"CCSD trustees book policy 6150 vote December 2024\"",
+        "search: \"Clark County school board candidates questionnaire book bans\"",
+        "search: \"CCSD trustees comments library books board meeting\"",
+        "search: \"Nevada Independent 2024 candidate questionnaire library books\""
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:27:30.513Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

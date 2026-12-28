@@ -1,0 +1,129 @@
+{
+  "politician_id": "1a03e07e-615a-47f9-8377-6afa10fa7dc3",
+  "findings": [
+    {
+      "id": "ff48aa5b3949e8e2c57b6b3f3d9d3955af24b2d9506dbffef34826fcface137c",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "Incumbent Clerk Jon Whittaker, the only person running for Iron County clerk, told The Tribune, “There is no evidence of widespread voter fraud in the 2020 election.”When asked if the election was free and fair, he said, “Yes. And in fact, there have been many studies that have shown that it was one of the most free and fair elections we’ve ever held.”",
+      "note": "From a survey of every county clerk candidate in Utah. The page states what it asked each of them: \"The Salt Lake Tribune reached out to clerk candidates in all of Utah’s 29 counties, and asked two questions: Did President Joe Biden win the 2020 election? And was that election free and fair?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c991aafeebd9a1efd322ffc2fdad081eee01722722b458ada7816ce33183873e",
+          "sha256": "c991aafeebd9a1efd322ffc2fdad081eee01722722b458ada7816ce33183873e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "news survey of Utah county clerk candidates, October 2022"
+      ],
+      "places": [
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:47:37.024Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Iron County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission clerk Whittaker"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jon Whittaker\" Iron County Utah asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jon Whittaker\" Iron County Utah guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jon Whittaker\" Iron County Clerk Utah campaign website issues abortion life reproductive rights; \"Jon Whittaker\" Iron County Clerk Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Jon Whittaker\" Iron County Clerk Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jon Whittaker\" Iron County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jon Whittaker\" Iron County Utah candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

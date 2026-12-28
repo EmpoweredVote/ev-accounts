@@ -1,5 +1,7 @@
 # ev-accounts — working notes
 
+Load the ev-primer skill before writing code; use ev-designer for any UI work.
+
 Conventions that are not obvious from the code and that are expensive to get wrong. Keep this short;
 if something needs a page, put it in `docs/` or an ADR and link it here.
 
@@ -157,6 +159,21 @@ Storage headers and hostnames, the `ev_api` role, `districts.geo_id` and `distri
 custom layers, multi-member statewide bodies, and non-residency seats (ADR 0003). 🔴 Read it before writing a query
 or a seed that touches districts, geofences, storage or credentials.
 
+## Bill texts: ask our store, never the state's site
+
+🔴 Need the text of a state or federal bill, for any reason? `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`.
+It reads the shared copy (`essentials.bill_text_documents`, CA_0776) and downloads only what nobody has fetched before. Never
+`curl` or WebFetch a bill, and never call LegiScan `getBillText`. `marks: NOT KNOWN` never means "no changes". Rules:
+`.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Bill texts".
+
+## Web pages read for research: one private store
+
+🔴 Before a web search about a person: `npm run page --prefix backend -- find --words "<regex>" --person <id>`. Save every page with
+`npm run page --prefix backend -- save --url <address> --topic <key> --people <id>`, never with a script of your own. Cite the original
+address, never our copy. Rules: `.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Web pages".
+
+Need council, county or school-board minutes or packets? Ask `npm run local-record:documents --prefix backend -- --scopes` first (`SOURCE-STORE.md`, § "Local votes and documents").
+
 ## Compass chairs are five distinct stances, not a polarity rating
 
 **To seat a politician in a chair you need evidence describing THAT chair, with sources.** 🔴 **The
@@ -170,7 +187,7 @@ Read it before any work that seats, blanks, rewords or reads a chair.**
 - **Draft seasons (`--season open|draft|<uuid>`):** pass the same value to every step. 🔴 **Voters must not see draft rows**: every reader excludes draft or declares `@draft-reads: ADMIN-ONLY`.
 - **A blank is `value = 0`.** Displays and averages exclude it; "did research happen" counts keep it and say so with `-- @zero-scope:` (not gate-enforced). Put the filter outside the newest-season collapse.
 - **Rewording a seated chair:** a clarifying rewording keeps seats; a material rewrite needs a re-audit against the new wording.
-- **Scope (ruling 2026-10-06):** every level is asked every topic unless excluded (judges, school boards, local-only topics). A record needs a lever; own words can seat where none exists. 🔴 **An own-words chair is a separate reliability stratum**: it stays in review until its topic passes its own blind check (passed: `voting-rights`, `gun-policy`).
+- **Scope (ruling 2026-10-06):** every level is asked every topic unless excluded (judges, school boards, local-only topics). A record needs a lever; own words can seat where none exists. 🔴 **An own-words chair is a separate reliability stratum**: it stays in review until its topic passes its own blind check (passed: `voting-rights`, `gun-policy`, `ranked-choice-voting`, `homelessness-response`, `border-security`, `education-library-books`, `2020-election`, `abortion`, `fossil-fuels`).
 
 ## Render settings live in ev-infra
 

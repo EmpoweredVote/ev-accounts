@@ -175,6 +175,11 @@ HARD RULES (Compass Stance Program; do not violate):
 - A vote cast before the member took the seat is not evidence (C44, spec §4.10).
 - An excused absence is not a position. Check tenure before reading a non-vote as one. Verify any
   vote-count parse against the journal's own totals (C28, spec §3.2).
+- A bill's own text comes from `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`
+  (our saved copy first; `../../season-topic-prep/SOURCE-STORE.md` "Bill texts"), never a page fetch or a `curl`.
+- Before a web search, look in the pages already saved: `npm run page --prefix backend -- find --words "<regex>" --person <id>`. Save
+  each page you use with `npm run page --prefix backend -- save --url "<address>" --topic <key> --people <id>`, and cite the
+  original address (`../../season-topic-prep/SOURCE-STORE.md` "Web pages").
 - Sponsorship evidences the bill as filed — not as later amended or enrolled (C37, spec §4.4).
 - A short title is not evidence (C38, spec §4.5).
 - The operative section of an instrument governs, not its recital (C51, spec §5.2).
@@ -183,7 +188,8 @@ HARD RULES (Compass Stance Program; do not violate):
 - A failed basis is not a failed chair: re-research it before you blank it. A blank on a bare
   detector flag is wrong; a blank that follows honest re-research stands (C64, spec §6.4).
 - Run a positive control on every search before trusting a "nothing found" result (C60, spec §6.1).
-- In source order, On the Record transcripts come first (C50, spec §5.1).
+- In source order, On the Record transcripts come first (C50, spec §5.1). For a local or school official, the votes and
+  documents we already hold come next, before any web search (`npm run local-record:documents --prefix backend -- --scopes`).
 - The MCP server named `supabase-local` is production. There is no local database — the name is
   misleading, which is why this is a rule (C14, spec §2).
 

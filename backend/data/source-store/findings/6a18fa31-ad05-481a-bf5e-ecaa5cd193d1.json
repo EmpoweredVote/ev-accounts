@@ -123,7 +123,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aabcaaf8bed843b0a252bd6d724ec0d641174a0408afdf149e3f0007cd9cb94a",
+          "sha256": "aabcaaf8bed843b0a252bd6d724ec0d641174a0408afdf149e3f0007cd9cb94a"
+        }
       }
     },
     {
@@ -145,7 +149,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aabcaaf8bed843b0a252bd6d724ec0d641174a0408afdf149e3f0007cd9cb94a",
+          "sha256": "aabcaaf8bed843b0a252bd6d724ec0d641174a0408afdf149e3f0007cd9cb94a"
+        }
       }
     },
     {
@@ -168,7 +176,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a6782f7a446151921ed72611a0a042b84e08dbbc35f7670f5c37d5083f448315",
+          "sha256": "a6782f7a446151921ed72611a0a042b84e08dbbc35f7670f5c37d5083f448315"
+        }
       }
     },
     {
@@ -189,7 +201,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7ed389a6ed1954f782074b3368b7eea55c7aaa8b21f1f17b6d2b9e55376a38f",
+          "sha256": "d7ed389a6ed1954f782074b3368b7eea55c7aaa8b21f1f17b6d2b9e55376a38f"
+        }
       }
     },
     {
@@ -864,6 +880,1347 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "0027a17b2944fb565283107fca1c2d6eeb698ad993ebf6f463766c0622429bbc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2662-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-10",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2019-05-10): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
+      "subjects": [
+        "Bars funding for the Remain in Mexico program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "860c16fa7d29f4c4f25d6488f782d205fc15645e350c946755884f7dc32fd6bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-10-15",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-10-15): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "34121e9015ddfa8197ccdfef39e2f697687744b9057f0652a09bfc8974684cee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8823",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8823-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-09-14",
+      "note": "prime sponsor of US-HR-8823-2022 (introduced 2022-09-14): HR 8823 (117th Congress): Safe Zones Act of 2022.",
+      "subjects": [
+        "Applies the asylum bars at the first screening, so anyone subject to a bar fails it",
+        "Denies a full removal hearing to people referred for asylum screening",
+        "Creates safe zones abroad where people may apply for refugee status"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8823ih.xml",
+          "sha256": "c2f14befaa269e651c99e95a366225bed42ecff84aff8b9894286a1b8f708ba9"
+        }
+      }
+    },
+    {
+      "id": "b34ea98ec34693787af77383eec133a4cf121240add319e47489027abb4980c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "abstain",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: abstain (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "4cca2ccfd46227be02d838f59ae616c1257522f6443d549bf0a9b6afa5dd726f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: nay (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6e1127684d2dee755a0fed6cbb14db328fd43783827caca17e23ec389cf2782c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: nay (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3103c4aa9b34dd371276be6dccad922dec18c1be474e1d6edd1c1b6e97d0e5a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2135-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-26",
+      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-26): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
+          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+        }
+      }
+    },
+    {
+      "id": "c9a3c652a44018718e080de8c463de75c232b2f8b2301fce32e73fb2dd4ff063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4239-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-03",
+      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-03): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "subjects": [
+        "Requires approved offshore lease sales to be held",
+        "Drops BLM drilling permits for certain operations on non-federal surface",
+        "Limits the president's power to withdraw offshore areas from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
+          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+        }
+      }
+    },
+    {
+      "id": "65cea183c5317bf47841a9d1cfd2d0f5a158780098e2f24186bc70a89607bd46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2596",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2596-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-23",
+      "note": "co sponsor of US-HR-2596-2017 (cosponsor 2017-05-23): HR 2596 (115th Congress): Castner Range National Monument Act.",
+      "subjects": [
+        "Withdraws federal land in a new national monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2596-2017.introduced.txt",
+          "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
+        }
+      }
+    },
+    {
+      "id": "c2fc591e5a55a10de0c8410e6b1f57aa58734436329e05c713249c8e02e5a981",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2946",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2946-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-27",
+      "note": "prime sponsor of US-HR-2946-2023 (introduced 2023-04-27): HR 2946 (118th Congress): Safe Zones Act of 2023.",
+      "subjects": [
+        "Applies asylum bars at the first screening",
+        "Removes the full removal hearing for people referred for screening",
+        "Charges fees for applications at safe zones",
+        "Opens application sites outside the United States"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2946ih.xml",
+          "sha256": "86dd6ab1f63fd7f80eb81a3ee7db761545e43ec879526dfbf628bb5641b163ce"
+        }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
+      "id": "6cd3c8f12c8221b09f1df2abf5b653d526d816ee6b98fc649cb3eea5214be990",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "We need to raise the credible fear standard at the border, and we need to have expedited hearings, and we need to have expedited removals, and we need to enforce American immigration laws in a humane way.",
+      "note": "In an NPR Morning Edition interview he calls for a higher credible fear bar at the border, faster hearings and faster removals, enforced humanely.",
+      "subjects": [
+        "stricter asylum interview",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8",
+          "sha256": "9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8"
+        }
+      }
+    },
+    {
+      "id": "8093aba03ba0f040b7ed553dacc5346e0cdb92f648ec2bae53cf26f61c58c867",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "And we process asylum claims 1,500 miles, 2,000, 3,000 miles away from our border. It eliminates the cartels out of the equation.",
+      "note": "Describes his Safe Zones proposal, done by executive order, to process asylum claims in countries such as Guatemala, Panama and Colombia, far from the border (NPR interview).",
+      "subjects": [
+        "asylum processing outside the border",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8",
+          "sha256": "9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8"
+        }
+      }
+    },
+    {
+      "id": "b9d632a063fb55bf5373d9c61c3560c1f6956b4e45932de9afe39ba17782975c",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "you really got to put your foot down and say, OK, anybody who doesn't go through this process is going to be returned home.",
+      "note": "Says anyone who skips the Safe Zones process should be returned home (NPR interview).",
+      "subjects": [
+        "asylum bar for skipping process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8",
+          "sha256": "9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8"
+        }
+      }
+    },
+    {
+      "id": "4cd1d81dc1a3e28aa52604fa88630344867405831872a8a13ce515bb78e3d628",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "we need to scrutinize asylum-seekers further.",
+      "note": "Says asylum seekers need more scrutiny (NPR interview; the transcript reads 'we need to scrutinize asylum-seekers further').",
+      "subjects": [
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8",
+          "sha256": "9651edd1f8c5c7b97012fe46861d598f7f845751809368a206308b7591fe61a8"
+        }
+      }
+    },
+    {
+      "id": "46bedd7daff2aa28fc22337582f85ee32354deef6ae6caeda1000252e50c28d6",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-president-bidens-executive-order-secure-border",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "“The President’s actions are welcome but long overdue,” said Congressman Gonzalez. “I have frequently stated that we must reconsider how and where asylum claims are processed — especially as only about 30% of migrants coming to our Southern Border are granted asylum.”",
+      "note": "Statement on the June 2024 executive order that bars asylum for people crossing between ports of entry when the border is overwhelmed; he calls it welcome but overdue and says asylum processing should be rethought.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af1eec6e21656b3867e6479b008b7b67a0c4b65c4b6f6aa02d99eda0cecc2f16",
+          "sha256": "af1eec6e21656b3867e6479b008b7b67a0c4b65c4b6f6aa02d99eda0cecc2f16"
+        }
+      }
+    },
+    {
+      "id": "5ba6384d966e5cc0ee2ea588359ca57d5aad9113b182657f6ab1291d00852730",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-president-bidens-executive-order-secure-border",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "While this is a move in the right direction, the President's executive action alone cannot be not a substitute for changing our immigration laws or addressing current funding or staffing shortages.",
+      "note": "Calls the executive order a step in the right direction but says law changes, funding and staffing are still needed; urges a vote on the Senate border package.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af1eec6e21656b3867e6479b008b7b67a0c4b65c4b6f6aa02d99eda0cecc2f16",
+          "sha256": "af1eec6e21656b3867e6479b008b7b67a0c4b65c4b6f6aa02d99eda0cecc2f16"
+        }
+      }
+    },
+    {
+      "id": "4a10ef8aa2c8d0606ceb1d546a7ad129979f2673e93d114926654dbbfad51ecf",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-reintroduces-safe-zones-act-2023-providing-safe-and-legal",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "After an individual passes the initial credible fear screening within a designated Safe Zone, they will have their asylum claim reviewed by an immigration judge within 90 days.",
+      "note": "Release describing his Safe Zones Act of 2023 (H.R. 2946): credible fear screening in a safe zone by trained staff, then an immigration judge review within 90 days; keeps the credible fear standard in current law; adds 20 immigration judges.",
+      "subjects": [
+        "screening before a judge",
+        "faster asylum decisions",
+        "more legal ways",
+        "credible fear screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cdac7e3031499229e8fa3ed6481d88f5f815aece1fef263eb0602d93d03156e1",
+          "sha256": "cdac7e3031499229e8fa3ed6481d88f5f815aece1fef263eb0602d93d03156e1"
+        }
+      }
+    },
+    {
+      "id": "7d509b75afb3c22e385dbbd66df18d6c980e29df6e3f9a57353cd65b615432bb",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-reacts-title-42-staying-place-calls-congress-and-president",
+      "date": "2022-12-20",
+      "date_precision": "day",
+      "passage": "Real solutions to this crisis are adequately funding Border Patrol, hiring more immigration judges, funding our immigration courts, and effectively processing asylum claims. My bill, the Safe Zones Act, will allow migrants to apply for asylum closer to their country of origin.",
+      "note": "After the Supreme Court stay of Title 42 he says he is relieved it stays in place and lists more judges, courts funding, and asylum applications closer to home as solutions.",
+      "subjects": [
+        "Title 42 kept",
+        "faster asylum decisions",
+        "border agents funding",
+        "asylum processing outside the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a5b135691dfb80dd8ae6d664029e23712e5df77d8acdfbf99de50d172efbb284",
+          "sha256": "a5b135691dfb80dd8ae6d664029e23712e5df77d8acdfbf99de50d172efbb284"
+        }
+      }
+    },
+    {
+      "id": "6434ce3a5fb91a2fa8f0c7fd456cac4359e2a3dd6bad029bf448e0368e3f2c4d",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-expiration-title-42",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "passage": "Until we have the proper infrastructure in place to handle the inevitable influx of asylum seekers in a humane and orderly way, I urge President Biden to extend Title 42.",
+      "note": "Asks the President to extend Title 42 until the system can handle asylum seekers.",
+      "subjects": [
+        "Title 42 kept",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/de24be92d04c97f3f685f157cb7023966119285beaf0356afb9ae837aa9152ee",
+          "sha256": "de24be92d04c97f3f685f157cb7023966119285beaf0356afb9ae837aa9152ee"
+        }
+      }
+    },
+    {
+      "id": "86d7124859bd41c0023821e1e9a0882877704cf496ce37a550dbba09a3d693e1",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-s-responds-rescission-title-42",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "I urge the Centers for Disease Control and Prevention and the Biden Administration to re-think today's decision to end Title 42 on May 23, 2022.",
+      "note": "Urges the administration to reverse the decision to end Title 42 until border communities have resources and a plan.",
+      "subjects": [
+        "Title 42 kept"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2eb0d1e735d467721788c8abe020e13dd9d8ed7d42db3ddc178f8e3f548cdc6b",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-house-republicans-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need legislation that secures our borders, modernizes our immigration system, supports border communities and treats migrants with the dignity and respect they deserve.",
+      "note": "Statement on his vote against H.R. 2, the Secure the Border Act, which he says resumes wall construction and restricts funding to groups serving border communities; he points to his Safe Zones bill instead.",
+      "subjects": [
+        "border wall",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6ef3045a77809d28da023ceecd8c16f9752cfed76f55a3734165deceda64a65",
+      "kind": "record",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-house-republicans-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted against H.R. 2, the Secure the Border Act of 2023, per his own statement.",
+      "subjects": [
+        "border wall",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e0a7eb4ca568e6c2713fd9f8e8552b998874b6e2128040ac0a625437f0a00a37",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-efforts-provide-relief-southern-border",
+      "date": "2021-08-05",
+      "date_precision": "day",
+      "passage": "my proposal to establish in-country asylum processing.",
+      "note": "Says he discussed with the Speaker and the Homeland Security Secretary his proposal for in-country asylum processing.",
+      "subjects": [
+        "asylum processing outside the border",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/33bfcb3d1169b1732f7f8e139c6a1a3608cee4abdd33edc20241af96adb7e44b",
+          "sha256": "33bfcb3d1169b1732f7f8e139c6a1a3608cee4abdd33edc20241af96adb7e44b"
+        }
+      }
+    },
+    {
+      "id": "2c5df4b4c19ddef4216690f7c7d427543ce11c23a64c33894d88673444618b54",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-urges-department-interior-resolve-longstanding-delays",
+      "date": "2023-09-15",
+      "date_precision": "day",
+      "passage": "It's imperative that BOE finalize the five-year program and hold uninterrupted lease sales immediately so America's burgeoning offshore wind sector can flourish.",
+      "note": "In a release on a letter he led to the Interior Secretary, he urges uninterrupted offshore oil and gas lease sales under the 2023-2028 leasing program, tying them to the timing of offshore wind leases.",
+      "subjects": [
+        "required offshore lease sales",
+        "faster leasing program",
+        "offshore wind",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c963f550edfc876fd398bd02664d80c5fbe6ef064c83849dfc6e7cec1cd320d2",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-leads-letter-biden-administration-domestic-energy",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "At a time when our nation is still suffering from high energy costs and inflation, tapping into our domestic natural resources is a significant way to help alleviate hardships on American families, workers, and businesses",
+      "note": "Release on a letter he led asking the Interior Secretary to include the maximum number of 10 Gulf of Mexico lease sales in the 2023-2028 offshore leasing program; he argues for more domestic production.",
+      "subjects": [
+        "more Gulf lease sales",
+        "more drilling",
+        "energy prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a94f07881005d1c59a8e42d12e52170dee4f8bca2a2feebb717390b8bab1b87e",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-applauds-ban-russian-oil-imports-and-calls-president-biden",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "We must unleash responsible domestic production to counter reliance on Russian oil and gas, while simultaneously cutting off Russia's largest source of revenue.",
+      "note": "Statement in a letter he sent to the White House (quoted in his release) calling for more domestic oil and gas production and clear, timely agency policies for energy investment.",
+      "subjects": [
+        "more domestic production",
+        "faster permits",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0055dca7dfec6689b68d5ef8ea42a2fbb14c9331cb392f255c6cd6a3e9eaad85",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressmen-gonzalez-carey-introduce-bipartisan-bill-unleash-american-energy",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "passage": "This commonsense bipartisan bill promotes our nation's domestic energy production capabilities – ensuring we keep and create American jobs, lower energy prices, and decrease our dependence on foreign energy sources.",
+      "note": "He re-introduced the Promoting Domestic Energy Production Act with another member; the release says it would let energy companies count intangible drilling costs when figuring income for tax purposes.",
+      "subjects": [
+        "more domestic production",
+        "intangible drilling costs tax deduction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9fc08825631bebd68945cc47ecb295f85c4557bbf46292d46b18d993383fe606",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-starts-oil-gas-caucus-house-representatives",
+      "date": "2017-06-22",
+      "date_precision": "day",
+      "passage": "Congressman Gonzalez is a strong proponent of maximizing American energy resources as a comprehensive approach for strengthening the economy.",
+      "note": "Release announcing the oil and gas caucus he formed and chairs; this sentence is in the release's own text about him, and it quotes him on the Eagle Ford Shale in his district.",
+      "subjects": [
+        "oil and gas caucus",
+        "more production",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b112ce4dcc4b6e7971810ef76c5c7ebe833c5660295a3e09523148210b3627b2",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/issues/energy-environment",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "Congressman Gonzalez supports an all-the-above approach to energy and understands the importance of American energy not only to power our cars and homes, but also as a national security issue and a job creator.",
+      "note": "His official issue page: backs an all-of-the-above approach, chairs the oil and gas caucus, and also supports wind and solar development. Date is the day the page was read; the page is undated.",
+      "subjects": [
+        "all of the above energy",
+        "oil and gas caucus",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.683Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ac6438cc8309964936fd104ae83b81bc2dddaee79f4117e8edb9e188bb8a409c",
+          "sha256": "ac6438cc8309964936fd104ae83b81bc2dddaee79f4117e8edb9e188bb8a409c"
+        }
+      }
+    },
+    {
+      "id": "34b60d512b6bba56e40a1109b9abb4de8cc665f64380be3fe8db9ab2ee24852a",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "The people have spoken. No amount of litigation can change that fact. End of story.\"Rep.",
+      "note": "His answer in a Texas survey on accepting the Electoral College result, as printed by ABC13; also wrote 'Joe Biden will be the 46th President of the United States.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89",
+          "sha256": "435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89"
+        }
+      }
+    },
+    {
+      "id": "715e46051d24ac1d6224eb7d4168cc4f517b3910e3e961ac61b849caea1516b8",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-vote-certify-election",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I will uphold my constitutional duty and certify Joe Biden and Kamala Harris as the next President and Vice President.\"",
+      "note": "His own House office press release on his vote to certify.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/44b7c79fb2cb261ebae06ee0b3855b1dfa4fc77e7af2ede51a53fff74b3036ab",
+          "sha256": "44b7c79fb2cb261ebae06ee0b3855b1dfa4fc77e7af2ede51a53fff74b3036ab"
+        }
+      }
+    },
+    {
+      "id": "d3858194156a78536caa80b86894e8fa6d2b866d8809be3dabccf8844e1adb01",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Vicente Gonzalez (party) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay.",
+      "note": "House Clerk roll call 10 (Arizona): Vicente Gonzalez (party) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.270Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "680dd557313c886f0d873e41b81bce20ce9e3f2ce403240305322c42f0a0d0b4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/32/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "On January 2, 2021, President Trump violated his constitutional duty to take care that the laws of the United States be faithfully executed when, on a recorded call, he repeatedly asked Georgia Secretary of State Brad Raffensperger to overturn the finalized and verified results of the November 2020 Presidential election in the State of Georgia.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 32, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. It also says: After those supporters had violently breached the Capitol, he put out a further statement repeating his false claims of election fraud and telling the members of the mob, We love you, you're very special. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.270Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b714be66b40f75969b858b6a784a5f9f919e517785c1894542af7111e1dd152",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: yea (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4206db901d7dc9d9c910bd4ff874d49614cf04c9f9dbd3af8ab78a00511b648",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/662",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-662-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-662-2025 (cosponsor 2025-01-23): HR 662 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-662-2025.introduced.txt",
+          "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
+        }
+      }
     }
   ],
   "searches": [
@@ -941,6 +2298,114 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "processing outside the border",
+        "faster asylum decisions",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 asylum: returned his Safe Zones Act releases, a vote-tracker page and unrelated people of the same surname",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him, only general background pages",
+        "search 3 Title 42: returned his releases on Title 42 (2022, 2023) and NPR, PBS and NBC interviews; releases read, PBS/NBC video not reviewed: https://www.pbs.org/newshour/show/texas-congressman-vicente-gonzalez-discusses-pressure-on-border-towns-as-title-42-ends",
+        "search 4 border bill asylum 2024: returned his June 2024 executive order statement, H.R. 2 statement, Texas SB4 statement; read the first two",
+        "search 5 immigration issues border: returned his press releases and a 2023 NPR interview (read), plus a 2026 campaign news story (not opened)",
+        "search 6 official site asylum border: returned his releases (already read) and pages of a different member with a similar surname (not him, ignored)",
+        "his official House site press releases (own page read)",
+        "not reviewed: congress.gov, Ballotpedia (not fetched within this pass)",
+        "bill text of US-HR-2946-2023 already on file, not collected again"
+      ],
+      "found": 13,
+      "at": "2026-12-23T00:01:34.354Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more offshore lease sales",
+        "faster or more domestic production",
+        "all of the above energy",
+        "intangible drilling cost tax deduction",
+        "oil and gas caucus",
+        "renewable energy",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "Arctic refuge"
+      ],
+      "places": [
+        "Scope: sitting member for Texas's 34th district, won the 2026 general election (a Ballotpedia news item turned up in a search; the member's own pages name him in this office)",
+        "On the Record: 0 appearances, nothing on the subject",
+        "Search 1 (oil gas drilling): led to the member's official energy page and press releases; other hits were lease records and different people",
+        "Search 2 (offshore drilling OR public lands leasing): found the 2023 letter on offshore lease sales; nothing on onshore public-land leasing",
+        "Search 3 (fracking OR coal mining): nothing about this person",
+        "Search 4 (energy issues): official energy page and press releases on domestic production, the oil and gas caucus and the strategic reserve; ontheissues.org and Vote Smart seen only as leads",
+        "Search 5 (drilling permits OR lease sale OR Arctic refuge): nothing from this person; results were other lawmakers and advocacy groups",
+        "Search 6 (site:gonzalez.house.gov drilling oil gas energy): official press releases on the caucus, the 2022 and 2023 letters and the 2025 bill",
+        "Official site: read the energy and environment issue page and four press releases (2017, 2022 x2, 2023, 2025); the energy page news list was only partly read",
+        "blocked: https://ballotpedia.org/Vicente_Gonzalez (returned an error page when fetched)",
+        "not reviewed: congress.gov bill pages (sponsorship lists not opened; the three sponsorships already on file were not re-collected)"
+      ],
+      "found": 6,
+      "at": "2026-12-22T22:01:19.683Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Vicente Gonzalez January 6 2021 electoral votes statement certification",
+        "opened: https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-vote-certify-election",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search",
+        "search: Vicente Gonzalez 2020 election Biden won secure statement January 6 anniversary",
+        "opened: https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-votes-find-truth-january-6th-insurrection (no statement on who won)",
+        "opened: https://www.texastribune.org/2020/12/14/texas-electoral-college/ (Gonzalez not quoted)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.270Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vicente Gonzalez\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

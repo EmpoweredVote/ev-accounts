@@ -1,0 +1,61 @@
+{
+  "id": "US-S-3655-2024",
+  "scope": "federal",
+  "title": "S 3655 (118th Congress): Strategically Lowering Gas Prices Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/3655",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/2/s/BILLS-118s3655is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 S3655 IS: Strategically Lowering Gas Prices Act U.S. Senate 2024-01-24 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II118th CONGRESS2nd SessionS. 3655IN THE SENATE OF THE UNITED STATESJanuary 24, 2024Mr. Budd (for himself, Mr. Sullivan, Mr. Ricketts, Mr. Schmitt, and Mr. Braun) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo prohibit a drawdown and sale of petroleum products from the Strategic Petroleum Reserve if the President has withdrawn certain land from oil and gas leasing, and for other purposes.1.Short titleThis Act may be cited as the Strategically Lowering Gas Prices Act.2.Drawdown and sale of petroleum productsSection 161 of the Energy Policy and Conservation Act (42 U.S.C. 6241) is amended by adding at the end the following:(k)Effect of withdrawal of lands(1)Withdrawal by the President(A)In generalNotwithstanding subsections (d) and (h), the Secretary may not draw down and sell petroleum products from the Reserve pursuant to a finding made by the President under this section if the President, the Secretary of the Interior, or the Secretary of Agriculture, as determined by the Inspector General of the Department of the Interior, has withdrawn land after the date of enactment of this subsection that is subject to disposition under any of the mineral leasing laws from oil and gas leasing.(B)TimelineThe Inspector General of the Department of the Interior shall—(i)make a determination required under subparagraph (A) not later than 30 days after the President, the Secretary of the Interior, or the Secretary of Agriculture has withdrawn land after the date of enactment of this subsection that is subject to disposition under any of the mineral leasing laws from oil and gas leasing; and(ii)publish the determination required under subparagraph (A) in the Federal Register.(2)Withdrawal by statuteFor purposes of paragraph (1), a withdrawal of land from oil and gas leasing provided by an Act of Congress shall not be considered a withdrawal by the President.(3)ExceptionParagraph (1) shall not apply with respect to a drawdown and sale that is required by a severe energy supply interruption that, as determined by the Secretary, was caused by—(A)an act of sabotage;(B)an act of war;(C)an act of terrorism; or (D)an act of God..",
+  "sponsors": [
+    {
+      "name": "Ted Budd",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619",
+      "role": "prime",
+      "version": "introduced 2024-01-24"
+    },
+    {
+      "name": "Dan Sullivan",
+      "politician_id": "a97678bc-8844-4560-87b1-5ef4f8013d96",
+      "role": "co",
+      "version": "cosponsor 2024-01-24"
+    },
+    {
+      "name": "Pete Ricketts",
+      "politician_id": "d01ea902-317a-4a66-b346-8b29a91fcd25",
+      "role": "co",
+      "version": "cosponsor 2024-01-24"
+    },
+    {
+      "name": "Eric Schmitt",
+      "politician_id": "274c286d-a292-4e3f-b570-6c2d7ae9c209",
+      "role": "co",
+      "version": "cosponsor 2024-01-24"
+    },
+    {
+      "name": "Mike Braun",
+      "role": "co",
+      "version": "cosponsor 2024-01-24"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:39:14.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3655-2024.introduced.txt",
+      "sha256": "156e93bcf2af2e3f4da10955b5577e43640473ac7fd5696e8c182bcf41044c74"
+    }
+  }
+}

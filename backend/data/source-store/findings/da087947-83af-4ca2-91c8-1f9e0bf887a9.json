@@ -253,6 +253,603 @@
           "sha256": "b8f771e36906d74c17b43c374e789b4fc50b5e10422fdd280358ad6bb18e78d7"
         }
       }
+    },
+    {
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-215-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
+        }
+      }
+    },
+    {
+      "id": "ca16ffdb934a40f79d26145aa1646d6db2eadc94611016b767d086b7ce6ab34c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-10",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-10): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "161e2eafde4803f2d6536e17d9ace371601f5aa7db1663d6a8e4b88c3f86ac19",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-s-5",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "I remain deeply committed to passing bipartisan, comprehensive, and compassionate immigration reform, which is why I supported S. 4361 – the Border Act of 2024. This bipartisan bill would have strengthened border protection and provided critical relief to our overwhelmed asylum system, including delivering increased funding to hire more asylum judges to process claims and ensure migrants have a fair opportunity to seek safe haven and opportunity in America.",
+      "note": "In her statement on S. 5 she says she supported the 2024 Senate border bill, and describes it as adding funding for more asylum judges so claims are processed and migrants get a fair chance to seek safe haven.",
+      "subjects": [
+        "more asylum judges",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c14b4b91813237ca11a20a7fc79c41d352da14ee681079a7429affe62c9be1a8",
+          "sha256": "c14b4b91813237ca11a20a7fc79c41d352da14ee681079a7429affe62c9be1a8"
+        }
+      }
+    },
+    {
+      "id": "ee7cc451792b8eccad7e129d0b4e34f0612115e214ee7d9b277fea65fc7d7234",
+      "kind": "own-words",
+      "url": "https://aprilmcclaindelaneyforcongress.com/on-the-issues/immigration",
+      "date": "2024-07-22",
+      "date_precision": "day",
+      "passage": "April supports the bipartisan border agreement announced in the Senate. This bill secures our border and provides critical support to our immigration system, including supplemental appropriations to border security, and new technology to better detect fentanyl and other dangerous contraband.",
+      "note": "Campaign issue page (last modified date shown in the page data) backing the 2024 Senate border agreement, naming border funding and detection technology; it does not mention asylum rules.",
+      "subjects": [
+        "border security funding",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48028babbf8fe59192e4d31d55c52c08c727d781dcc74926ac1c9bda0f654588",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/rep-mcclain-delaney-pushes-bipartisan-comprehensive-immigration-solutions",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "I support thoughtful, comprehensive immigration reform, but enforcement must reflect basic humanity. Locking up families and children for years will not fix the system.",
+      "note": "Statement on voting against the Stop Illegal Entry Act, which sets mandatory prison terms for unlawful entry; she objects to the penalties applying to children. Related to crossing between official crossings, but it is about criminal penalties, not asylum.",
+      "subjects": [
+        "penalties for illegal entry",
+        "letting people ask for asylum even if they crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/262534c03b4565bd168b85f6aceb774f2b89648a1d95dc4f85c356943bc1e39f",
+          "sha256": "262534c03b4565bd168b85f6aceb774f2b89648a1d95dc4f85c356943bc1e39f"
+        }
+      }
+    },
+    {
+      "id": "c95e78331162a7baf85d0fb6b7882c6abf40f4158ae87a4840208e10c5dbee2b",
+      "kind": "record",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/rep-mcclain-delaney-pushes-bipartisan-comprehensive-immigration-solutions",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "nay",
+      "note": "Her office's release says she voted against the Stop Illegal Entry Act of 2025, which raises penalties for entering or re-entering the country illegally. The bill text on file has no asylum provisions.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f922d09c8d4bad86aeb52744aae3ab691c9a86993476536c1a163a38c10ffa8b",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "I agreed with former Governor Larry Hogan when he signed a law to ban fracking in Maryland, not only to protect our environment but also to support our vital outdoor tourism industries in Western Maryland and many other communities.",
+      "note": "Statement in her name explaining her 'no' vote on H.R. 26; she says she agreed with Maryland's ban on fracking and cites water, air and health harms from fracking.",
+      "subjects": [
+        "no fracking",
+        "fracking ban kept"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f3c38ea87b7a6a32ebe6a8dd5c39f199453a46ba681e99f39a796d9e468bf97",
+          "sha256": "4f3c38ea87b7a6a32ebe6a8dd5c39f199453a46ba681e99f39a796d9e468bf97"
+        }
+      }
+    },
+    {
+      "id": "d2114d6a40b45399e58ed090bc410dc42f2c67324ea2e5debc8ea5b6d21955e1",
+      "kind": "record",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-26-2025",
+      "act": "nay",
+      "note": "Voted no on H.R. 26 (Protecting American Energy Production Act), as stated in her own release; she tied the vote to keeping Maryland's fracking ban.",
+      "subjects": [
+        "no fracking",
+        "fracking ban kept"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "afd9a4ac688e8e7e22d026cca82465a6268ade0816d13374a44bf706d009e183",
+      "kind": "own-words",
+      "url": "https://www.aprilmcclaindelaneyforcongress.com/on-the-issues/addressing-the-climate-crisis-and-environmental-stewardship/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In Congress, April will both work for a low carbon future and be an unwavering champion for protecting our natural world, including by protecting the Clean Air and Clean Water Acts.",
+      "note": "Campaign issue page on climate; speaks of a low carbon future and clean energy, not of drilling or mining itself. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "d5d50ebc505c1208ef1c7110d399e5d867f18b7effd1c6131d07e630428fd772",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-09",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-09-09): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "257cd680cb42e3f6bf7d47ce1891fbd22a1ed1d8c32679d18ac1aa3b71c2183b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-11",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-06-11): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "068b75b0f91d1962b83892af09a52114278b8765849e2a12330e56998c0cc19e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7599",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7599-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-17",
+      "note": "co sponsor of US-HR-7599-2026 (cosponsor 2026-02-17): HR 7599 (119th Congress): Federal Extreme Risk Protection Order Act of 2026.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-7599-2026.introduced.txt",
+          "sha256": "75c79db92cbee0f7445dcf48c671e5da1dc07d43cdabbcbac68e998194a8314f"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
     }
   ],
   "searches": [
@@ -278,6 +875,120 @@
       "found": 0,
       "at": "2026-10-30T14:58:38.733Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "more asylum judges",
+        "asylum bar for illegal crossing",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "stricter asylum interview",
+        "border security funding",
+        "general support for asylum"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-11-17; her remarks there are about the FAA, nothing on the subject)",
+        "search 1 (\"April McClain Delaney\" asylum): returned her House site home page and general asylum explainers; nothing of hers on asylum directly",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): led to her House press releases on a 2025 floor vote and her statement on S. 5 (which cites S. 4361), plus news coverage",
+        "search 5 (immigration issues border): led to her campaign immigration page and several House press releases, mostly about ICE detention",
+        "search 6 (site: her House site, asylum border): the search tool returned no pages from her site; I read her House press releases individually instead",
+        "her official House site: read two press releases and the immigration resources page; one release mentions asylum judges",
+        "campaign site immigration page: read, one paragraph on the Senate border agreement",
+        "Ballotpedia: blocked: https://ballotpedia.org/April_McClain_Delaney (page came back empty)",
+        "news: Yahoo copy of a Frederick News-Post story read, her quotes there are about S. 5 only; The Banner story fetched, nothing on asylum",
+        "congress.gov: not reviewed beyond the two bills already on file; bill text for H.R. 3486 read from the saved store, it has no asylum provisions",
+        "still in scope: sitting member of the House from Maryland, the November 2026 floor meeting is on file"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.899Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking ban kept",
+        "no fracking",
+        "limits on drilling",
+        "moving to clean energy",
+        "energy bills",
+        "public lands leasing",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor day on 2026-11-17; nothing on the subject)",
+        "search 1 oil gas drilling: returned a public-lands vote scorecard and her H.R. 26 press release; no own words on drilling beyond that",
+        "search 2 offshore drilling OR public lands leasing: nothing naming her",
+        "search 3 fracking OR coal mining: returned her H.R. 26 release (own words on fracking) and a vote scorecard",
+        "search 4 energy issues: returned her House site energy releases, a utility cost release and the campaign climate page",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 official site only: no pages from her site returned for those words; opened her site's press releases found via search 4 instead",
+        "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26 (her own page, read)",
+        "https://www.aprilmcclaindelaneyforcongress.com/on-the-issues/addressing-the-climate-crisis-and-environmental-stewardship/ (campaign site, read)",
+        "Ballotpedia, congress.gov and the other URL-pattern pages: not reviewed, allowance used on the above"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:43:15.229Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: April McClain Delaney \"2020 election\" Biden won OR stolen OR fraud",
+        "search: April McClain Delaney January 6 2021 electoral votes statement",
+        "search: April McClain Delaney \"2020 election\" interview OR debate",
+        "search: April McClain Delaney Trump election 2020 stolen OR lost OR legitimate",
+        "no page opened; she was not in Congress in 2021; nothing found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"April McClain Delaney\" \"voter ID\" OR \"photo ID\"",
+        "search: \"April McClain Delaney\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"April McClain Delaney\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-against-save-act",
+        "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-condemns-save-act-threat-voting-rights",
+        "https://baltimorefishbowl.com/stories/maryland-delegation-is-split-over-the-save-america-act-for-voter-id/",
+        "https://voteficker.com/news/mcclain-delaney-refuses-to-secure-our-elections/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"April McClain Delaney\" Maryland Congress school library books book ban: finished",
+        "11 pages listed, 10 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1,0 +1,171 @@
+{
+  "politician_id": "fbf23fa3-e59d-46d6-b483-ef45546ae2b3",
+  "findings": [
+    {
+      "id": "6ee5e031060d1a2ccce9f9f62e1246dbd3dc0344f7ee8e37e193db8db0da46f0",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-city-council-at-large-carl-rist/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "In the meantime, we need guns off our streets, and we absolutely must lobby our legislators to pass common sense gun legislation. In our current state of a Republican supermajority, this seems unlikely to happen.",
+      "note": "Own answer to the INDY Week candidate questionnaire for Durham City Council At-Large, about lobbying the legislature for gun legislation",
+      "subjects": [
+        "gun safety laws",
+        "state gun legislation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28a979724d97b6c9adaed3e6b084ec9472631f0636706d3327129ccec442d22d",
+          "sha256": "28a979724d97b6c9adaed3e6b084ec9472631f0636706d3327129ccec442d22d"
+        }
+      }
+    },
+    {
+      "id": "2f043cdbd9c8b81ce67ac6fd2b2f49484ab54418934ea4f514c7c0b97ebd1ab1",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-city-council-at-large-carl-rist/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "At present, there are too many guns on our streets and violent crime is destroying families and communities. Unfortunately, with a conservative legislature that has limited the ability of local governments to control guns, the challenge of ensuring community safety in Durham is no easy task.",
+      "note": "Same INDY Week questionnaire, answer on what the city can do about shootings, about state limits on local gun rules",
+      "subjects": [
+        "local control of gun rules",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28a979724d97b6c9adaed3e6b084ec9472631f0636706d3327129ccec442d22d",
+          "sha256": "28a979724d97b6c9adaed3e6b084ec9472631f0636706d3327129ccec442d22d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Durham North Carolina city council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" mayor"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carl Rist\" Durham North Carolina asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Carl Rist\" Durham North Carolina guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carl Rist\" Durham Council Member North Carolina campaign website issues abortion life reproductive rights; \"Carl Rist\" Durham Council Member North Carolina candidate questionnaire voter guide answers abortion exceptions weeks; \"Carl Rist\" Durham Council Member North Carolina abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 3 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Carl Rist Council Member City of Durham North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:00:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carl Rist\" Durham North Carolina oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carl Rist\" Durham North Carolina candidate questionnaire library book bans: finished",
+        "3 pages listed, 2 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

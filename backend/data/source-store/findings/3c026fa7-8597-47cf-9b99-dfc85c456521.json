@@ -1,0 +1,148 @@
+{
+  "politician_id": "3c026fa7-8597-47cf-9b99-dfc85c456521",
+  "findings": [
+    {
+      "id": "7654639e80bcf53372bceb319f6071adab3d49ee10d5de61c047185b4ab6089a",
+      "kind": "own-words",
+      "url": "https://thecontributor.org/?p=180659",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "Another area I’ve been really proud of is in the area of interpersonal violence. We funded a position for a domestic violence dispossession investigator under the Domestic Violence Division of MNPD (Metro Nashville Police Department). It’s an investigator position to focus on dispossession of firearms for those offenders who have an order of protection and those who have firearms that they’re supposed to be dispossessing of. What we did was take the step to ensure that we gather evidence and investigate whether or not that firearm has truly been dispossessed.",
+      "note": "Interview answer in The Contributor as Metro Council member, about funding an investigator for firearm dispossession in domestic violence cases",
+      "subjects": [
+        "firearm dispossession",
+        "domestic violence",
+        "orders of protection"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c533bebad5962c009f30ea8d65a348e3a8b6dd0ba2152accee1a9e1bd9de2cb",
+          "sha256": "8c533bebad5962c009f30ea8d65a348e3a8b6dd0ba2152accee1a9e1bd9de2cb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Nashville Metro Council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" resolution mayor O'Connell",
+        "search: Nashville Metro Council member voter ID SAVE America Act Davidson County election commission Tennessee citizenship"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brenda Gadd\" Nashville Tennessee asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brenda Gadd\" Nashville Tennessee guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brenda Gadd\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Brenda Gadd\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Brenda Gadd\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brenda Gadd Council Member Nashville Tennessee 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:26:15.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brenda Gadd\" Nashville Tennessee oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brenda Gadd\" Nashville Tennessee candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

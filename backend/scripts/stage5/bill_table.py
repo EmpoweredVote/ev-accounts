@@ -5,8 +5,10 @@ usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] 
        python3 -I bill_table.py join <table.json> <part file>... [--force]
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
                                 [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
-                                [--saved-root <dir>]
-Deciding words must be in the operative text or, failing that, in the bill's own saved copy as it reads once passed
+                                [--saved-root <dir>] [--checks <json>]   (--by checker needs --quotes and --checks)
+                                [--rulings <dir>] [--copies-checked "<why>"]   (a rung change: stale copies, below)
+       python3 -I bill_table.py reopen <table.json> <bill id> --why "<the conflict>" --by checker
+Deciding words must be in the operative text (as printed, or as passed when it keeps the change marks) or, failing that, in the bill's own saved copy as it reads once passed
 (struck words dropped, added words kept; words_source). --saved-root is where saved_copy paths start (default ~/Documents/GitHub).
 
 <table.json> is what the bill-table prompt (templates/stage5-bill-table-prompt.md) writes:
@@ -71,6 +73,18 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            `question`, `answered`, `settled_by` and `quotes` when a settled bill is settled again) are appended to the
            row's `history` list, with the date. A plain settle of a flag with no --rung adds no history.
            Without --rung the rung is not changed: when a runner's answer changes it, pass --rung.
+           A --rung that changes the rung first lists the stale copies of the old reading (lesson 2026-12-17 5-3):
+           every line of coder-notes.md beside the table or one folder below that names the bill and is not marked
+           SUPERSEDED, and every active ruling of the topic (--rulings, default the repo's) whose examples name it. Any
+           copy refuses the settle (exit 2, nothing written) until each is marked SUPERSEDED, or --copies-checked "<why
+           each still holds>" is passed (written to the row). --by checker never refuses: it writes the list to the
+           row's `stale_copies`.
+           --by checker (decision checker spec 2026-12-16 §4.5): the checker settles an all-pass decision; --checks is
+                      its gate record (a JSON object), written to the row's `checks`. The overturn lesson below fires
+                      for a checker-settled row as for a reader-settled one.
+reopen     (decision checker §4.6) a checker-settled bill whose decision now conflicts with a precedent goes back on the
+           flag ("checker decision reopened: <why>"), so its people are held again; rung, deciding words, why, the
+           settle fields and `checks` go to `history`. Only a row settled by `checker`, only `--by checker`; else exit 2.
 affected   after bills joined the table late (a searcher named them): `affected <table.json> <bill id>... --ids <ids
            file> [--out <ids file>]` lists who must be coded again: a person with a counted Yes act on one of
            those bills that HAS a rung, and a person whose ONLY findings on the topic are on them (their "no stance"
@@ -87,9 +101,11 @@ import csv, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
 from _against import act_for_bill
+import _door
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.normpath(os.path.join(HERE, '..', '..', 'data', 'source-store'))
+RULINGS = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'rulings'))
 USAGE = 'bill_table.py check|questions|join|settle|affected|votes|brief <table.json> [--ds <datasets dir> --state XX] [<bill id>... | --all] [--answer <text>] [--store <dir>] [--ids <file>] [--rungs 5] [--out <md>]'
 ANSWERED = re.compile(r'\[\s*(settled|answered|resolved|ruled)\b|\bas recommended\b', re.I)  # an answer note, not a question that mentions a ruling
 YES = {'yea', 'sponsor', 'author', 'signed'}
@@ -100,9 +116,12 @@ def fold(s): return re.sub(r'\s+', ' ', (s or '').replace('’', "'").replace('�
 
 def as_passed(marked):
     """A marked whole-bill copy as the bill reads once it passes: struck [-words-] dropped, added {+words+} kept without
-    their marks. A struck word is not law after the bill, so it can never be a deciding word."""
-    t = re.sub(r'(?s)\[-.*?-\]', ' ', marked or '')
-    return t.replace('{+', ' ').replace('+}', ' ')
+    their marks. A struck word is not law after the bill, so it can never be a deciding word. Texas prints struck words in
+    its own brackets too, "[[-21-]]": the pair goes whole (2026-12-21, TX-HB-2470-2025). A space a mark leaves before
+    punctuation goes ("education{+, unless" reads "education, unless"; VA-HB-1876-2025)."""
+    t = re.sub(r'(?s)\[\[-.*?-\]\]|\[-.*?-\]', ' ', marked or '')
+    t = t.replace('{+', ' ').replace('+}', ' ')
+    return re.sub(r'\s+(?=[,.;:)\]])', '', t)
 
 
 def words_source(inst, bid, words, saved_root=None):
@@ -112,7 +131,8 @@ def words_source(inst, bid, words, saved_root=None):
     a companion bill's number (bill_readers.full_copy's label) is not this bill's text and is not used."""
     pieces = [x for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', words) if x.strip()]
     text = fold(inst.get('operative_text'))
-    missing = [x for x in pieces if fold(x) not in text]
+    passed = fold(as_passed(inst.get('operative_text')))   # a fill that kept the marks (briefs from 2026-12-18, W1 C2)
+    missing = [x for x in pieces if fold(x) not in text and fold(as_passed(x)) not in passed]
     if not missing: return 'operative text', []
     import bill_readers   # here, not at the top: bill_readers imports this module
     whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
@@ -121,6 +141,157 @@ def words_source(inst, bid, words, saved_root=None):
         # a quote that kept the marks is read as passed too ("the sheriff [-may-] {+shall+} issue")
         if all(fold(x) in text or fold(as_passed(x)) in law for x in pieces): return 'saved copy', []
     return None, missing
+
+
+# ---- the checker's quote step GQ (Claude only, D83; rules D89, D91) ----
+# A quote is split into pieces at an ellipsis ("...", "…", "[…]", "[...]", Mississippi's "* * *"); the pieces may come
+# in any order (a cited clause can quote two places: D91a). Matching is token by token on both sides: a whitespace-
+# separated chunk loses its outer punctuation; a chunk with a digit is one token matched exactly, inner punctuation
+# included ("$1.000" is not "$1,000", "922-g-4" is not "922(g)(4)"); any other chunk splits into its runs of letters, so
+# case and quote styles (‘ ’ “ ”) fold. The bill text may carry one stray LOWERCASE lone letter between two of the
+# quote's words (a PDF's strike letter: ND-HB-1163-2019 "guilty of r an infraction"), never "a" or "i" and never a
+# letter that is a word of the quote: "class felony" does not match "class C felony" (D91d). A piece counts toward the
+# anchor at QUOTE_MIN_WORDS tokens and QUOTE_MIN_CHARS characters: a shorter run ("the department shall") is found in
+# nearly any bill by chance, so it proves nothing.
+QUOTE_MIN_WORDS, QUOTE_MIN_CHARS = 4, 20
+ELLIPSIS = re.compile(r'\s*(?:\.\.\.|…|\[…\]|\[\s*\.\.\.\s*\]|\*\s*\*\s*\*)\s*')
+# a PDF's printed line numbers (at a line start, or alone on a line) and Tennessee-style page headers ("hb0040 000506 -2-")
+_PAGE_HEAD = re.compile(r'(?i)\b[a-z]{1,4}\d{2,6}\s+\d{4,8}\s+-\s*\d{1,3}\s*-')
+# Ohio's page head: "H. B. No. 382 Page 24" (or "Sub. S. B. No. 7 Page 3") and the version line under it
+_OH_HEAD = re.compile(r'(?mi)^[ \t]*(?:(?:Sub|Am)\.[ \t]*)*[HS]\.[ \t]*[BJR]\.[ \t]*No\.[ \t]*\d+[ \t]+Page[ \t]+\d+[ \t]*\n'
+                      r'(?:[ \t]*As (?:Introduced|Passed by the (?:House|Senate)|Reported by the [^\n]{0,80}|Enrolled|Adopted by [^\n]{0,80})[ \t]*$)?')
+_MARKED = re.compile(r'\{\+|\+\}|\[-|-\]')
+# The enacted official title (D91b) counts as an anchor; a staff summary never does. Per state, from the head of the
+# saved copy (bill_readers.official_title, uncut): Utah's LONG TITLE is a General Description and Highlighted
+# Provisions, a staff summary: no title. Everywhere else the title runs to the first summary marker (Colorado's "Bill
+# Summary", Nevada's and California's "Legislative Counsel's Digest", any "digest", "synopsis", "summary", "highlighted
+# provisions", "general description") and must open as a title does ("AN ACT", "A BILL", "To amend ...", "CONCERNING",
+# "Relating to"); anything else is treated as a summary (when in doubt, not title).
+NO_TITLE_STATES = {'UT'}
+_SUMMARY_MARK = re.compile(r'(?i)\b(?:legislative\s+counsel\W{0,2}s?\s+digest|bill\s+summary|summary|digest|synopsis|'
+                           r'highlighted\s+provisions|general\s+description)\b')
+_TITLE_OPEN = re.compile(r'(?i)^\s*(?:\d+\s+)?(?:A\s+BILL\b|AN\s+ACT\b|To\s+[a-z]+\b|CONCERNING\b|Relating\s+to\b)')
+
+
+def unpdf(text):
+    """The text less printed line numbers and page headers (each is a line-layout fact, not the bill's words)."""
+    t = _PAGE_HEAD.sub(' ', text or '')
+    t = _OH_HEAD.sub(' ', t)
+    t = re.sub(r'(?m)^[ \t]*\d{1,4}[ \t]*$', ' ', t)                 # a numbered empty line
+    t = re.sub(r'(?m)^([ \t]*)\d{1,4}[ \t]+(?=\S)', r'\1', t)       # a number at the line start
+    return re.sub(r'(?m)(?<=\S)[ \t]+\d{1,4}[ \t]*$', '', t)          # a number at the line end (Ohio)
+
+
+def state_marks(bid, text):
+    """A state's own deletion style as [-...-] marks, so as_passed drops it: Washington ((deleted)), Oregon [deleted]
+    (not a [-mark-] or an ellipsis); Mississippi's "* * *" (where struck words were) becomes a space."""
+    t = re.sub(r'\*\s*\*\s*\*', ' ', text or '')
+    st = (bid or '')[:3]
+    if st == 'WA-': t = re.sub(r'(?s)\(\((.*?)\)\)', lambda m: '[-' + m.group(1) + '-]', t)
+    if st == 'OR-': t = re.sub(r'\[(?![-\[…])(?!\s*\.\.\.)([^\[\]]*)\]', lambda m: '[-' + m.group(1) + '-]', t)
+    return t
+
+
+def enacted_title(bid, whole):
+    """The bill's enacted official title from its saved copy, or '' (see NO_TITLE_STATES above)."""
+    import bill_readers
+    if not whole or (bid or '')[:2] in NO_TITLE_STATES: return ''
+    keep = bill_readers.TITLE_HEAD, bill_readers.TITLE_TAIL
+    try:
+        bill_readers.TITLE_HEAD = bill_readers.TITLE_TAIL = 10 ** 9   # whole, not the prompt's cut
+        t = bill_readers.official_title(whole)
+    finally: bill_readers.TITLE_HEAD, bill_readers.TITLE_TAIL = keep
+    m = _SUMMARY_MARK.search(t)
+    if m: t = t[:m.start()]
+    return t if _TITLE_OPEN.match(t) else ''
+
+
+def _toks(s, case=False):
+    """Tokens (see above); `case` keeps a lone letter's case (bill text, for the stray-letter rule)."""
+    out = []
+    for chunk in (s or '').split():
+        c = re.sub(r'^[^0-9A-Za-z]+|[^0-9A-Za-z]+$', '', chunk)
+        if not c: continue
+        if re.search(r'\d', c): out.append(c.lower()); continue
+        out += [w if case and len(w) == 1 else w.lower() for w in re.findall(r'[A-Za-z]+', c)]
+    return out
+
+
+def _hays(texts):
+    """' t1 t2 ... ' token strings of each text, with and without the PDF line layout removed (lone letters keep case)."""
+    out = []
+    for t in texts:
+        if not t: continue
+        for v in (t, unpdf(t)):
+            h = ' ' + ' '.join(_toks(v, case=True)) + ' '
+            if h.strip() and h not in out: out.append(h)
+    return out
+
+
+def _piece_re(words, quote_words):
+    """A piece as a pattern over a hay string: a lone letter of the piece in either case; one stray lowercase letter
+    of the bill allowed between two words, not "a", "i" or a lone-letter word of the quote."""
+    stray = ''.join(sorted(set('bcdefghjklmnopqrstuvwxyz') - {w for w in quote_words if len(w) == 1}))
+    tok = lambda w: f'[{w}{w.upper()}]' if len(w) == 1 and w.isalpha() else re.escape(w)
+    gap = f' (?:[{stray}] )?' if stray else ' '
+    # a piece may start inside a subsection chain: "(1) Except ..." quotes "(b)(1) Except ..." (TN-SB-1989-2023, W5)
+    first = (r'(?:\S*\)\()?' if re.search(r'\d', words[0]) else '') + tok(words[0])
+    return re.compile(' ' + gap.join([first] + [tok(w) for w in words[1:]]) + ' ')
+
+
+def _passed(texts):
+    """Each text as passed (struck words and the state's deletion style dropped), also with line numbers out first."""
+    return [as_passed(t) for t in texts if t] + [as_passed(unpdf(t)) for t in texts if t]
+
+
+def quote_check(inst, bid, quote, saved_root=None):
+    """GQ's reading of one quote: {'pieces', 'long', 'found', 'anchored', 'operative', 'all_operative', 'why'}.
+    found: every piece is in the bill's text OUTSIDE struck words (its operative text or its saved copy whole, title and
+    summary included, as passed); a piece made only of struck words is not found (D91d). anchored (the standard rule,
+    D91b): a long-enough piece is in the operative text as passed (the saved copy from its enacting clause on) or in the
+    enacted official title (enacted_title; never a staff summary). operative: a long-enough piece is in the operative
+    text. all_operative: every long-enough piece is (the strict design rule, --gq strict)."""
+    import bill_readers
+    pieces = [x for x in ELLIPSIS.split(quote or '') if _toks(x)]
+    out = {'pieces': len(pieces), 'long': False, 'found': False, 'anchored': False, 'operative': False, 'all_operative': False, 'why': None}
+    if not pieces: out['why'] = 'an empty quote (or only "...")'; return out
+    qw = _toks(quote)
+    words = [_toks(as_passed(state_marks(bid, x))) for x in pieces]
+    pats = [_piece_re(w, qw) if w else None for w in words]
+    long_ = [len(w) >= QUOTE_MIN_WORDS and len(' '.join(w)) >= QUOTE_MIN_CHARS for w in words]
+    out['long'] = any(long_)
+    op = state_marks(bid, inst.get('operative_text') or '')
+    whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
+    whole = state_marks(bid, whole) if whole and not label else ''
+    body = ''
+    if whole:
+        m = bill_readers.ENACTING.search(whole)
+        if m: body = whole[m.start():]
+        else:
+            t = bill_readers.official_title(whole)
+            body = re.sub(r'\s+', ' ', whole).replace(re.sub(r'\s+', ' ', t), ' ', 1) if t else whole
+    own, ops, title = _hays(_passed([op, whole])), _hays(_passed([op, body])), _hays(_passed([enacted_title(bid, whole)]))
+    hit = lambda p, hays: p is not None and any(p.search(h) for h in hays)
+    found = [hit(p, own) for p in pats]
+    opr = [lg and hit(p, ops) for p, lg in zip(pats, long_)]
+    ttl = [lg and hit(p, title) for p, lg in zip(pats, long_)]
+    out['found'] = all(found)
+    out['operative'] = any(opr)
+    out['anchored'] = any(o or t for o, t in zip(opr, ttl))
+    out['all_operative'] = out['long'] and all(o for o, lg in zip(opr, long_) if lg)
+    miss = [p for p, f in zip(pieces, found) if not f]
+    if miss: out['why'] = 'a piece is not in the bill\'s text outside struck words: "' + re.sub(r'\s+', ' ', miss[0]).strip()[:80] + '"'
+    elif not out['long']: out['why'] = f'no piece of the quote is {QUOTE_MIN_WORDS}+ words: too short to check'
+    elif not out['anchored']: out['why'] = 'no piece is in the operative text or the enacted title (only in a summary or prior text)'
+    return out
+
+
+def quote_in_operative(inst, bid, quote, saved_root=None):
+    """None when the quote passes the strict design rule (found, every long piece operative), else why."""
+    r = quote_check(inst, bid, quote, saved_root)
+    if r['why']: return r['why'] + ': "' + re.sub(r'\s+', ' ', quote or '').strip()[:120] + '"'
+    if not r['all_operative']: return 'a piece of the quote is not in the operative text (strict rule): "' + re.sub(r'\s+', ' ', quote).strip()[:120] + '"'
+    return None
 
 
 def instrument_paths(store):
@@ -252,11 +423,31 @@ def join(out, parts):
     print(f'joined {len(parts)} part(s): {len(bills)} bill(s) -> {out}')
 
 
-BY = ('runner', 'readers', 'Chris Andrews', 'Chris Cantrell')
+BY = ('runner', 'readers', 'checker', 'Chris Andrews', 'Chris Cantrell')
 CHRIS = ('Chris Andrews', 'Chris Cantrell')
 
 
-def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None):
+def stale_copies(table_path, bill, topic, rulings_dir):
+    """The copies of a bill's reading that a rung change leaves stale (lesson 2026-12-17 5-3: a coder-notes line older
+    than the new row blanked two people): coder-notes.md lines that name the bill and are not marked SUPERSEDED, and the
+    active rulings of the topic whose examples name it."""
+    import _precedent, blocked
+    key, out, d = bill.upper(), [], os.path.dirname(os.path.abspath(table_path))
+    names = lambda text: any(m.group(0).upper() == key for m in _precedent.KEY.finditer(text))
+    for f in sorted(glob.glob(os.path.join(d, 'coder-notes.md')) + glob.glob(os.path.join(d, '*', 'coder-notes.md'))):
+        for n, ln in enumerate(open(f, encoding='utf-8'), 1):
+            if 'SUPERSEDED' not in ln and names(ln): out.append(f'{f}:{n}: {ln.strip()[:160]}')
+    for f in sorted(glob.glob(os.path.join(rulings_dir, '*.md'))):
+        try: fm = blocked.front(f)
+        except blocked.Unreadable: continue
+        tp = fm.get('topics')
+        if fm.get('status') == 'active' and (tp == 'all' or (isinstance(tp, list) and topic in tp)) and names(_precedent.instance_text(f)):
+            out.append(f'ruling {fm["id"]} names it as an example ({f})')
+    return out
+
+
+def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None, checks=None,
+           table_path=None, rulings_dir=None, copies_checked=None):
     """Close the flags of `bills` (see the header). `rung` is the --rung text (None: not given). Exits 2, writing nothing,
     on any problem; returns the bills settled, the table changed in place."""
     import copy, datetime
@@ -271,6 +462,9 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     bad += [f'{b}: has no flag to settle' for b in bills if b in rows and not flagged(b) and by not in CHRIS]
     if by not in BY: bad.append(f'--by {by!r}: one of {", ".join(BY)}')
     if by == 'readers' and not quotes: bad.append('--by readers needs --quotes: the folder of both readers\' answer files')
+    if by == 'checker' and not (quotes and checks):
+        bad.append('--by checker needs --quotes (the run folder of the bill) and --checks (the gate record, decision checker spec 4.5)')
+    if checks is not None and not isinstance(checks, dict): bad.append('--checks: the file must hold a JSON object')
     if quotes and not os.path.exists(quotes): bad.append(f'--quotes {quotes}: no such file or folder')
     new_rung = None
     if rung is None and words is not None: bad.append('--deciding-words is given without --rung')
@@ -283,12 +477,21 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     if bad or not bills:
         for x in bad or ['no bill is flagged']: print(' ', x)
         sys.exit(2)
+    as_int = lambda x: None if x in (None, '') else int(x) if str(x).strip().isdigit() else x
+    copies = stale_copies(table_path, bills[0], table['topic_key'], rulings_dir or RULINGS) \
+        if rung is not None and table_path and as_int(rows[bills[0]].get('rung')) != new_rung else []
+    if copies:
+        print(f'{bills[0]}: the rung changes, and {len(copies)} copy(ies) of the old reading name the bill:')
+        for x in copies: print(' ', x)
+        if by != 'checker' and not (copies_checked or '').strip():
+            print('settle: mark each line SUPERSEDED (and fix or confirm each ruling example), or pass --copies-checked "<why each still holds>"; nothing written')
+            sys.exit(2)
     new = copy.deepcopy(rows); day = datetime.date.today().isoformat()
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # settled_at: close_state.py counts a run's reader-settled bills by it
     for b in bills:
         r = new[b]; old = {}
         if flagged(b): r['question'] = r['flag'].strip(); r['flag'] = ''
-        else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes')})
+        else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes', 'checks') if k in r or k != 'checks'})
         if rung is not None:
             old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why', 'deciding_source')})
             r['rung'], r['deciding_words'], r['why'] = new_rung, words.strip(), (why or answer).strip()
@@ -296,6 +499,10 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
         r['answered'] = answer.strip(); r['settled_by'] = by; r['settled_at'] = now
         if quotes: r['quotes'] = os.path.abspath(quotes)
         else: r.pop('quotes', None)
+        if checks is not None: r['checks'] = checks
+        else: r.pop('checks', None)
+        r.pop('stale_copies', None); r.pop('copies_checked', None)
+        if copies: r.update({'stale_copies': copies} if by == 'checker' else {'copies_checked': copies_checked.strip()})
     if rung is not None:
         b = bills[0]
         p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs, saved_root)
@@ -310,6 +517,27 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     return bills
 
 
+def reopen(table, bill, why, by):
+    """Decision checker spec 4.6: put a checker-settled bill back on the flag (its people are held again). Only a row
+    whose settled_by is `checker`, and only by the checker; the old values go to the row's history. Exits 2, writing
+    nothing, on any problem."""
+    import datetime
+    r = table['bills'].get(bill)
+    bad = []
+    if r is None: bad.append(f'{bill}: not in the table')
+    elif r.get('settled_by') != 'checker': bad.append(f'{bill}: settled by {r.get("settled_by")!r}, not by the checker: only a checker decision is reopened')
+    if by != 'checker': bad.append(f'--by {by!r}: only the checker reopens its own decisions')
+    if not (why or '').strip(): bad.append('reopen needs --why')
+    if bad:
+        for x in bad: print(' ', x)
+        sys.exit(2)
+    keys = ('rung', 'deciding_words', 'why', 'deciding_source', 'question', 'answered', 'settled_by', 'settled_at', 'quotes', 'checks')
+    old = {k: r[k] for k in keys if k in r}
+    r.setdefault('history', []).append({**old, 'replaced': datetime.date.today().isoformat(), 'reopened': why.strip()})
+    for k in ('question', 'answered', 'settled_by', 'settled_at', 'quotes', 'checks'): r.pop(k, None)
+    r['flag'] = f'checker decision reopened: {why.strip()}'
+
+
 OVERTURN_COLS = ['date', 'bill', 'readers', 'owner', 'quotes', 'reasoning_1', 'reasoning_2', 'lesson']
 
 
@@ -322,7 +550,7 @@ def learn_from_overturns(path, topic, before, after, bills, by):
     label = lambda r: 'no-rung' if r is None else f'rung {r}'
     for b in bills:
         old, new = before.get(b) or {}, after[b]
-        if by not in CHRIS or old.get('settled_by') != 'readers' or old.get('rung') == new.get('rung'): continue
+        if by not in CHRIS or old.get('settled_by') not in ('readers', 'checker') or old.get('rung') == new.get('rung'): continue
         q = old.get('quotes') or ''
         why = []
         for n in (1, 2):
@@ -359,7 +587,7 @@ def votes_on_disk(table, store, ids, ds, state):
     """Votes of in-scope people on a bill WITH a rung, whose bill has no roll call in the datasets on disk.
     Returns (misses {bill: (reason, {person ids}, {those with no other such vote at that rung on disk})}, votes examined, bill files indexed, (first year, last year) with a roll call)."""
     idx, years = {}, set()
-    for d in glob.glob(os.path.join(ds, f'{state.upper()}-*', '*', '*', 'bill')):
+    for d in _door.files(ds, state, '*', '*', 'bill'):
         for n in sorted(os.listdir(d)):
             m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
             if not m: continue
@@ -498,7 +726,7 @@ def main():
                 one_person.add(s5, pid, st, 'yes-both-sides-of-middle', fids, f"r{'/'.join(sorted({x.split()[1][1:] for x in lo}))}|Yes on {', '.join(lo)}",
                                f"r{'/'.join(sorted({x.split()[1][1:] for x in hi}))}|Yes on {', '.join(hi)}", 'bill_table',
                                keep_released=True)   # a person released for these same findings is not held again
-        vl, vcode, _ = votes_report(table, store, ids, ds, st) if st and os.path.isdir(ds) else (['votes: NOT CHECKED (no --ds/--state, and none found beside the table).'], 2, set())
+        vl, vcode, _ = votes_report(table, store, ids, ds, st) if st and (os.path.lexists(ds) or _door.homes(ds)) else (['votes: NOT CHECKED (no --ds/--state, and none found beside the table).'], 2, set())
         md += '\n## Votes with no roll call on disk\n\n' + '\n'.join(vl) + '\n'
         dest = opt('--out')
         if dest: open(dest, 'w').write(md)
@@ -511,11 +739,18 @@ def main():
         import copy
         before = copy.deepcopy(table['bills'])
         done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
-                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'))
+                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'),
+                      checks=json.load(open(opt('--checks'))) if opt('--checks') else None,
+                      table_path=path, rulings_dir=opt('--rulings'), copies_checked=opt('--copies-checked'))
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')
         learn_from_overturns(path, table['topic_key'], before, table['bills'], done, opt('--by', 'runner'))
+        return
+    if cmd == 'reopen':
+        reopen(table, positional(3, USAGE)[2], opt('--why', ''), opt('--by', ''))
+        json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
+        print(f'reopened {positional(3, USAGE)[2]}: flagged again; its people are held')
         return
     raise SystemExit(USAGE)
 

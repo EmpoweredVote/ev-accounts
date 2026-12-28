@@ -92,45 +92,863 @@
       }
     },
     {
-      "id": "e01295d0d868a39c2e0a87f610c02e3c522dc12f50a8cbdaf5955bda02c0d4c5",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Felons and mentally ill people should suffer restrictions. Law abiding citizens have no restrictions.",
-      "note": "His answer on a 2024 voter-guide questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+      "id": "1a9aa070b5958f8e495d0cd85b86cf6312cb46381915c8687eed83a36c3a7c8c",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2307-2025",
+      "act": "yea",
+      "motion": "Second reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Second reading, 2025-02-20: yea (tally 27–20); census gate: none.",
       "subjects": [
-        "limits on who may have a gun",
-        "no restrictions on law-abiding gun owners"
+        "school library books limited by grade or age, or needing a parent's permission"
       ],
       "topic_keys": [
-        "gun-policy"
+        "education-library-books"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-19T16:09:31.147Z",
-        "method": "webfetch"
+        "fetched_by": "the state's own site (voted version 06); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2307-06.pdf",
+          "sha256": "e2e28811612cce38d5be13fe3bcbdbee46729d452f65d5a2ffe8b54a83bd7784"
+        }
       }
     },
     {
-      "id": "c6000680b0eed494a0026e718fa5ffbc75aed29f42d0238245582d1b4e6604f2",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Yes If the teacher elects to do so and is fully and rigorously trained and vetted.",
-      "note": "His answer on the same 2024 questionnaire to 'Should teachers be allowed to carry guns at school?'",
+      "id": "01d82803c76054ca11d837c9b07165567508a144e977b4a8e09dc8dd7943165e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2307-2025",
+      "act": "yea",
+      "motion": "Veto sustained, yeas 25 nays 20",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Veto sustained, yeas 25 nays 20, 2025-04-25: yea (tally 25–20); census gate: none.",
       "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 06); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2307-06.pdf",
+          "sha256": "e2e28811612cce38d5be13fe3bcbdbee46729d452f65d5a2ffe8b54a83bd7784"
+        }
+      }
+    },
+    {
+      "id": "71d65b28dca4a254800f5270b5f16c64a4852a9b119f28a9ed46c28c957c32eb",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1279.html",
+      "date": "2025-04-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1279-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 45 nays 2",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 45 nays 2, 2025-04-21: yea (tally 45–2); census gate: near-unanimous.",
+      "subjects": [
+        "continues tax breaks for coal, including an exemption from the coal severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1279-2025.introduced.txt",
+          "sha256": "7528a7e15de17248289a3c8bd239dceca00c3ff0fc9a47e526648050deb78019"
+        }
+      }
+    },
+    {
+      "id": "2c26ce783beac0d0d6bfd7d50e1c81afee0874aa2ebe7798fc1210c9e1894838",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1279.html",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1279-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 44 nays 2",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 44 nays 2, 2025-05-02: yea (tally 44–2); census gate: near-unanimous.",
+      "subjects": [
+        "continues tax breaks for coal, including an exemption from the coal severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1279-2025.introduced.txt",
+          "sha256": "7528a7e15de17248289a3c8bd239dceca00c3ff0fc9a47e526648050deb78019"
+        }
+      }
+    },
+    {
+      "id": "594b98f3c379153e20ef57d4563d5b0e0c432d3b51c35563101f2007697720e1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1483.html",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1483-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 42 nays 3",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 42 nays 3, 2025-03-31: yea (tally 42–3); census gate: near-unanimous.",
+      "subjects": [
+        "Expands a reduced oil extraction tax rate for new wells outside the Bakken and Three Forks formations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1483-2025.introduced.txt",
+          "sha256": "8fdfc7560899be49d5d02169e73bf66c7e50d4279df15793725627f05d5e77b9"
+        }
+      }
+    },
+    {
+      "id": "97bb5a8032fe81866189156b802834fbb32d54fd3ab0982309f8f587bf1970a1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2397.html",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2397-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed, yeas 46 nays 0, Emergency clause carried",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed, yeas 46 nays 0, Emergency clause carried, 2025-02-04: yea (tally 46–0); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts early oil from new development incentive wells from the extraction tax",
+        "Exempts gas from certain enhanced oil recovery projects from the production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2397-2025.introduced.txt",
+          "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
+        }
+      }
+    },
+    {
+      "id": "ee2c2006fbcfd3da388359f51f57738e36c1abb79ad26ebcebcc22cc6d66d78e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2397.html",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2397-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed, yeas 42 nays 4",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed, yeas 42 nays 4, 2025-05-01: yea (tally 42–4); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts early oil from new development incentive wells from the extraction tax",
+        "Exempts gas from certain enhanced oil recovery projects from the production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2397-2025.introduced.txt",
+          "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
+        }
+      }
+    },
+    {
+      "id": "61736be4ee3f936a4d3a3d9d7a7b42a931961459d67570b3c4f0ce4dbd73c665",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1295.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1295-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ND-HB-1295-2025 (Open States sponsor list): HB1295 (69th Legislative Assembly (2025-26)): A BILL for an Act to amend and reenact subsection 3 of section 54-35-26 and sections 57-40.2-03.3 and 57-60-06 of the North Dakota Century Code, relating to the evaluation of economic development tax incentives, the carbon dioxide capture and injection use tax exemption, and the ad valorem property tax exemption for carbon dioxide capture equipment used for enhanced oil recovery and secure geologic storage; to repeal sections 57-06-17.1, 57-06-17.2, and 57-39.2-04.14 of the North Dakota Century Code, relating to the carbon dioxide pipeline exemption, payments in lieu of taxes for certain carbon dioxide pipeline property, and the carbon dioxide capture and injection sales tax exemption; and to provide an effective date..",
+      "subjects": [
+        "Ends the sales and use tax exemption for carbon dioxide materials used in enhanced oil and gas recovery"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:36:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1295-2025.introduced.txt",
+          "sha256": "2bbf562bce697f8615f288003c1b16d395bd19869f560ecc99691f38c845964a"
+        }
+      }
+    },
+    {
+      "id": "f0290d5952d07b881c34acfe46b3f82744934a5fb7543cb0b3cac8b75095ff5f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2397.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ND-SB-2397-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ND-SB-2397-2025 (Open States sponsor list): SB2397 (69th Legislative Assembly (2025-26)): AN ACT to create and enact a new subsection to section 57-51.1-03 of the North Dakota Century Code, relating to a limited exemption for development incentive wells; to amend and reenact sections 57-51-02.6, 57-51-05, and 57-51.1-01 of the North Dakota Century Code, relating to the temporary exemption for oil and gas wells employing a system to avoid flaring, an exemption from gross production tax for gas produced from certain enhanced oil recovery projects, and the definition of development incentive well; to provide an effective date; and to provide an expiration date..",
+      "subjects": [
+        "Exempts early oil from new development incentive wells from the extraction tax",
+        "Exempts gas from certain enhanced oil recovery projects from the production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2397-2025.introduced.txt",
+          "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
+        }
+      }
+    },
+    {
+      "id": "9adebb80d6cd99e64a95063f78d806acb02f5aeb8ee96d37aa59e0c18d4b5545",
+      "kind": "own-words",
+      "url": "https://markenget.com/issue/respect-the-constitution/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The right to bear arms is constantly under attack. It is obvious that the intent of the Biden administration is to remove legal access to arms that can be used by law-abiding citizens to protect their families.",
+      "note": "Issues page of the campaign site for State Senate District 2; the page shows no date.",
+      "subjects": [
+        "general statement on gun rights"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-19T16:09:31.147Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c641d20d5b1c82c858c586722924e2a76f9fce5bc169f8d0d73119e196d644d8",
+          "sha256": "c641d20d5b1c82c858c586722924e2a76f9fce5bc169f8d0d73119e196d644d8"
+        }
+      }
+    },
+    {
+      "id": "07483e4c80d0745849bae3d4944c11ec523b3e11ce5809b3bbdd19c5f0c35b1c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Under what circumstances should an elective abortion be allowed?\nWhen the life of the mother is at risk.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "a88f142ca82d695c015aaf0c4ed532527d1802ef3f64074ee2c06bc52dad8182",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Chemical abortion drugs should meet essential safety standards (such as in-person consultation with a medical doctor) and require reporting to gather evidence on reactions and outcomes.\nStrongly Agree\nHowever, of ultimate importance is the life of the baby, who doesn't have the ability to voice his or her opinion yet. When the safety standards are being considered, those standards must address the dangers incurred by both the mother and child. Once both lives have been appropriately considered, the question is quickly and undeniably answered. Abortion drugs not only endanger but snuff out life.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abortion pills"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "3de2668a00041a282a878cdaa437d5aac6b96d5fe7bc51d40ac4a999cb7ea9fc",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should not receive taxpayer funds from federal, state, or local governments (including Title X grants).\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "90ceffef2760239c88b95e2b559989232fdc018ae7858fa13de1ee4589b585cf",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "What is your position on the minimum wage?\nThe market demand sets the price of the wage determined by the value of the service being provided by the employee. Imposed prices are arbitrary and inflationary, and do not take into consideration business variables such as demand, competition, etc",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "minimum wage"
+      ],
+      "topic_keys": [
+        "minimum-wage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "115349a9bc904beddb5b65e1d2ccd7f2dfd2a13b4928bc5675d5eb077a1b00de",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Under what circumstances can government close churches?\nNone whatsoever. Our constitution promises us freedom of assembly and freedom of worship. We as Americans must always have the freedom to choose our course of action based on our own evaluation and understanding of the situation.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "closing churches"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "a8b63213dcf2494e9ba0c4e2aaab4ae28b61c6ac4e52a8b62e0f98409dc976e7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nStrongly Disagree\nGovernment is an institution where decisions are often made that benefit a few at the expense of many. Religion and morality are binders that hold our society together. The freedom to exercise our religious and moral values must be protected.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "c4f2a903f21d2040b791bd7b977c86525bd3d1208c57ee04c206894b4c7e2d65",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nC. We need a means of taking care of those who are unable to care for themselves. However, our Medicare and Medicaid system requires a total revamp. It is filled with ineptitude and corruption.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "e070ce4fd86dfa29246c6f78a90a469c3a37f35ed8f2855c0a3da3bba9b1496a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Is the United States' relationship with Israel important, and if so why?\nMost importantly, Israel is the home of God's chosen people, the Jews. Israel is the only democracy in the Middle East, and they are surrounded by hostility. We must support them.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "relationship with Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "3f80b2f4822072643e228dbde1434baf41d521643bebacc6c00749d8c00abc21",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "The U.S. should do more to physically secure the southern border.\nStrongly Agree\nWe face a tremendous number of threats that endanger the entirety of our nation, and it cannot be easily contained nor corrected. Biden's lack of action in securing the border and protecting US sovereignty is disloyal and falls little short of treason.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "securing the southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "98673ff38c9c4d0cd22ea3fd14a5e83e339be79a1b10c1e225bb0140f2185965",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "The state should fund education by allowing dollars to follow the child through programs which protect parents' freedom to choose their child's school – public, private, or homeschool.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"EDUCATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "education money that follows the child"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "194d9a8f5639a91a8898a527cafbca3c0e8ea67ea92506319763daa9dbd1b581",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "d09e2cece526d07ebc3c14f11e120ebcd0008fbb10bf43d0d72d71422199aa8d",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "393656e04f007fb1fcd50eeb527ba645b43e78cd63f654b178a0aa5591749f98",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Is racism a threat to domestic security in the United States? Why or why not?\nNo. While there may be pockets or remnants of racism here and there, our society has largely moved past the evil of racism, There are those who are working very hard to keep racism alive, as they continually work to divide us. But the overwhelming majority of Americans no longer pursue nor promote any kind of racism.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "racism in the United States"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "c7f0cff0b225b3e909efdefc4908d645cb1a9251836535c24546cf783ba60067",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "I agree with Critical Race Theory (CRT) which asserts that the institutions in the United States are fundamentally racist.\nStrongly Disagree\nThis is a lie that is being promoted in order to move us towards a Marxist society. Unfortunately, the evils or Marxism are not widely understood.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "critical race theory"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "a5b291ed160357e2f2f2e3f67897badf57b2c6baa6ad6f38101a06b217fa5354",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nStrongly Agree\nThis is ugly, unfair, and damages the integrity of sport. It endangers females competing in sports. It puts females at an immediate competitive disadvantage. Men should compete against men, and women should compete against women. Transgenders can compete against transgenders. There are 2 sexes, and only 2, and all of us need to be loud and clear when we defend this fact.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "e52e2132c2670cc2e95e8fb922089266c0f8b0062222139f11a91e22046ea24e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Which comes closest to your view? (Select all that apply)\nA) Stricter environmental laws and regulations cost too many jobs and hurt the economy.\nB) Stricter environmental laws and regulations are worth the cost.\nC) Stricter environmental laws undermine U.S. energy independence and deter development of reliable electricity sources.\nD) Climate change is real and requires urgent policy action.\nC. We need to be good stewards of our environment, but as always, government always drives things to the extreme. We need good laws that benefit our living conditions and environment but without the extremism of federal government.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "climate change"
+      ],
+      "topic_keys": [
+        "climate-change"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "d5c0dd9edbebb61668c26a2ba95dfb99ab707fab8ed14ab813894bac7c27526f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nNuclear Energy. Nuclear energy is safe, reliable, clean, efficient, and cost effective.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "7705f6ddb2d6dda77e63e653771e5ece9d692399b936be05d6390e8a5849f058",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "I support redirecting funds from police departments to community programs.\nStrongly Disagree\nThe police protect our communities and provide vitally important protective services. They have my full support.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"CRIMINAL JUSTICE & PUBLIC SAFETY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "police funding"
+      ],
+      "topic_keys": [
+        "public-safety-approach"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "ca3191ddfe62e6c68ee848ef45ec1fad5aebaec38e5c231b6bf9630a706c6748",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nFelons and mentally ill people should suffer restrictions. Law abiding citizens have no restrictions.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "6a697b41c2c2b371319f3954aefaddcd01bcdd88cca8f749faffe6384e9e7a3e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Should teachers be allowed to carry guns at school?\nYes\nIf the teacher elects to do so and is fully and rigorously trained and vetted.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 general election, North Dakota Senate District 2, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "teachers carrying guns at school"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-26T23:43:43Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/59-enget.html",
+          "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
+        }
+      }
+    },
+    {
+      "id": "a5958b4329c91f400182928a2cc9bc2a54282c0e7c30c0ae26f6f9df7b519431",
+      "kind": "own-words",
+      "url": "https://markenget.com/mark-enget-seeks-district-2-state-senate-seat/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Some of my priorities will be energy independence, respecting our federal and state constitutions, reining in wasteful spending, and protecting our children from dangerous ideologies.",
+      "note": "Campaign announcement on markenget.com, State Senate District 2 candidate, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/786389401c3100e4c8567a864e28faf7a659af69904d7ad533427e0121ae4171",
+          "sha256": "786389401c3100e4c8567a864e28faf7a659af69904d7ad533427e0121ae4171"
+        }
+      }
+    },
+    {
+      "id": "31cc161edddefd8c48bca1f32df96248f54dc9dbac1c9ee139b6f31bf71c8e45",
+      "kind": "own-words",
+      "url": "https://markenget.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I’ve dedicated 35 years of my life working in the oil industry in a variety of capacities, both internationally and in the United States.",
+      "note": "Campaign site (markenget.com) Energy Independence issue summary.",
+      "subjects": [
+        "oil industry",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3216dec5cfbc3f3add0ab44e794b13114948167d618e77d4b4ae2691a8100b05",
+          "sha256": "3216dec5cfbc3f3add0ab44e794b13114948167d618e77d4b4ae2691a8100b05"
+        }
+      }
+    },
+    {
+      "id": "a2a7baf6232b9c9f1d34f6a216faf922f13d656b258a397cc5049980e6fcb758",
+      "kind": "own-words",
+      "url": "https://markenget.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Additionally, achieving energy independence is not only a matter of security but also environmental sustainability.",
+      "note": "Campaign site (markenget.com) home page, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/53650c6e6848dc10cfeb15492ca4b827e9567ac858600d9ad90e44b8911a8ff4",
+          "sha256": "53650c6e6848dc10cfeb15492ca4b827e9567ac858600d9ad90e44b8911a8ff4"
+        }
+      }
+    },
+    {
+      "id": "2e16026c70cc737cab28a09b94117f206e00d83fd539554616f4568fa36dcf1d",
+      "kind": "own-words",
+      "url": "https://www.minotdailynews.com/news/local-news/2024/01/powers-lake-native-seeks-district-2-senate-seat/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "Some of my priorities will be energy independence, respecting our federal and state constitutions, reining in wasteful spending, and protecting our children from dangerous ideologies.",
+      "note": "Minot Daily News story on their run for state senate, as candidate.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/09fcacfe87933d701b2ba1302e6e17458f99fb4eb0484e83e71a4e6728102964",
+          "sha256": "09fcacfe87933d701b2ba1302e6e17458f99fb4eb0484e83e71a4e6728102964"
+        }
       }
     }
   ],
@@ -183,6 +1001,222 @@
       "found": 2,
       "at": "2026-11-19T16:09:31.147Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: North Dakota legislature voter ID bill 2025 testimony",
+        "search: Vote411 North Dakota candidate voter ID legislative candidates",
+        "search: North Dakota legislative candidate questionnaire voter ID 2024 Forum",
+        "search: North Dakota senator says photo ID mail ballots proof of citizenship SAVE Act legislators",
+        "search: North Dakota Monitor voter ID bill lawmakers Michelle Powers Jared Hendrix",
+        "search: North Dakota Monitor absentee ballot ID number bill legislators hearing",
+        "search: North Dakota House Bill voter ID tribal IDs Lisa Finley-DeVille Jayme Davis Collette Brown",
+        "search: North Dakota proof of citizenship voter registration bill 2025 legislature",
+        "search: North Dakota legislative candidate debate election integrity voter ID Bismarck Tribune",
+        "search: ndlegis.gov voter identification bill 2025 Senate Government and Veterans Affairs",
+        "search: North Dakota Democratic-NPL legislators voter ID statement",
+        "search: North Dakota Republican legislator newsletter election integrity voter ID Fargo Forum",
+        "search: North Dakota HB 1257 2025 sponsors election bill Senate vote",
+        "search: Vote Smart political courage test North Dakota House 2024 voter registration ID",
+        "search: North Dakota Monitor 2023 proof of citizenship bill HB 1299 SB 2308 legislators",
+        "search: North Dakota lawmakers interim Legislative Management election committee voter ID 2026 Roers",
+        "search: North Dakota legislators voter ID bill hearing testimony House Bill 1273 2025",
+        "search: North Dakota Senate voter ID mail ballot bill lawmakers said",
+        "search: North Dakota proof of citizenship voting constitutional measure Measure 1 legislators",
+        "search: North Dakota Monitor voter ID bill Rep. Sen. 2025 session",
+        "search: North Dakota voter ID 2017 HB 1369 Native American tribal ID lawmakers floor debate",
+        "search: North Dakota 2023 voter ID bill HB 1253 HB 1116 Rep. Sen. testimony",
+        "search: ndlegis.gov bill testimony voter identification absentee ballot ID number",
+        "search: North Dakota Mitskog OR Mathern OR Selzler voter ID bill said",
+        "search: North Dakota SAVE Act proof of citizenship state lawmakers citizenship verification voter rolls bill",
+        "search: North Dakota Native American voter ID lawsuit Spirit Lake legislators street address bill Poitra Finley-DeVille",
+        "search: North Dakota Searchlight voter ID legislature",
+        "search: North Dakota legislature 2025 election bills mail ballot absentee ID Rep. Schwan OR Warrey OR Vetter OR Kasper",
+        "search: North Dakota HB 1431 2023 proof of citizenship House floor Louser lawmakers said",
+        "search: North Dakota SB 2157 2023 voter ID Judy Lee Senate vote lawmakers",
+        "search: North Dakota 2025 HB 1165 absentee ballot deadline House Senate vote Rep. said",
+        "search: North Dakota voter registration bill HB 1287 2025 hearing Schatz voter ID lawmakers floor vote",
+        "search: North Dakota Monitor SAVE America Act North Dakota lawmakers react Cramer Hoeven Fedorchak legislators",
+        "search: North Dakota 2026 interim Legislature Government Administration Committee voter ID election study",
+        "search: North Dakota legislators voter ID mail ballots bill 2025 testimony",
+        "search: North Dakota proof of citizenship voting bill legislature 2025 HB",
+        "search: North Dakota Monitor voter ID bill Senator Representative says",
+        "search: North Dakota Republican legislators SAVE Act letter or op-ed",
+        "search: North Dakota Democratic-NPL caucus voter ID Native American tribal ID press release",
+        "search: Rep. Austin Foss OR Rep. Mike Nathe OR Sen. Jeff Magrum voter ID citizenship North Dakota",
+        "search: Sen. Jamie Selzler OR Tim Mathern OR Desiree Morton OR Lisa Finley-DeVille voter ID North Dakota",
+        "search: North Dakota mail ballot ID number requirement bill sponsor 2025 Secretary of State Howe legislators",
+        "search: North Dakota legislature 2025 election bills voter ID citizenship passed failed Kristin Roers Michelle Axtman",
+        "search: North Dakota voter ID Turtle Mountain lawsuit legislators statement Duane Poitra OR Collette Brown",
+        "search: North Dakota legislative candidate questionnaire voter ID citizenship voter guide",
+        "search: legis.nd.gov voter identification bill 2025 sponsors citizenship verification",
+        "search: ndlegis.gov 2025 HB 1299 documentary proof of citizenship elections bill overview sponsors",
+        "search: North Dakota HB 1431 proof of citizenship 2023 Beltz Jonas hearing testimony",
+        "search: North Dakota SB 2157 2023 citizenship voting Sen. Jon Lee testimony",
+        "search: North Dakota lawmakers 2026 interim election committee voter ID citizenship verification discuss"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mark Enget\" North Dakota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mark Enget\" North Dakota state senator campaign website issues abortion life reproductive rights; \"Mark Enget\" North Dakota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Mark Enget\" North Dakota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mark Enget Senator North Dakota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:11:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 2,
+      "at": "2026-12-26T23:43:43Z",
+      "by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Enget\" North Dakota state senator oil gas coal drilling energy production: finished",
+        "16 pages listed, 16 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Enget\" North Dakota state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80959/race/20381/election/1222 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80959/race/20381/election/1108 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e01295d0d868a39c2e0a87f610c02e3c522dc12f50a8cbdaf5955bda02c0d4c5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Felons and mentally ill people should suffer restrictions. Law abiding citizens have no restrictions.",
+        "note": "His answer on a 2024 voter-guide questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "limits on who may have a gun",
+          "no restrictions on law-abiding gun owners"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-19T16:09:31.147Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "c6000680b0eed494a0026e718fa5ffbc75aed29f42d0238245582d1b4e6604f2",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Yes If the teacher elects to do so and is fully and rigorously trained and vetted.",
+        "note": "His answer on the same 2024 questionnaire to 'Should teachers be allowed to carry guns at school?'",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-19T16:09:31.147Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -1,6 +1,138 @@
 {
   "politician_id": "0fca3aac-7fca-4542-a305-b6293f8d39b0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "994d53fe43e5bd95e5383e509e725d993a1f50a6787b21f3b7dd9037f3349040",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "shared a photo on Facebook last year with the words, “Kamala, Trump won,” referring to Vice President Kamala Harris, who ran with Biden in their successful 2020 campaign against Trump. Perkins, who wrote “Just Saying” above the photo",
+      "note": "Mike Perkins, in a Facebook comment above a shared photo. Shared photo with own comment “Just Saying”; only those two words are their own",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/77bd3d321d8a69393f004f9abe0185639582c9662ede59daa00db183e3a76aaa",
+          "sha256": "77bd3d321d8a69393f004f9abe0185639582c9662ede59daa00db183e3a76aaa"
+        }
+      }
+    },
+    {
+      "id": "571638adb47e387ceed13438fdf59151a4e467e7b6e19f6fb06136ee39b04947",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=955&snum=129",
+      "date": "2019-06-03",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-955-2019",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2019-06-03: nay (tally 96–45); census gate: none.",
+      "subjects": [
+        "Bans oil and gas exploration, development and production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ME-LD-955-2019.amended.txt",
+          "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
+        }
+      }
+    },
+    {
+      "id": "f69b862c23115b2479c6abe70a774e51347439a4dafd74a944dd77d0f4db52af",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=825&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-825-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "options and alternatives counselling before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "496b2c87d7203db5b4cbc7ecc4046df487358eaa0ea5d02ad493e7a29993abe0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=851&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-851-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "abortion pill reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ef4015c50df5f101f0d7ec758de1cc4574d74149138622b6b6a17e72af94bf0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=915&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-915-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 77–66); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +156,162 @@
       "found": 0,
       "at": "2026-12-01T22:29:54.502Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Maine candidate questionnaire voter ID Vote411 legislature",
+        "search: Maine voter ID Question 1 2025 legislators say",
+        "search: Maine Question 1 photo ID referendum Republican legislators Rep. Senator statement",
+        "search: Maine legislative candidates voter ID Bangor Daily News voter guide",
+        "search: Maine SAVE Act proof of citizenship Maine legislators statement",
+        "search: Maine Public voter ID ballot question Hickman Faircloth Tipping Stetkis Libby",
+        "search: Maine House Republican Leader Katrina Smith voter ID newsletter",
+        "search: Maine Democrats oppose Question 1 voter ID absentee ballot Matlack Fecteau Daughtry",
+        "search: Maine legislator op-ed voter ID Question 1 Portland Press Herald",
+        "search: Maine legislature voter ID bill LD 1 public hearing testimony sponsor",
+        "search: Maine candidate debate voter ID state senate 2024 Maine Wire",
+        "search: Maine Question 1 voter ID signers letter lawmakers oppose OR support 2025",
+        "search: Maine Legislature rejects voter ID bill LD 38 House vote Senate vote 20-13 roll call",
+        "search: mesenategop.com voter ID Question 1 Senate Republicans Daigle Stetkis Farrin",
+        "search: Maine Wire legislators voter ID Question 1 Rep. quoted Dill Crafts Ducharme",
+        "search: Maine Morning Star voter ID Question 1 lawmakers Democrats Republicans react",
+        "search: Maine voter ID 2026 legislative candidate campaign website Maine House candidate",
+        "search: Maine SAVE America Act state legislators letter OR resolution Maine House Republicans citizenship voting",
+        "search: Maine bill proof of citizenship to register to vote 2024 lawmakers introduced Maine Wire sponsors",
+        "search: Maine House debate voter ID LD 38 floor speech 72-69",
+        "search: Maine Question 1 voter ID 2025 legislators say",
+        "search: Maine LD 1 voter ID bill 2025 Rep. Senator testimony",
+        "search: Maine Legislature absentee ballot ID bill hearing Veterans and Legal Affairs Committee photo ID",
+        "search: Maine proof of citizenship voting bill legislature Republican Democrat",
+        "search: Maine Morning Star voter ID referendum Legislature lawmakers",
+        "search: Maine House debate voter ID Rep. Dale Crafts OR Laurie Osher OR Shenna Bellows",
+        "search: Maine Legislature voter ID Republicans Senate Matthea Daughtry Trey Stewart Question 1 failed",
+        "search: Maine SAVE Act legislators Maine state legislature resolution proof of citizenship",
+        "search: legislature.maine.gov voter identification LD 2025 bill text sponsor",
+        "search: Maine Public voter ID bill lawmakers committee vote 2025",
+        "search: Maine voter ID citizen initiative Question 1 November 2025 results Bellows lawmakers opposed",
+        "search: Maine Wire voter ID bill Republican legislator testimony",
+        "search: Maine Senate roll call LD 38 photographic identification voting June 2025 Senate debate",
+        "search: Maine Republicans frustration voter ID strategy after loss legislators quoted",
+        "search: Maine legislator 2026 voter ID bill proof of citizenship new bill Legislature Maine 132nd",
+        "search: Maine Wire legislature rejects voter ID bill partisan lines lengthy impassioned debate",
+        "search: Maine Democratic legislators oppose Question 1 No on 1 Save Maine Absentee Voting endorsements legislators",
+        "search: Maine legislature 2023 voter ID LD 34 OR LD 1 hearing Republicans photo ID House vote",
+        "search: Maine House roll call 337 LD 38 majority ought not to pass June 5 2025 yeas nays",
+        "search: Maine Senate Republicans Stewart Farrin Timberlake voter ID LD 1880 OR LD 397 absentee ID bill",
+        "search: Maine legislature 2024 voter ID noncitizen voting proof of citizenship bill LD Republicans Rep. hearing 2024 Maine",
+        "search: Maine voter ID referendum Question 1 2025 legislators statement",
+        "search: Maine Republican legislators press release voter ID photo ID polls",
+        "search: Maine Democratic legislators oppose voter ID Question 1 op-ed",
+        "search: Maine SAVE Act proof of citizenship letter Maine legislators",
+        "search: Maine absentee ballot ID number requirement legislators testimony LD 1",
+        "search: Maine House Republicans voter ID Faulkingham Smith newsletter",
+        "search: Maine Senate Democrats voter ID Question 1 Diamond Talbot Ross Hickman",
+        "search: Maine voter ID bill public hearing testimony Stetkis Crafts Osher",
+        "search: Maine voter ID referendum results November 2025 reaction lawmakers",
+        "search: Maine legislature 2026 voter ID implementation bill after Question 1",
+        "search: mainelegislature.org Republican voter ID proof of citizenship column",
+        "search: Maine legislators sign letter Bellows DOJ voter roll data lawsuit",
+        "search: Daughtry Question 1 voter ID statement Senate President",
+        "search: Maine Wire legislator voter ID Question 1 Stetkis Crafts Lemelin Thorne Soboleski",
+        "search: Maine Morning Star voter ID committee vote Veterans and Legal Affairs",
+        "search: Maine legislators 2026 SAVE America Act state representative opinion",
+        "search: Maine LD 38 voter ID 72-69 House vote",
+        "search: Maine No on 1 Save Maine Absentee Voting legislators endorse"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Perkins\" Maine state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 5 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Perkins\" Maine state representative campaign website issues abortion life reproductive rights; \"Michael Perkins\" Maine state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Perkins\" Maine state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 3 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Perkins\" Maine state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Perkins\" Maine state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

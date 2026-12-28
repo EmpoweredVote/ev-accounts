@@ -42,7 +42,8 @@
  *   --add-only <LegiScan people ids> --from-disk <datasets root>   (ADR 0010 § 3a item 5, task 37) people linked to LegiScan
  *                 AFTER the session was merged: write only the LegiScan rows the merge would have kept for them (a roll call
  *                 Open States lacks or held back, or a member Open States leaves out of a paired one), never a second copy of
- *                 a vote Open States holds. Needs --prior-rollback (every earlier run's file). Rows come from the session's
+ *                 a vote Open States holds, nor a row on a listed LegiScan copy (the member's row on the roll call it copies stands for
+ *                 it). Needs --prior-rollback (every earlier run's file). Rows come from the session's
  *                 LegiScan dataset folder on disk (hash = legiscan_dataset_state); never the API. Votes only: cosponsorships
  *                 and sponsor fills the dataset offers are counted, not written. --apply inserts in one transaction (ON
  *                 CONFLICT DO NOTHING; a row already held fails the run), --rollback gets the inserted ids first, and the named
@@ -237,11 +238,11 @@ async function runAddOnly(c: AddOnlyCtx): Promise<number> {
   if (plan.counts.lsKeptNow !== c.lsNow.length) { console.error(`refused: the re-planned merge keeps ${plan.counts.lsKeptNow} LegiScan rows; the session holds ${c.lsNow.length}`); return 1; }
   console.log(`${state} ${identifier} (LegiScan ${cw.legiscanSessionId}, ${c.sessionId}) — ADD-ONLY ${apply ? 'APPLY' : 'DRY RUN (nothing written)'}`);
   console.log(`  votes in session now: ${JSON.stringify(c.before)} · roll calls paired ${plan.counts.pairedExact} · Open States held back ${plan.counts.heldBack}`);
-  console.log(`  named rows ${plan.counts.addRows} → written ${plan.counts.adds} (of them on paired roll calls, member Open States lacks: ${plan.counts.addsOnPaired}) · not written (Open States holds the vote) ${plan.counts.replacedByOs}`);
+  console.log(`  named rows ${plan.counts.addRows} → written ${plan.counts.adds} (of them on paired roll calls, member Open States lacks: ${plan.counts.addsOnPaired}) · not written (Open States holds the vote) ${plan.counts.replacedByOs} · not written (on a listed copy) ${plan.counts.onCopy}`);
   const osBy = new Map<string, number>(); for (const r of c.osNow) if (pids.has(r.politicianId)) osBy.set(r.politicianId, (osBy.get(r.politicianId) ?? 0) + 1);
   for (const [lid, pid] of people) {
-    const t = plan.perPerson.get(pid) ?? { adds: 0, replacedByOs: 0, onPaired: 0 };
-    console.log(`    ${lid} ${pid}: Open States ${osBy.get(pid) ?? 0} · add ${t.adds} (on paired ${t.onPaired}) · Open States holds ${t.replacedByOs} → ${(osBy.get(pid) ?? 0) + t.adds}`);
+    const t = plan.perPerson.get(pid) ?? { adds: 0, replacedByOs: 0, onPaired: 0, onCopy: 0 };
+    console.log(`    ${lid} ${pid}: Open States ${osBy.get(pid) ?? 0} · add ${t.adds} (on paired ${t.onPaired}) · Open States holds ${t.replacedByOs} · on a listed copy ${t.onCopy} → ${(osBy.get(pid) ?? 0) + t.adds}`);
   }
   if (out) fs.writeFileSync(out, JSON.stringify({ state, identifier, sessionId: c.sessionId, mode: 'add-only', counts: plan.counts, people: Object.fromEntries([...people].map(([l, p]) => [l, { pid: p, ...plan.perPerson.get(p), openstates: osBy.get(p) ?? 0 }])) }, null, 1));
   if (!apply) return 0;

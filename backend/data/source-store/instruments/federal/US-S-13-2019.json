@@ -1,0 +1,44 @@
+{
+  "id": "US-S-13-2019",
+  "scope": "federal",
+  "title": "S 13 (116th Congress): Florida Shores Protection and Fairness Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/senate-bill/13",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/s/BILLS-116s13is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 S13 IS: Florida Shores Protection and Fairness Act U.S. Senate 2019-01-03 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II116th CONGRESS1st SessionS. 13IN THE SENATE OF THE UNITED STATESJanuary 3, 2019Mr. Rubio introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo include the State of Florida in the Gulf of Mexico outer Continental Shelf revenue sharing program, to extend the moratorium on oil and gas leasing in certain areas of the Gulf of Mexico, and for other purposes. 1.Short titleThis Act may be cited as the Florida Shores Protection and Fairness Act. 2.Inclusion of State of Florida in Gulf of Mexico outer Continental Shelf revenue sharing programSection 102 of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432) is amended by striking paragraph (7) and inserting the following: (7)Gulf producing StateThe term Gulf producing State means each of the States of Alabama, Florida, Louisiana, Mississippi, and Texas.. 3.Moratorium on oil and gas leasing in certain areas of Gulf of MexicoSection 104(a) of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432) is amended in the matter preceding paragraph (1) by striking June 30, 2022 and inserting June 30, 2027.",
+  "sponsors": [
+    {
+      "name": "Marco Rubio",
+      "politician_id": "7c8e4442-e13e-485a-8993-b05ca110410d",
+      "role": "prime",
+      "version": "introduced 2019-01-03"
+    },
+    {
+      "name": "Rick Scott",
+      "politician_id": "129c2764-370c-4385-ad64-4cb5744c3541",
+      "role": "co",
+      "version": "cosponsor 2019-09-10"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:28:17.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-13-2019.introduced.txt",
+      "sha256": "84300cb2f02b43a3df71940551d1ca8b66383bbcc4bb04ebce747f6c5c547c25"
+    }
+  }
+}

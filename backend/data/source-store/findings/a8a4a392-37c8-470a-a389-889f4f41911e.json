@@ -1,0 +1,152 @@
+{
+  "politician_id": "a8a4a392-37c8-470a-a389-889f4f41911e",
+  "findings": [
+    {
+      "id": "5fa3524c6d7985d9541456fda24cac03b0fa8f530056200aa05acd4f1017f38a",
+      "kind": "own-words",
+      "url": "https://da.danecounty.gov/documents/pdf/pr/2022-Jun-24---Dane-County-District-Attorney-s-Response-to-United-States-Supreme-Court-s-Decision-to-Overturn-Roe-v.-Wade.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "If the voters want a district attorney who prosecutes women for seeking an abortion or licensed providers who are acting in the best interest of their patients, they will need to elect someone else.",
+      "note": "Press release by Dane County District Attorney on the Supreme Court decision overturning Roe v. Wade",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/58818cefee42ba80f0752233c686ab2589f54430158b1304c748572de16b6687",
+          "sha256": "58818cefee42ba80f0752233c686ab2589f54430158b1304c748572de16b6687"
+        }
+      }
+    },
+    {
+      "id": "ca861f9e3daf6f95d52835d160edec2f63a8d473151efda8406f4692f3406792",
+      "kind": "record",
+      "url": "https://acefiling.wicourts.gov/document/eFiled/2023AP002362/851005",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "response brief to Wisconsin Supreme Court, case 2023AP002362, filed 2024-09-11, on whether Wis. Stat. 940.04(1) bans consensual abortion",
+      "note": "response brief to Wisconsin Supreme Court, case 2023AP002362, filed 2024-09-11, on whether Wis. Stat. 940.04(1) bans consensual abortion The page says: Ozanne has his own opinion as well, and as set forth in this brief, his position is that Urmanski’s interpretation of the statute is unavailing, and that the circuit court’s interpretation of Section 940.04(1) as only prohibiting feticide and not consensual abortions, which has been the law in effect since (at least) December 2023, is the most appropriate interpretation of that statute",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Dane County Wisconsin \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" board OR Melissa Agard OR Scott McDonell OR sheriff",
+        "search: Dane County Board resolution suspend voter ID 2017 supervisors vote"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ismael Ozanne\" Dane County Wisconsin asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ismael Ozanne\" Dane County Wisconsin guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ismael Ozanne\" Dane County District Attorney Wisconsin campaign website issues abortion life reproductive rights; \"Ismael Ozanne\" Dane County District Attorney Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Ismael Ozanne\" Dane County District Attorney Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ismael R. Ozanne Dane County Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:43:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ismael Ozanne\" Dane County Wisconsin oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ismael Ozanne\" Dane County Wisconsin candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "politician_id": "c00c1058-beea-41c7-80dd-3de2681683fc",
+  "findings": [
+    {
+      "id": "10f0bffc7ed312b8679296ada25b436039b79ef794df223ffb0e9398d5a1b112",
+      "kind": "own-words",
+      "url": "https://tribtown.com/2022/04/30/qs-candidates-for-sheriff/",
+      "date": "2022-04-30",
+      "date_precision": "day",
+      "passage": "I’m currently working with the Indiana Sheriffs’ Association in the fight to keep Title 42 intact. The drugs reaching Jackson County come from the Mexican border. Our current president cannot open the border for everyone or this problem will continue to get worse",
+      "note": "As sheriff and candidate for sheriff, written answers to a newspaper.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T14:48:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98",
+          "sha256": "0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98"
+        }
+      }
+    },
+    {
+      "id": "5c2d0b9bd4e8b27a82cb8d0b9759ce6f3a6d991ab61b63f401f032ec2e7b0738",
+      "kind": "own-words",
+      "url": "https://tribtown.com/2022/04/30/qs-candidates-for-sheriff/",
+      "date": "2022-04-30",
+      "date_precision": "day",
+      "passage": "I fought for constitutional carry, and now, I’m fighting for Title 42",
+      "note": "Same answers.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T14:48:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98",
+          "sha256": "0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98"
+        }
+      }
+    },
+    {
+      "id": "6892b8277e9cb4c170b5f99a57743a220c9c53ef4bad192132c00d99fd7c7771",
+      "kind": "own-words",
+      "url": "https://tribtown.com/2022/04/30/qs-candidates-for-sheriff/",
+      "date": "2022-04-30",
+      "date_precision": "day",
+      "passage": "As an elected sheriff, I have a duty to help fight for our community. I fought for constitutional carry, and now, I’m fighting for Title 42.",
+      "note": "Newspaper questions to the candidates for sheriff, as the sitting sheriff. \"Constitutional carry\" is the common name for carrying a gun without a permit; Indiana ended its permit requirement in 2022.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T14:48:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98",
+          "sha256": "0c01ef8ae373020aa4d03659db915d7189575ae979533c1081540da3bd1d6e98"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Jackson County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rick Meyer\" Jackson County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rick Meyer\" Jackson County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rick Meyer\" Jackson County Sheriff Indiana campaign website issues abortion life reproductive rights; \"Rick Meyer\" Jackson County Sheriff Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Rick Meyer\" Jackson County Sheriff Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 3 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Rick Meyer Sheriff Jackson County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T14:46:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rick Meyer\" Jackson County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rick Meyer\" Jackson County Indiana candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

@@ -1,6 +1,148 @@
 {
   "politician_id": "5b0d6684-3cb7-4c68-80d3-e861006ce9f0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e7a6ffea8a37de5392d634dbce741da649f9e8c42ad345498ff17739c5dcaa03",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/publiclands",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Early in the 20th century, state leaders recognized that mining, logging, and pollution threatened Oregon’s natural beauty.",
+      "note": "Closest passage found. On his public lands page he cites Oregon's state parks as a model for Utah, mentioning mining only as one past threat to natural areas. It does not address oil, gas or coal drilling or mining in Utah. Page is undated; date is the fetch date.",
+      "subjects": [
+        "public land protection and mining",
+        "state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:50:25.517Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86652d8dbc55a33d245b2720586483d68741d5b45e59883c74e4cc4fb61429d7",
+      "kind": "own-words",
+      "url": "https://www.uvureview.com/with-a-few-days-left-to-vote-candidates-discuss-controversial-topics/",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "I would advocate for repealing that extreme abortion ban and I personally think that the government should not be involved in that decision…We really need to trust women and we need to trust doctors.",
+      "note": "Own answer at a forum of candidates for the Utah House in 2026, printed by a student newspaper.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/48615376ed7c1d9b3efadfc52c163a212e227bd42b7b6fffa41d347e5ba79b11",
+          "sha256": "48615376ed7c1d9b3efadfc52c163a212e227bd42b7b6fffa41d347e5ba79b11"
+        }
+      }
+    },
+    {
+      "id": "26f9dcab67374a8175d57e2b56e9601f6ff9b0eb5183eae18bf54bbc5d2946b2",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/david-chappell",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will fight to transition all Utah elections from plurality voting to Ranked Choice Voting. RCV means that the winner has support from the majority of people;",
+      "note": "Positions the candidate for the state house gave to BallotReady. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/46f62c0a51adf031e46dfb2dc3ed468db2b4275d29cbb2fd452e5147cfbe7374",
+          "sha256": "46f62c0a51adf031e46dfb2dc3ed468db2b4275d29cbb2fd452e5147cfbe7374"
+        }
+      }
+    },
+    {
+      "id": "a427bae544a5d8f0939acbf076e786081b630af78781ecf95414658fad295b5c",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/plan",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Use Ranked Choice Voting for all elections so third parties have a chance",
+      "note": "Plan page of the campaign website. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3bc3dbb097ef88c09a7dca8cfc424fa07760459643aeb4d803f2af0be41651c4",
+          "sha256": "3bc3dbb097ef88c09a7dca8cfc424fa07760459643aeb4d803f2af0be41651c4"
+        }
+      }
+    },
+    {
+      "id": "5b8663fc500b198ea55a581e9d1732726556a6c13ea58c33a90dc3ca195912bc",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/peoplepower",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will fight to transition all Utah elections from plurality voting to Ranked Choice Voting. RCV means that the winner has support from the majority of people; it increases voter turnout, discourages negative campaigning, incentivizes candidates to appeal to a wide variety of people, and decreases partisanship.",
+      "note": "Campaign website, page on elections, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb",
+          "sha256": "28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb"
+        }
+      }
+    },
+    {
+      "id": "b3a9a45782479d06fe65aa510920124169a24118b8445414e4b0424c370bafe3",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/peoplepower",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "RCV means your vote for a third party doesn’t get wasted.",
+      "note": "Same page. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb",
+          "sha256": "28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -54,6 +196,190 @@
       "found": 0,
       "at": "2026-11-23T21:48:48.452Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling and mining",
+        "opening closed public land",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes",
+        "moving to clean energy",
+        "public land protection and mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "status: confirmed on the 2026 general ballot for Utah House District 62 (https://www.sltrib.com/news/politics/2026/10/12/norm-thurston-faces-david-chappell/); a later news story (https://www.ksl.com/article/51645075) reports he won the Nov. 3 election",
+        "search 1 'David Chappell oil gas drilling': returned his Ballotpedia page, voter guides and a news story on his win; nothing from him on drilling",
+        "search 2 'David Chappell offshore drilling OR oil and gas leasing Utah': returned only federal land-agency lease sale pages that do not mention him; nothing on the subject",
+        "search 3 'David Chappell fracking OR coal mining': returned his race coverage and general Utah mining pages; nothing from him on the subject",
+        "search 4 'David Chappell energy issues': returned general Utah energy reports; nothing naming him",
+        "search 5 'David Chappell fossil fuels OR natural gas OR coal mine statement Utah': returned coal news that does not mention him; nothing on the subject",
+        "search 6 site search of the campaign site for drilling oil gas energy: the search tool ignored the site filter; read the campaign site home, plan, planpoints and public lands pages directly (https://davidforutah.com/publiclands); the priorities page returned empty",
+        "campaign site: no page on drilling, oil, gas, coal or energy; the public lands page is on state parks and the Great Salt Lake",
+        "https://ivoterguide.com/candidate/95060/race/33794/election/1486: energy and environment questions left unanswered",
+        "https://www.sltrib.com/news/politics/2026/10/12/norm-thurston-faces-david-chappell/: questionnaire answers on corruption, cost of living, water; nothing on drilling or mining",
+        "https://www.ksl.com/article/51645075: post-election interview; nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/David_Chappell (empty page to curl and to the fetch tool)",
+        "sponsor list: covered by bulk bill data; he takes office in the January 2027 session so has no prior votes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:50:25.517Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"David Chappell\" Utah state representative abortion position ban weeks exceptions candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 13 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 14 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David Chappell\" Utah house of representatives official campaign website issues priorities",
+        "search: \"David Chappell\" Utah house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David Chappell\" Utah house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://DavidForUtah.com",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfehGk0NbVBlfwcf3FI_UQ6U9IxDwyo3wU1IXHhn9JHOFHaHg/viewform?usp=dialog",
+        "https://www.sltrib.com/news/politics/2026/10/12/norm-thurston-faces-david-chappell/",
+        "https://www.ksl.com/article/51645075/who-is-david-chappell-democrat-flips-utah-house-seat-in-provo",
+        "https://www.deseret.com/politics/2026/11/14/utah-voters-elect-democratic-socialist-in-blue-wave",
+        "https://ballotpedia.org/David_Chappell",
+        "https://bluevoterguide.org/fr/UT/candidate_David_Chappell/711293",
+        "https://bluevoterguide.org/district/UT/Utah_House_of_Representatives_District_62/48965/806",
+        "https://directory.runforsomething.net/candidate/86a7c08d4bb7fedf1fdb4bc14ae86845/chappell-david/",
+        "https://victoryfund.org/candidate/david-chappell/",
+        "https://davidforutah.com/",
+        "https://davidforutah.com/priorities",
+        "https://davidforutah.com/about",
+        "https://davidforutah.com/plan",
+        "https://davidforutah.com/taxcuts",
+        "https://davidforutah.com/planpoints",
+        "https://davidforutah.com/voter-toolkit"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (David Chappell Utah state representative campaign website issues abortion; David Chappell Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative David Chappell of Utah said about abortion?); 14 pages listed or crawled, 9 opened, 5 barred by the site's robots file, 0 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.857Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Chappell\" Utah state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95060/race/33794/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

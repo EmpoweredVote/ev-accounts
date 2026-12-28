@@ -155,7 +155,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:46:34.507Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/578efd3f28c98fee5dc3959606ab2ed7c300b4a156824af5d61d1fbe2b0dd67d",
+          "sha256": "578efd3f28c98fee5dc3959606ab2ed7c300b4a156824af5d61d1fbe2b0dd67d"
+        }
       }
     },
     {
@@ -198,6 +202,1510 @@
         "fetched_at": "2026-12-03T00:46:34.507Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1e7a105490e9b0579c1d0741507d7dc271408f5aa5ba8855e0240cd1f6831ca0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4036",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4036-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-07",
+      "note": "co sponsor of US-S-4036-2022 (cosponsor 2022-04-07): S 4036 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entries in place until at least 60 days after Congress is notified that the emergency has ended",
+        "Delays the end of the suspension further if the required plan is late"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4036is.txt",
+          "sha256": "bb9046444fa658281401d4c1c43d314c5d80248883fc342216970a24ae6c63c7"
+        }
+      }
+    },
+    {
+      "id": "8f9170b776d85e0821a49ba18a7e68ba1047560ec026f0e23e47a2f726d6b9a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/208",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-208-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-208-2023 (cosponsor 2023-02-01): S 208 (118th Congress): Public Health and Border Security Act of 2023.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s208is.txt",
+          "sha256": "803644073b9c08347697449ba4d8721b5bcefb7e72526ffaf325f5e568d0d5b6"
+        }
+      }
+    },
+    {
+      "id": "aa8c050ee0e1c1e68d903a355a9b654d07e573637303d74387e8c3ddb623ff55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3591",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-3591-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-16",
+      "note": "co sponsor of US-S-3591-2024 (cosponsor 2024-01-16): S 3591 (118th Congress): Stop Fentanyl at the Border Act.",
+      "subjects": [
+        "border staffing and technology funding",
+        "fentanyl and firearms interdiction",
+        "reports",
+        "and criminal penalties for damaging or evading border controls"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s3591is.txt",
+          "sha256": "42eb272fe9a16ac62cb75b14a3f49933e185b83175f6c1e01b0d69dd37a660a5"
+        }
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "dbf66548422a2347dd3d66f6c9cf20e42f411615fea5177048f0702d8d535972",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1321",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1321-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-04-22",
+      "note": "prime sponsor of US-S-1321-2021 (introduced 2021-04-22): S 1321 (117th Congress): Casa Grande Ruins National Monument Boundary Modification Act of 2021.",
+      "subjects": [
+        "Withdraws small federal parcels at the monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1321-2021.introduced.txt",
+          "sha256": "87bf3fc18642d10970cffe0aaa58f8dd7c6bdda17629a263e9aaea9b7db44eae"
+        }
+      }
+    },
+    {
+      "id": "6de5b3a4ea25a78cb2dad7c21302856fe4abee8f8704f1118ff550fd23ae2bcb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3617",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-3617-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-13",
+      "note": "prime sponsor of US-S-3617-2026 (introduced 2026-01-13): S 3617 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2026.",
+      "subjects": [
+        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:29:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3617-2026.introduced.txt",
+          "sha256": "760d7f4d9c0ad0095f3d9e2a9c1a5c6fb99093bed01cc1a5cc5dbb65bd1ceaba"
+        }
+      }
+    },
+    {
+      "id": "9a65c322474610ea78136721cb73ee20ad7580d765b36c25ace13e48b3299bbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/909",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-909-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-10",
+      "note": "co sponsor of US-S-909-2025 (cosponsor 2025-03-10): S 909 (119th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "withdraws about 3,400 acres to be conveyed to the county from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-909-2025.introduced.txt",
+          "sha256": "2dc53635a8d4a92a767dc3747e00c2b1125cdca37a4113119aca54598a490596"
+        }
+      }
+    },
+    {
+      "id": "d43cccc2a243fe1311d265ba5fd895de7ca70b9c75db7a11cfa52285b7d4d171",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1657",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1657-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-30",
+      "note": "co sponsor of US-S-1657-2023 (cosponsor 2023-05-30): S 1657 (118th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1657-2023.introduced.txt",
+          "sha256": "cc4d49db831b92b137a4428f8287a1c3744d8466dd1490e42c2b7ddf59a3f599"
+        }
+      }
+    },
+    {
+      "id": "ea65309651f574f6669dd6a9d437d753218b7c974568e4f26ae1001958d88e92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2262",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2262-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-12",
+      "note": "co sponsor of US-S-2262-2023 (cosponsor 2023-07-12): S 2262 (118th Congress): Baaj Nwaavjo I’tah Kukveni Grand Canyon National Monument Act.",
+      "subjects": [
+        "Withdraws public land in the new national monument from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2262-2023.introduced.txt",
+          "sha256": "f77f1b0e13ac9e8851433f1d4ea495b996371c4aa002cf5b5fe0946904bcf7cf"
+        }
+      }
+    },
+    {
+      "id": "6fdfb6961c929d891ccb9877a721c9f50fe5dd762c199a6fd201709b24dcdee8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3119",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3119-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-17",
+      "note": "co sponsor of US-S-3119-2019 (cosponsor 2020-12-17): S 3119 (116th Congress): Casa Grande Ruins National Monument Boundary Modification Act of 2019.",
+      "subjects": [
+        "Withdraws about 11 acres being added to the monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3119-2019.introduced.txt",
+          "sha256": "d1495c5ed11fab5a36773e1bffc36c0459321c9bbb28108de2b56bd9a733abe8"
+        }
+      }
+    },
+    {
+      "id": "79f01b549a45d716b54ec4394776fa508aa10c4875def75bef18f5132332432d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3127",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3127-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-19",
+      "note": "co sponsor of US-S-3127-2019 (cosponsor 2020-12-19): S 3127 (116th Congress): Grand Canyon Centennial Protection Act.",
+      "subjects": [
+        "Withdraws about 1,006,545 acres in the Grand Canyon region from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3127-2019.introduced.txt",
+          "sha256": "7815a11f2224d7218aaf2deba54b2ec727efa72e2df88f9e8951d6cfe42e0c56"
+        }
+      }
+    },
+    {
+      "id": "5007cd68c24c2f273b469815d01703eb67658e8eb9b379e3036d47843261b250",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/387",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-387-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-23",
+      "note": "co sponsor of US-S-387-2021 (cosponsor 2021-02-23): S 387 (117th Congress): Grand Canyon Protection Act.",
+      "subjects": [
+        "Withdraws about one million acres near the Grand Canyon from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-387-2021.introduced.txt",
+          "sha256": "5503548ed8d58c79f94d1ab00ef801d99e96426c5d5d344733a7f066630be1b1"
+        }
+      }
+    },
+    {
+      "id": "0cdf0fc763415fef782a1ddb30ff5866b7fa1cde84265925f8b3699290aba4c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4475",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4475-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-19",
+      "note": "co sponsor of US-S-4475-2020 (cosponsor 2020-12-19): S 4475 (116th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4475-2020.introduced.txt",
+          "sha256": "c8cdbcaced668f16e7cc0aac05c7984c8d3907434f666120cb6b5a0682076318"
+        }
+      }
+    },
+    {
+      "id": "a72f2dbcdd1b2eb4a9a5e523d62419bef2ebf45b6e1a3f97c89c520290a603e7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4705",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4705-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-07-11",
+      "note": "prime sponsor of US-S-4705-2024 (introduced 2024-07-11): S 4705 (118th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2024.",
+      "subjects": [
+        "Permanently withdraws national forest land needed for the Cragin-Verde water pipeline from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:45:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4705-2024.introduced.txt",
+          "sha256": "b4aecc595d6dc5e2f5816a86ce75624a113c8aa9a48b594e7cdcc430142c1e7c"
+        }
+      }
+    },
+    {
+      "id": "291d5995466a2c29969154d7e3d5c9874275ca90db6d0d0721e9cc783ece4319",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/528",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-528-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-02",
+      "note": "co sponsor of US-S-528-2021 (cosponsor 2021-03-02): S 528 (117th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-528-2021.introduced.txt",
+          "sha256": "d259167de2af0fb158e6da9f6c941ed60c641e29d47f520bb4c7b675189ae44b"
+        }
+      }
+    },
+    {
+      "id": "e8d7ff9024491cc005d3ec3f4579ae47f75eae808137d69b56c9a1ef2b673fca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/739",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-739-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-09",
+      "note": "prime sponsor of US-S-739-2023 (introduced 2023-03-09): S 739 (118th Congress): A bill to clarify jurisdiction with respect to certain Bureau of Reclamation pumped storage development, and for other purposes.",
+      "subjects": [
+        "Permanently withdraws National Forest land along the Salt River from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-739-2023.introduced.txt",
+          "sha256": "4ac705823c283be13ec7f7cfc5bf9cd13f3f2135d14ff86f55423c80d65fcd9b"
+        }
+      }
+    },
+    {
+      "id": "5f00f1e5e72e7a8ae1d9d4d8fdc952b55409ff4a276a7b797a568760d22f657a",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/sen-mark-kelly-explains-why-he-supports-bidens-plan-to-limit-who-can-seek-asylum",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "But this doesn't change the ability for individuals to come here and seek asylum. What it does is, if the numbers go up to a point where it's unmanageable, we will temporarily close the southern border for people to enter between ports of entry. They will still have the CBP-1 app to lawfully seek asylum.",
+      "note": "In a PBS NewsHour interview on the day of the President's asylum order, Kelly says he supports it: crossings between ports of entry would be temporarily shut when numbers pass a threshold, while asylum stays possible through appointments at ports of entry.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "temporary closure between ports of entry",
+        "appointments at official crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3",
+          "sha256": "371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3"
+        }
+      }
+    },
+    {
+      "id": "fa5465cae1f77ac26bb77ca42e192a93620883f766c3bdce89b1f9e89cb66a77",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/sen-mark-kelly-explains-why-he-supports-bidens-plan-to-limit-who-can-seek-asylum",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Hey, we are a country of immigrants. And it's very important to me that people can come here when they meet the requirements to have an asylum claim, that they can come to our country, especially children, people that have special needs and other issues that they're facing in their home country. That's important.",
+      "note": "Same interview: Kelly states general support for people being able to come and claim asylum when they meet the requirements, alongside a concern for safety at the border.",
+      "subjects": [
+        "general support for the right to asylum",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3",
+          "sha256": "371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3"
+        }
+      }
+    },
+    {
+      "id": "a00b6b78f6eff6c30d2a54e79af1385a561e716e65d7d29435b11a43f0be0852",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/sen-mark-kelly-explains-why-he-supports-bidens-plan-to-limit-who-can-seek-asylum",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "We were going to have more Border Patrol agents on the border, funding for that, more CBP agents, judges to adjudicate, asylum claims, machines to detect fentanyl, changes in asylum policy. These were all very positive steps.",
+      "note": "Kelly describes the February 2024 bipartisan package as including more judges for asylum claims and changes in asylum policy, and calls them positive steps.",
+      "subjects": [
+        "faster asylum decisions",
+        "border agents",
+        "asylum policy changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3",
+          "sha256": "371da7c51f3637982647228a4d41719b05c4c07865ee82220867bc2d63bf46c3"
+        }
+      }
+    },
+    {
+      "id": "69057443b25fe505fa83dd1f695245ffdeb5319fa38115c592da3862f0a1a2d3",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=77136",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "If we passed it, we’d get more Border Patrol agents, more technology to stop fentanyl, more asylum officers to quickly screen asylum claims, and more judges to bring down this massive backlog of cases.",
+      "note": "Senate floor remarks after the failed procedural vote on the border and national security package; Kelly lists asylum officers to screen claims quickly and more judges to cut the case backlog.",
+      "subjects": [
+        "officer screening of asylum claims",
+        "faster asylum decisions",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75f1a95ec7b738cf9a6cd54dc1397e6f27b91ff9a90fa51f4aed35a27541cfe2",
+          "sha256": "75f1a95ec7b738cf9a6cd54dc1397e6f27b91ff9a90fa51f4aed35a27541cfe2"
+        }
+      }
+    },
+    {
+      "id": "612bcca024335fd2bff76e85dfb88818f1fbfb5970c6c5a39b2e554ef46060e2",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=77136",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "If we’d passed it, we’d have an updated asylum system, authorities to prevent the border from being overwhelmed, and more visas to keep families together. We’d have a more secure and fair process at the border.",
+      "note": "Same floor remarks: Kelly names an updated asylum system and authorities to prevent the border being overwhelmed as parts of the package he wanted passed.",
+      "subjects": [
+        "updated asylum system",
+        "pausing asylum claims at the border",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/75f1a95ec7b738cf9a6cd54dc1397e6f27b91ff9a90fa51f4aed35a27541cfe2",
+          "sha256": "75f1a95ec7b738cf9a6cd54dc1397e6f27b91ff9a90fa51f4aed35a27541cfe2"
+        }
+      }
+    },
+    {
+      "id": "d78676f49cf1befb7666b5f6bb51d04f2d697b7f642dc06ba7baf420b3966375",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=78458",
+      "date": "2024-05-16",
+      "date_precision": "day",
+      "passage": "We could have new authorities to prevent the border from being overwhelmed—authorities that the president committed to using. That includes an updated asylum system with more officers to quickly screen claims.",
+      "note": "Senate floor speech urging a vote on the bipartisan border agreement; Kelly again points to emergency border authorities and more officers to screen asylum claims quickly.",
+      "subjects": [
+        "officer screening of asylum claims",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/20b5e6a9ece67e01325c6f2fe2ee5f3bd4a0d5a0b61e39e5a9f0c1579330e18a",
+          "sha256": "20b5e6a9ece67e01325c6f2fe2ee5f3bd4a0d5a0b61e39e5a9f0c1579330e18a"
+        }
+      }
+    },
+    {
+      "id": "ae541c5d428092b0e4bbe8ae54511685d215a00c3c1f9242e5fb3570e809398e",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-failed-border-deal-vote",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "As a result, Arizona still doesn’t have the additional Border Patrol agents, technology and personnel to stop fentanyl, officers to quickly screen asylum claims, and other tools in this bill that we need to address the border.",
+      "note": "Statement after the S. 4361 cloture vote failed; Kelly says the state lacks officers to quickly screen asylum claims and other tools in the bill.",
+      "subjects": [
+        "officer screening of asylum claims",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4e188c225cae2992ce2b30a11cd5d668a3cdc43b1212a626372b4779f2099e81",
+          "sha256": "4e188c225cae2992ce2b30a11cd5d668a3cdc43b1212a626372b4779f2099e81"
+        }
+      }
+    },
+    {
+      "id": "5813215791dd19332195ff866185d32f5487c96e7dca6db6758165ed59a97243",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-the-senates-bipartisan-border-agreement/",
+      "date": "2024-02-04",
+      "date_precision": "day",
+      "passage": "As a border senator, my state desperately needs additional resources and solutions to ensure an orderly, fair, and secure process at the border, and I will review this agreement closely.",
+      "note": "First statement on the bipartisan Senate border agreement text; Kelly calls for an orderly, fair and secure border process and says he will review the deal.",
+      "subjects": [
+        "general border process",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eb99d266305150a24a33dd8aa5b1824121f1ddad4650e6351d68c06f78f5b692",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-sinema-to-biden-keep-title-42-in-place-until-prepared-to-act-on-a-comprehensive-replacement-plan/",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "passage": "we urge your Administration not to make any changes to Title 42 implementation until you are completely ready to execute and coordinate a comprehensive plan that ensures a secure, orderly, and humane process at the border,",
+      "note": "Joint letter with the other Arizona senator, quoted in a Kelly press release: asks the administration to keep the Title 42 border expulsion authority until a full replacement plan is ready. The release also says the authority should not be used indefinitely.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d705c02e2416840f9490bf6702dba32f38ed7a746216fd7e07c35b6875af22de",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-federal-courts-decision-on-title-42",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "Today’s decision does not change the fact that there is a crisis at the border and there must be a detailed plan that can be implemented before Title 42 is lifted.",
+      "note": "Statement after a federal court ruling on Title 42, issued from the Yuma border; Kelly asks for a detailed plan before Title 42 is lifted. The release notes his bipartisan bill to delay the end by at least 60 days.",
+      "subjects": [
+        "Title 42 border expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1ebdc648765e3c0f0a83b203ce2e156818c68e253f9ecd20eb11b163065cae10",
+          "sha256": "1ebdc648765e3c0f0a83b203ce2e156818c68e253f9ecd20eb11b163065cae10"
+        }
+      }
+    },
+    {
+      "id": "806ffd3021345f8b57f40e90a7debb96c6c474f562fbe946d57b91b14bf1a02d",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=74310",
+      "date": "2023-05-09",
+      "date_precision": "day",
+      "passage": "This is going to be a real challenge for our state and I will keep working closely with the governor, border leaders, and the Biden Administration to get the necessary resources to provide a secure, orderly, and humane border response,",
+      "note": "Statement ahead of the expiration of Title 42; Kelly focuses on resources and coordination for a secure, orderly and humane border response in Arizona.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "border resources"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a50d73c1d6d4a134b85c8611aed238a21aa388da24ac4f8fee21b7fd5236b27c",
+          "sha256": "a50d73c1d6d4a134b85c8611aed238a21aa388da24ac4f8fee21b7fd5236b27c"
+        }
+      }
+    },
+    {
+      "id": "934629d19b8ae2242eeb8c879a111ecc30e61081e2a067eb915e1dc72c937999",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=83794",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "These actions prevent noncitizens from having their fair day in court and raise serious legal and due process concerns.",
+      "note": "Letter Kelly co-led with 20 other senators, quoted in his release: objects to dismissing immigration court cases and placing people in expedited removal, citing due process and the right to a day in court.",
+      "subjects": [
+        "hearing before a judge",
+        "expedited removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c3c0971ee47d0af8574584a1d5c076876c201787c61ee2c0b19f5a70fc1e46cc",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.xml",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "note": "Roll call 182: Kelly voted yea on cloture on the motion to proceed to S. 4361, the border security and fentanyl emergency spending bill; the motion was rejected 43 to 50. The bill carried asylum screening and border authority changes.",
+      "subjects": [
+        "border security bill",
+        "officer screening of asylum claims",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "67d18a75f37effd2070d9201c2273de47da64dfd2097b2b9f4ef95d79f053dde",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00039.xml",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-815-2024",
+      "act": "yea",
+      "note": "Roll call 39: Kelly voted yea on cloture on the motion to proceed to H.R. 815, the vehicle for the Senate national security and border package; rejected 49 to 50.",
+      "subjects": [
+        "border security bill",
+        "officer screening of asylum claims",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.549Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b5b151cfce9d8ebfbccede5a27b0ff7af09a861bee2581fb38676f5edcc5844",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2022/4/manchin-kelly-urge-biden-administration-to-boost-domestic-energy-production-amid-rising-gas-prices",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "We are writing to urge you to develop and implement a new Five-Year Program for oil and gas production in the Gulf of Mexico without delay.",
+      "note": "Joint letter to the President from Kelly and another senator, posted on the Senate energy committee site. It asks for a new offshore lease schedule for the Gulf, says the plan should protect marine life and ensure safe drilling, and asks that permits for existing leases keep being processed on time.",
+      "subjects": [
+        "required offshore lease sales",
+        "faster drilling permits",
+        "Gulf of Mexico leasing",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4567c89f63f84bdb02d83f7a46995c9101f33c7890863a86d0e8a397f6ef9077",
+          "sha256": "4567c89f63f84bdb02d83f7a46995c9101f33c7890863a86d0e8a397f6ef9077"
+        }
+      }
+    },
+    {
+      "id": "edbbcf0a2835961c619176234022245c4fae23b039d933432a79bb9539490d9d",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=70958",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "These five year programs, Madame Secretary, are important because they designate which areas are open to development, and they send a signal to the market, as well, and to investors that the federal government has a framework in place for approving future projects.",
+      "note": "Kelly's hearing remarks to the Interior Secretary about the offshore oil and gas leasing plan; he asked whether the final plan could be sped up. Quoted in his office's release.",
+      "subjects": [
+        "offshore leasing program",
+        "Gulf of Mexico leasing",
+        "faster permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0a1d49053d403a073213e94f3558413125f5ffdd54992de41cb46ea43e318a0c",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=68250",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "I'm one who believes that we currently need an all-of-the-above strategy that includes increased domestic production of crude oil.",
+      "note": "Kelly's remarks at a Senate energy committee hearing, in a question to an oil company executive about raising Gulf production; posted by his office on March 11, 2022.",
+      "subjects": [
+        "more domestic oil production",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c46fb5e5d9e46371432f7d298a4400aa8bfcbbb53e1e1383b34d7f3ce7724174",
+          "sha256": "c46fb5e5d9e46371432f7d298a4400aa8bfcbbb53e1e1383b34d7f3ce7724174"
+        }
+      }
+    },
+    {
+      "id": "2e9db81887e3bdf2f0799b6dace1c074dc082af46497c4aaa42d531708e42e35",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=81488",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "President Trump is trying to pick winners and losers when it comes to energy. The winners are fossil fuel companies and China.",
+      "note": "Senate floor remarks criticizing the President's block on clean energy approvals and funding. About clean energy and utility bills, not about drilling itself; saved because nothing closer was found for this period.",
+      "subjects": [
+        "moving to clean energy",
+        "utility bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b25fdc62c283e775f83d79ffee6878afe3c57d4771b5d64f833f21b3d9ce29df",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=66870",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Despite this unpatriotic attempt to silence the voices of Arizona voters, democracy prevailed.",
+      "note": "Kelly's statement on the first anniversary of January 6, on his Senate site. It refers to the objection to Arizona's electors. His January 6 2021 statement was blocked (403).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50323955c7c5401671aa29c8ff11644e1fc6f642da3cbeff6c7ecdf50e82dc2b",
+          "sha256": "50323955c7c5401671aa29c8ff11644e1fc6f642da3cbeff6c7ecdf50e82dc2b"
+        }
+      }
+    },
+    {
+      "id": "536b4467ae5aaa8ef2788cf1f724e54d514d10a63478ed3c65d16d2aa8b9ecc4",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=84994",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "An insurrection aimed at overturning a free and fair election.",
+      "note": "Kelly's Senate floor speech on the fifth anniversary, on his Senate site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32",
+          "sha256": "3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32"
+        }
+      }
+    },
+    {
+      "id": "48fbc074f3698335b1ab7ced7016cdb5fe232185046409772009496b2adf03f6",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=84994",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "We didn’t know that our colleague Mitt Romney was literally running for his life—a target because he had the courage to speak the truth about the results of the election.",
+      "note": "More of the same source: Kelly's Senate floor speech on the fifth anniversary, on his Senate site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32",
+          "sha256": "3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32"
+        }
+      }
+    },
+    {
+      "id": "5888cd9388b19f960daebef98bf93e513f8f76eb833f2a16ba35766ef519c59a",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=84994",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "An insurrection aimed at overturning a free and fair election. January 6th did not happen spontaneously. It did not happen by accident. It happened because Donald Trump refused to accept that he lost.”",
+      "note": "More of the same source: Kelly's Senate floor speech on the fifth anniversary, on his Senate site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32",
+          "sha256": "3b2d524d3105e70eb3bf210dd2aba8a9c0c7e4165516052b1c98808e26402f32"
+        }
+      }
+    },
+    {
+      "id": "0063f4d564c573d17d7883b00a03ed80ec72bca4392e5a2bbd0084dcbb91fd6c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB1/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b107bc4e22b03250932a762a1c2f04ecd35f2265d8f76a8f6eeda2524ab9a74",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB2747/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2747-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83322219697c3c59c56863bee6bba5ba59ada1e6c9ca50aecf4151692d6821b0",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2026/mar/24/mark-kelly/reregister-vote-elections-SAVE-America-Act",
+      "date": "2026-03-24",
+      "date_precision": "day",
+      "passage": "This bill requires everyone to re-register to vote in person and your driver’s license, REAL ID, or military ID aren’t even good enough",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Against the SAVE America Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/76d96cc615feeae45cee74041fd206b4b5d32ec31daa1aa12a1738ea3523bb29",
+          "sha256": "76d96cc615feeae45cee74041fd206b4b5d32ec31daa1aa12a1738ea3523bb29"
+        }
+      }
+    },
+    {
+      "id": "c10ca97aaebe173f832346f0b97efb78503c5d53ee1d5996f823b5e18bb053fd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1370",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1370-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-09",
+      "note": "co sponsor of US-S-1370-2025 (cosponsor 2025-04-09): S 1370 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1370-2025.introduced.txt",
+          "sha256": "5aa339a7cba6f5268c74cdad83794433d3138301352f49a4a7d55d418fe1c21b"
+        }
+      }
+    },
+    {
+      "id": "8a69cb5369735969959f9a31f1c848ebb971575d2105103b529a395d5768136b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2926",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2926-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-26",
+      "note": "co sponsor of US-S-2926-2023 (cosponsor 2023-09-26): S 2926 (118th Congress): Stop Arming Cartels Act of 2023.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-2926-2023.introduced.txt",
+          "sha256": "db50f0f9a1dad49110b242a76d93c46b6fbd27850982e65917d823a554782a7d"
+        }
+      }
+    },
+    {
+      "id": "4c2eef78b97454354e24ac75fe4556fad33147ada88a1e16916a25e9026fcd3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-19",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2025-11-19): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
+    },
+    {
+      "id": "840cee03ffeb74ae1229fd3ecf264ace6c87bd45d180b44d0c92313e03e04221",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3369",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-3369-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-30",
+      "note": "co sponsor of US-S-3369-2023 (cosponsor 2023-11-30): S 3369 (118th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-3369-2023.introduced.txt",
+          "sha256": "4172769dd144b84715b5b7813eab179ecc45ede0a51f9279b651153a5aae2d2c"
+        }
+      }
+    },
+    {
+      "id": "6f490ed5f39c55013f0fd25febb34c13b9964da0c6c62760f551e4f2186c9548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3458",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3458-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-11",
+      "note": "co sponsor of US-S-3458-2025 (cosponsor 2025-12-11): S 3458 (119th Congress): Background Check Completion Act of 2025.",
+      "subjects": [
+        "no dealer sale until the background check is complete"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3458-2025.introduced.txt",
+          "sha256": "d6a27017e63e90a93a1162e63492f2180d72d1aaf0090c7bad53910a84df4f05"
+        }
+      }
+    },
+    {
+      "id": "b4fefc9e9ebc97045f8e291415ff65dd8fce471ffa82c8e22cc50ec690f47c8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/367",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-367-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-03",
+      "note": "co sponsor of US-S-367-2025 (cosponsor 2025-02-03): S 367 (119th Congress): Stop Arming Cartels Act of 2025.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-367-2025.introduced.txt",
+          "sha256": "7888adfab2ffc155b3f7bf8383b34ec62a1ca47cab7a2ded2097a92d654d0b31"
+        }
+      }
+    },
+    {
+      "id": "42a2ecd6ab9e2863d9560a3b524d1b24a91dc8358fefe9ba74c447cc21ca2422",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-02-28: yea (tally 46–48); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c750baa491effc949ba5ad39105b18327c0287d3e92b32dc6e0ffd62dff55323",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4132/all-info",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-4132-2021",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure, 2022-05-11: yea (tally 49–51); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-4132-2021/US-S-4132-2021.pcs.txt",
+          "sha256": "5cb9b3b68945406d689580cca7f88cb2736bbd69898d52e703e49642e3f63d39"
+        }
+      }
+    },
+    {
+      "id": "82410da6ccad55bc66e652c1ef471b412eaaf7089689608cf692b56f6d2f40ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: yea (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd697522eb0a8e0e8169687741d96481530f835e61384fd190f0739543831127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: nay (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55424f739617f08ee95a1e6144906590eb0f80e454ddc2dd1ced73439db2084d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1975/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1975-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-1975-2021 (LegiScan sponsor list): Women’s Health Protection Act of 2021.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-1975-2021/US-S-1975-2021.introduced.txt",
+          "sha256": "4f55a66de0eff2de5643e34f7e485193ebd9d84e738f175a2bdcd88fe08a122e"
+        }
+      }
+    },
+    {
+      "id": "436828108ace1c3328633b3cddc1c5fa34dc43d0567e41d5891de1490b9a5769",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2150/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2150-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2150-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2150-2025/US-S-2150-2025.introduced.txt",
+          "sha256": "defe3c00af8a5faa02772e93f9ea6f0f72ca957930586a0210bc91fb50265120"
+        }
+      }
+    },
+    {
+      "id": "6ca167592776ba15500989e9f3f0ce1689c101deb20e5c9d4d14a0fd361384c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/701/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-701-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-701-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-701-2023/US-S-701-2023.pcs.txt",
+          "sha256": "82bebedc2576441357e06713c4b827e0a4cf6fd5e1edbc8061915ce958694f93"
+        }
+      }
+    },
+    {
+      "id": "3eeafb5d2907a5536902dec92beb215454aa8706dfabf93b64d028dc0fa19784",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-4554-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-4554-2023 (LegiScan sponsor list): Reproductive Freedom for Women Act.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c819167ac6c6d7bfdd38ba46a78e73d484ab52afed648a2c60ce21599289937",
+      "kind": "record",
+      "url": "https://www.energy.senate.gov/2022/4/manchin-kelly-urge-biden-administration-to-boost-domestic-energy-production-amid-rising-gas-prices",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "We are writing to urge you to develop and implement a new Five-Year Program for oil and gas production in the Gulf of Mexico without delay.",
+      "act": "signed",
+      "motion": "Letter to the President asking for a new offshore leasing program in the Gulf of Mexico",
+      "note": "Signed as senator, with one other senator.",
+      "subjects": [
+        "new Gulf of Mexico leasing program",
+        "faster offshore permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 30 (head)",
+        "fetched_at": "2026-12-27T06:54:37Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4567c89f63f84bdb02d83f7a46995c9101f33c7890863a86d0e8a397f6ef9077",
+          "sha256": "4567c89f63f84bdb02d83f7a46995c9101f33c7890863a86d0e8a397f6ef9077"
+        }
+      }
     }
   ],
   "searches": [
@@ -221,6 +1729,142 @@
       "found": 3,
       "at": "2026-12-03T00:46:34.507Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter first asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal ways or appointments",
+        "general support for the right to asylum",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person (extraction script run with the name)",
+        "search 1 `\"Mark Kelly\" asylum`: mostly pages on other people or on his comments about the late-2025 asylum pause; no own-words page on asylum terms; led to the later TV interview coverage (not saved: the interview itself was not opened)",
+        "search 2 `\"Mark Kelly\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"`: nothing linking him to that policy; results were hearings and policy explainers",
+        "search 3 `\"Mark Kelly\" \"Title 42\" border`: many pages on his official site and news; opened and saved the 2022 letter, the May 2022 statement and the May 2023 statement",
+        "search 4 `\"Mark Kelly\" border bill asylum 2024`: official statements and floor speeches on the 2024 bipartisan border package and a PBS interview on the June 2024 asylum order; opened and saved",
+        "search 5 `\"Mark Kelly\" immigration issues border`: official press releases, news and an ontheissues lead; opened the Dec 2022 floor remarks and the Jan 2025 letter (nothing on asylum terms); the ontheissues page was a lead only and not opened",
+        "search 6 `site:kelly.senate.gov asylum border`: the site operator was not honored, so only congressional record and other sites came back; I covered his site through searches 3-5 and by opening its press releases directly",
+        "official site https://www.kelly.senate.gov/ press releases opened (Feb 2024, May 2024, Mar 2022, May 2022, May 2023, Dec 2022, Jan 2025, Jul 2025); issues page https://www.kelly.senate.gov/issues/immigration-and-border-security/ returned 404",
+        "Senate roll call pages on senate.gov read for the two 2024 border-package votes",
+        "blocked: https://www.congress.gov/member/mark-kelly/K000377 (bot check, 403); sponsorships on file already cover three bills",
+        "blocked: https://ballotpedia.org/Mark_Kelly (empty response)",
+        "not reviewed: the late-2025 TV interview on the asylum pause (video), only seen as search-result summaries"
+      ],
+      "found": 14,
+      "at": "2026-12-22T23:30:19.549Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more offshore drilling lease sales",
+        "faster permits",
+        "all-of-the-above energy",
+        "clean energy",
+        "oil and gas production for lower gas prices"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 (oil gas drilling): returned Senate office releases from 2022 on domestic oil and gas production and a Gulf of Mexico letter, plus opponent-framed articles; opened the office pages and the committee release",
+        "search 2 (offshore drilling or public lands leasing): returned general offshore and onshore leasing coverage, nothing naming him",
+        "search 3 (fracking or coal mining): mostly a different Kelly; one news piece on him mentions mining on sacred sites only; nothing on fracking or coal",
+        "search 4 (energy issues): returned his office releases on utility bills, hydropower, nuclear and clean energy funding; opened two",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing from him; other lawmakers' statements only",
+        "search 6 (official site only): two 2022 releases on domestic production and Gulf leasing, both opened",
+        "his official Senate site (https://www.kelly.senate.gov): read four releases; one more (?p=68578) blocked, got the same letter from the Senate energy committee site",
+        "blocked: https://ballotpedia.org/Mark_Kelly",
+        "blocked: https://www.congress.gov/member/mark-kelly/K000377 (record entries taken from the list already on file)",
+        "not reviewed: ontheissues.org, votesmart and e&e news pages (leads only; did not fetch)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:41:20.796Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Kelly senator January 6 2021 certify electoral votes statement",
+        "blocked: https://kelly.senate.gov/?p=63217 (403)",
+        "opened: https://www.kelly.senate.gov/?p=84994",
+        "opened: https://www.kelly.senate.gov/?p=66870",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS18-2.htm (first 100000 characters; no Kelly text seen)",
+        "not run: separate 2020 election Biden won search and interview/debate search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Kelly senator January 6 2021 certify electoral votes statement",
+        "blocked: https://kelly.senate.gov/?p=63217 (403)",
+        "opened: https://www.kelly.senate.gov/?p=84994",
+        "opened: https://www.kelly.senate.gov/?p=66870",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS18-2.htm (first 100000 characters; no Kelly text seen)",
+        "not run: separate 2020 election Biden won search and interview/debate search"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.062Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Mark Kelly senator \"voter ID\" OR \"photo ID\"",
+        "search: Mark Kelly senator \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Mark Kelly senator voter ID would support instead sworn statement utility bill interview",
+        "https://www.politifact.com/factchecks/2026/mar/24/mark-kelly/reregister-vote-elections-SAVE-America-Act",
+        "https://www.aol.com/articles/mark-kelly-warns-save-america-130105210.html",
+        "https://www.aol.com/finance/mark-kelly-slams-save-america-143105750.html",
+        "https://justthenews.com/nation/states/center-square/kelly-warns-prop-144-would-disenfranchise-arizonan-voters",
+        "https://ktar.com/arizona-politics-news/mark-kelly-donald-trump-housing",
+        "https://www.foxnews.com/politics/border-senator-former-harris-vp-short-lister-claims-no-evidence-illegal-immigrants-vote",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.kelly.senate.gov/newsroom/press-releases/senator-kelly-statement-on-voting-rights-and-senate-rules"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Kelly\" Arizona U.S. Senate school library books book ban: finished",
+        "7 pages listed, 6 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -126,6 +126,892 @@
         "fetched_at": "2026-12-03T00:47:12.629Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7158014324fc5ee4f60e58c2ab55a0fde9cb0407c051b6d5822a05e7ef2e2220",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-declares-gop-open-borders",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Now I’m here in the Senate demanding a secure border and they won’t take yes for an answer.",
+      "note": "Statement in his name on the bipartisan border security supplemental, a package that included asylum changes; he backs it and says he wants a secure border. The statement does not describe the asylum provisions.",
+      "subjects": [
+        "bipartisan border bill",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9dfa299a245da7c85d8b6c7e086e0c99fcef021a414634a83152a5ff16400946",
+          "sha256": "9dfa299a245da7c85d8b6c7e086e0c99fcef021a414634a83152a5ff16400946"
+        }
+      }
+    },
+    {
+      "id": "421f66907285159c2e7e098440c623d90f8b29f24477fe3b578219c9b1911ca3",
+      "kind": "own-words",
+      "url": "https://fetterman.senate.gov/press-releases/fetterman-statement-on-immigration-bill-vote",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "I voted yes on this bill once again because I know we must secure our border, and this bill would help do that.",
+      "note": "Official release after the Senate failed to pass the bipartisan border security bill; he says he voted yes. Same release says he rejects a choice between strong borders and a system that treats people with dignity.",
+      "subjects": [
+        "bipartisan border bill",
+        "general border security",
+        "general support for humane system"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cfdcbcf4224301eed9cd90c17e66e4bf829cd4e32b552fc2d6bbbdfe7850092e",
+          "sha256": "cfdcbcf4224301eed9cd90c17e66e4bf829cd4e32b552fc2d6bbbdfe7850092e"
+        }
+      }
+    },
+    {
+      "id": "53527424248b0cc7f97265fd20c5f995bbd1a007849f59a085a57f14711d55dc",
+      "kind": "record",
+      "url": "https://fetterman.senate.gov/press-releases/fetterman-statement-on-immigration-bill-vote",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "May 2024 Senate vote on the bipartisan border security bill (failed); his office states he voted in favor",
+      "note": "His office says he voted in favor of the bipartisan border security bill when the Senate failed to pass it. Bill number not given on the page.",
+      "subjects": [
+        "bipartisan border bill",
+        "asylum standards changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c0f8c92d5487a4ba8b6310fa143cc1c4bbf34384a62a1f5f63e2aa03e37e438",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/john-fetterman-laken-riley-bill-immigration-20250107.html",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "ICE reported tens of thousands of migrants with criminal records — homicide or sexual assault,” Fetterman posted on X Tuesday. “425,000 have criminal records in total and should be deported. I support a secure border. I support a legal path for Dreamers. I support the Laken Riley Act.",
+      "note": "Post on X quoted by the Philadelphia Inquirer when he cosponsored the Laken Riley Act. Speaks of deporting migrants with criminal records, a secure border and a legal path for Dreamers; not about asylum terms directly.",
+      "subjects": [
+        "general border security",
+        "detention of migrants accused of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "fbcd50df80b4945cbefcf83594da9e5dbd3e76ece1ab1d533fc796ff1dfb5980",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-372-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-28",
+      "note": "co sponsor of US-SRES-372-2023 (cosponsor 2023-09-28): SRES 372 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-372-2023.is.htm",
+          "sha256": "23365b751d18a09e87c736fc0c188a1f378e63eb72fcfe3e19c16ec0dd57f694"
+        }
+      }
+    },
+    {
+      "id": "747d867dd02c18971ed9164849fc97eea45dad4cad5fc30a72794a71fff1e1a9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-443-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-08",
+      "note": "co sponsor of US-SRES-443-2025 (cosponsor 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
+          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
+        }
+      }
+    },
+    {
+      "id": "02795fe3ab87bb6db4ee85e82d5714e850b1d3c384f3b1f8adb478847eee1017",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/857",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-857-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-25",
+      "note": "co sponsor of US-SRES-857-2024 (cosponsor 2024-09-25): SRES 857 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-857-2023.is.htm",
+          "sha256": "bb1ae6f6416f32a7b72598a472f93baea3b701fc7c0ebb082c15ea43bd50a0ab"
+        }
+      }
+    },
+    {
+      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-29",
+      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
+      "id": "4a58b94575eab704edc94d9fb37ae0f8b77bf408d127eae615bfe60846f9efec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4723",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4723-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-11",
+      "note": "co sponsor of US-S-4723-2024 (cosponsor 2024-07-11): S 4723 (118th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border",
+        "related training and reports"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s4723is.xml",
+          "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
+        }
+      }
+    },
+    {
+      "id": "19536f1c6107ca8ff08efb70841020d1d7827697f05b94b89c0afe1d69a47f56",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "LNG has played a critical role in promoting America’s energy independence and global leadership. That kind of energy dominance starts in Pennsylvania.",
+      "note": "Statement in a senator's release on a bill with another senator to protect liquefied natural gas production and exports. Release closes by saying he keeps pushing all-of-the-above energy policies.",
+      "subjects": [
+        "LNG export terminals",
+        "all-of-the-above energy",
+        "more natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e440b0c05a8595ecbf739430e3a247846fe4837e4598f0d2c5b54ac6a9db2ea0",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "Senator Fetterman continues to push for all-of-the-above energy policies that put Pennsylvania at the forefront, protects the jobs of those who keep our country running, and secures the U.S. energy supply.",
+      "note": "Closing line of his office's release, issued in his name, describing his energy approach as all-of-the-above.",
+      "subjects": [
+        "all-of-the-above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aad3f897244f35b79612254971501ccc211fc582d1f2d9d5557936f55b5cb8be",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-presses-witnesses-on-decarbonizing-steel-in-epw-hearing",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "I would very much like to decarbonize steel, but these are the kind of industries that have a truth that you can’t really make it without having carbon, unless there is some kind of super kind of paradigm shift.",
+      "note": "Said at a Senate committee hearing on industrial decarbonization; about steel and union jobs, not drilling directly.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8fe66063a3f217dbeb16a6ac13ac3d60f936a280a9b837c0c691ec7dcf19293",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-demands-answers-for-victims-of-sunoco-pipeline-leak-in-bucks-county",
+      "date": "2025-07-17",
+      "date_precision": "day",
+      "passage": "It honestly smells like straight-up fuel, I wouldn’t want to put a flame around it. I want to work together to find a solution,",
+      "note": "Said at a Senate committee hearing about a jet fuel pipeline leak that contaminated well water in Bucks County; about pipeline safety and spills, not drilling.",
+      "subjects": [
+        "pipelines and spills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b420f14cca203d5d6145f8b0c0152916b4fa23d6bceb6983acca5136225ca034",
+      "kind": "record",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "LNG Export Security Act, introduced with another senator",
+      "note": "Bill amends the Natural Gas Act so that the public-interest test for LNG exports weighs domestic gas supply, domestic economic interests and national security, to stop vague language being used to limit LNG production and exports.",
+      "subjects": [
+        "LNG export terminals",
+        "more natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88dfb228ff2d3299cba56048e23ae2f2ba1e9056bba34fc0f13c4b84683136bc",
+      "kind": "own-words",
+      "url": "https://route-fifty.com/management/2021/01/we-cant-have-different-facts-why-pennsylvania-lt-gov-john-fetterman-still-believes-universal-truths/171649",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "“What has never been in dispute was that this was a free, secure election.",
+      "note": "Route Fifty interview piece, Jan. 26, 2021, as Pennsylvania lieutenant governor. Same piece has him saying of Trump lawyers: 'math doesn’t care about his feelings' (Nov. 11, 2020, CNN).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b88339950cfca62943b4db3461117eca701334f46af0fdc2a233fba400d1b434",
+          "sha256": "b88339950cfca62943b4db3461117eca701334f46af0fdc2a233fba400d1b434"
+        }
+      }
+    },
+    {
+      "id": "90df4093739aaff184fce3be2ec628ade7cc74f5557192970fe5cf2f23d7c1df",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/homenews/campaign/4968259-fetterman-mocks-trump-election-validity-claims/amp",
+      "date": "2024-11-03",
+      "date_precision": "day",
+      "passage": "“It’s the same thing that he tried in 2020 and, you know, we had … absolutely a secure election,” Fetterman said in his Sunday CNN appearance.",
+      "note": "The Hill report of Fetterman on CNN's State of the Union, Nov. 3, 2024, on the 2020 election. Fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ac52496e64efc7cb8410167cb5bfdfcb053d1908adf2f98868a12465df5e1200",
+          "sha256": "ac52496e64efc7cb8410167cb5bfdfcb053d1908adf2f98868a12465df5e1200"
+        }
+      }
+    },
+    {
+      "id": "c733bc4019cd3bce66f63903fca42cf9dc764bbb3310a547dd71d1f61f78847a",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=4654765",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "absolutely secure, fair, and accurate.”",
+      "note": "Washington Examiner report (page date as shown to me; not confirmed) of his remarks on CNN about 2020 and noncitizen voting claims. Fragment only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a73852cd4689a9982319fb57aa4c5188e766fc46638209cf216bdba53e1a8faf",
+          "sha256": "a73852cd4689a9982319fb57aa4c5188e766fc46638209cf216bdba53e1a8faf"
+        }
+      }
+    },
+    {
+      "id": "b2f8b6b752c5322829285ef2e70c854e085ea24cd23b56d2a769bf3a769282e6",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-statement-on-voting-against-debate-on-the-save-america-act/",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "passage": "Senator Fetterman fully supports photo identification to vote",
+      "note": "Backed requiring photo ID to vote in a March 17, 2026 statement on a federal elections bill. The statement from the senator's office says: \"Senator Fetterman fully supports photo identification to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b6ad458b4322a01d42a331b84d9eb66663ed2cce174121e576afd244a4560e8",
+          "sha256": "0b6ad458b4322a01d42a331b84d9eb66663ed2cce174121e576afd244a4560e8"
+        }
+      }
+    },
+    {
+      "id": "c10ca97aaebe173f832346f0b97efb78503c5d53ee1d5996f823b5e18bb053fd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1370",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1370-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-09",
+      "note": "co sponsor of US-S-1370-2025 (cosponsor 2025-04-09): S 1370 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1370-2025.introduced.txt",
+          "sha256": "5aa339a7cba6f5268c74cdad83794433d3138301352f49a4a7d55d418fe1c21b"
+        }
+      }
+    },
+    {
+      "id": "492a3b370531f13616ad6e56e6417a837eb7f49ef712e2ea6a7de3efc64f227f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1531-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-S-1531-2025 (cosponsor 2025-04-30): S 1531 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1531-2025.introduced.txt",
+          "sha256": "acd0691574e0714e2671dee298657bce6961ba4ce893ea28cc222bc56052f3ee"
+        }
+      }
+    },
+    {
+      "id": "0023f8133f91001995f15eea1c561f833aedbd5da7e0b11f7c0557a623bbd396",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/25",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-25-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-23",
+      "note": "co sponsor of US-S-25-2023 (cosponsor 2023-01-23): S 25 (118th Congress): Assault Weapons Ban of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-25-2023.introduced.txt",
+          "sha256": "5049fceb054a19d256685cd55b93df5ad35b3f03b393947521f85661ec33e279"
+        }
+      }
+    },
+    {
+      "id": "d25a06654e8f532e357ef9ab232e0337a04575cac437ff68e919272fa21e8c2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2652",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2652-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-27",
+      "note": "co sponsor of US-S-2652-2023 (cosponsor 2023-07-27): S 2652 (118th Congress): Ghost Guns and Untraceable Firearms Act of 2023.",
+      "subjects": [
+        "ban on guns without serial numbers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-2652-2023.introduced.txt",
+          "sha256": "0aa6a516d27dcc53c227bd7fb7813bad12c6a205ac61b01c9da5be71b397aac7"
+        }
+      }
+    },
+    {
+      "id": "b6dcc0bb2e3d8e225cf73ca52d8bd140d72dbeff003fbf7b8853b0d3375ccbd5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2776",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2776-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-13",
+      "note": "co sponsor of US-S-2776-2023 (cosponsor 2023-09-13): S 2776 (118th Congress): Disarm Hate Act.",
+      "subjects": [
+        "gun bar for people convicted of misdemeanor hate crimes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-2776-2023.introduced.txt",
+          "sha256": "1a3a2802572a7845db07f32cd9c3f40b7e42c1a0509accd90dfb5f27a54e6ec0"
+        }
+      }
+    },
+    {
+      "id": "4c2eef78b97454354e24ac75fe4556fad33147ada88a1e16916a25e9026fcd3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-19",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2025-11-19): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
+    },
+    {
+      "id": "27e279d0de775149cf4f200a4d5d5054e6ef3ab5f70c9702965018c3a2136217",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3303",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-3303-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-14",
+      "note": "co sponsor of US-S-3303-2023 (cosponsor 2023-11-14): S 3303 (118th Congress): Lori Jackson-Nicolette Elias Domestic Violence Survivor Protection Act.",
+      "subjects": [
+        "gun bar for more people under domestic violence orders or convicted of stalking"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3303-2023.introduced.txt",
+          "sha256": "f0482a0aebece5bc4799a646ecae6b6d35dcfc6b951cf81dcb98e938a5041a9b"
+        }
+      }
+    },
+    {
+      "id": "1a673407e79948b33b12734d412a977e7259b2333606bc39ba7949940780f8fb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3369",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-3369-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-17",
+      "note": "co sponsor of US-S-3369-2023 (cosponsor 2024-06-17): S 3369 (118th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-3369-2023.introduced.txt",
+          "sha256": "4172769dd144b84715b5b7813eab179ecc45ede0a51f9279b651153a5aae2d2c"
+        }
+      }
+    },
+    {
+      "id": "91444ece0dab7dcc1147ce9dd3d47d467ad7940e167bda3e4ec8a38aca993e9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5201",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5201-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-30",
+      "note": "co sponsor of US-S-5201-2026 (cosponsor 2026-07-30): S 5201 (119th Congress): Lori Jackson-Nicolette Elias Domestic Violence Survivor Protection Act.",
+      "subjects": [
+        "gun bar for more people with domestic violence or stalking cases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-5201-2026.introduced.txt",
+          "sha256": "b87c84501934ea8ae38a1f944325e39c597d2e2d0d3ede025b4c608a0e8a6200"
+        }
+      }
+    },
+    {
+      "id": "82410da6ccad55bc66e652c1ef471b412eaaf7089689608cf692b56f6d2f40ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4554/all-info",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-4554-2023",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 4554 RC# 211",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 4554 RC# 211, 2024-07-10: yea (tally 49–44); census gate: procedural.",
+      "subjects": [
+        "non-binding statement supporting abortion rights"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd697522eb0a8e0e8169687741d96481530f835e61384fd190f0739543831127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "nay",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: nay (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "436828108ace1c3328633b3cddc1c5fa34dc43d0567e41d5891de1490b9a5769",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2150/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2150-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-2150-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-2150-2025/US-S-2150-2025.introduced.txt",
+          "sha256": "defe3c00af8a5faa02772e93f9ea6f0f72ca957930586a0210bc91fb50265120"
+        }
+      }
+    },
+    {
+      "id": "6ca167592776ba15500989e9f3f0ce1689c101deb20e5c9d4d14a0fd361384c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/701/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-701-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-701-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-701-2023/US-S-701-2023.pcs.txt",
+          "sha256": "82bebedc2576441357e06713c4b827e0a4cf6fd5e1edbc8061915ce958694f93"
+        }
+      }
     }
   ],
   "searches": [
@@ -152,6 +1038,154 @@
       "found": 2,
       "at": "2026-12-03T00:47:12.629Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bill tightening standards",
+        "waiting in Mexico",
+        "Title 42 pause on claims",
+        "asylum detention",
+        "border security general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"John Fetterman\" asylum': only hospital stories, nothing on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only background pages and a committee hearing listing; no statement by him on the policy",
+        "search 3 Title 42 border: 2022 campaign-era news reporting he wanted Title 42 kept until a full plan existed (reporter paraphrase only, no direct quote fetched); plus his own Feb 2024 release",
+        "search 4 border bill asylum 2024: his two official statements on the bipartisan border bill and Laken Riley Act cosponsor stories",
+        "search 5 immigration issues border: mostly news outlets quoting him on border security in general; no asylum-specific passage",
+        "search 6 official site asylum border: returned his Senate site's two border-bill statements; no dedicated asylum page found",
+        "his official Senate site (two releases read)",
+        "news story from the Philadelphia paper on the Laken Riley Act cosponsorship (read)",
+        "not reviewed: https://www.congress.gov/bill/118th-congress/senate-bill/4361 (blocked by a bot check)",
+        "Ballotpedia not fetched (allowance used on primary sources)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:21:02.946Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "LNG exports",
+        "all-of-the-above energy",
+        "natural gas production",
+        "pipelines and spills",
+        "moving to clean energy",
+        "fossil fuel jobs"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: mostly 2021-2022 campaign coverage of fracking; no senate-era statement on drilling itself",
+        "search 2 offshore drilling or public lands leasing: nothing in his own words; a public lands scorecard and coverage of the Alaska reserve vote (already on file)",
+        "search 3 fracking or coal mining: 2016-2022 news on his fracking position; nothing on coal mining",
+        "search 4 energy issues: ontheissues leads, news coverage, and his official site releases on LNG and steel",
+        "search 5 drilling permits, lease sale or Arctic refuge: no statement by him; only other lawmakers' statements and the vote already on file",
+        "search 6 official site: found releases on the LNG Export Security Act, a petroleum reserve bill, and a pipeline leak hearing",
+        "his official Senate site (read 4 releases)",
+        "blocked: https://www.eenews.net/articles/senate-passes-resolution-against-biden-alaska-drilling-limits",
+        "congress.gov, Ballotpedia and campaign site: not reviewed, allowance used on his own releases",
+        "2022 news stories on fracking: fetched, no direct quote of him found on the page text"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:04:22.529Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Fetterman \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://route-fifty.com/management/2021/01/we-cant-have-different-facts-why-pennsylvania-lt-gov-john-fetterman-still-believes-universal-truths/171649",
+        "opened: https://digital-release.thehill.com/homenews/campaign/4968259-fetterman-mocks-trump-election-validity-claims/amp",
+        "opened: https://www.washingtonexaminer.com/?p=4654765"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"John Fetterman\" \"voter ID\" OR \"photo ID\"",
+        "search: \"John Fetterman\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"John Fetterman\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.fetterman.senate.gov/fetterman-statement-on-voting-against-debate-on-the-save-america-act/",
+        "https://www.foxbusiness.com/media/fetterman-details-why-he-cant-support-save-act-in-its-current-state-says-voter-id-not-unreasonable",
+        "https://www.foxnews.com/politics/fetterman-slams-democrats-jim-crow-2-0-voter-id-rhetoric-party-unity-fractures",
+        "https://www.realclearpolitics.com/legislation/video/sen-john-fetterman-voter-id-is-not-radical-absolutely-not-jim-crow-2026-02-08",
+        "https://www.aol.com/articles/pennsylvania-sen-fetterman-breaks-party-190227837.html",
+        "https://www.foxnews.com/politics/fetterman-opposes-voter-id-laws-because-people-color-less-likely-have-id",
+        "https://cbsnews.com/amp/pittsburgh/news/fetterman-voter-id-criticism",
+        "https://www.mychesco.com/a/news/government/fetterman-breaks-with-party-on-voter-id-debate/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"John Fetterman\" Pennsylvania U.S. Senate official campaign website issues priorities",
+        "search: \"John Fetterman\" Pennsylvania U.S. Senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"John Fetterman\" Pennsylvania U.S. Senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.fetterman.senate.gov/.",
+        "https://fetterman.senate.gov/press-releases",
+        "https://www.fetterman.senate.gov/senator-fetterman-proudly-takes-on-new-senate-committee-assignments-to-serve-pennsylvanians-in-the-119th-congress",
+        "https://www.fetterman.senate.gov/wp-content/uploads/2024/10/September-2024-Fetterletter.pdf",
+        "https://www.fetterman.senate.gov/?p=12",
+        "https://www.fetterman.senate.gov/wp-content/uploads/2023/01/JKF-Official-Bio.pdf",
+        "https://www.fetterman.senate.gov/?p=1085",
+        "https://www.post-gazette.com/news/politics-nation/2026/03/18/fetterman-congress-trump-elections-voting/stories/202603180091",
+        "https://www.fetterman.senate.gov/?p=3808",
+        "https://www.fetterman.senate.gov/fetterman-statement-on-voting-against-debate-on-the-save-america-act/",
+        "https://www.foxbusiness.com/media/fetterman-details-why-he-cant-support-save-act-in-its-current-state-says-voter-id-not-unreasonable",
+        "https://www.cbsnews.com/pittsburgh/news/fetterman-voter-id-criticism",
+        "https://www.mychesco.com/?p=659586",
+        "https://www.aol.com/news/john-fetterman-says-never-vote-141730028.html",
+        "https://www.foxnews.com/politics/pennsylvania-lt-gov-voter-id-requirements-insidious.print",
+        "https://www.realclearpolitics.com/legislation/video/sen-john-fetterman-voter-id-is-not-radical-absolutely-not-jim-crow-2026-02-08",
+        "https://www.foxnews.com/politics/fetterman-slams-democrats-jim-crow-2-0-voter-id-rhetoric-party-unity-fractures",
+        "https://www.aol.com/articles/pennsylvania-sen-fetterman-breaks-party-190227837.html",
+        "https://www.aol.com/news/fetterman-says-won-t-vote-121433450.html",
+        "https://www.mychesco.com/a/news/government/fetterman-breaks-with-party-on-voter-id-debate/",
+        "https://www.fetterman.senate.gov/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Fetterman\" Pennsylvania U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

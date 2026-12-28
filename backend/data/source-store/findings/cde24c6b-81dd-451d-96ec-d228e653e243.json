@@ -1,6 +1,32 @@
 {
   "politician_id": "cde24c6b-81dd-451d-96ec-d228e653e243",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ecccfb9f8533c045784656f4b8556747e687de6f02787886dfa57f01219f4d43",
+      "kind": "own-words",
+      "url": "https://electdavidberg.com/the-issues/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "I think we need to revisit the topic to ensure that those who are creating the increased costs are also responsible for paying them.",
+      "note": "Campaign issues-page post on data centers' power and water use. He cites a bill from the last session requiring new high-power facilities to use new renewable or nonemitting electricity (80 percent by 2030, 100 percent by 2045) and says the topic should be revisited. Nothing on drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "data center power demand"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:15.238Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d68923375067f2f85e56c9261d1e3311c7a75832e566c2f24c4ef78c768ea895",
+          "sha256": "d68923375067f2f85e56c9261d1e3311c7a75832e566c2f24c4ef78c768ea895"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -29,6 +55,165 @@
       "found": 0,
       "at": "2026-11-13T20:38:58.740Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "moving to clean energy",
+        "power demand of data centers"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were state oil and gas rules and unrelated people",
+        "search 2 (offshore drilling / oil and gas leasing, Washington): nothing on the subject; results were federal leasing plan coverage with no mention of him",
+        "search 3 (fracking OR coal mining): nothing on the subject; results were other people",
+        "search 4 (energy issues): found his candidate pages for the 2026 House District 25 Position 1 race; no drilling or mining content",
+        "search 5 (fossil fuels / natural gas / coal mine statement, Washington): nothing on the subject",
+        "search 6 (his own site, drilling oil gas energy): search returned no pages from the site; fetched the campaign site home, About and Issues pages directly, only the data-center power post touches energy",
+        "campaign site: https://electdavidberg.com/the-issues/ read; one post on data-center power and water, nothing on drilling or mining",
+        "campaign site about page: https://electdavidberg.com/about-david/ read; nothing on the subject",
+        "https://ivoterguide.com/candidate/93067/race/34979/election/1502: he did not answer the climate or energy questionnaire items",
+        "https://arcwa.org/wp-content/uploads/2026/07/David_Berg.docx: disability-advocacy survey; nothing on the subject",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-25-house-position-1/ (403)",
+        "status check: on the 2026 general ballot for House District 25 Position 1; county vote reports show him leading in the November 3 general (not certified when checked)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: only a 2025 school board page surfaced; not a source on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:57:15.238Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 6 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Berg\" Washington state representative campaign website issues abortion life reproductive rights; \"David Berg\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"David Berg\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 2 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 7 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David Berg\" Washington house of representatives official campaign website issues priorities",
+        "search: \"David Berg\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David Berg\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ElectDavidBerg.com",
+        "https://arcwa.org/wp-content/uploads/2026/07/David_Berg.docx",
+        "https://washingtonstatestandard.com/voter-guides/contests/legislative-district-25-house-position-1/",
+        "https://www.ballotready.org/people/david-berg-ac6b38ff-c909-4710-a2fa-4d84054333fa",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_25/55621/721",
+        "https://www.electdavidberg.com/",
+        "https://electdavidberg.com/about-david/",
+        "https://electdavidberg.com/the-issues/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (David Berg Washington state representative campaign website issues abortion; David Berg Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative David Berg of Washington said about abortion?); 12 pages listed or crawled, 7 opened, 3 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.192Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Berg\" Washington state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

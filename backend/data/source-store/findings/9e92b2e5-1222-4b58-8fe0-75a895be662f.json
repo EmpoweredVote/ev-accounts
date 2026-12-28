@@ -1,0 +1,212 @@
+{
+  "politician_id": "9e92b2e5-1222-4b58-8fe0-75a895be662f",
+  "findings": [
+    {
+      "id": "356ad51b88ae84e49967311b8806ff659cd01b6efc8dfbde05a088736215afd9",
+      "kind": "own-words",
+      "url": "https://donforohio.com/values",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reject the culture wars. Secure the border. Respect immigrants. Lower costs, raise wages, and build a better future together.",
+      "note": "Campaign site values page, one line on the border and immigrants.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e3aadad68b9bc10d7b0eae73947c8d9190a1aa7aa6aa5efebdc8d354f7ed070a",
+          "sha256": "e3aadad68b9bc10d7b0eae73947c8d9190a1aa7aa6aa5efebdc8d354f7ed070a"
+        }
+      }
+    },
+    {
+      "id": "7d6a2a7937e792cd9813bc538620da68646acbc217c159e2dcc2cab39f96592a",
+      "kind": "own-words",
+      "url": "https://www.wosu.org/politics-government/2026-10-05/do-something-democrat-don-leonard-hopes-to-flip-the-script-in-ohios-15th-congressional-district",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "So I am a proud endorsee of the Planned Parenthood Action Fund, which is their political arm and their PAC. I stand for women's reproductive rights and I am happy to take money from an organization that collects donations from individuals to help them provide a future for people like my daughter that will give them the bodily autonomy that they so deserve under this nation of freedom.",
+      "note": "Said in a radio interview as a candidate for the U.S. House in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f817757fdff3dde37a2e9238657fbbfef73238279525b4671d6ccece1e502be3",
+          "sha256": "f817757fdff3dde37a2e9238657fbbfef73238279525b4671d6ccece1e502be3"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Don Leonard\" Ohio Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 9 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Don Leonard\" Ohio Congress campaign website issues abortion life reproductive rights; \"Don Leonard\" Ohio Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Don Leonard\" Ohio Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 13 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Don Leonard\" Ohio Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Don Leonard\" Ohio Congress official campaign website issues priorities",
+        "search: \"Don Leonard\" Ohio Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Don Leonard\" Ohio Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://donforohio.com",
+        "https://donforohio.com/bio",
+        "https://ballotpedia.org/Don_Leonard",
+        "https://www.aol.com/news/two-dems-vie-chance-rep-202906316.html",
+        "https://abc6onyourside.com/newsletter-daily/district-15-candidates-explain-to-abc6-why-they-should-be-voted-into-office-mike-carey-don-leonard-franklin-madison-fayette-clark-miami-shelby-congress",
+        "https://www.acluohio.org/app/uploads/2026/04/CandidateQs.pdf",
+        "https://bluevoterguide.org/OH/candidate_Don_Leonard/679734",
+        "https://ohiocitizen.org/team/don-leonard/",
+        "https://my.lwv.org/sites/default/files/lwvk_lwvnpc_voter_guide_5-5-26.pdf",
+        "https://donforohio.com/",
+        "https://donforohio.com/media"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Don Leonard Ohio U.S. representative campaign website issues abortion; Don Leonard Ohio candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Don Leonard of Ohio said about abortion?); 10 pages listed or crawled, 4 opened, 4 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.843Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Don Leonard\" Ohio Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    }
+  ]
+}

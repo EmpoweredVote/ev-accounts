@@ -45,6 +45,147 @@
       "found": 0,
       "at": "2026-11-23T21:49:39.326Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "fossil fuels",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Search 1 (name + oil gas drilling): only unrelated oil companies and other people named Bollinger; nothing on this person",
+        "Search 2 (name + offshore drilling / oil and gas leasing Utah): only federal land-office lease sale pages; nothing on this person",
+        "Search 3 (name + fracking OR coal mining): general articles, none naming this person",
+        "Search 4 (name + energy issues): general Utah energy policy pages, none naming this person",
+        "Search 5 (name + fossil fuels / natural gas / coal mine statement Utah): general Utah fossil fuel news, none naming this person",
+        "Search 6 (their official site only): official page is https://schools.utah.gov/board/members/utah/amandabollinger.php, fetched; it confirms a first-term State Board of Education member elected 2024 for South Jordan, Riverton, Herriman area; no mention of energy, drilling or mining; site search returned nothing on the subject",
+        "Office is a State Board of Education seat, which does not touch drilling or mining, so searches 1 and 4 would have been enough",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened; search results showed no page on this person's energy views"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:34.172Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Amanda Bollinger Utah State Board of Education District 9 \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ivoterguide.com/candidate/86727/race/20354/election/1233"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Amanda Bollinger\" Utah State Board of Education District 9 asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 3 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amanda Bollinger\" Utah State Board of Education campaign website issues abortion life reproductive rights; \"Amanda Bollinger\" Utah State Board of Education candidate questionnaire voter guide answers abortion exceptions weeks; \"Amanda Bollinger\" Utah State Board of Education abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 2 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Amanda Bollinger State Board of Education Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:26:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 7 pages listed, 3 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Amanda Bollinger Utah State Board of Education District 9 campaign website issues abortion; Amanda Bollinger Utah candidate questionnaire forum abortion Roe v. Wade; What has State Board of Education District 9 Amanda Bollinger of Utah said about abortion?); 15 pages listed or crawled, 5 opened, 6 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amanda Bollinger\" Utah State Board of Education candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86727/race/20354/election/1233 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

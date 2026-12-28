@@ -2,24 +2,508 @@
   "politician_id": "2213bdc5-d708-4210-8901-d39835c54852",
   "findings": [
     {
-      "id": "d3b27d9ccb63133016714b455d8461748d9b0a4fe36922469007c6faefaa437b",
+      "id": "8043d39c1432ed16ab425cb3233bbcb599ec2bdcdf0e23bf29584ed21f0b0929",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "url": "https://ballotpedia.org/Austin_Magee#Campaign_themes",
       "date": "2026",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? None",
-      "note": "His questionnaire answer on a voter-guide profile: the question is 'What restrictions on gun ownership are needed to protect public safety?' and the answer shown is 'None'. Page is listed for the November 3, 2026 primary; exact answer date not shown.",
+      "date_precision": "year",
+      "passage": "I am a conservative who is passionate about protecting our constitutional rights, especially the first and and second amendments",
+      "note": "Own answer to the Ballotpedia candidate survey of 2026 (areas of public policy the person is passionate about).",
       "subjects": [
-        "restrictions on gun ownership",
-        "general statement on gun rights"
+        "general statement on the Second Amendment"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T19:42:27.310Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9fd314b7055a8f68757512f9bff4b183b740ccdb7b700bf9472c68f1168aa5fb",
+          "sha256": "9fd314b7055a8f68757512f9bff4b183b740ccdb7b700bf9472c68f1168aa5fb"
+        }
+      }
+    },
+    {
+      "id": "5c47892bedfa5771c112e2c85d1b4f78b27d54a517a8f5be84ae7f4fe2ad9e68",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Human life deserves legal protection from conception until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "legal protection from conception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "ac00b91029cf321187f1707293fc001eba3adcd0424f7fba62e788884d94c028",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The lives of human embryos created through artificial methods ought to be protected from purposeful destruction.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of embryos"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "718569cad72539d6ff4cbd69b1ec6d6d581324ac94f106e0aaf7dbd911a474f9",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Under what circumstances should an elective abortion be allowed?\nI believe that there are complex situations where a doctor may have to make a decision to perform an abortion to save the life or health of the mother and that decision must be able to be made without fear of repercussions in a way that would endanger the mother. But I do not believe that abortion should ever be used as a form of birth control.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "0d42648c8604802536e7950df482445fffa1e83b53db64ac49bdec450d30f165",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should receive taxpayer funds from federal, state, or local governments (including Title X grants).\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "0f015cb03769f988dbfd35ba0effa8a20c520bb550eeeef6acca6fe1fe50946c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The Comstock Act, which bans interstate transportation of abortion-inducing drugs, should be enforced.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abortion drugs by mail"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "540eaacce3eefedb21c0f1c3555a54ab541f98b2520dc20670e583840d36434c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People who can afford to pay more taxes should do so in order to provide relief for working families.\nNeutral",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "higher taxes on those who can pay"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "1529daa690898406ce05024ef5aa39394b060c438e38f290fa808aec3856b203",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The government should cut spending in order to reduce the national debt.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts and the debt"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "5ff8665615accf27c218bd484ca130c6297abc90b5f4e71b93e0c3aeb3233e1c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "List your top 3-5 priorities to eliminate government waste.\nCodify DOGE cuts, eliminate foreign aid, keep our borders secure to keep down the costs of illegal immigration, push for the reduction of careless spending within our own country, elimination of the 45Q tax subsidy.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "cutting government waste"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "eb870f9742be6f812d5d9de2c56467d2ce692ff21cc750200d1be57a1c5f9e7c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "fc240f39ec27fdf1a689a0b98433d226ce0ff43164b3774a444d11d76e46c4b9",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nWe should not live in a theocracy governed by religious laws. The founders knew what could go wrong in that circumstance and the government must remain secular. But I do believe it is important to have elected officials who have high moral standards that come with being a strong Christian.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "76c334d904327a2a89501ea9f96176c1fe1bc914839642ec7b46bb39bb21c587",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nWith things as they are, none of these options will work. Healthcare spending per American has risen over 400 percent since 1995 and we are spending twice the amount per person than the next developed country. The only thing that will fix this mess is to approach it from a provider standpoint, not an insurance standpoint. If we subsidize healthcare with taxpayer funding, they will simply raise prices. In a free market, competition lowers costs. End the medical monopolies and we will see change.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "f2021a26b28c709085686acf7255634141b50f193099cdccf999c21cfc29cd57",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "With regard to America's foreign policy, which view most closely resembles yours: A) The United States should intervene whenever freedom is threatened. B) The United States should selectively help countries trying to grow democracy and fight tyranny. C) The United States has become too involved in others' policies and should remain focused on issues regarding our own sovereignty unless in imminent danger. D) The United States should stay out of foreign conflicts completely.\nC",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when to step in abroad"
+      ],
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "47f949de45c038985fd54b82bb8a20d3e05206c2d788bdd493e1f9c46b7284e1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Is the United States' relationship with Israel important, and if so why?\nYes it is important, it is important because it has grown to have far too much influence over our politicians and their decisions. If they can have free healthcare and free abortion then we definitely don't need to be supplementing them. I believe that Israel has the right to exist and will not argue against that point but if we removed the AIPAC and other affiliated lobbying from the equation there is no way any reasonable politician would continue the amount of support they have had.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "relationship with Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "b55666f4c561a0b82d5061fb8c41f8a846c03a2ec21d2a071fad16d0e3c4fde9",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nAnyone wanting to integrate into and be a good steward and peacful/productive member of our society should be given opportunity to join our great melting pot, as long as they are not trying to change our way of life. I also believe that many people who want to change our great country should instead move to another country that is already using their preferred method of governance(i.e. Communists and socialists)",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "abc5a807b3b22cf7a744e2acbee869bfdaa536f9121886b87e164da4ee08374c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "I support the existence of sanctuary cities to protect undocumented persons.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "8ab9979fcbc25141019b4f99fd41e3e440ff5af925e6e64fcb209688670f5fbc",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition.\nNeutral",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "definition of marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "10e8315512cbf74c99f14bf1dd660143cf552b4bc4627a0d75a2e38fc1c89bd5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "35a31b948e4ca6449bcc8dda9b587d4f6eb543b75f40d8bc18119903d823aa1b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "c96e7b26a1ccc05cbd765c798627f44aad4737c5685d4a72e6aabd5eabc65710",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nNo one source should be counted on to supply our electricity. The ultimate power source is nuclear fusion but we are least a decade out on that. I am an advocate for other good flexible sources of power with good low cost per unit of energy produced.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
+      }
+    },
+    {
+      "id": "cbca164003edca2056181e15c49952ea42f8c28508b0fab3d990f9b053203963",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nNone",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Louisiana District 5, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg13-90978.html",
+          "sha256": "3d123bdf2b06871bb4dd36ccb34e3b186b2d28472f08a00dd882a068a06c79df"
+        }
       }
     }
   ],
@@ -46,6 +530,62 @@
       "found": 1,
       "at": "2026-10-30T19:42:27.310Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 1,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d3b27d9ccb63133016714b455d8461748d9b0a4fe36922469007c6faefaa437b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/90978/race/35038/election/1503",
+        "date": "2026",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? None",
+        "note": "His questionnaire answer on a voter-guide profile: the question is 'What restrictions on gun ownership are needed to protect public safety?' and the answer shown is 'None'. Page is listed for the November 3, 2026 primary; exact answer date not shown.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T19:42:27.310Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

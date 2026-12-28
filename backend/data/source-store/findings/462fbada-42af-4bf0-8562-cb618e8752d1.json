@@ -715,7 +715,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T22:10:08.039Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/20eb3a633aae41edf35a9247611dfa1ffbf27ee0887a5dec4f2d4714c1960805",
+          "sha256": "20eb3a633aae41edf35a9247611dfa1ffbf27ee0887a5dec4f2d4714c1960805"
+        }
       }
     },
     {
@@ -735,7 +739,314 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T22:10:08.039Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/20eb3a633aae41edf35a9247611dfa1ffbf27ee0887a5dec4f2d4714c1960805",
+          "sha256": "20eb3a633aae41edf35a9247611dfa1ffbf27ee0887a5dec4f2d4714c1960805"
+        }
+      }
+    },
+    {
+      "id": "ba556912788ee45550d5d93e33b64a10848d29ff8127cda4c939c8c02b26bf5f",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-HR-0250",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-250-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 101",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 101, 2022-03-09: yea (tally 62–40); census gate: none.",
+      "subjects": [
+        "calls for policies that increase domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HR-250-2021.enrolled.txt",
+          "sha256": "283b13843c4b5b46c46d7f0ddbab032d4efa8dde4a078192d61553e0081f3ba8"
+        }
+      }
+    },
+    {
+      "id": "d38f3946ac0e5a079ee7b53f822122ab7cbd20c42e26d7aba153f966036262dc",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Passed (immediate passage; amendments defeated, incl. Sen. Albert amendment)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Passed (immediate passage; amendments defeated, incl. Sen. Albert amendment), 2023-11-07: nay (tally 20–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f0fbb08cbd833b8ff8add72ad70e537350aced3bb90e3c7936a7a11efb2f7779",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0593",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-593-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 595",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 595, 2023-10-26: nay (tally 20–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-593-2023/MI-SB-593-2023.introduced.txt",
+          "sha256": "f3248bdb3bccb21a095a75efe7171409b75dd56b0239063d96c087e9e36887d3"
+        }
+      }
+    },
+    {
+      "id": "d39de22e12071c1e98344b0541705bf5b080d15dbf1f5a8def425d8b1746ce1f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 667",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 667, 2023-11-07: nay (tally 20–17); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9412ec8d18e6450ec860ca1ce96f232b1ec4655ca4f39ebf3c4b9b093f909e2e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Concurred in House substitute (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Concurred in House substitute (final), 2023-11-07: nay (tally 20–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ac9f45aacc946962cb4784ba61fb339547bd9fa39ffb41c08ef4794f2a18463",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Roll Call: Roll Call # 658",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Roll Call: Roll Call # 658, 2023-11-07: nay (tally 20–17); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "714aee3f5f7a7f0e6d47d7b585ec065daeb2d62ddda619c3d68029cef397b123",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0093",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-93-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 42",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 42, 2023-03-08: nay (tally 20–18); census gate: none.",
+      "subjects": [
+        "repeal of ban on selling abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b7944276479e778c3cff62a7fcd8af71dfa8a6fa8903472f2af9e272201bbe77",
+      "kind": "own-words",
+      "url": "https://www.misenategop.com/damoose-supports-stronger-borders-safer-communities-plan-to-protect-michigan",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "passage": "The crisis at the southern border is endangering communities across the nation and allowing individuals who are a known threat to the United States to freely enter our country",
+      "note": "As state senator, on a state plan against fentanyl and on the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/20258ea6ba0ceb89e52117f2d3bc4365c5d00508ade4c8065ddd3ac831c3bbe4",
+          "sha256": "20258ea6ba0ceb89e52117f2d3bc4365c5d00508ade4c8065ddd3ac831c3bbe4"
+        }
+      }
+    },
+    {
+      "id": "b9099fe0c8dc7143326bdb27d75febc29eb2661cb010a31fc04889dca4533d0f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/Senate/pdf/2024-SIR-0098.pdf",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "denounce the open-borders policies of the Biden Administration, condemn the resulting national security and public safety crisis, and urge the President to end his Administration’s open-borders policies […] The Biden Administration created the illegal alien crisis at the southwest border by terminating the Migrant Protection Protocols, halting border wall construction for years, abusing parole authority, mass releasing millions of illegal aliens into the country, and implementing policies that incentivize illegal immigration, among other actions",
+      "act": "sponsor",
+      "motion": "Michigan Senate Resolution 98 (2024)",
+      "note": "ACT: sponsor of Michigan Senate Resolution 98 (2024), as listed on https://www.legislature.mi.gov/Bills/Bill?ObjectName=2024-SR-0098 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af1a0771262fb30865d0adb6b7a6769c713099b5dd42d7dda37f67c826f953ef",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2024-SR-0098",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "Senate Resolution 98 of 2024 rss | Printer Friendly Previous Resolution Next Resolution Sponsors Joseph N. Bellino Jr. (District 16) Aric Nesbitt (District 20) Jon C. Bumstead (District 32) Dan Lauwers (District 25) Lana Theis (District 22) John Damoose (District 37) Rick Outman (District 33) Ruth A. Johnson (District 24) Roger Hauck (District 34) Michele Hoitenga (District 36) Mark E. Huizenga (District 30) Edward W. McBroom (District 38) Thomas A. Albert (District 18) Michael Webber (District 9) Kevin Daley (District 26) Jonathan Lindsey (District 17) Roger Victory (District 31) Jim Runestad (District 23) Categories A resolution to denounce the open-borders policies of the Biden Administration, condemn the resulting national security and public safety crisis, and urge the President to end his Administration’s open-borders policies.",
+      "act": "sponsor",
+      "motion": "Michigan Senate Resolution 98 (2024)",
+      "note": "ACT: sponsor, on the official page of the resolution.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f7cd72adc36f03dd4bb1a8eb3b301142b0b0ec163edd41968ea21a401d074b9e",
+          "sha256": "f7cd72adc36f03dd4bb1a8eb3b301142b0b0ec163edd41968ea21a401d074b9e"
+        }
+      }
+    },
+    {
+      "id": "c604f45742a1cf03865a2181516dba5c601ea9f84c2ef4918024eff6edb6e65b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/54223/race/17688/election/898",
+      "date": "2022-08-02",
+      "date_precision": "month",
+      "passage": "I have been involved in an entire package of bills to improve our voting system. After the past two Presidential elections, people from both political parties have expressed concerns about potentially fraudulent activity in our elections. If so many people are dissatisfied with the state of our elections, it seems like common sense that we should look for ways to improve the system. As a State Representative, I have supported more than 40 individual election reform bills, and have sponsored several of them. These include things like mandating photo identification and a bill I am about to introduce to allow poll books to be reopened if they are out of balance. The problem is that every bill we have sent to the Governor has been vetoed, and we need either a bigger majority to overturn such vetoes, or a new Governor who is committed to election integrity. The moment we have either of those situations, we have dozens of bills ready to go.",
+      "note": "Written answer in a questionnaire of iVoterGuide, a voter guide, filled in by the candidate in 2022, when running for the Michigan Senate. The question was: \"What laws would you propose to change present voting practices?\" The guide shows no day; the date given here is the day of that primary election. Page read in the browser with Chris on 2026-12-26.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "page opened in the browser with Chris Andrews (2020-election steps 60 and 62)",
+        "fetched_at": "2026-12-27T02:50:05.370Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f4640b80a63195d65cc8bdcd5e7d06d932593c75f2d695097971e79344a0c32b",
+          "sha256": "f4640b80a63195d65cc8bdcd5e7d06d932593c75f2d695097971e79344a0c32b"
+        }
+      }
+    },
+    {
+      "id": "ae6969ddd03595e0134d9bbf64d993e6f72c9595bf988eea99c45483310ad2ba",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/54223/race/17688/election/976",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Under what circumstances should abortion be allowed? I believe that taking an innocent life through abortion is immoral. As such, I cannot imagine a circumstance when such an action is acceptable, with the potential exception of a case where the mother's life is in danger and therefore the baby will not survive. That said, as a Christian believer, while I do not believe they should be permitted to abort their child, I feel strongly that we must approach those who were victims of rape or incest with a strong measure of grace and mercy. Their unborn child should still be allowed to live",
+      "note": "Own answers as a candidate for the Michigan Senate in 2022 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-2020-presidential-election/stage5/pages-opened-2026-12-26/s60-02-ivoterguide-damoose-2022-general.txt",
+          "sha256": "e348bf2e8d020399dd0629c41618f2e1ec680ab49e28cfb4a8886fe09c256e86"
+        }
       }
     }
   ],
@@ -798,6 +1109,149 @@
       "found": 2,
       "at": "2026-11-05T22:10:08.039Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Michigan legislature candidate voter ID questionnaire",
+        "search: Michigan state senator statement SAVE Act proof of citizenship voter registration",
+        "search: Michigan Senate Democrats statement photo ID voting proof of citizenship ballot proposal",
+        "search: Michigan House Republicans voter ID bill Matt Hall proof of citizenship",
+        "search: Aric Nesbitt voter ID photo ID Michigan",
+        "search: Mallory McMorrow SAVE Act voter ID Senate campaign",
+        "search: Michigan legislative candidates voter guide \"voter ID\" League of Women Voters 2024",
+        "search: Michigan lawmakers debate proof of citizenship constitutional amendment Promote the Vote photo ID",
+        "search: Michigan state representative op-ed voter ID absentee ballot",
+        "search: Michigan Senate Republicans Jonathan Lindsey Rick Outman Ed McBroom voter ID citizenship",
+        "search: Michigan Senate hearing election bills affidavit voter ID testimony Sen. Brinks Camilleri Chang",
+        "search: Michigan legislators letter SAVE America Act Congress oppose",
+        "search: Michigan House Democrats Koleszar Wooden Arbit Rheingans proof of citizenship poll tax statement",
+        "search: Michigan Advance Democrats voter suppression oppose voter ID ballot proposal Brinks Singh McMorrow Senate",
+        "search: Michigan HB 4765 Woolford House vote Democrats floor speech Pohutsky Morgan Tsernoglou",
+        "search: Michigan state senate candidate 2026 voter ID questionnaire answer Bridge Michigan Detroit Free Press",
+        "search: Michigan Democrats Senate voter ID Proposal 2026 ballot Brinks statement citizenship amendment",
+        "search: senatedems.com voter ID proof of citizenship amendment Michigan senator statement",
+        "search: Michigan Proposal 2 2022 voter ID Michigan senator said photo ID absentee",
+        "search: Michigan Senate Republicans proof of citizenship voter ballot initiative Nesbitt Protect MI Vote",
+        "search: Michigan SAVE Act Michigan lawmakers react Benson proof of citizenship",
+        "search: Michigan House bill photo ID voters Democrats Republicans hearing testimony Elections Committee",
+        "search: Michigan Senate Elections Committee voter ID bill Polehanki Rick Outman",
+        "search: Michigan absentee ballot ID number driver's license bill Senate Bill Huizenga McBroom",
+        "search: Michigan Republicans petition voter ID proof of citizenship constitutional amendment 2026 ballot Damoose Hoskins",
+        "search: Michigan House Speaker Matt Hall voter ID proof of citizenship bills vote",
+        "search: Michigan Legislature journal voter ID affidavit photo identification Senate Journal",
+        "search: Michigan Democrats oppose voter ID proof of citizenship bills Michigan Advance",
+        "search: Michigan Bridge voter ID bills legislature quotes lawmakers affidavit",
+        "search: Michigan state representatives sign letter SAVE Act Congress proof of citizenship",
+        "search: Michigan Senate Democrats Brinks Moss Camilleri statement voter ID ballot proposal Americans for Citizen Voting",
+        "search: Michigan House passes HB 4765 Woolford proof of citizenship floor debate Democrats Wooden Koleszar",
+        "search: Ruth Johnson voter ID Michigan Senate Bill photo ID statement",
+        "search: Michigan Senate Bill 120 Lindsey voting without identification hearing",
+        "search: Michigan Democrats House Election Integrity Committee Michigan Election Security Act proof of citizenship",
+        "search: Michigan Democratic senators statement SAVE Act proof of citizenship voter ID",
+        "search: Michigan Senate Republicans Nesbitt Huizenga voter ID photo ID press release",
+        "search: Michigan House Republicans proof of citizenship voter registration bill Proposal 2 ballot petition quoted",
+        "search: Michigan legislators letter SAVE America Act Congress opposed signed",
+        "search: Michigan lawmakers op-ed voter ID affidavit absentee ballot ID number",
+        "search: Michigan Senate Democrats Brinks Moss McMorrow SAVE Act voters disenfranchise statement",
+        "search: Michigan Republican lawmakers citizenship verification voter rolls ballot initiative Americans for Citizen Voting Michigan",
+        "search: Michigan Legislature photo ID affidavit voters without ID Benson Democrats Republicans quote",
+        "search: senatedems.com SAVE Act Michigan senator statement proof of citizenship",
+        "search: gophouse Michigan House Republicans election integrity citizenship voter ID Hall Matt Hall",
+        "search: Michigan state representative newsletter SAVE Act married women name change proof of citizenship",
+        "search: Michigan state senator Rick Outman Jonathan Lindsey McBroom Damoose election bills citizenship voter ID",
+        "search: Sen. Jeff Irwin SAVE Act disenfranchise local voters",
+        "search: Michigan House Democrats poll tax proof of citizenship Koleszar Wooden Tsernoglou Arbit statement HJR B",
+        "search: Michigan House leaders White House ad SAVE Act Hall Michigan Advance",
+        "search: Michigan House Resolution 244 urging Congress SAVE Act sponsor",
+        "search: Michigan House passes HB 4765 proof of citizenship voter ID April 2026 Woolford vote Democrats said",
+        "search: Michigan Senate Democrats Mallory McMorrow Sam Singh Stephanie Chang statement voting rights proof of citizenship amendment",
+        "search: Michigan Republicans promote voter ID amendment noncitizen voter registration video August 2026 state senator representative",
+        "search: \"Michigan Election Security Act\" Wooden representative bills"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Damoose\" Michigan state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Damoose\" Michigan state senator campaign website issues abortion life reproductive rights; \"John Damoose\" Michigan state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"John Damoose\" Michigan state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 2,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Damoose\" Michigan state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Damoose\" Michigan state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 3 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54223/race/17688/election/898 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54223/race/8534/election/799 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54223/race/31001/election/1460 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54223/race/17688/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54223/race/8534/election/688 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -13,6 +13,7 @@ import { isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollC
 import { isIgaRollCallUrl, parseIgaRollCallLine, verifyIgaRollCallLine } from './igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine, verifyMaRollCallLine } from './maRollCallEvidence.js';
 import { isLegiscanUrl, parseLegiscanLine, verifyLegiscanLine, type GovernorTerm } from './legiscanEvidence.js';
+import { isOfficialLine, verifyOfficialLine, type OfficialRecords } from './officialRecordEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine, verifyStateRollCallLine } from './stateRollCallEvidence.js';
 import { isActionAgendaUrl, parseActionAgendaLine, verifyActionAgendaLine } from './actionAgendaEvidence.js';
 
@@ -87,7 +88,9 @@ export type SnippetVerdict =
   | { verdict: 'span_too_short'; spanWords: number }
   // I1 (2026-09-24): this evidence URL is not one of the row's research.csv sources, so it is
   // not verified or published whatever its snippets say.
-  | { verdict: 'url_not_cited' };
+  | { verdict: 'url_not_cited' }
+  // Official-record lane (officialRecordEvidence.ts): `check` is the check that refused the line.
+  | { verdict: 'official_record_refused'; check: string; reason: string };
 
 /**
  * Verify a snippet is genuinely drawn from ONE passage of the page.
@@ -253,7 +256,11 @@ export const COMMON_LAST_NAMES: ReadonlySet<string> = new Set([
 // spelling. Without the spaced forms the common-surname fallback cannot fire for
 // a city councillor, which is the whole municipal cohort — "Council member Renee
 // Johnson" failed this test while "Councilmember" would have passed.
-const TITLE_PATTERN = /\b(sen|sen\.|senator|rep|rep\.|representative|gov|gov\.|governor|pres|pres\.|president|mayor|councilor|councilman|councilwoman|councilmember|council member|city council member|commissioner|county commissioner|alderman|alderwoman|alderperson|supervisor|trustee|selectman|delegate|asm|asm\.|assemblymember|judge|justice|chief|sheriff|hon|hon\.|honorable)\b/;
+// `rescom` is congress.gov's title for Puerto Rico's Resident Commissioner: "Rescom. Hernández, Pablo Jose [PR-At Large]".
+const TITLE_PATTERN = /\b(rescom|sen|sen\.|senator|rep|rep\.|representative|gov|gov\.|governor|pres|pres\.|president|mayor|councilor|councilman|councilwoman|councilmember|council member|city council member|commissioner|county commissioner|alderman|alderwoman|alderperson|supervisor|trustee|selectman|delegate|asm|asm\.|assemblymember|judge|justice|chief|sheriff|hon|hon\.|honorable)\b/;
+
+/** An email or web address ("jane@atg.wa.gov", "www.oag.example.org/gov/"): its parts are never a title. "Lt.Gov." is not one. */
+const ADDRESS = /\S*@\S*|https?:\/\/\S+|\b(?!lt\.gov\b)(?:[\w-]+\.)+(?:gov|com|org|net|edu|us|info|mil)\b(?:\/\S*)?/g;
 
 /** How many alternate names one politician may contribute. A bound, not a judgement: the list is
  * scanned once per snippet, so a row carrying a hundred names must not slow every check. */
@@ -304,6 +311,9 @@ export function aliasesFrom(value: unknown): string[] {
   return out;
 }
 
+/** Words that can stand between two names without being a middle name ("Anthony and Brown"). */
+const NOT_A_MIDDLE_NAME = new Set(['and', 'as', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'said', 'says', 'to', 'told', 'versus', 'vs', 'vs.', 'with']);
+
 export function checkNameProximity(args: {
   fullName: string;
   lastName: string;
@@ -334,6 +344,24 @@ export function checkNameProximity(args: {
     return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
   }
 
+  // The record holds a middle initial the page leaves out ("Anthony G. Brown" / "Anthony Brown"): first and last
+  // name side by side, as whole words, name the person as well as for anyone whose record has no initial.
+  const plain = /^([\p{L}'’-]{2,}) \p{L}\.? ([\p{L}'’-]{2,})$/u.exec(fullName.trim());
+  if (plain && ` ${window.replace(/[^\p{L}\p{N}]+/gu, ' ')} `.includes(` ${normalizeText(`${plain[1]} ${plain[2]}`).replace(/[^\p{L}\p{N}]+/gu, ' ')} `)) {
+    return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+  }
+
+  // The page prints a middle initial or name that the record shortens or leaves out ("Anthony Brown" / "Anthony G.
+  // Brown", "Anthony G. Brown" / "Anthony Gerald Brown"). A record that knows the middle name must agree with its first
+  // letter; one that does not accepts an initial only, since a full middle name could be another person's.
+  const parts = /^([\p{L}'’-]{2,}) (?:(\p{L})[\p{L}'’-]*\.? )?([\p{L}'’-]{2,})$/u.exec(fullName.trim());
+  if (parts) {
+    const esc = (s: string) => normalizeText(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const middle = parts[2] ? `${esc(parts[2])}(?:[\\p{L}'’-]*\\.?)` : '\\p{L}\\.?';
+    const m = new RegExp(`(?<![\\p{L}\\p{N}])${esc(parts[1])} (${middle}) ${esc(parts[3])}(?![\\p{L}\\p{N}])`, 'u').exec(window);
+    if (m && !NOT_A_MIDDLE_NAME.has(m[1])) return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+  }
+
   // An alternate full name counts the same, and for the same reason: it identifies the person as
   // precisely as the record's own spelling. It is checked BEFORE the surname path so that a page
   // printing the ballot name never falls through to the common-surname rule.
@@ -351,9 +379,11 @@ export function checkNameProximity(args: {
     }
     // Common last name — require title qualifier within 30 chars before each
     // occurrence of the last name in the window.
+    // Addresses are blanked at their own length first: ".gov" of an email is not "Gov." before a name.
+    const titles = window.replace(ADDRESS, (m) => ' '.repeat(m.length));
     let idx = window.indexOf(lastNameLower);
     while (idx !== -1) {
-      const lookbehind = window.slice(Math.max(0, idx - 30), idx);
+      const lookbehind = titles.slice(Math.max(0, idx - 30), idx);
       if (TITLE_PATTERN.test(lookbehind)) {
         return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
       }
@@ -401,6 +431,22 @@ export function createPageFetcher(
   };
 }
 
+/**
+ * Load pages into the fetcher's cache a few at a time, before verifyEvidence reads them one by one. Only the wait
+ * changes: every page still goes through the same fetcher once, and verifyEvidence reads the same result. Only the
+ * congress.gov pages are loaded this way: they come from api.congress.gov under our own key, whose limiter still
+ * paces every call. A federal batch cites 200 bill pages, and one page takes several slow calls (fossil-fuels fed-01,
+ * 2026-12-23: over 25 minutes one by one). Returns how many it loaded.
+ */
+export async function warmCongressPages(urls: string[], fetcher: PageFetcher, workers = 6): Promise<number> {
+  const todo = [...new Set(urls.map((u) => u.trim()))].filter((u) => /^https:\/\/(?:www\.)?congress\.gov\/bill\//.test(u));
+  const queue = [...todo];
+  await Promise.all(Array.from({ length: Math.min(workers, queue.length) }, async () => {
+    for (let u = queue.shift(); u !== undefined; u = queue.shift()) await fetcher(u);
+  }));
+  return todo.length;
+}
+
 export interface StanceRow {
   full_name: string;
   politician_id: string;
@@ -434,6 +480,8 @@ export interface VerifiedSnippet {
   verdict: SnippetVerdict;
   /** I6: the publishable span (matchedSpan) — set exactly when verdict is 'verified'. */
   matchedSpan?: string;
+  /** Set when the name came from the page's headings, not from beside the quote (headingAttribution.ts). */
+  attributedBy?: string;
 }
 
 export interface VerifiedSource {
@@ -505,8 +553,18 @@ export async function verifyEvidence(args: {
   memberLinkCheck?: (url: string, names: {
     fullName: string; lastName: string; aliases?: string[]; memberIds?: Record<string, string[]>;
   }) => Promise<boolean>;
+  /**
+   * Attribution by the page's own headings (headingAttribution.ts). Consulted only when the snippet was
+   * found on the page and the name-proximity test failed: a questionnaire names the person once, in its
+   * heading. Yes only when the heading that governs the quote names them and nobody else.
+   */
+  headingCheck?: (url: string, span: string, pageText: string, names: {
+    fullName: string; lastName: string; aliases?: string[];
+  }) => Promise<{ ok: true; by: string } | { ok: false; why: string }>;
+  /** Saved official vote and sponsor lists (officialRecordEvidence.ts). Absent = every official line is refused. */
+  officialRecords?: OfficialRecords | null;
 }): Promise<VerifyResult> {
-  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck } = args;
+  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck, headingCheck, officialRecords } = args;
 
   const grouped = new Map<string, Map<string, EvidenceRow[]>>();
   for (const ev of evidenceRows) {
@@ -543,9 +601,18 @@ export async function verifyEvidence(args: {
         failedSources.push({ url, snippets: judged });
         continue;
       }
-      const fetched = await fetcher(url);
+      // Official-record lane: checked against the saved official page, never the live one, so it comes before the fetch.
+      const pageSnippets = snippets.filter((ev) => !isOfficialLine(ev.snippet));
+      for (const ev of snippets.filter((e) => isOfficialLine(e.snippet))) {
+        const v = verifyOfficialLine(ev.snippet, url, officialRecords ?? null,
+          { fullName: names.fullName, lastName: names.lastName, politicianId: stance.politician_id, governorTerms: names.governorTerms,
+            otherNames: aliasesFrom(names.aliases).map((n) => ({ fullName: n, lastName: lastNameOf(n) })) });
+        judged.push({ snippet: ev.snippet, snippet_index: ev.snippet_index, verdict: v,
+          ...(v.verdict === 'verified' ? { matchedSpan: ev.snippet.trim() } : {}) });
+      }
+      const fetched = pageSnippets.length ? await fetcher(url) : { ok: true as const, text: '' };
       if (!fetched.ok) {
-        for (const ev of snippets) {
+        for (const ev of pageSnippets) {
           judged.push({
             snippet: ev.snippet,
             snippet_index: ev.snippet_index,
@@ -555,7 +622,7 @@ export async function verifyEvidence(args: {
           });
         }
       } else {
-        for (const ev of snippets) {
+        for (const ev of pageSnippets) {
           // Roll-call lane (rollCallEvidence.ts): a canonical vote line on a House roll-call XML is
           // checked field by field against the record; the line itself is the published span.
           if (isRollCallXmlUrl(url) && parseRollCallLine(ev.snippet)) {
@@ -637,8 +704,19 @@ export async function verifyEvidence(args: {
             })) {
             proxVerdict = { verdict: 'verified', matchOffset: span.offset };
           }
+          let attributedBy: string | undefined;
+          if (proxVerdict.verdict === 'name_not_present' && headingCheck) {
+            const h = await headingCheck(url, span.text, fetched.text, {
+              fullName: names.fullName, lastName: names.lastName, aliases: aliasesFrom(names.aliases),
+            });
+            if (h.ok) {
+              proxVerdict = { verdict: 'verified', matchOffset: span.offset };
+              attributedBy = h.by;
+            }
+          }
           judged.push({
             snippet: ev.snippet, snippet_index: ev.snippet_index, verdict: proxVerdict,
+            ...(attributedBy ? { attributedBy } : {}),
             // I6 + display: the span is what a voter reads, so it is stored decoded. The snippet beside it
             // keeps the researcher's copy of the page; both fold through normalizeText, so
             // validStoredSpan still pairs them at approval.

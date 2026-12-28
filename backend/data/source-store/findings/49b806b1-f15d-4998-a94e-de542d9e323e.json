@@ -479,7 +479,664 @@
           "sha256": "5acf4ec5c895742a76aa688f189d80eeef091f613d6bfa9be334846059ceaea4"
         }
       }
+    },
+    {
+      "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "yea",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: yea (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "9feebb2aaa5f26914204778cd3853eba30a9e020e51e6383104d96af2b05b3c0",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/20/20A115/165483/20210106111344769_Gohmert%20v%20Pence%20Stay%20Appl%20App%20final%202d.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "WHEREAS, that election was marred by irregularities so significant as to render it highly doubtful whether the certified results accurately represent the will of the voters;",
+      "act": "signed",
+      "motion": "Signed: A Joint Resolution of the 54th Legislature, State of Arizona, to the 116th Congress, Office of the President of the Senate, Presiding",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "15c81e5e5627edec741129d483611305dcd91807e16cf836ecb82fb23f8adba1",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2026/03/09/nx-s1-5742633/arizona-maricopa-county-2020-records-petersen",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "\"Late last week I received and complied with a federal grand jury subpoena for records relating to the Arizona State Senate's 2020 audit of Maricopa County,\" Warren Petersen, a Republican, wrote on X on Monday. \"The FBI has the records.\"",
+      "note": "Warren Petersen, in a post on X. NPR on Petersen saying he complied with a subpoena for 2020 audit records; quotes his post",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/63f207403a35ef4edc0bd6bb55b3f5f285c26b22835d67fe47bd4f0acd035c07",
+          "sha256": "63f207403a35ef4edc0bd6bb55b3f5f285c26b22835d67fe47bd4f0acd035c07"
+        }
+      }
+    },
+    {
+      "id": "203ba7efc5b85f5652df367cc2cd121c69a16329dfdb8d3f7a86dae704f93db4",
+      "kind": "record",
+      "url": "https://www.npr.org/2026/03/09/nx-s1-5742633/arizona-maricopa-county-2020-records-petersen",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "Arizona's state Senate president says he has complied with a subpoena he received last week seeking records from a flawed review of the 2020 election in Maricopa County.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: As state Senate president, he complied with a federal grand jury subpoena for records of the Senate's review of the 2020 election in Maricopa County.",
+      "note": "What the page reports they did: As state Senate president, he complied with a federal grand jury subpoena for records of the Senate's review of the 2020 election in Maricopa County.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/63f207403a35ef4edc0bd6bb55b3f5f285c26b22835d67fe47bd4f0acd035c07",
+          "sha256": "63f207403a35ef4edc0bd6bb55b3f5f285c26b22835d67fe47bd4f0acd035c07"
+        }
+      }
+    },
+    {
+      "id": "f2b78715da302d79e044c30273986c08dd57e88a25e08f775b065063cf279173",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/arizona-senate-leaders-confirm-biden-140710936.html",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "passage": "\"It appears they broke the law with duplicate ballots,\" Petersen said of county elections officials.",
+      "note": "Warren Petersen, Senate Judiciary chairman, on the audit findings. Story on Senate leaders' audit presentation; Petersen quoted on the review",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e1a96c3c249120f2eeea015516569e4b835ef3e1926aaa0fd3d07fb98d83cd8b",
+          "sha256": "e1a96c3c249120f2eeea015516569e4b835ef3e1926aaa0fd3d07fb98d83cd8b"
+        }
+      }
+    },
+    {
+      "id": "e7e5342e66c41ec822b70e605405d8074b8197ba9c0c7719534268afb9121a90",
+      "kind": "record",
+      "url": "https://www.kjzz.org/2021-09-23/content-1719314-arizona-election-audit-confirms-bidens-win-maricopa-county-also-casts-doubts",
+      "date": "2021-09-23",
+      "date_precision": "day",
+      "passage": "Still, Fann and Sen. Warren Petersen, the Republicans who issued subpoenas that obtained the ballots and voting materials needed for the investigation, gave the contractors they hired to conduct the review a platform to explain their findings.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Petersen, with Senate President Karen Fann, issued subpoenas that obtained the ballots and voting materials for the review of the 2020 election in Maricopa County.",
+      "note": "What the page reports they did: Petersen, with Senate President Karen Fann, issued subpoenas that obtained the ballots and voting materials for the review of the 2020 election in Maricopa County.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/98e9f4d2e602fe0b9ace56d22d3e6490c9e683bda0146319709f369e2f13beb0",
+          "sha256": "98e9f4d2e602fe0b9ace56d22d3e6490c9e683bda0146319709f369e2f13beb0"
+        }
+      }
+    },
+    {
+      "id": "b3586e0bd6bb11397c8646dfabf820a24a78ccfca06b6ad425958a9627ed1efb",
+      "kind": "record",
+      "url": "https://www.democracydocket.com/?p=72830",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Earlier this year, Petersen complied with a federal grand jury subpoena and handed the FBI records from the Arizona Senate’s partisan review of Maricopa County’s 2020 election.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Petersen complied with a federal grand jury subpoena and gave the FBI the records of the Arizona Senate's review of Maricopa County's 2020 election.",
+      "note": "What the page reports they did: Petersen complied with a federal grand jury subpoena and gave the FBI the records of the Arizona Senate's review of Maricopa County's 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0e0bd7353368742af825e441b0229bfea17ac2f27dad2711c895a30c41f6c0e8",
+          "sha256": "0e0bd7353368742af825e441b0229bfea17ac2f27dad2711c895a30c41f6c0e8"
+        }
+      }
+    },
+    {
+      "id": "10722ed0c117f08ac67758ea8b7dac14ec457369907835d7f72be96e37494217",
+      "kind": "own-words",
+      "url": "https://azcapitoltimes.com/news/2026/03/09/federal-probe-examines-debunked-2020-arizona-election-audit",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "She pointed to a rally he had after the election in 2020 claiming “we certified the vote prematurely.”",
+      "note": "Petersen at a rally after the 2020 election, as cited by Kris Mayes and quoted by the reporter. Arizona Capitol Times on federal probe of the audit and Petersen's response",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e6ef9a420b719585c0cb8870b4423481f1ea45dd0e40eb73e8600a2b46b81b2",
+      "kind": "record",
+      "url": "https://azcapitoltimes.com/news/2026/03/09/federal-probe-examines-debunked-2020-arizona-election-audit",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "Petersen then co-chaired the oversight of the Cyber Ninjas inquiry with Fann.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Petersen co-chaired the oversight of the Cyber Ninjas inquiry into the 2020 election with Karen Fann.",
+      "note": "What the page reports they did: Petersen co-chaired the oversight of the Cyber Ninjas inquiry into the 2020 election with Karen Fann.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b69820411946e3f0eb70df25bc89a4393628afcc92ec9bbd85f4e9ae7ca8fe79",
+          "sha256": "b69820411946e3f0eb70df25bc89a4393628afcc92ec9bbd85f4e9ae7ca8fe79"
+        }
+      }
+    },
+    {
+      "id": "3614763077535925cb08f26d9a62e83662bbd8120abe0c0a7faafecaa14b861a",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-widens-its-2020-election-probe-as-it-obtains-records-from-arizona",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Senate President Warren Petersen said in a social media post that he complied \"late last week\" with a federal grand jury subpoena for records related to a controversial audit of the election in Maricopa County that had been ordered by legislative Republicans.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Petersen complied with a federal grand jury subpoena for records of the audit of the 2020 election in Maricopa County, which went to the FBI.",
+      "note": "What the page reports they did: Petersen complied with a federal grand jury subpoena for records of the audit of the 2020 election in Maricopa County, which went to the FBI.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.624Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c1d6e032409649c70147a0eaff851552b38c1c035b9614022b3ced5e58291e0a",
+          "sha256": "c1d6e032409649c70147a0eaff851552b38c1c035b9614022b3ced5e58291e0a"
+        }
+      }
+    },
+    {
+      "id": "0d1108707d5f8d408d23e3e9ae07cc3b40d622824d3dd6b362aab2b53b4461bc",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HB2492/id/1175320",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2492-2022",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Arizona House Bill 2492 on March 23, 2022. The bill requires proof of citizenship to register, and officials must reject a state application that comes without it. People who use the federal form without proof face a records check and limits on how and in which elections they can vote. The bill says: \"any application for registration shall be accompanied by satisfactory evidence of citizenship as prescribed in section 16-166, subsection F, and the county recorder or other officer in charge of elections shall reject any application for registration that is not accompanied by satisfact",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a9a1d46176c6c15db888e2d2401ff83e197669626f0952662544d491a16c1db2",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/arizona-voters-decide-fate-texas-style-border-law-ballot-box",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "We’re truly just dealing with the border… this is truly a border security bill. It’s not an immigration bill.",
+      "note": "Told Fox News Digital about the state Secure the Border Act measure on illegal entry into Arizona",
+      "subjects": [
+        "state border arrest plans"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fd651b82a8a4d37408bb6e16ff7d1276f7df58e6e40d900a878f6a68bdc41dbe",
+          "sha256": "fd651b82a8a4d37408bb6e16ff7d1276f7df58e6e40d900a878f6a68bdc41dbe"
+        }
+      }
+    },
+    {
+      "id": "6eff7d631d4696bfb25acca585c502d37708c74575b4d43bc578d940e29df649",
+      "kind": "own-words",
+      "url": "https://www.kawc.org/news/2024-11-15/incoming-white-house-administration-means-arizona-gop-border-security-measure-now-unnecessary-lawmaker-says",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "Biden didn't need a new bill",
+      "note": "Quoted on federal border legislation and enforcement of existing law",
+      "subjects": [
+        "2024 Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31ea0629f938573ab9bde1425480fb8cc1b2998af2cf04eabd52da1b68493dde",
+          "sha256": "31ea0629f938573ab9bde1425480fb8cc1b2998af2cf04eabd52da1b68493dde"
+        }
+      }
+    },
+    {
+      "id": "cf3dfda9891ff84189c202a71a7e22407c45e992066da504b097155e13e36fe9",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c57ecd6ae9c1719f3089f15ca430cd2c00c89a2bf0e288d5c6681045ee8ba1e3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-23: yea (tally 33–24); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e33784bd46876f754d564fba2f9ec5c5a3264bf69b1edcdc30b3ffcfe4c8ce9",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2016-03-24: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8211462c7deefeb2e951f34c0de635c296d9ba14b51f65f6b4d32ada18ebf5ad",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2017-03-29: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e78061852ac0da226a20447e3a654e4ebd942f7c2122307c358e6895406c150",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1318-2015 (LegiScan sponsor list): Abortion; health care exchange; licensure.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4482016a11e905777195a53352c662ac1200cd0e3face0f162ed83eb1a282a70",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1367-2017 (LegiScan sponsor list): Abortion; live delivery; report; definition.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0fc53e889adbc9a5034f205de21d0c5ff0edec02b3b34c286094d8eae7ec3e1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20200711175443/https://www.azvoterguide.com/candidate/arizona-senate/warren-petersen/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state senate in 2020 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/20149abd587e0a78d4b67a56eeff2ca931f12627afdba339f67552bc6ba46e6c",
+          "sha256": "20149abd587e0a78d4b67a56eeff2ca931f12627afdba339f67552bc6ba46e6c"
+        }
+      }
+    },
+    {
+      "id": "772759fbcea205087722b824cfe633acaccfb9f2bb07519e51e842dd97fcc8cc",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220819151322/https://www.azvoterguide.com/candidate/state-senate/petersen-warren/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state senate in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7b568ce92ac9d2fc79c0e8732827ba6fa0d530cf90cc2f4577bb7f90ad0c1d5",
+          "sha256": "e7b568ce92ac9d2fc79c0e8732827ba6fa0d530cf90cc2f4577bb7f90ad0c1d5"
+        }
+      }
+    },
+    {
+      "id": "812ac776d8359e015bc13713777a9a924a52e1f081f44a1d8197d28734c4a2a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77624",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCR-1046-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, SCR1046P: as introduced (printed version)",
+      "note": "Printed as 'Warren Petersen'. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Arizona lawmakers candidates whether Joe Biden legitimately won 2020 election",
+        "search: Arizona legislators letter lawsuit resolution 2020 election result electors",
+        "search: Arizona legislative candidates voter guide questionnaire 2020 election",
+        "search: Warren Petersen Arizona \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Warren Petersen Arizona \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "search: Warren Petersen Senate president says 2020 election Biden won Arizona statement audit",
+        "opened by script: https://www.npr.org/2026/03/09/nx-s1-5742633/arizona-maricopa-county-2020-records-petersen",
+        "opened by script: https://news.yahoo.com/arizona-senate-leaders-confirm-biden-140710936.html",
+        "opened by script: https://www.kjzz.org/2021-09-23/content-1719314-arizona-election-audit-confirms-bidens-win-maricopa-county-also-casts-doubts",
+        "opened by script: https://www.democracydocket.com/?p=72830",
+        "opened by script: https://azcapitoltimes.com/news/2026/03/09/federal-probe-examines-debunked-2020-arizona-election-audit",
+        "opened by script: https://www.pbs.org/newshour/politics/trump-administration-widens-its-2020-election-probe-as-it-obtains-records-from-arizona"
+      ],
+      "found": 8,
+      "at": "2026-12-23T16:16:35.624Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Warren Petersen\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    }
+  ]
 }

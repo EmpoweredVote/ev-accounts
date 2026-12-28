@@ -20,7 +20,84 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:42:21.029Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0",
+          "sha256": "d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0"
+        }
+      }
+    },
+    {
+      "id": "aed6252439218af096e018a4e49dec2a3685cae5a044463c299e62165ae61ac1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+      "date": "2026-08-04",
+      "date_precision": "year",
+      "passage": "The only way we will be able to power AI and all the technological advancements that are coming will be through the use of nuclear energy. Small modular reactors will be critical for data centers to keep us at the forefront as a Nation.",
+      "note": "Voter-guide questionnaire answer on the most reliable energy source for rising electricity demand. He names nuclear power and says nothing about oil, gas or coal drilling or mining. Saved only because nothing closer exists.",
+      "subjects": [
+        "nuclear power",
+        "energy source for growing electricity demand"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:43.620Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0",
+          "sha256": "d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0"
+        }
+      }
+    },
+    {
+      "id": "b2b00f3eb8519be7b3eedf4b383e91d2e81ed88dbafd09ac74dfdf5d512ecf8b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Agree\nAbsolutely. We must have secure elections and that starts by ensuring only citizens who are allowed to vote have one ballot.",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for WA State Rep., Dist. 13 - Pos. 2 candidate - Joshua Thompson. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/47-thompson.txt",
+          "sha256": "d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0"
+        }
+      }
+    },
+    {
+      "id": "e4f705f1f89ef8230f89bcc400f084a5e770116ec27a03c0c245e086d158b1c3",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Under what circumstances should an elective abortion be allowed? I believe that life is sacred and should be protected. As such I believe the only circumstance would be when the mother's life is at danger. [...] Human life deserves legal protection from conception until natural death. Agree",
+      "note": "Own answers as a candidate for the Washington House in 2026 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Read on the copy of the page that a person opened and saved, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0",
+          "sha256": "d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0"
+        }
       }
     }
   ],
@@ -50,6 +127,149 @@
       "found": 1,
       "at": "2026-11-13T20:42:21.029Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "nuclear power",
+        "moving to clean energy",
+        "drilling",
+        "mining",
+        "offshore drilling",
+        "fracking",
+        "coal",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (oil gas drilling): returned only other people named Thompson, nothing on this candidate",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on this candidate, only general Washington offshore-leasing news",
+        "search 3 (fracking or coal mining): nothing on this candidate",
+        "search 4 (energy issues, run twice): found a voter-guide questionnaire with two energy answers (saved) and a state voter guide that carries no energy statement from him",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Washington): nothing on this candidate",
+        "search 6 (official site): no campaign or official site found; a search for one turned up none, so nothing to search by site",
+        "status: on the 2026 general-election ballot for state House, District 13, Position 2, per https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+        "https://ivoterguide.com/candidate/93213/race/34956/election/1502 (candidate questionnaire, read)",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-13-2026-primary/ (voter guide, from search summary only; taxes and affordability, nothing on drilling or mining; not fetched)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Washington_House_of_Representatives_elections,_2026 (curl returned no text); no personal Ballotpedia page found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:56:43.620Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joshua Thompson\" Washington state representative campaign website issues abortion life reproductive rights; \"Joshua Thompson\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Joshua Thompson\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 9 pages listed, 6 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Joshua Thompson\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Joshua Thompson\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Joshua Thompson\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://owl-primrose-2ylb.squarespace.com/issues",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-13-2026-primary/",
+        "https://www.ballotready.org/people/joshua-thompson-6e23bf7a-1dd6-4eee-92b2-6dcfac73f003",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_13/55610/721",
+        "https://owl-primrose-2ylb.squarespace.com/",
+        "https://owl-primrose-2ylb.squarespace.com/about",
+        "https://owl-primrose-2ylb.squarespace.com/media",
+        "https://owl-primrose-2ylb.squarespace.com/news"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Joshua Thompson Washington state representative campaign website issues abortion; Joshua Thompson Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Joshua Thompson of Washington said about abortion?); 18 pages listed or crawled, 15 opened, 2 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.855Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.196Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joshua Thompson\" Washington state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93213/race/28798/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93213/race/34956/election/1502 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

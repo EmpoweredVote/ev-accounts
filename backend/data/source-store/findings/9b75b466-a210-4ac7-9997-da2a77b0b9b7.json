@@ -234,6 +234,30 @@
           "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
         }
       }
+    },
+    {
+      "id": "4b2069596e28754c71e801e0b0814397ff2d4bd2ebf7ecef2f4e3d2665ca438c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15647/52187",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Codifying abortion up to the date of birth into the State Constitution.",
+      "note": "Item in a list of measures in his legislative update at end of the 2026 session.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a53e5bc1d9353613b40e33898cf43a28d2dc78969b4a4fdf52f2883c6aea38a1",
+          "sha256": "a53e5bc1d9353613b40e33898cf43a28d2dc78969b4a4fdf52f2883c6aea38a1"
+        }
+      }
     }
   ],
   "searches": [
@@ -287,6 +311,76 @@
       "found": 0,
       "at": "2026-12-03T23:51:11.823Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Van Binsbergen\" Minnesota state representative asylum seekers border immigration: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Van Binsbergen\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Scott Van Binsbergen\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Van Binsbergen\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 17 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Scott Van Binsbergen Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:28:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Van Binsbergen\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Van Binsbergen\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19651/race/12132/election/1249 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

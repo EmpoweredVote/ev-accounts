@@ -759,6 +759,291 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "3af79f265c800a77b5a0584727f589e388ad387380cbda84f6756d267fef78dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb399",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-399-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-399-2025 (Open States sponsor list): HB399 (136th Legislature (2025-2026)): Prohibit oil and gas removal from under Lake Erie or a state park.",
+      "subjects": [
+        "Bans oil and gas permits and leases under Lake Erie",
+        "Bans oil and gas permits and leases under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-399-2025.introduced.txt",
+          "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
+        }
+      }
+    },
+    {
+      "id": "50ebe5783d27096f8ab1f9fcc045166fd2c1a631e58da70ffbf3f702626f85c8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb43",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-43-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-43-2023 (Open States sponsor list): HB43 (135th Legislature (2023-2024)): Ban taking, removal of oil or natural gas from or under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil and gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-43-2023.introduced.txt",
+          "sha256": "5a8169cb6167c86748b2b660c8b54bbb74e7e6f132c2c5250b47c432661223c9"
+        }
+      }
+    },
+    {
+      "id": "63378b952334079f167fc393e513d5fc62780c9cad9ec9143e80d1fd73c4075e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb562",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-562-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-HB-562-2023 (Open States sponsor list): HB562 (135th Legislature (2023-2024)): Require certain disclosures for well drilling in state parks.",
+      "subjects": [
+        "Requires horizontal well owners in or under state parks to disclose chemicals 30 days before use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-562-2023.introduced.txt",
+          "sha256": "69ab8bfa5fd9e378f7e04bf2c493ab90c2c0ac7fc1a49ea4c0f7d6c8c2979438"
+        }
+      }
+    },
+    {
+      "id": "562dbd2dd7b81949c882ea090386eb4f617b790a5913015fc36b440e0da86e43",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb71",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-71-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-HB-71-2025 (Open States sponsor list): HB71 (136th Legislature (2025-2026)): Require certain info disclosure for wells drilled in state parks.",
+      "subjects": [
+        "requires chemical disclosure for horizontal wells in or under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-71-2025.introduced.txt",
+          "sha256": "a76c56a4335bf1041b1534c47ef8a416c530a5ed782b0925c9fa7ed53b01df62"
+        }
+      }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63d770e7bda5e7c3e38cdec265d42ad15ebf8be5a955884a9d2c6fdbf685587d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/sean-p-brennan/news/rep-brennan-submits-formal-comments-opposing-fracking-at-egypt-valley-wildlife-area-142580",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "Allowing fracking now risks reversing that progress and threatening one of the region’s most important natural resources.",
+      "note": "Ohio House release on their comments to the Oil and Gas Land Management Commission about fracking at Egypt Valley Wildlife Area, as state representative.",
+      "subjects": [
+        "fracking on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64f68978aede352c15a99c4f84171bdc294a4b5a41af5c3af1c6fd9c7f673187",
+          "sha256": "64f68978aede352c15a99c4f84171bdc294a4b5a41af5c3af1c6fd9c7f673187"
+        }
+      }
+    },
+    {
+      "id": "a733bf5da90c2c148ab69cd8829ef73af39d2a3045277723864e74f40b8b5d52",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/sean-p-brennan/news/rep-brennan-submits-formal-comments-opposing-fracking-at-egypt-valley-wildlife-area-142580",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "Fracking requires tens of millions of gallons of fresh water for each well pad,",
+      "note": "Ohio House release on their comments opposing fracking nominations at Egypt Valley Wildlife Area, as state representative.",
+      "subjects": [
+        "fracking",
+        "public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64f68978aede352c15a99c4f84171bdc294a4b5a41af5c3af1c6fd9c7f673187",
+          "sha256": "64f68978aede352c15a99c4f84171bdc294a4b5a41af5c3af1c6fd9c7f673187"
+        }
+      }
+    },
+    {
+      "id": "41b089a97ba2d26e1c241c7e771d8d04ac1e125da8f5e51520b898bb648e2a42",
+      "kind": "own-words",
+      "url": "https://www.ohiohouse.gov/members/sean-p-brennan/news/rep-brennan-calls-for-responsible-stewardship-of-ohios-public-lands-following-expansion-of-fracking-141567",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "passage": "Ohio’s parks and wildlife areas were set aside to be protected and enjoyed by families, sportsmen, hikers, and future generations,",
+      "note": "Ohio House release on commission approval of oil and gas development on public lands, as state representative.",
+      "subjects": [
+        "drilling on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1d5294d52b760b60506ffa8ab8e3d142448c326678209e62814fc5e03ad24b89",
+          "sha256": "1d5294d52b760b60506ffa8ab8e3d142448c326678209e62814fc5e03ad24b89"
+        }
+      }
+    },
+    {
+      "id": "8edb27cd7aac6b30527b7e27aa58e9e2b87ff6144379b1096d3334f72a2f8b47",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/jeff-lare/news/rep-brennan-reintroducing-legislation-requiring-oil-gas-well-owners-disclose-chemicals-used-in-drilling-operations-in-state-parks-126286",
+      "date": "2025-01-10",
+      "date_precision": "day",
+      "passage": "Studies show that states requiring the disclosure of fracking chemicals experience less pollution, fewer spills of fracking fluids, and fewer hazardous chemicals being used for fracking than states with no disclosure requirements.",
+      "note": "Ohio House release on their bill requiring fracking chemical disclosure in state parks, as state representative.",
+      "subjects": [
+        "fracking",
+        "chemical disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ec0dd18df1b10fe8fdc4fa55e77259ab684bb0277b23933acce43f68e1a952fb",
+          "sha256": "ec0dd18df1b10fe8fdc4fa55e77259ab684bb0277b23933acce43f68e1a952fb"
+        }
+      }
+    },
+    {
+      "id": "290d0a351023e4e3a9cc36d80e4a82f469f21d8fd0687a14d06bbe683c5bcf85",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb819",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-819-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of OH-HB-819-2025 (LegiScan sponsor list): Revise oil and natural gas severance tax; electric bill credit.",
+      "subjects": [
+        "raises the severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/OH-HB-819-2025.introduced.txt",
+          "sha256": "5c9dfb5c1236fbbea7b709b00e61b326c78fffbc129d2bb88fbf053f1b885ca0"
+        }
+      }
     }
   ],
   "searches": [
@@ -800,6 +1085,77 @@
       "found": 4,
       "at": "2026-11-06T16:28:34.680Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sean Brennan\" Ohio state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sean Brennan\" Ohio state representative campaign website issues abortion life reproductive rights; \"Sean Brennan\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Sean Brennan\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 14 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sean P. Brennan Representative Ohio 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:23:26.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sean Brennan\" Ohio state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sean Brennan\" Ohio state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73933/race/17958/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/73933/race/17958/election/978 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }
