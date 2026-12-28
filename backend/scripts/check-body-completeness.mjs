@@ -170,6 +170,22 @@ const UPDATE = argv.includes('--update-baseline');
 const SELFTEST = argv.includes('--selftest');
 
 /**
+ * A seat that ended and was kept only for its term history (CC_0533 Palm Desert, CA_0769 Santa Clarita): when a
+ * council moves from at-large seats to districts, the old offices are detached, not deleted, because deleting them
+ * would cascade their office_terms away. The body no longer has that seat, so its size must not count it.
+ *
+ * 🔴 ALL FOUR CONDITIONS ARE NEEDED. A NULL district alone is not enough: Lowry Crossing TX has four SITTING members
+ * with no district, and they must stay counted. An office with no term at all is unknown, not ended, and a seat
+ * flagged vacant still exists. Expects the office alias `o`.
+ */
+export const RETIRED_SEAT_SQL = `(
+      o.district_id IS NULL
+      AND o.is_vacant IS NOT TRUE
+      AND EXISTS (SELECT 1 FROM essentials.office_terms rt WHERE rt.office_id = o.id)
+      AND NOT EXISTS (SELECT 1 FROM essentials.office_terms rt
+                       WHERE rt.office_id = o.id AND (rt.term_end IS NULL OR rt.term_end >= CURRENT_DATE)))`;
+
+/**
  * Every chamber, not just the offending ones. The coverage line needs the whole population,
  * and `assertPopulationRead` needs a number that a broken query cannot fake.
  *
@@ -177,17 +193,19 @@ const SELFTEST = argv.includes('--selftest');
  * South Portland — 9 offices/9 people wanted a retitle, 8 offices/7 people wanted a delete —
  * and an operator reading a `too_many` finding needs it to know which fix applies.
  */
-const CHAMBER_SQL = `
+export const CHAMBER_SQL = `
   SELECT ch.id,
          ch.name,
          ch.official_count,
          COALESCE(NULLIF(trim(g.state), ''), '') AS state,
          g.name AS government,
-         (SELECT count(*) FROM essentials.offices o WHERE o.chamber_id = ch.id) AS offices,
+         (SELECT count(*) FROM essentials.offices o
+           WHERE o.chamber_id = ch.id AND NOT ${RETIRED_SEAT_SQL}) AS offices,
          (SELECT count(DISTINCT t.politician_id)
             FROM essentials.offices o
             JOIN essentials.office_terms t ON t.office_id = o.id
-           WHERE o.chamber_id = ch.id AND t.politician_id IS NOT NULL) AS distinct_people
+           WHERE o.chamber_id = ch.id AND t.politician_id IS NOT NULL
+             AND NOT ${RETIRED_SEAT_SQL}) AS distinct_people
     FROM essentials.chambers ch
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
 `;

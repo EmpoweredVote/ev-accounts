@@ -8,6 +8,8 @@ import {
   bucketCounts,
   compareToBaseline,
   assertPopulationRead,
+  CHAMBER_SQL,
+  RETIRED_SEAT_SQL,
 } from './check-body-completeness.mjs';
 
 /**
@@ -138,5 +140,19 @@ describe('running it with no database', () => {
     });
     expect(run.status).toBe(0);
     expect(run.stdout).toMatch(/DATABASE_URL/);
+  });
+});
+
+describe('retired seats: kept for history, not counted in the size', () => {
+  // The SQL is pinned as text because nothing here has a database. Dropping any one condition hides real seats.
+  it('requires all four conditions, so a sitting member with no district stays counted', () => {
+    expect(RETIRED_SEAT_SQL).toContain('o.district_id IS NULL');
+    expect(RETIRED_SEAT_SQL).toContain('o.is_vacant IS NOT TRUE');
+    expect(RETIRED_SEAT_SQL).toMatch(/AND EXISTS \(SELECT 1 FROM essentials\.office_terms rt WHERE rt\.office_id = o\.id\)/);
+    expect(RETIRED_SEAT_SQL).toMatch(/NOT EXISTS[\s\S]*rt\.term_end IS NULL OR rt\.term_end >= CURRENT_DATE/);
+  });
+
+  it('is applied to both the seat count and the people count', () => {
+    expect(CHAMBER_SQL.split(`AND NOT ${RETIRED_SEAT_SQL}`)).toHaveLength(3);
   });
 });
