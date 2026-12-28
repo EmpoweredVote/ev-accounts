@@ -112,7 +112,7 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage, robotsAllows } from '../src/lib/verificationFetch.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage, robotsAllows, robotsBarsClaude } from '../src/lib/verificationFetch.js';
 import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck, fetchRawHtml as revisorHtml } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
@@ -706,7 +706,7 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
   const fallbackSources = ctx[0]?.sources ?? [];
   // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
   const { live, byHand } = await examineOldSources(fallbackSources, handOpened, async (u) => {
-    if (await isClosedPage(u, closedPages, robotsAllows)) {
+    if (await isClosedPage(u, closedPages, async (x) => (await robotsAllows(x)) && !(await robotsBarsClaude(x)))) {
       console.log(`  NOT OPENED (the site refuses us; text of ${closedPages.get(u.trim())!.bill} read instead)  ${row.stance.full_name}  ${u}`);
       return false;
     }

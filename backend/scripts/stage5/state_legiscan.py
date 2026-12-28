@@ -28,6 +28,7 @@ legiscan-rollcalls.ts matches a vote to every session whose span covers its year
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _args.py sits beside this file
 from _args import opt, positional
 from _onfile import newest_roll_call
+import _door
 import csv, datetime, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
 mode, B, F = positional(3, USAGE)
@@ -67,7 +68,7 @@ def dataset_bills():
     """(letters, number) -> [(session first year, session last year, LegiScan's bill number)] for the regular sessions
     in the datasets on disk; {} when LEGISCAN_DATASETS is not set."""
     idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
-    for d in glob.glob(os.path.join(root, f'{ST}-*', '*', '*', 'bill')) if root else []:
+    for d in _door.files(root, ST, '*', '*', 'bill') if root else []:
         names = sorted(os.listdir(d))
         if not names: continue
         s = json.load(open(os.path.join(d, names[0])))['bill']['session']
@@ -86,7 +87,7 @@ def openstates_bills():
     were converted from Open States data (scripts/stage5/openstates/; each carries a .openstates.json). Such a bill
     has no legiscan.com page: its roll calls and sponsors are cited on the legislature's own pages."""
     idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
-    for top in glob.glob(os.path.join(root, f'{ST}-*')) if root else []:
+    for top in _door.files(root, ST) if root else []:
         if not os.path.exists(os.path.join(top, '.openstates.json')): continue
         for d in glob.glob(os.path.join(top, '*', '*', 'bill')):
             names = sorted(os.listdir(d))
@@ -131,7 +132,8 @@ def carried_over(hit, year):
     m = re.search(r'/bill/([^/]+)/(\d{4})/X\d+/?$', hit['bill_url'])
     if not m: return False
     floor = {0: set(), 1: set()}
-    for f in glob.glob(os.path.join(os.environ.get('LEGISCAN_DATASETS') or '/nonexistent', f'{ST}-*', '*', '*', 'bill', m.group(1) + '.json')):
+    root = os.environ.get('LEGISCAN_DATASETS')
+    for f in _door.files(root, ST, '*', '*', 'bill', m.group(1) + '.json') if root else []:
         b = json.load(open(f))['bill']; s = b['session']; sp = 1 if int(s.get('special') or 0) else 0
         if int(s['year_start']) != year or (sp and (b.get('url') or '').rstrip('/') != hit['bill_url'].rstrip('/')): continue
         floor[sp] |= {(v['date'], v['chamber'], int(v['yea']), int(v['nay'])) for v in b.get('votes') or [] if int(v['nay']) and int(v['yea']) + int(v['nay']) >= 30}

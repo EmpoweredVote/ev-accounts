@@ -221,6 +221,54 @@
           "sha256": "fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575"
         }
       }
+    },
+    {
+      "id": "1c5aa0ae76f176a9e38bea160d1ae6042c21024351a7bef016ef85a1c81d934e",
+      "kind": "own-words",
+      "url": "https://www.constantino.com/about/faqs/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "President Trump believed the 2020 election was stolen and he has great instincts while the Democrat Party, along with their friends in the media, have proven countless times that they will shamelessly lie about obvious facts.",
+      "note": "First part of the answer to \"Who won the 2020 election?\" on the campaign website. The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575",
+          "sha256": "fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575"
+        }
+      }
+    },
+    {
+      "id": "6e218a6b84f1e61386657f4283c06a0a461b1228d978e1b2367b0a3face83ee8",
+      "kind": "own-words",
+      "url": "https://www.constantino.com/about/faqs/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Mail-in ballots eliminated the sanctity of the private ballot and allowed for unlimited coercion during the 2020 election. This enabled Democrat activists to round up coerced ballots in big cities.",
+      "note": "Later part of the same answer to \"Who won the 2020 election?\" on the campaign website. The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575",
+          "sha256": "fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575"
+        }
+      }
     }
   ],
   "searches": [
@@ -343,6 +391,20 @@
       "found": 1,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

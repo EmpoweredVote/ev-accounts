@@ -9,9 +9,10 @@ read past: a passage that leaves some out needs an ellipsis (2026-12-27, 98 quot
 A new finding on a site that bars our tools may stand only on a page a person opened. Two sessions read such a copy and wrote
 `curl` as the method (2026-12-27, 8 findings), so when the words stand on a hand-saved copy the method is set right here too.
 Runs again at any time: a finding that has a pointer is left alone. It opens no web page."""
-import collections, json, os, re, subprocess, sys, unicodedata
+import collections, html, json, os, re, subprocess, sys, unicodedata
 import multiprocessing
 import page_store as ps
+from _barred import refused_from  # noqa: E402
 
 
 def flat(t): return ' '.join(re.sub(r'[^\w]+', ' ', unicodedata.normalize('NFKC', t).lower().replace('\u2019', '').replace("'", '')).split())
@@ -71,6 +72,9 @@ def by_column(pdf):
     except FileNotFoundError: return ''   # as ps.page_text: without the program a PDF has no text here
 
 
+def too_short(passage): return sum(len(p.split()) for p in pieces(passage)) < 4   # "pro-choice", "Yes.": somebody reads it on the page
+
+
 def look(job):
     """(sha256, [finding keys whose passage stands on this copy])"""
     sha, path, text, wants = job
@@ -80,15 +84,13 @@ def look(job):
         except OSError: return sha, None
         if ps.sha(b) != sha: return sha, None
         text = ps.page_text(b)
+    text = html.unescape(html.unescape(text))   # older scans kept a page's text with its web codes in it ("I&#8217;m&nbsp;also"), some written twice
     ready = readings(text)
     return sha, [k for k, w in wants if on_page(w, text, ready)]
 
 
-BARRED_FROM = '2026-12-24T21:00:00.000Z'   # as in scripts/lib/sourceStore.ts
-
-
 def mislabelled(x):
-    v = x['provenance']; return ps.is_barred(x['url']) and v.get('method') != 'hand-saved' and v.get('fetched_at', '') >= BARRED_FROM
+    v = x['provenance']; d = refused_from(x['url']); return bool(d) and v.get('method') not in ('hand-saved', 'api') and v.get('fetched_at', '') >= d
 
 
 def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
@@ -97,7 +99,7 @@ def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
 def link(research, folder, store, people=None, write=False, report=None):
     copies = collections.defaultdict(list)
     for h in store.held(): copies[h[0]].append((h[6], h[2], h[4], h[9], h[3]))   # a page marked not usable too: it is proof of what is already cited, never a new source
-    n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []; relabel = set()
+    n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []; relabel, short = set(), set()
     for name in sorted(os.listdir(folder)):
         if not name.endswith('.json') or people and name[:-5] not in people: continue
         with open(os.path.join(folder, name), encoding='utf-8') as f: d = json.load(f)
@@ -110,6 +112,7 @@ def link(research, folder, store, people=None, write=False, report=None):
             if not c: n['own words, page not in the store' if own else 'other, page not in the store'] += 1; lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], 'page not in the store')); continue
             if not x.get('passage'): n['no passage to compare'] += 1; continue
             n['to compare'] += 1; w = x['passage']
+            if too_short(w): short.add(k)
             for day, sha, local, *_ in c: todo[sha].append((k, w)); where[sha] = local
             lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], k))
     day = {sha: d for c in copies.values() for d, sha, *_ in c}; found = {}
@@ -124,7 +127,7 @@ def link(research, folder, store, people=None, write=False, report=None):
             t = store.texts(away[i:i + 200]); take(pool.map(look, [(s, None, t.get(s) or '', todo[s]) for s in away[i:i + 200]]))
         pdfs = store.originals({c[4] for v in copies.values() for c in v if c[4] and any(k not in found for k, _ in todo.get(c[1], ()))}, 'pdf')
         take(pool.map(look, [(s, None, by_column(pdfs[o]), [(k, w) for k, w in todo[s] if k not in found]) for v in copies.values() for _, s, _, _, o in v if o in pdfs and s in todo]))
-    n['method set to hand-saved'] = len(relabel & found.keys()); n['pointer'] = len(found); n['words not on our copy'] = n['to compare'] - len(found)
+    n['method set to hand-saved'] = len(relabel & found.keys()); n['pointer'] = len(found); n['under four words, too short to prove'] = len(short - found.keys()); n['words not on our copy'] = n['to compare'] - len(found.keys() | short)
     odd = []
     for name in sorted({k[0] for k in found}) if write else []:
         p = os.path.join(folder, name)
@@ -143,7 +146,7 @@ def link(research, folder, store, people=None, write=False, report=None):
         with open(report, 'w', encoding='utf-8') as f:
             print('politician_id\tkind\ttopics\turl\twhy', file=f)
             for *a, why in lost:
-                if isinstance(why, str) or why not in found: print('\t'.join([*a, why if isinstance(why, str) else 'the words are not on our copy']), file=f)
+                if isinstance(why, str) or why not in found: print('\t'.join([*a, why if isinstance(why, str) else 'under four words, too short to prove by script' if why in short else 'the words are not on our copy']), file=f)
     for k, v in n.most_common(): print(f'{v:8} {k}')
     if odd: print(f'{len(odd)} files are not in our usual layout and were left alone:', odd[:5], file=sys.stderr)
     return 1 if odd else 0

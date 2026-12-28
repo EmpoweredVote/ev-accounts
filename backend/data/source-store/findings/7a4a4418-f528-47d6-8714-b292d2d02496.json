@@ -667,6 +667,30 @@
           "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
         }
       }
+    },
+    {
+      "id": "0cc57e59975ed0c6722f0428ede06a535021192335e3fe962a09f3bcb2582a18",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/12/11/colorado-rep-stephanie-vigil-wont-challenge-results-of-hd16-race-fb568c28-b7d2-11ef-8ed1-7b80270b6c96/",
+      "date": "2024-12-11",
+      "date_precision": "day",
+      "passage": "has made it very difficult to have a rational public dialogue about election procedures, even when legitimate concerns are present. This is a critical moment in which extremist politicians at the national and local level will stop at nothing to overrule the voters when it suits them.",
+      "note": "Statement as a state representative on the close result of their own race, quoted by Colorado Politics. The page says the first words are about the claim that the 2020 election was stolen.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae",
+          "sha256": "4c5afa10b5f9c20e8a24e1051a99af7450b2b334918bf52acb52cb90c060b9ae"
+        }
+      }
     }
   ],
   "searches": [
@@ -743,6 +767,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

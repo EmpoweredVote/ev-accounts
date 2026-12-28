@@ -95,6 +95,8 @@ opens the best of these by hand at the end (STAGE5.md section 9), and the title 
   after ("The mayor, who opposed the plan, said"). A reporter's sentence splits the quote: save each part as its own passage.
   Take the longest unbroken stretch (25 words or more when there is one), and one that makes sense read alone, without
   the question or the article. When there is a choice, start where the speaker gives their name or end at their signature.
+  🔴 If you do leave out some of the speaker's words, put `[…]` there, and keep the parts in the order of the page. A short survey
+  answer ("Yes") proves nothing alone: copy the question, `[…]`, then the answer with the person's name.
 - **A record:** the act (`yea`, `nay`, `abstain`, `sponsor`, `author`, `signed`, `vetoed`, `other`), the bill or
   ordinance number in `instrument_id` form if you know it (`IN-SB-483-2011`), the motion for a vote, and the
   official URL. Set `local_record: true` for a city, county or school-board ordinance or resolution. With no

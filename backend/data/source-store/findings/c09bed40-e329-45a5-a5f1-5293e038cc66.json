@@ -82,6 +82,74 @@
       }
     },
     {
+      "id": "88a31fa391857db76ad2678901b795d47c555883240de31a93a254149e39e972",
+      "kind": "record",
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/60d75f22-d119-4799-8278-310f1b0653cc",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "passage": "Chair Chaffee - Approve allocation of $100,000 from Fourth District discretionary funds to Planned Parenthood of Orange and San Bernardino Counties [...] Noes: Nguyen and Wagner",
+      "act": "nay",
+      "motion": "Approve $100,000 from Fourth District discretionary funds for Planned Parenthood of Orange and San Bernardino Counties",
+      "note": "Official minutes of the Orange County Board of Supervisors, 2026-11-17, item 4. Supervisor Wagner voted No on $100,000 in county money for Planned Parenthood of Orange and San Bernardino Counties. The item was approved. The minutes do not say what the money is for and do not name abortion, and they give no reason for the vote.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/ee60a02546bbd675.2026-12-27.txt",
+          "sha256": "ba5c1ed770694f519c94315ccdb385da5852217fd15dc1af56984f83a2ec9736"
+        }
+      }
+    },
+    {
+      "id": "af8abbff4fc796ccfdecaf23e5b14f43556d441dbff7cd17d794d2187312d43d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201320140ACA5",
+      "date": "2013",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "Co-sponsor, as a member of the California State Assembly, of ACA 5 (2013-2014 session), a proposed amendment to the state constitution. Its title is \"Abortion: parental notification.\" Only the title and the sponsor list were read; the state site does not let our tools open the text.",
+      "subjects": [
+        "parental notification before an abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) (abortion Stage 5 step 48)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4c6c231ca177ad97cc8b8bc3588bdab63a6f695c40d75020f3ce30a314181b13",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201320140ACA5",
+      "date": "2014-01-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Be adopted and be re-referred to the Committee on Judiciary",
+      "note": "Assembly committee vote on ACA 5 (2013-2014 session), \"Abortion: parental notification.\", 2014-01-14: yea (tally 5-12; the motion failed). Only the title was read, not the text.",
+      "subjects": [
+        "parental notification before an abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) (abortion Stage 5 step 48)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
       "kind": "record",
       "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
@@ -508,6 +576,23 @@
       "found": 0,
       "at": "2026-12-24T13:16:00.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Don Wagner Orange County supervisor official website issues abortion pro-life; Don Wagner Assembly Irvine candidate questionnaire answers abortion; What has Don Wagner of Orange County said about abortion?)",
+        "extra searches: Assembly statements on AB 775, AB 154 and ACA 5; Orange County board votes; the bill dataset of the Assembly years 2013 to 2016 was read (2011 and 2012 are not on disk)",
+        "documents of councils we hold: this place is not among them",
+        "pages saved for all topics: searched",
+        "blocked: https://www.msnbc.com/msnbc/california-reproductive-rights-revolution-msna279481 (robots file bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T03:38:00Z",
+      "by": "abortion Stage 5 step 48 (six local officials left out by mistake)"
     },
     {
       "topic_key": "gun-policy",

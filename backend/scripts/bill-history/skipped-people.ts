@@ -29,6 +29,7 @@ import { formatSkippedList, linkedNotLoadedRows, mergeLists, parseSkippedList, r
   type SkippedRow } from '../../src/lib/billHistory/skippedPeople.js';
 import { SKIPPED_PEOPLE_PATH } from '../../src/lib/billHistory/skippedVotesCheck.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
+import { sessionPath } from '../../src/lib/legiscan/sessionDoor.js';
 
 const RESEARCH = path.resolve(process.env.HOME ?? '', 'Documents/GitHub/.planning/research/bill-history');
 const rel = (f: string) => (path.resolve(f).startsWith(RESEARCH) ? path.relative(RESEARCH, path.resolve(f)) : path.basename(f));
@@ -68,7 +69,7 @@ let datasetsRoot = DATASETS;
 
 /** People of a disk-loaded session linked after its load: the dataset's own votes per person against stored votes. */
 async function linkedNotLoaded(state: string, session: string, sessionId: string, flags: string, report: string): Promise<SkippedRow[]> {
-  const base = path.join(datasetsRoot, `${state}-${session}`, state);
+  const base = path.join(sessionPath(`${state}-${session}`, datasetsRoot), state);
   const dir = fs.readdirSync(base).find((x) => !x.startsWith('.'))!;
   const only = /--chamber lower/.test(flags) ? 'H' : /--chamber upper/.test(flags) ? 'S' : null;
   const votes = new Map<string, number>();

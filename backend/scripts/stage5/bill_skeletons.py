@@ -22,6 +22,7 @@ Exit 2 when it would overwrite a skeleton it did not make in this run, or an inp
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+import _door
 import collections, csv, datetime, glob, json, re, unicodedata
 
 USAGE = 'bill_skeletons.py --stage5 <dir> --state xx --topic <key> [--vote-source <text>] [--sponsor-version <text>] [--no-note-link] [--out <dir>] [--store <dir>]'
@@ -73,7 +74,7 @@ os.makedirs(OUT, exist_ok=True)
 made, existing, unnamed = [], [], collections.Counter()
 for bid in core:
     x = bills[bid]
-    sess = glob.glob(f"{L}/ds/{XX}-{x['sid']}/{XX}/*")[0]
+    sess = glob.glob(f"{_door.session(XX + '-' + str(x['sid']), L + '/ds')}/{XX}/*")[0]
     b = json.load(open(f"{sess}/bill/{x['num']}.json"))['bill']
     people = {}
     for f in glob.glob(f'{sess}/people/*.json'):

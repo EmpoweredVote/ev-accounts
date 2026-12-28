@@ -30,6 +30,8 @@ unzipped as <ds root>/<ST>-<session id>/<ST>/<session name>/{bill,vote,people}/*
       Exit 2 = no verdict (no linked vote reached an official name list).
 """
 import argparse, glob, json, os, re, sys, unicodedata
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'legiscan'))
+import sessions  # noqa: E402  the one door to the session folders
 
 UUID = re.compile(r'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$')
 
@@ -44,7 +46,7 @@ def bill_key(num):
 
 
 def sessions_of(ds, st):
-    return sorted(glob.glob(os.path.join(ds, f'{st}-*', st, '*')))
+    return sorted(sessions.files(ds, st, st, '*'))
 
 
 def first_bill(sess):
@@ -116,6 +118,7 @@ def cmd_link(a):
     out, bad = [], 0
     for r in rows:
         sess, rc = r[ix['session']], r[ix['roll_call_id']]
+        sessions.session(sess.split('/')[0], a.ds)
         vf = os.path.join(a.ds, sess, 'vote', f'{rc}.json')
         if not os.path.exists(vf): print(f'MISSING {vf}'); bad += 1; continue
         v = json.load(open(vf))['roll_call']

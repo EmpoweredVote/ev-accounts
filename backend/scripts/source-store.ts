@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { flag, loadBackendEnv } from './lib/cliEnv.js';
 import { resolveSeasonTarget, seasonSpecFromArgv } from './lib/seasonTarget.js';
-import { mergeStore, removedOnPurpose, storeFileCount, topicListHash, validateStore } from './lib/sourceStore.js';
+import { mergeStore, removedOnPurpose, storeFileCount, toolFetchedBacklog, topicListHash, validateStore } from './lib/sourceStore.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
@@ -51,6 +51,7 @@ function report(problems: { file: string; error: string }[], where: string): boo
 async function main(): Promise<number> {
   if (cmd === 'validate') {
     if (!report(validateStore(root), root)) return 1;
+    for (const b of toolFetchedBacklog(root)) console.log(`note: ${b.findings} finding(s) of ${b.people} people on ${b.host} were taken by a tool before ${b.from.slice(0, 10)}, though the site bars Claude by name; they stay valid, and a page a person saves replaces them`);
     console.log(`source store OK: ${storeFileCount(root)} file(s) read (${root})`);
     return 0;
   }

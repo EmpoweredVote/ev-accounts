@@ -6,6 +6,7 @@ a check fail, and keep that copy inside a worktree of the repo: some checks read
 and fail in a copy outside it for that reason alone). Exit 1 when any check fails. Needs no database, network or
 node_modules."""
 import contextlib, csv, datetime, glob, hashlib, io, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
+os.environ['BILL_SESSIONS_ROOT'] = tempfile.mkdtemp(prefix='check-tools-sessions-')   # no check opens or dates a real session
 os.environ.setdefault('STAGE5_LESSONS_DIR', tempfile.mkdtemp(prefix='check-tools-lessons-'))   # no check files a real lesson
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -36,6 +37,9 @@ def run(tool, *args, ok=True, env=None):
                        env={**{k: v for k, v in os.environ.items() if not k.startswith('LEGISCAN_')}, 'EV_RESEARCH': '/nonexistent', **(env or {})})
     if ok and p.returncode != 0: raise AssertionError(f'{tool} exit {p.returncode}: {p.stderr[-600:]}')
     return p
+
+
+def _empty(d): os.makedirs(d, exist_ok=True); return d   # a folder with no session; one that is not there stops a tool
 
 
 def write_csv(path, rows, cols=None):
@@ -1102,7 +1106,7 @@ def bill_scan_list_for_homelessness_finds_the_bills_that_name_only_the_tool(t):
         1: 'RELATING TO SUPPORTIVE HOUSING.', 2: 'Medi-Cal: housing support services.', 3: 'Housing Navigator and Aftercare Program',
         4: 'Concerning transitioning persons encamped on state public rights-of-way to permanent housing solutions.', 5: 'RELATING TO OHANA ZONES.',
         6: 'Animal shelters: adoption fees.', 7: 'Local government: bus shelters.', 8: 'Highway bridge inspections.', 9: 'Campgrounds: transitional housing.'}
-    d = f'{t}/ds/XX-1/a/b/bill'; os.makedirs(d)
+    d = f'{t}/ds/XX-1/XX/b/bill'; os.makedirs(d)
     for i, title in titles.items():
         json.dump({'bill': dict(bill_id=i, title=title, description=title, subjects=[], bill_type='B', bill_number=f'HB{i}', state_link='', url='', status=1, sponsors=[], votes=[],
                                 session=dict(session_name='s', year_start=2023, special=0))}, open(f'{d}/{i}.json', 'w'))
@@ -1118,7 +1122,7 @@ def bill_scan_list_for_fossil_fuels_finds_taxes_on_taking_gas_out_of_the_ground(
         1: 'License taxes, local; severing gases from the earth, sunset provision.', 2: 'Repeal Severance Tax Exemption for Stripper Wells',
         3: 'Extending the gross production tax rate.', 4: 'Oilfield services; revise tax.', 5: 'Imposing a natural gas severance tax.',
         6: 'Severance pay for state employees.', 7: 'Income tax rate; reduce.', 8: 'Used oilfield cooking oil: rendering.', 9: 'Severability of contracts.'}
-    d = f'{t}/ds/XX-1/a/b/bill'; os.makedirs(d)
+    d = f'{t}/ds/XX-1/XX/b/bill'; os.makedirs(d)
     for i, title in titles.items():
         json.dump({'bill': dict(bill_id=i, title=title, description=title, subjects=[], bill_type='B', bill_number=f'HB{i}', state_link='', url='', status=1, sponsors=[], votes=[],
                                 session=dict(session_name='s', year_start=2023, special=0))}, open(f'{d}/{i}.json', 'w'))
@@ -4962,7 +4966,7 @@ def bill_readers_blindness_check_reads_only_what_was_filled_in(t):
     sys.path.insert(0, TOOLS); br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
     shutil.rmtree(D)
     src = open(br.__file__).read(); assert "'TEXT': scrub(inst.get('operative_text') or '')" in src
-    tampered = f'{t}/br'; shutil.copytree(TOOLS, tampered)
+    tampered = f'{t}/br'; shutil.copytree(TOOLS, tampered); shutil.copytree(os.path.join(TOOLS, '..', 'legiscan'), f'{t}/legiscan')
     open(f'{tampered}/bill_readers.py', 'w').write(src.replace("'TEXT': scrub(inst.get('operative_text') or '')", "'TEXT': (inst.get('operative_text') or '')"))
     r = subprocess.run([sys.executable, '-I', f'{tampered}/bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S,
                         '--worktree', os.path.join(TOOLS, '..', '..', '..')], capture_output=True, text=True)
@@ -7128,6 +7132,23 @@ def cited_law_needs_no_date_is_said(t):
 
 
 @check
+def a_session_that_is_gone_stops_the_tools_and_never_reads_as_no_votes(t):
+    """2026-12-27: the session folders leave the Mac and the links to them stay. glob('XX-*') still finds the link, and then no
+    bill and no vote. Each tool must stop, and the vote tools must not turn to the live API. Control: with the session there, each runs."""
+    S = f'{t}/stage5'; ds = f'{S}/legiscan/ds'; real = f'{t}/elsewhere/XX-1'; os.makedirs(f'{real}/XX/2025-2025_Regular/bill'); os.makedirs(ds)
+    json.dump({'bill': {'session': {'session_id': 1, 'session_name': 's', 'year_start': 2025, 'year_end': 2025, 'special': 0}, 'title': 'firearms', 'description': '', 'subjects': [], 'bill_number': 'HB1', 'bill_type': 'B', 'state_link': '', 'url': '',
+                        'bill_id': 5, 'status': 1, 'sponsors': [], 'votes': []}}, open(f'{real}/XX/2025-2025_Regular/bill/HB1.json', 'w'))
+    os.symlink(real, f'{ds}/XX-1')
+    tries = [('scan_bills.py', ds, 'XX', f'{t}/out.json', '--topic', 'gun-policy'), ('_onfile.py', S, 'xx')]
+    for a in tries: run(*a)
+    assert run('_onfile.py', S, 'xx').stdout.strip() == ds and run('_onfile.py', S, 'yy').stdout == '' and len(json.load(open(f'{t}/out.json'))) == 1
+    os.remove(f'{t}/out.json'); shutil.rmtree(f'{t}/elsewhere'); assert glob.glob(f'{ds}/XX-*'), 'the link is still found'
+    for a in tries:
+        p = run(*a, ok=False); assert p.returncode != 0 and 'no stored copy' in p.stderr and p.stdout == '', (a, p.stdout, p.stderr)
+    assert not os.path.exists(f'{t}/out.json')
+
+
+@check
 def cited_law_needs_dates_from_dataset(t):
     """bill_date is the earliest texts[].date of the bill's LegiScan dataset file, the dataset bill mapped to our id as
     bill_skeletons.py builds it (type, number, session year_start, -S<special>): the same bill number in another
@@ -8904,8 +8925,8 @@ def search_list_recode_only_new_findings_and_cut_short_searches(t):
 
 @check
 def sponsor_cover_writes_only_triaged_fill_bills(t):
-    os.makedirs(f'{t}/ds/XX-1/2025/bill/people')
-    json.dump({'person': {'people_id': 7, 'first_name': 'Ann', 'last_name': 'Able', 'name': 'Ann Able'}}, open(f'{t}/ds/XX-1/2025/bill/people/7.json', 'w'))
+    os.makedirs(f'{t}/ds/XX-1/XX/2025/people')
+    json.dump({'person': {'people_id': 7, 'first_name': 'Ann', 'last_name': 'Able', 'name': 'Ann Able'}}, open(f'{t}/ds/XX-1/XX/2025/people/7.json', 'w'))
     open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\npa\tAnn Able\n')
     bills = [{'bill_id': i, 'st': 'XX', 'y': 2025, 'num': f'HB{i}', 'title': tt, 'res': False, 'sponsors': [{'pid': 7}]}
              for i, tt in ((1, 'Carry permits'), (2, 'Game and fish'), (3, 'Core already'))] + [{'bill_id': 4, 'st': 'XX', 'y': 2025, 'num': 'HR4', 'title': 'x', 'res': True, 'sponsors': [{'pid': 7}]}]
@@ -9828,7 +9849,7 @@ def wave_refuses_an_empty_list_and_more_agents_than_its_maximum(t):
 
 def _ds(t, persons, year=2026):
     """One XX dataset folder; persons: (people_id, dict of person fields)."""
-    d = f'{t}/ds/XX-1/2025/s'; os.makedirs(f'{d}/bill', exist_ok=True); os.makedirs(f'{d}/people', exist_ok=True)
+    d = f'{t}/ds/XX-1/XX/2025'; os.makedirs(f'{d}/bill', exist_ok=True); os.makedirs(f'{d}/people', exist_ok=True)
     json.dump({'bill': {'session': {'year_end': year}}}, open(f'{d}/bill/1.json', 'w'))
     for i, p in persons: json.dump({'person': {'people_id': i, 'role': 'Rep', 'district': '', **p}}, open(f'{d}/people/{i}.json', 'w'))
 
@@ -10149,9 +10170,9 @@ def openstates_convert_takes_the_voting_chamber_and_committee_from_the_roll_call
     person, an old "S.B. 5" must be SB5, links must be https, and no party may be written. Without a registry the
     converter refuses, because a new one renumbers everything."""
     X = openstates_extract(t)
-    p = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', ok=False)
+    p = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), ok=False)
     assert p.returncode != 0 and 'id_registry.json' in (p.stderr + p.stdout), 'no registry: refuse'
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     reg = json.load(open(f'{t}/work/id_registry.json'))
     rcs = {}
     for f in glob.glob(f'{t}/out/UT-*/UT/*/vote/*.json'):
@@ -10174,7 +10195,7 @@ def openstates_convert_takes_the_voting_chamber_and_committee_from_the_roll_call
     assert {q['role'] for q in people if q['people_id'] == rep} == {'Rep'} and {q['role'] for q in people if q['people_id'] == sen} == {'Sen'}
     assert all(os.path.exists(os.path.join(d, '.openstates.json')) for d in glob.glob(f'{t}/out/UT-*'))
     before = json.dumps(reg, sort_keys=True)
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none')
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'))
     assert json.dumps(json.load(open(f'{t}/work/id_registry.json')), sort_keys=True) == before, 'a second run hands out the same numbers'
 
 
@@ -10191,7 +10212,7 @@ def openstates_convert_merges_roll_calls_read_from_the_legislature(t):
                                            'chamber': house, 'yea': len(yea), 'nay': len(nay), 'absent': len(ab), 'passed': 1,
                                            'groups': {'Yea': yea, 'Nay': nay, 'Absent or not voting': ab}}
     def supp(bills): json.dump({'state': 'UT', 'session': '2021', 'source': 'le.utah.gov', 'bills': bills}, open(f'{S}/2021.json', 'w'))
-    conv = lambda ok=True: run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', ok=ok, env={'OPENSTATES_NEW_REGISTRY': '1'})
+    conv = lambda ok=True: run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), ok=ok, env={'OPENSTATES_NEW_REGISTRY': '1'})
     # voteid 1 on the House side is already in the dump (h21); voteid 7 is not
     supp({'SB 6': [rc(1, 'H', ['Able, R.'], [], []), rc(7, 'H', [], ['Able, R.'], ['Stranger, Q.'])]})
     p = conv()
@@ -10225,7 +10246,7 @@ def openstates_convert_merges_roll_calls_read_from_the_legislature(t):
     # a state with no rule for reading the chamber from the address: the supplement's own chamber is the one that voted
     Z = openstates_extract(f'{t}/z', st='zz'); os.makedirs(f'{t}/z/work/supplements/ZZ')
     json.dump({'state': 'ZZ', 'session': '2021', 'source': 'x', 'bills': {'SB 6': [rc(7, 'H', ['Able, R.'], [], [])]}}, open(f'{t}/z/work/supplements/ZZ/2021.json', 'w'))
-    run('openstates/convert.py', Z, '--out', f'{t}/z/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', Z, '--out', f'{t}/z/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     z = [r for r in (json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/z/out/ZZ-*/ZZ/2021*/vote/*.json')) if r['_openstates'].get('from_legislature')]
     assert len(z) == 1 and z[0]['chamber'] == 'H' and z[0]['desc'].startswith('House '), [(r['chamber'], r['desc']) for r in z]
 
@@ -10272,7 +10293,7 @@ def openstates_convert_cites_ohios_votes_page_and_keeps_each_vote_once(t):
     pv = lambda e, name, pid, opt='yes': {'vote_event_id': e, 'voter_name': name, 'option': opt, 'voter_id': pid}
     tsv('personvote', ['vote_event_id', 'voter_id', 'voter_name', 'option'],
         [pv(e, 'Cindy Abrams', 'p1') for e in ('f1', 'f2', 'f3', 'c1', 'x1')] + [pv(e, 'Tim Barhorst', 'p2', 'no') for e in ('f1', 'f2', 'f3')])
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     rcs = {r['_openstates']['vote_event_id']: r for r in (json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/OH-*/OH/*/vote/*.json'))}
     assert sorted(rcs) == ['c1', 'f2', 'x1'], sorted(rcs)
     page = 'https://www.legislature.ohio.gov/legislation/135/hb327/votes#'
@@ -10297,7 +10318,7 @@ def openstates_convert_cites_ohios_votes_page_and_keeps_each_vote_once(t):
                         ('personvote', [pv(e, 'Cindy Abrams', 'p1') for e in ('r1', 'r2')])):
         head = open(f'{X}/{name}.tsv').read().split('\n', 1)[0].split('\t')
         open(f'{X}/{name}.tsv', 'a').write(''.join('\t'.join(r.get(c, '\\N') for c in head) + '\n' for r in rows_))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none')
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'))
     rcs = {r['_openstates']['vote_event_id']: r for r in (json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/OH-*/OH/*/vote/*.json'))}
     assert rcs['r1']['_openstates']['committee'] is True and rcs['r1']['state_link'] == page + '2024-05-21-House-1-0', rcs['r1']
     assert rcs['r2']['_openstates']['committee'] is False and rcs['r2']['state_link'] == page + '2024-06-20-House-1-0', rcs['r2']
@@ -10311,7 +10332,7 @@ def openstates_convert_cites_ohios_votes_page_and_keeps_each_vote_once(t):
                            'groups': {'Yea': ['Cindy Abrams', 'Tim Barhorst'][:y], 'Nay': ['Tim Barhorst'][:n], 'Absent or not voting': []}}
     json.dump({'state': 'OH', 'session': '135', 'source': 'x', 'bills': {'HB327': [rec('2024-06-11', 1, 1), rec('2024-06-20', 1, 0)]},
                'checked': {'HB327': {'floor': 2, 'read': 2}}, 'refused': {}}, open(f'{t}/work/supplements/OH/135.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none')
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'))
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/OH-*/OH/*/vote/*.json')]
     floor = sorted(r['state_link'] for r in rcs if not r['_openstates']['committee'])
     assert floor == [page + '2024-06-11-House-1-1', page + '2024-06-20-House-1-0'], floor
@@ -10365,7 +10386,7 @@ def openstates_convert_places_a_south_dakota_vote_only_from_the_record(t):
            'groups': {'Yea': ['Able'], 'Nay': [], 'Absent or not voting': ['Baker']}}
     json.dump({'state': 'SD', 'session': '2018', 'source': 'sdlegislature.gov', 'bills': {'HB1209': [rec], 'SB55': [rec]},
                'checked': {'HB1209': {'floor': 1, 'read': 1}, 'SB55': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/SD/2018.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     bills_ = {json.load(open(f))['bill']['bill_id']: json.load(open(f))['bill']['bill_number'] for f in glob.glob(f'{t}/out/SD-*/SD/*/bill/*.json')}
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/SD-*/SD/*/vote/*.json')]
     placed = sorted((bills_[r['bill_id']], r['state_link'], r['chamber']) for r in rcs if not r['_openstates']['committee'])
@@ -10427,7 +10448,7 @@ def openstates_convert_places_a_mississippi_vote_only_from_the_record_and_links_
            'groups': {'Yea': names, 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'MS', 'session': '2026', 'source': 'billstatus.ls.state.ms.us', 'bills': {'HB1793': [rec]},
                'checked': {'HB1793': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/MS/2026.json', 'w'))
-    out = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'}).stdout
+    out = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'}).stdout
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/MS-*/MS/*/vote/*.json')]
     placed = [r for r in rcs if not r['_openstates']['committee']]
     assert [(r['state_link'], r['chamber']) for r in placed] == [(page, 'H')], [(r['state_link'], r['chamber']) for r in rcs]
@@ -10492,7 +10513,7 @@ def openstates_convert_places_a_maryland_vote_only_from_the_record_on_its_own_pd
            'groups': {'Yea': ['Joseline A. Peña-Melnyk', 'Alonzo T. Washington'], 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'MD', 'session': '2017', 'source': 'mgaleg.maryland.gov', 'bills': {'HB760': [rec]},
                'checked': {'HB760': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/MD/2017.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/MD-*/MD/*/vote/*.json')]
     placed = [r for r in rcs if not r['_openstates']['committee']]
     assert [(r['state_link'], r['chamber']) for r in placed] == [(page, 'H')], [(r['state_link'], r['chamber'], r['_openstates']['committee']) for r in rcs]
@@ -10562,7 +10583,7 @@ def openstates_convert_places_a_kansas_vote_only_from_the_record_and_rewrites_th
            'groups': {'Yea': ['John Alcala', 'Wanda Brownlee Paige'], 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'KS', 'session': '2017-2018', 'source': 'www.kslegislature.gov', 'bills': {'HB2278': [rec]},
                'checked': {'HB2278': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/KS/2017-2018.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/KS-*/KS/*/vote/*.json')]
     placed = [r for r in rcs if not r['_openstates']['committee']]
     assert [(r['state_link'], r['chamber']) for r in placed] == [(page, 'H')], [(r['state_link'], r['chamber'], r['_openstates']['committee']) for r in rcs]
@@ -10633,7 +10654,7 @@ def openstates_convert_places_a_colorado_vote_only_from_the_record_and_rewrites_
            'groups': {'Yea': ['Jeni James Arndt', 'Alex Valdez', 'Donald Valdez'], 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'CO', 'session': '2019A', 'source': 'leg.colorado.gov', 'bills': {'HB19-1177': [rec]},
                'checked': {'HB19-1177': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/CO/2019A.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/CO-*/CO/*/vote/*.json')]
     placed = [r for r in rcs if not r['_openstates']['committee']]
     assert [(r['state_link'], r['chamber']) for r in placed] == [(page, 'H')], [(r['state_link'], r['chamber'], r['_openstates']['committee']) for r in rcs]
@@ -10701,7 +10722,7 @@ def openstates_convert_places_a_north_dakota_vote_only_from_the_record_and_rewri
            'groups': {'Yea': ['Bert Anderson', 'Rick Becker', 'Jeff Delzer'], 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'ND', 'session': '65', 'source': 'ndlegis.gov', 'bills': {'HB 1279': [rec]},
                'checked': {'HB 1279': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/ND/65.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     rcs = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/ND-*/ND/*/vote/*.json')]
     placed = [r for r in rcs if not r['_openstates']['committee']]
     assert [(r['state_link'], r['chamber']) for r in placed] == [(page, 'H')], [(r['state_link'], r['chamber'], r['_openstates']['committee']) for r in rcs]
@@ -10758,7 +10779,7 @@ def openstates_convert_links_a_maryland_record_name_to_the_one_person_whose_name
            'question': 'On Third Reading', 'chamber': 'H', 'yea': 3, 'nay': 0, 'absent': 0, 'passed': 1, 'groups': {'Yea': names, 'Nay': [], 'Absent or not voting': []}}
     json.dump({'state': 'MD', 'session': '2017', 'source': 'mgaleg.maryland.gov', 'bills': {'HB760': [rec]},
                'checked': {'HB760': {'floor': 1, 'read': 1}}, 'refused': {}}, open(f'{t}/work/supplements/MD/2017.json', 'w'))
-    out = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'}).stdout
+    out = run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'}).stdout
     people = {j['people_id']: j for j in (json.load(open(f))['person'] for f in glob.glob(f'{t}/out/MD-*/MD/*/people/*.json'))}
     rc = [json.load(open(f))['roll_call'] for f in glob.glob(f'{t}/out/MD-*/MD/*/vote/*.json')][0]
     got = [people[v['people_id']]['_openstates']['person_id'] for v in rc['votes']]
@@ -10803,7 +10824,7 @@ def openstates_convert_takes_south_dakota_sponsors_named_on_the_introduced_text(
                    {'name': 'Bo Baker', 'label': 'Baker', 'chamber': 'S', 'type': 'C', 'on_text': False}]},
                    'SB181': {'refused': 'the introduced text of SB181 names Senator Sutton, who is 0 sponsors of the record'}}},
               open(f'{t}/work/supplements/SD/2026.json', 'w'))
-    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', f'{t}/none', env={'OPENSTATES_NEW_REGISTRY': '1'})
+    run('openstates/convert.py', X, '--out', f'{t}/out', '--legiscan-root', _empty(f'{t}/none'), env={'OPENSTATES_NEW_REGISTRY': '1'})
     bs = {b['bill_number']: b for b in (json.load(open(f))['bill'] for f in glob.glob(f'{t}/out/SD-*/SD/*/bill/*.json'))}
     b1, b2 = bs['SB179'], bs['SB180']
     # sponsors refused: the dump's people are not cited on the script shell; the committee row stays
@@ -11617,7 +11638,7 @@ def bill_table_votes_names_a_rung_bill_with_no_roll_call_on_disk(t):
     # the data arrives (a reader change): the same people, nothing listed
     bill('XX-2', 'SB9', 2013, 2013, 2); bill('XX-1', 'HB2', 2025, 2026, 1); p = votes(); assert p.returncode == 0, p.stdout
     # blind: no dataset for the state; no vote examined
-    p = votes(ok=False, ds=f'{t}/nowhere'); assert p.returncode == 2 and 'NO VERDICT' in p.stdout
+    p = votes(ok=False, ds=_empty(f'{t}/nowhere')); assert p.returncode == 2 and 'NO VERDICT' in p.stdout
     ids('quiet'); p = votes(ok=False); assert p.returncode == 2 and 'Not one vote' in p.stdout, p.stdout
     # `questions` runs it from the files beside the table, and its lines join the questions file
     import shutil; shutil.rmtree(f'{D}/XX-2'); ids('fine', 'old')

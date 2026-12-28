@@ -29,6 +29,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pool } from '../../src/lib/db.js';
+import { MADE_UP_SESSION, sessionNames } from '../../src/lib/legiscan/sessionDoor.js';
 import { draftSeasonId, flag, topicId } from './batch-db.js';
 import { statusOf, type StateCount, type Status } from '../lib/stage5Progress.js';
 
@@ -50,11 +51,14 @@ function readRoster(path: string) {
   return lines.map((l) => l.split('\t')).map((r) => ({ id: r[id], level: r[lv], state: (r[st] || '').toUpperCase(), scope: r[sc] || 'sitting' }));
 }
 
+let names: string[] | undefined;
 function dataOnDisk(st: string): string {
-  if (!ds || !existsSync(ds)) return '';
-  const dirs = readdirSync(ds).filter((d) => d.startsWith(`${st}-`));
+  if (!ds) return '';
+  names ??= sessionNames(ds); // by the list: a session in our storage counts, and nothing is brought back here
+  if (!names.length && !existsSync(ds)) return '';
+  const dirs = names.filter((d) => d.startsWith(`${st}-`));
   if (!dirs.length) return 'none';
-  return dirs.some((d) => existsSync(join(ds, d, '.openstates.json'))) ? `Open States (${dirs.length})` : `LegiScan (${dirs.length})`;
+  return dirs.some((d) => Number(d.slice(3)) >= MADE_UP_SESSION) ? `Open States (${dirs.length})` : `LegiScan (${dirs.length})`;
 }
 
 async function main() {

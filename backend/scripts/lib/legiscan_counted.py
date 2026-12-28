@@ -17,7 +17,7 @@ is what got dataset access suspended (2026-11-13, 2026-12-09). There is no overr
 
 Needs LEGISCAN_API_KEY and DATABASE_URL, from the environment or backend/.env. Never prints either.
 """
-import json, os, subprocess, time, urllib.parse, urllib.request
+import json, os, subprocess, sys, time, urllib.parse, urllib.request
 
 ENV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '.env')
 MIN_GAP_S = 0.6
@@ -142,15 +142,20 @@ def _call(op, timeout, **params):
 
 def our_copy_root(cwd=None):
     """The LegiScan datasets we hold: LEGISCAN_CACHE, else <workspace>/.planning/research/legiscan-cache/datasets above
-    the working folder (the folder scripts/legiscan/fetch.py fills). None on a machine without one."""
+    the working folder (the folder scripts/legiscan/fetch.py fills). None on a machine without a legiscan-cache folder,
+    or with LEGISCAN_CACHE=none. The datasets folder itself may be gone: its sessions come back (legiscan/sessions.py)."""
     env = os.environ.get('LEGISCAN_CACHE')
+    if env == 'none':
+        return None
     if env:
-        return env if os.path.isdir(env) else None
+        if not os.path.isdir(env):
+            raise SystemExit(f'LEGISCAN_CACHE={env}: no such folder. No LegiScan call made.')
+        return env
     d = os.path.abspath(cwd or os.getcwd())
     for _ in range(12):
-        c = os.path.join(d, '.planning', 'research', 'legiscan-cache', 'datasets')
+        c = os.path.join(d, '.planning', 'research', 'legiscan-cache')
         if os.path.isdir(c):
-            return c
+            return os.path.join(c, 'datasets')
         up = os.path.dirname(d)
         if up == d:
             break
@@ -158,16 +163,29 @@ def our_copy_root(cwd=None):
     return None
 
 
+def _door():
+    """scripts/legiscan/sessions.py: a session we hold that is not on this computer comes back, or the program stops."""
+    d = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'legiscan')
+    if d not in sys.path:
+        sys.path.append(d)
+    import sessions
+    return sessions
+
+
 def _session_dirs(root, session_id):
-    """<root>/<ST>-<session_id>/<ST>/<session folder>/ for one session (usually one)."""
+    """<root>/<ST>-<session_id>/<ST>/<session folder>/ for one session (usually one). [] only when we do not hold it."""
     import glob
+    door = _door()
+    for name in [n for n in door.listed() if n.split('-')[1] == str(int(session_id))]:
+        return [d for d in glob.glob(os.path.join(str(door.session(name, root)), '*', '*')) if os.path.isdir(os.path.join(d, 'bill'))]
     return [d for d in glob.glob(os.path.join(root, f'*-{int(session_id)}', '*', '*')) if os.path.isdir(os.path.join(d, 'bill'))]
 
 
 def our_copy(op, params, root=None):
-    """Answer from the datasets we hold, or None (then LegiScan is asked). Chris, 2026-12-17: "we should always check
+    """Answer from the datasets we hold, or None (then LegiScan is asked). A session we hold that cannot be read stops the
+    program (sessions.Missing): it is never a reason to ask LegiScan. Chris, 2026-12-17: "we should always check
     our db first". Same rules as src/lib/legiscan/datasetQuery.ts ourCopyQuery:
-      getRollCall: <session>/vote/<id>.json in any dataset we hold;
+      getRollCall: legiscan/rollcalls.gz names the session, then <session>/vote/<id>.json; else any dataset on disk;
       getSessionPeople: <session>/people/*.json;
       getBill: our database names the LegiScan session (legislative_bills.external_id 'legiscan-<id>'), then its file.
     A dataset is a snapshot; LEGISCAN_LIVE=1 skips this."""
@@ -176,6 +194,14 @@ def our_copy(op, params, root=None):
     if not root:
         return None
     if op == 'getRollCall':
+        door = _door(); name = door.session_of_call(params['id'])
+        if name:
+            hits = glob.glob(os.path.join(str(door.session(name, root)), '*', '*', 'vote', f"{int(params['id'])}.json"))
+            if not hits:
+                raise door.Missing(f"roll call {params['id']}: {name} should hold it (rollcalls.gz) and does not. No LegiScan call made.")
+            return dict(status='OK', **json.load(open(hits[0])))
+        if int(params['id']) >= 90_000_000:
+            raise door.Missing(f"roll call {params['id']}: a number of our own Open States conversion, in no session we hold; LegiScan does not know it")
         hits = glob.glob(os.path.join(root, '*-*', '*', '*', 'vote', f"{int(params['id'])}.json"))
         return dict(status='OK', **json.load(open(hits[0]))) if hits else None
     if op == 'getSessionPeople':

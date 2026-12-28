@@ -220,6 +220,30 @@
           "sha256": "274631d4c74dc0baf97af76835de248e6f3e5abd7833c1fb520c73ae9ac13a41"
         }
       }
+    },
+    {
+      "id": "0b27280fb3aeb13559cb99298c013323432e2a08d5d185d126a76c76f1397fc0",
+      "kind": "own-words",
+      "url": "https://caitconley.com/policy/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Cait worked alongside state and local officials across the country to protect our election systems and fight back against Trump’s lies about the 2020 election being stolen.",
+      "note": "Policy page of the campaign website, on earlier work at the federal election security agency. The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/489edf95f2388e4c116bc26f3d892081de750c5e9f303019781926886e73eb24",
+          "sha256": "489edf95f2388e4c116bc26f3d892081de750c5e9f303019781926886e73eb24"
+        }
+      }
     }
   ],
   "searches": [
@@ -322,6 +346,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

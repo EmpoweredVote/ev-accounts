@@ -866,6 +866,30 @@
       }
     },
     {
+      "id": "f94e60f21b3f2adf4d64fc09d1f3380f279ea0bd64600b2db66e4ee129ecc187",
+      "kind": "own-words",
+      "url": "https://www.durazoforsupervisor.com/about-maria",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Her work in the State Senate now guarantees access to health care, stronger privacy rights, reproductive freedom, and marriage equality.",
+      "note": "Own campaign site as a candidate for Los Angeles County supervisor in 2026; the page is about the candidate and speaks of the candidate in the third person.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/e49ddde831283519.2026-12-27.txt",
+          "sha256": "e6158db8d4da6bf0e69ff7e9225f8450f165f704f3f4473d9a2859a6bf65bb9b"
+        }
+      }
+    },
+    {
       "id": "58aec24452da3a0e0c668eb0b8155ef7982bf4918f1c8a15ff12e9989d81c413",
       "kind": "record",
       "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1009",
@@ -3757,6 +3781,23 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Maria Elena Durazo Los Angeles County supervisor official website issues reproductive rights abortion; Maria Elena Durazo questionnaire candidate answers abortion reproductive freedom; What has state senator Maria Elena Durazo said about abortion?)",
+        "extra search: statements on Roe v. Wade and SCA 10; the bill dataset of the State Senate years was read",
+        "documents of councils we hold: this place is not among them",
+        "pages saved for all topics: searched",
+        "blocked: https://leginfo.legislature.ca.gov vote pages (robots file)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:38:00Z",
+      "by": "abortion Stage 5 step 48 (six local officials left out by mistake)"
     },
     {
       "topic_key": "gun-policy",

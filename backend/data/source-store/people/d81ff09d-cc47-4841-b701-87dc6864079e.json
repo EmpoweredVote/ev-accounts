@@ -1,0 +1,27 @@
+{
+  "politician_id": "d81ff09d-cc47-4841-b701-87dc6864079e",
+  "sources": [
+    {
+      "url": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf",
+      "kind": "record",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): Official results of November 2018: Sarah L. Vance won House District 31 (5,243 votes, 54.79%).",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2019",
+      "precision": "year",
+      "source": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf"
+    }
+  ]
+}

@@ -207,6 +207,18 @@ class T(unittest.TestCase):
         art = '<p>The lamp must stay lit, she said &ldquo;all night&rdquo;.</p>' + '<p>And so it was in the village.</p>' * 20; data = 'window.M = ' + json.dumps({'css': 'p { x }', 'story': art})
         t = ps.page_text(f'<html><body><p>Menu</p><script>{data}</script></body></html>'.encode()); self.assertIn('The lamp must stay lit, she said \u201call night\u201d.', t); self.assertNotIn('{ x }', t)
         t = ps.page_text(f'<html><body>{art}<script>{data}</script></body></html>'.encode()); self.assertEqual(t.count('must stay lit'), 1)   # shown already: not twice
+    def test_link_reads_web_codes_left_in_an_older_text(self):
+        """Older scans kept a page's text with its codes in it: "I&#8217;m&nbsp;also". The words are there (abortion step 48, 2026-12-27: 20 quotes)."""
+        self.file('p1.txt', 'He said: &ldquo;I&#8217;m also&nbsp;a farmer and I&rsquo;ll carry the lamp,&rdquo; and left. The baker didn&amp;rsquo;t.'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        p, got = self.findings(('https://a.org/1', 'I\u2019m also a farmer and I\u2019ll carry the lamp'), ('https://a.org/1', 'I\u2019m also a farmer and I\u2019ll drop the lamp'))
+        r = self.run_('link', '--findings', os.path.dirname(p), '--write'); self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(got(), [self.pages()[0]['file_sha256'], None])
+
+    def test_link_says_when_a_quote_is_too_short_to_prove(self):
+        self.file('p1.txt', 'the lamp is mine'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        p, got = self.findings(('https://a.org/1', 'the lamp'), ('https://a.org/1', 'the lamp is yours')); out = os.path.join(self.d, 'left.tsv')
+        r = self.run_('link', '--findings', os.path.dirname(p), '--out', out, '--write'); self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(got(), [None, None])
+        left = open(out).read(); self.assertEqual(left.count('under four words'), 1); self.assertEqual(left.count('the words are not on our copy'), 1)
+        self.assertRegex(r.stdout, r'1 under four words'); self.assertRegex(r.stdout, r'1 words not on our copy')
 
     def test_link_never_reformats_a_file(self):
         self.file('p1.txt', 'the lamp is mine and I will carry it'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
