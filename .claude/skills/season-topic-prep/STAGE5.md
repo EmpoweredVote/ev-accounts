@@ -1221,6 +1221,9 @@ a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`. It also
 names a placed person with no stored quote. Run it again after any repair that removes stored passages.
+`WORDS NOT STORED` (not a fault, exit code unchanged) names a person placed on their own words whose stored quotes hold none of the words the
+explanation quotes: the page prints the name far from the words, so the run stored the header or footer that ties the page to them (19 of 53
+people on education-library-books, 2026-12-27). Replace those rows with the exact words from the cited page, in one transaction on the draft season.
 It also runs `npm run page -- check --topic <key>`: `PAGES` means that a page of this topic waits for the store or has no address, and
 the topic stays open until it is sent (`npm run page -- sync`) or handed over with its address (`save --manifest`).
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason

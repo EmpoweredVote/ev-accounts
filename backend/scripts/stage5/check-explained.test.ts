@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
+import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft, wordsNotStored } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, quotes: 1, ...o });
@@ -123,5 +123,22 @@ describe('pagesProblem', () => {
   it('a topic closes only when the page check says yes: missing pages, a wrong name and a check that did not run all hold it', () => {
     expect(pagesProblem(0)).toBeNull();
     for (const c of [1, 2, null]) expect(pagesProblem(c)).toMatch(/^PAGES/);
+  });
+});
+
+describe('wordsNotStored', () => {
+  const reasoning = 'In a 2024 newsletter, the senator wrote: "It simply would have banned pornography in schools". That matches "Ban all books".';
+  const row = (snippets: string[], over = {}) => ({ outcome: 'seated', statement: true, reasoning, snippets, ...over });
+  it('names a person whose only stored quote is the footer of the page', () => {
+    expect(wordsNotStored(row(['My bill passed the Senate unanimously but failed in the House. District 2 Senator P.O. Box 40402 Olympia, WA']))).toBe(true);
+  });
+  it('passes when the quoted words are stored, whatever the quotation marks and punctuation', () => {
+    expect(wordsNotStored(row(['District 2 Senator P.O. Box 40402', 'It simply would have banned pornography in schools, using the language in Washington law']))).toBe(false);
+  });
+  it('leaves alone votes, blanks, texts that quote nothing, and people with no stored quote (a fault of its own)', () => {
+    expect(wordsNotStored(row(['Official record: voted Yea.'], { statement: false }))).toBe(false);
+    expect(wordsNotStored(row(['footer'], { outcome: 'doesnt-fit' }))).toBe(false);
+    expect(wordsNotStored(row(['footer'], { reasoning: 'No quotation here.' }))).toBe(false);
+    expect(wordsNotStored(row([]))).toBe(false);
   });
 });
