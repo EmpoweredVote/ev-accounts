@@ -266,13 +266,9 @@ The handover is now prepared as **dated rows**, which is what the temporal model
   2027-01-05. `current_office_holders` filters on `CURRENT_DATE`, so the future row is invisible
   until then and the view flips itself. No trigger, no job, no deploy. The gate asserts *today is
   unchanged* and probes the view's own predicate at both 2027-01-04 and 2027-01-05.
-- **`CC_0202` (WRITTEN, NOT APPLIED — refuses before 2027-01-05):** the two columns that cache
-  "current" and will not move. `politicians.is_incumbent` and the legacy `politicians.office_id`.
-  **Nothing in the codebase recomputes `is_incumbent`** — it is only read, as four
-  `p.is_incumbent = true` filters in `essentialsBrowseService.ts`. Left alone, Draper becomes an
-  active "incumbent" with no seat and **Valbuena is hidden from address search while holding it.**
-  Both guards were proved: it refuses today, and with the guards relaxed the body passes inside a
-  rollback.
+- **`CC_0202` (RETIRED 2026-12-28, never applied):** it would have flipped `politicians.is_incumbent`
+  and the legacy `politicians.office_id` on 2027-01-05. `CA_0378` has since dropped `is_incumbent`,
+  and reads derive incumbency from the dated terms, so `CC_0201` alone performs the handover.
 - **`CC_0203` (applied):** the seat was named **"LA County Superior Court - Robert S. Draper"** — the
   district named after its occupant. Renamed to **"LA County Superior Court - Office 2"**, taken
   from the race name, not invented.
