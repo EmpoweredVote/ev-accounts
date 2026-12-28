@@ -257,6 +257,12 @@ roll call whole with the Clerk's XML, then file the acts. Also:
   it, and three people who voted on it stood as "nothing found" (school library books step 19, 2026-12-28). When a wave's pages are saved, run
   `python3 -I scripts/stage5/cited_bills.py --windows '<search folder>/u*/windows.json' --tables '<stage5>/bill-table-*.json' --near '<topic words>' --out <tsv>`:
   it lists every bill the saved pages name beside the topic's words that no table holds. It is a lead list; look up each real one before "nothing found".
+  Add `--roster <stage5>/roster.tsv`: it names each state with ten or more state officials and no bill table (exit 3). On school library books Kansas had none, with 169.
+- 🔴 **Close the bill list BEFORE the searches, not after.** On school library books it was closed last (2026-12-28), and 107 people who had voted stood as "nothing found", 93 of them on one
+  Massachusetts law. Three things hid the bills: (a) the list was never made again after the first weeks, so a law passed since then was missing; (b) a redraft or a companion with a new number
+  (H 3594, S 2696, S 2726, S 3241 for one Massachusetts law) counts as another bill: follow "substituted by", "see" and "accompanied by" in the history; (c) a title that names the wider law:
+  search titles for parents' rights, "bill of rights", "transparency", "education policy" and "omnibus" too, get those with a floor vote from the bill store, and search the TEXT for the topic's words.
+- **Two members with one name can sit in the two houses of one legislature** (Kansas 2022: Ron Ryckman). When a name match gives one person votes in both houses on the same bill, compare the district.
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
 ### 3. Search, one unit at a time

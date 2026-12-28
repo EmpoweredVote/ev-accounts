@@ -40,6 +40,20 @@ describe('cited_bills.py', () => {
     expect(r.rows.map((x) => x[1])).toEqual(['SB 216']);
   });
 
+  it('names a state with many lawmakers on the roster and no bill table', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cited-roster-'));
+    writeFileSync(join(dir, 'w.json'), JSON.stringify([{ pid: 'p1', state: 'MO', url: 'https://a.org', win: ['House Bill 95 on library books'] }, { pid: 'k1', state: 'KS', url: 'https://b.org', win: ['Senate Bill 58 on library books'] }]));
+    writeFileSync(join(dir, 'bill-table-mo.json'), JSON.stringify({ topic_key: 't', bills: { 'MO-HB-95-2025': {} } }));
+    const lines = ['politician_id\tfull_name\tlevel\tstate', ...Array.from({ length: 12 }, (_, i) => `k${i}\tA\tstate\tKS`),
+      ...Array.from({ length: 12 }, (_, i) => `m${i}\tB\tstate\tMO`), ...Array.from({ length: 12 }, (_, i) => `l${i}\tC\tlocal\tNM`), 'v1\tD\tstate\tVT'];
+    writeFileSync(join(dir, 'roster.tsv'), lines.join('\n') + '\n');
+    const r = spawnSync('python3', ['-I', TOOL, '--windows', join(dir, 'w.json'), '--tables', join(dir, 'bill-table-*.json'), '--near', 'librar',
+      '--out', join(dir, 'o.tsv'), '--roster', join(dir, 'roster.tsv')], { encoding: 'utf8' });
+    expect(r.status).toBe(3);
+    expect(r.stdout).toContain('NO BILL TABLE: KS 12');
+    expect(r.stdout).not.toMatch(/NO BILL TABLE:.*(MO|NM|VT)/);
+  });
+
   it('gives no verdict when nothing was read', () => {
     const r = run([], ['MO-HB-95-2025']);
     expect(r.status).toBe(2);
