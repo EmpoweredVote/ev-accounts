@@ -342,6 +342,32 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7486816fe9bb93560192cd3287886cba8665fed18e162fa434c1743fb8618abe",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB357",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "COSPONSOR REMOVED: ALLARD",
+      "act": "other",
+      "motion": "Name removed from the co-sponsors of House Bill 357",
+      "note": "The official page of Alaska House Bill 357 prints that the name was removed from the co-sponsors on 2026-05-01. It gives no reason. What the bill does: It bans abortion once a fetal heartbeat is detected, except in a medical emergency. It has no exception for rape or incest. (A separate part says that a man who caused the pregnancy by rape or incest may not sue; that is no exception to the ban.) Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-hb357-bill.html",
+          "sha256": "318545451d498bb38e54ba06db536536860f7e898c674c627918502d0a322e35"
+        }
+      }
     }
   ],
   "searches": [
