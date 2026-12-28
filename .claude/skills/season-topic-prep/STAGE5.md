@@ -253,6 +253,10 @@ roll call whole with the Clerk's XML, then file the acts. Also:
   official history page before you write that a member did not sponsor.
 - **A session folder on this computer can be a part.** Some hold one or two bills, cut out for another topic. Print the number of bills beside each session a person sat in: under about 60 is
   not a checked session, and the topic's bills there are read on the official site (2026-12-28: votes of six former legislators on bans were missed this way).
+- **A law can hide in a bill on something else.** Missouri's rule on explicit pictures in schools is a part of SB 775 (2022), "judicial proceedings"; the bill list, made from titles, never had
+  it, and three people who voted on it stood as "nothing found" (school library books step 19, 2026-12-28). When a wave's pages are saved, run
+  `python3 -I scripts/stage5/cited_bills.py --windows '<search folder>/u*/windows.json' --tables '<stage5>/bill-table-*.json' --near '<topic words>' --out <tsv>`:
+  it lists every bill the saved pages name beside the topic's words that no table holds. It is a lead list; look up each real one before "nothing found".
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
 ### 3. Search, one unit at a time

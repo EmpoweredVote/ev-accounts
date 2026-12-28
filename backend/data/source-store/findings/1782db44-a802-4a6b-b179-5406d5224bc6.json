@@ -306,6 +306,56 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "46d2827a62f8e4fd6a806d8233c6f8a59b990b3d93e8322e147308f02833de78",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0666/",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "instrument_id": "ID-H-666-2022",
+      "act": "nay",
+      "motion": "Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in full as required –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in full as required –, 2022-03-07: nay (tally 51–14); census gate: none.",
+      "subjects": [
+        "H 666 (2022 Idaho Regular Session): MINORS – Amends existing law to remove a provision regarding an affirmative defense "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 19)",
+        "fetched_at": "2026-12-28T12:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d417d92b1264857e5f3c37ed71c0a990d02494aa5d0e3e3d7e61ef2c6c7aaf88",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/HR023/",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "ID-HR-23-2022",
+      "act": "nay",
+      "motion": "House Rules Suspended: Ayes 53 Nays 1 Abs/Excd 16, read in full as required –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 53 Nays 1 Abs/Excd 16, read in full as required –, 2022-03-25: nay (tally 57–7); census gate: none.",
+      "subjects": [
+        "HR 23 (2022 Idaho Regular Session): LIBRARIES – States findings of the House of Representatives, affirms the House’s com"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 19)",
+        "fetched_at": "2026-12-28T12:50:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -380,6 +430,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Colin Nash\" Boise Idaho candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
     }
   ]
 }
