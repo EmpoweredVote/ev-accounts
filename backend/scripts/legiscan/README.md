@@ -55,6 +55,10 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   `mac-copies/openstates/`: `cache_copies.py save | check | get`, list in `cache-copies.tsv`. Run `save` again after either file changes.
   So is each converted Open States session (`session-<ST>-<id>`), as it was on the Mac: a rebuild may differ. After a new conversion:
   `cache_copies.py save --only session-<ST>`; `restore session-<ST>-<id>` puts one back where the tools read it.
+- 🟢 **To open a session, ask the door, never the folder** (2026-12-27): `npm run --silent session --prefix backend -- session <ST>-<id>`
+  prints its path and brings our stored copy back if it is gone; `sessions <ST>` lists all we hold; `all <ST> --in <topic ds folder>` brings
+  back what that folder names. Exit 3 = STOP: never read it as "no votes", never download instead. Code: `sessions.py`, TypeScript
+  `src/lib/legiscan/sessionDoor.ts`, list `sessions.tsv` (`relist` after a new copy). Tests: `python3 -I scripts/legiscan/test_sessions.py`.
 - 🔴 **A refused save is never retried by downloading again** (that is the repeat download that got
   the key paused). Instead (migration CA_0576, `src/lib/legiscan/archive.ts`): the upload is tried up
   to 3 times for a brief failure (network, 5xx, 429); a ZIP still refused is kept in
