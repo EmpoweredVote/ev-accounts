@@ -34,14 +34,19 @@ topic stands. The latest update is the status.
 
 ## Tracker step (after the Monday step, and after every Stage 5 session)
 
-The Season 3 tracker page shows the runner, in one place, which states each topic has done, which ladder revision
-each was coded under, what must be re-coded after a rung change, local research, lens changes, and the prompt for
-the next run. It is only useful if every session that changes any of that updates it.
+The Season 3 tracker page shows, for each topic, how many of seven steps are finished, what happens now, and how many
+officials have a result. It is only right if every session that changes any of that updates it.
 
-1. If `~/Documents/GitHub/.planning/s3-tracker/` exists on this machine, follow its `README.md`: edit
-   `notes.json` for what this session changed (a state's bills part or people part finished, a ruling, a new
-   revision or re-coding round, a topic started, parked or cut, a lens change, a local step, the next prompt), set
-   `updated` to today, run `build-data.mjs`, and republish the page to its URL.
+1. If `~/Documents/GitHub/.planning/s3-tracker/` exists on this machine, follow its `README.md`. Back up and edit `progress.json`:
+   - `done`, by hand, 0 to 7: 1 rungs written, 2 approved, 3 set in the draft, 4 tested, 5 voting records coded, 6 everyone else
+     searched, 7 everyone explained. 🔴 **Nothing sets it for you.** Fossil fuels said "This topic is finished" in its text
+     and "5 of 7 steps finished" beside it, until Chris saw it (2026-12-27).
+   - `now`: plain words, as if public; no staff names, draft rung wording, step numbers or paths. At the end say how many have no
+     result and why, with the numbers of `scripts/stage5/no-result.ts`. One line in `log`.
+   - `searched/<key>.json`: `no-result.ts --topic <key> --tracker <that file>` writes it. Without it everybody without a result
+     shows as "No result yet", also those we searched.
+   Then rebuild from a worktree's `backend/`: `node --env-file=.env ~/Documents/GitHub/.planning/s3-tracker/build-progress.mjs`, and read
+   `done` and the counts of your topic back from `data.json`. Do not publish: the session that watches the page does that.
 2. The folder is local to one machine and is never committed. If it is not there, say so in one line and carry on.
 
 Last: the lessons step and the scorecard row (reference/lessons-and-scorecard.md)
