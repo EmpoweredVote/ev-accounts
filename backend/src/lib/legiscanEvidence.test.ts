@@ -444,6 +444,28 @@ describe("a governor's signing line", () => {
 });
 
 describe('legiscanLinesFor', () => {
+  it('takes a name on file for the person only when the record prints that whole name, once (DE-133, 2026-12-28)', () => {
+    const person = (id: number, first: string, last: string) => ({ people_id: id, name: `${first} ${last}`, first_name: first, middle_name: '', last_name: last, nickname: '' });
+    const vote = (p: ReturnType<typeof person>, text: string) => ({ people_id: p.people_id, vote_text: text, person: p });
+    const url = 'https://legiscan.com/VA/rollcall/HB1379/id/1236215';
+    const rec = (...votes: ReturnType<typeof vote>[]) => JSON.stringify({ kind: 'rollcall', state: 'VA', session_name: '2023 Regular Session',
+      bill_number: 'HB1379', roll_call_id: 1236215, chamber: 'H', date: '2023-01-26', desc: 'House: Read third time and passed House', votes });
+    const me = { fullName: 'Ellen H. McLaughlin', lastName: 'McLaughlin', aliases: ['Ellen Campbell'] };
+    const one = rec(vote(person(1, 'Ellen', 'Campbell'), 'Yea'), vote(person(2, 'Jeffrey', 'Campbell'), 'Nay'));
+    const lines = legiscanLinesFor(url, one, me);
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('Ellen Campbell');
+    expect(verifyLegiscanLine(lines[0], url, one, me).verdict).toBe('verified');
+    // Without the name on file, with only part of it, or with a one-word name: nothing.
+    expect(legiscanLinesFor(url, one, { ...me, aliases: undefined })).toEqual([]);
+    expect(legiscanLinesFor(url, one, { ...me, aliases: ['Helen Campbell'] })).toEqual([]);
+    expect(legiscanLinesFor(url, one, { ...me, aliases: ['Campbell'] })).toEqual([]);
+    // Two people printed alike: the record does not say which, so nothing.
+    expect(legiscanLinesFor(url, rec(vote(person(1, 'Ellen', 'Campbell'), 'Yea'), vote(person(3, 'Ellen', 'Campbell'), 'Nay')), me)).toEqual([]);
+    // Somebody else there already fits the person's own name: that one is the person.
+    const both = rec(vote(person(1, 'Ellen', 'Campbell'), 'Yea'), vote(person(4, 'Ellen', 'McLaughlin'), 'Nay'));
+    expect(legiscanLinesFor(url, both, me).map((l) => l.includes('Ellen McLaughlin'))).toEqual([true]);
+  });
   it("writes the politician's line on the bill the URL names, and nothing for anyone else", async () => {
     const rec = await createLegiscanRecordFetcher(fakeApi().query)(BILL_URL);
     expect(legiscanLinesFor(BILL_URL, rec, { fullName: 'Gary Gates', lastName: 'Gates' })).toEqual([SPONSOR_LINE]);
