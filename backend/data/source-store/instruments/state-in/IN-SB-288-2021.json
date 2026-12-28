@@ -56,7 +56,59 @@
       "other_topics": []
     }
   ],
-  "votes": [],
+  "votes": [
+    {
+      "date": "2021-02-17",
+      "body": "IN Senate committee",
+      "motion": "Senate - Committee Vote",
+      "kind": "roll-call",
+      "yes": 7,
+      "no": 6,
+      "note": "Positions from the roll call in our copy of the legislature data. Only officials on our roster are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Stacey Donato",
+          "politician_id": "250a7ae0-f130-449e-9625-4c2d1512bbf6",
+          "vote": "nay"
+        },
+        {
+          "name": "Eddie Melton",
+          "politician_id": "31546d5a-b051-4f90-a777-f6c15781532e",
+          "vote": "nay"
+        },
+        {
+          "name": "Fady Qaddoura",
+          "politician_id": "33e307e0-dc84-43c0-b842-de34268c206d",
+          "vote": "nay"
+        },
+        {
+          "name": "Jean Leising",
+          "politician_id": "38aa44f1-2579-44fb-b520-f055f2edfd70",
+          "vote": "nay"
+        },
+        {
+          "name": "Scott Baldwin",
+          "politician_id": "4dcf4fa8-90f3-4717-9fa6-8e2fdbe9e602",
+          "vote": "yea"
+        },
+        {
+          "name": "Shelli Yoder",
+          "politician_id": "5aa536e1-faaa-485c-b6d8-0e4d99d16361",
+          "vote": "nay"
+        },
+        {
+          "name": "Jeff Raatz",
+          "politician_id": "5c6cb815-dfae-4883-91cf-c6428c7e2444",
+          "vote": "yea"
+        },
+        {
+          "name": "Brian Buchanan",
+          "politician_id": "5d57215a-7a47-4650-9c7b-47ff41d6322b",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
   "provenance": {
     "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
     "fetched_at": "2026-12-22T18:37:12.000Z",

@@ -27,6 +27,8 @@ has the words. It never shows who said them: read the page, and check the name, 
 because the name is far from the words. A questionnaire prints the name once, at the top.
 Thousands of pages name nobody (a guide prints "Doe, Jane"). With --out, those that have the words go to <out>.nobody.tsv:
 match them by the name in the address or on the page.
+A questionnaire may print YES / NO and mark the answer with a highlight, a circle or a cross. The text copy drops that mark.
+`save` says so, and `find --out` lists such pages in <out>.marks.tsv: render the original page (pdftoppm) and look.
 A citation always links the original address. Our copy is private: never cite it, never show it to voters.
 """
 import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys
@@ -53,6 +55,12 @@ def ids_of(cell):
 
 def text_of(path):
     with open(path, 'rb') as f: return ps.page_text(f.read())
+
+
+def marks_lost(t):
+    """A paper that prints YES / NO after its questions and shows no answer in the text: the answer is a highlight, a circle or
+    a cross on the page itself. The text is then never "no answer given": look at the page."""
+    return len(re.findall(r'\?\s*yes\s*/\s*no\b(?![\s.:–-]*(?:yes|no)\b)', t, re.I)) >= 2
 
 
 def rows(path):
@@ -243,6 +251,7 @@ def save(root, research, a):
         how = f'fetched by saved_pages.py, robots file {robots}'; ids = ids_of(p)
         row = page_row(root, research, name + '.txt', u, ids, [a.topic], how, today, 'command', robots, state in ('text', 'thin'), state, final if final != u else None, ps.text_key(t))[0]
         h = dict(zip(COLS, [u, row['local_file'], row['file_sha256'], a.topic, ' '.join(ids), how, today])) if state == 'text' and ids else None
+        if marks_lost(t): print(f'🔴 MARKS NOT IN THE TEXT\t{u}\tthe answers are marked on the page itself: look at the original', file=sys.stderr, flush=True)
         return f'{"SAVED" if state == "text" else "UNREAD (short)" if state == "thin" else state.upper()}\t{u}\t{len(t.strip())} characters\t{name}.txt', row, h
     with ThreadPoolExecutor(8) as ex:
         for said, row, h in ex.map(one, mixed_sites(want)):
@@ -416,6 +425,12 @@ def find(root, research, words, people, ctx, out):
     unread = [(p, g['url'], g['why'], g['date']) for k, g in sorted(short_pages(root, research).items()) if k not in hit | have for p in sorted(g['people'] & set(people))]
     if out:
         with open(out + '.unread.tsv', 'w', encoding='utf-8') as f: f.writelines('\t'.join(x) + '\n' for x in [('politician_id', 'address', 'why', 'date'), *unread])
+    blind = [x for x in dict.fromkeys((x[0], x[1], x[2]) for x in lines) if marks_lost(text_of(place(x[2])))]
+    if out:
+        with open(out + '.marks.tsv', 'w', encoding='utf-8') as f: f.writelines('\t'.join(x) + '\n' for x in [('politician_id', 'address', 'file'), *blind])
+    if blind:
+        print(f'🔴 {len({x[1] for x in blind})} pages print YES / NO without the answer: the mark is on the original page only. Look at the page before anybody is called "no answer"'
+              + (f'; see {out}.marks.tsv' if out else '; --out lists them'), file=sys.stderr)
     if unread:
         print(f'🔴 {len({x[1] for x in unread})} pages were NEVER READ (under {ps.SHORT} characters came), about {len({x[0] for x in unread})} of these people: '
               f'no hit there is not "nothing found"' + (f'; see {out}.unread.tsv' if out else '; --out lists them'), file=sys.stderr)

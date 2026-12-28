@@ -24,6 +24,27 @@
           "sha256": "5881d41bbb12b7a5a5e2587a088a976cf3cecdc2ba6b55e85abb4e04c257a6ee"
         }
       }
+    },
+    {
+      "id": "b66130b2c196c293725245172a6883dde581bb187f1594f5c1fb775fef91ac88",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jon-link-2025-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Massachusetts 2025 municipal questionnaire, answer as Somerville at-large council candidate on book-banning efforts.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-25T02:15:54.459Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -111,6 +132,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jon Link\" Somerville Massachusetts candidate questionnaire library book bans: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

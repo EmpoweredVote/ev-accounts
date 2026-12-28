@@ -96,6 +96,16 @@ describe('saved_pages.py', () => {
     expect(r.stderr).toContain('1 pages with the words name nobody');
   });
 
+  it('says when a questionnaire prints YES / NO and the text copy lost the mark', () => {
+    const q = (tail: string) => `Jane Doe questionnaire\n1. Do you support trains? YES / NO${tail}\n2. Would you oppose book bans? YES/ NO${tail}\n`;
+    run('add', '--manifest', manifest([page('m1.txt', q('')), 'https://lost.org', 'p1', 'abortion', 'h', '2026-12-28'], [page('m2.txt', q(' Yes.')), 'https://typed.org', 'p1', 'abortion', 'h', '2026-12-28']));
+    const out = join(dir, 'm.tsv');
+    const r = run('find', '--words', 'book', '--person', 'p1', '--out', out);
+    expect(r.stderr).toContain('1 pages print YES / NO without the answer');
+    expect(readFileSync(`${out}.marks.tsv`, 'utf8')).toContain('https://lost.org');
+    expect(readFileSync(`${out}.marks.tsv`, 'utf8')).not.toContain('https://typed.org');
+  });
+
   it('refuses a page without a person, without text or outside the research folder, and writes nothing', () => {
     const ok = page('c.txt', 'guns');
     for (const [file, people] of [[ok, ' '], [page('empty.txt', ''), 'p1'], [TOOL, 'p1']]) {

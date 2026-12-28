@@ -702,6 +702,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a00cfa69ec00a7d30a1bfabd6bbf1508f0c32adff8b2c718d9360186804682da",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-03-31",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, House Passage, Third Reading, 2023-03-31: yea (tally 77–35); census gate: none.",
+      "subjects": [
+        "objections to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -819,6 +844,23 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vicki Lopez\" Miami-Dade County Florida candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/67262/race/4579/election/922 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/67262/race/4579/election/1254 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/67262/race/4579/election/991 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }
