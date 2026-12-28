@@ -541,6 +541,10 @@ def write():
             stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
     a, r2 = read(f'{B}/approve.txt'), read(f'{B}/readback-2.txt')
     m = re.search(r'approved (\d+), failed (\d+)', a); failed = int(m.group(2)) if m else 0
+    db = re.findall(r'^FAIL .* ([0-9][0-9A-Z]{4}) ', a, re.M)   # an SQLSTATE; a rule's own refusal is P0001
+    if auto and db:   # healthcare us-01, 2026-12-28: 18 approvals failed on 42P10 and the batch was called APPROVED
+        fault('approve', 0, f'The batch is written; {len(db)} approval(s) failed on a database error ({", ".join(sorted(set(db)))}). Fix the cause (is the branch behind master?), then run --auto again: it approves only.', next(c for n, c in more() if n == 'approve'))
+        stop(2, f'the batch is WRITTEN; {len(db)} approval(s) failed on a database error ({", ".join(sorted(set(db)))}), see {B}/approve.txt. Not approved. Is the branch behind master?')
     if failed and not auto:   # lesson 2026-12-16 gun-policy 5-5: "approved 0, failed 7" was printed as APPROVED
         line = f"- APPROVAL LEFT {failed} PENDING (on the runner: {ayes.strip()!r}): {pick(r'.*approved \d+.*', a)}"
         open(f'{B}/PREVIEW.md', 'a').write(line + '\n'); print(line)
