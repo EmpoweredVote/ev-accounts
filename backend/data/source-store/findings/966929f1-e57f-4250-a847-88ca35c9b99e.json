@@ -1,6 +1,55 @@
 {
   "politician_id": "966929f1-e57f-4250-a847-88ca35c9b99e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ee704e52b62d6042883f582f62146aab883e2d032a470ab1d884891acf7fc5d0",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20120502092920/http://www.billynungesser.com/2011/06/20/billy-nungesser-announces-candidacy-for-lt-governor/",
+      "date": "2011-06-20",
+      "date_precision": "day",
+      "passage": "Making sure the federal government expedites the permitting process and the EPA allows for a five year permit so the oil and gas industry – the backbone of Louisiana’s economy – is never shut down again and we can act responsibly to restore our coasts.",
+      "note": "From the announcement of a run for Lieutenant Governor on their own campaign site, 2011-06-20, as president of Plaquemines Parish; one of the points of \"Nungesser's plan for Louisiana\". Copy kept by the Internet Archive.",
+      "subjects": [
+        "faster oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/saved-pages/fossil-fuels/14ebd847a30a9cfb.2026-12-27.txt",
+          "sha256": "1fc06978ef70d60759888c5ab75e03d6cbaf45535bb0cbbb3856105fee67f8e5"
+        }
+      }
+    },
+    {
+      "id": "e890eb8eaacc17300a428020e036e4fcaaadc57787b3fb9caf0135957e6e3f4a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg58033/html/CHRG-111shrg58033.htm",
+      "date": "2010-06-10",
+      "date_precision": "day",
+      "passage": "But by shutting these rigs down and when they leave, it will be far-reaching throughout our community that is already hard hit. So as we ask the President to look quickly at other solutions that could make it safer.",
+      "note": "Testimony to a U.S. Senate committee on 2010-06-10, during the Gulf oil spill, as president of Plaquemines Parish, about the pause on deepwater drilling. Earlier in the same testimony: \"You put a Federal agent out there that has the right to say, ``Stop,'' and you make it safe for tomorrow\".",
+      "subjects": [
+        "the 2010 pause on deepwater drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/saved-pages/fossil-fuels/4a6c7803683a18f3.2026-12-27.txt",
+          "sha256": "d53270d844edeaa3832e91004138c8659c095b655b04ca7afe5c06d5b5df15bc"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
