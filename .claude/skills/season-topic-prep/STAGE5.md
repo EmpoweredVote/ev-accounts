@@ -540,6 +540,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+  Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
+  it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
+  compare the two. South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
+  replaced it with an appeal process (2026-12-28).
 - **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
   subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
@@ -1842,7 +1846,7 @@ cannot confirm (`below-threshold`), in this order:
      is read, and then only the matching lines are read; every picture is paid for in full. (Chris Andrews, 2026-12-26. It
      replaces the rule to keep a picture of each quote, made when pictures were the only record and showed headlines.)
    - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
-     name or under the question it answers. A quote that fails this check stays off the voter page. Keep a picture as proof
+     name or under the question it answers. A page with several people's answers needs the name above that answer, not only on the page (2026-12-28: a Virginia page, two candidates). A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
    - **Save the whole page, not only this topic's lines,** and add it to the store for all topics (`npm run page -- save --manifest`,
      [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
