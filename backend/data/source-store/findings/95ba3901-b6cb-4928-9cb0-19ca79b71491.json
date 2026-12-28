@@ -411,6 +411,26 @@
           "sha256": "550b824fdbf599a2b4f0ab8b2e03b74a5463a64b3bbd408b9fdadd88bea993c8"
         }
       }
+    },
+    {
+      "id": "28815d9113e2cd50df73e6e01fff5f635ed4131b27acb30d86f170ae2e22b752",
+      "kind": "own-words",
+      "url": "https://www.sanchezforgeorgia.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "That’s why I’ve shown up to the picket line with striking workers, advocated for workers’ rights, and spoke out at school board meetings against book bans and bigotry in our public schools.",
+      "note": "About page of Sanchez's campaign site for Georgia House District 42, on speaking against book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-24T21:47:09.994Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -586,6 +606,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Gabriel Sanchez\" Georgia state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 8 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83691/race/20013/election/1226 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

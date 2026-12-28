@@ -277,6 +277,80 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d8cd01af714869257a1888be355f746209497568fd2d7d78ab9a9655eeea438",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d614a3a8a042991aec71c792a9ed1f06679fa4ce6255a2bbc99ea3130a9279b5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e27c23c4452931f2df2cec49520d5d2dccc9a8a1fbaffca29c2e51eacca42640",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Frederick. Pass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Frederick. Pass, 2024-02-27: yea (tally 17–12); census gate: none.",
+      "subjects": [
+        "SB 1583 (2024 Oregon Regular Session): Relating to access to materials; declaring an emergency"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -431,6 +505,21 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wlnsvey Campos\" Oregon state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 8 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/ban-book-bans-oregon-bill-130047167.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

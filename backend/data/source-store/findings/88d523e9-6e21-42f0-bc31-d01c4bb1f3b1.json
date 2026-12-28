@@ -1312,6 +1312,26 @@
           "sha256": "42fa400ba10179c901cdc0ce58ec1ce26b07fa285640ca47541be73b82746286"
         }
       }
+    },
+    {
+      "id": "14df9c7eba62eae2f0dad2d710689037423f0c442ae4ebcdb2f87aa47f59c3ae",
+      "kind": "own-words",
+      "url": "https://www.wcpo.com/news/state/state-ohio/ohio-author-warns-lack-of-diverse-views-under-republican-leadership-will-hinder-childrens-growth",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "\"Banning her books isn't just silencing her, it's erasing a vital part of Ohio's history and the larger American experience,\"",
+      "note": "Quoted by WCPO at a Statehouse event on restricting books such as those by Toni Morrison, as state senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:30:40.633Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1549,6 +1569,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Catherine Ingram\" Ohio state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.axios.com/local/cincinnati/2026/10/19/ohio-school-book-bans-cincinnati-challenges (REFUSED)",
+        "blocked: https://ivoterguide.com/candidate/32357/race/2800/election/478 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/32357/race/2800/election/606 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

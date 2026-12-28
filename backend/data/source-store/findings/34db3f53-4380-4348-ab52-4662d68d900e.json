@@ -287,6 +287,48 @@
           "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
         }
       }
+    },
+    {
+      "id": "3090fed3a66a1a8444be7e8583734e8201d8cadb5eaa036b6b241d6b6cb476fc",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/friel/InTheNews/NewsRelease/?id=129506",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "passage": "“One of the complicating factors in this situation is that two things are true at once,” Friel said. “Parents, of course, have the right to excuse their child from accessing books they feel violate their beliefs. But students in general have the right to access the widest possible range of age-appropriate books and resources available to them.”",
+      "note": "Quoted in Friel's office news release announcing the Freedom to Read Act, as state representative.",
+      "subjects": [
+        "parental opt-out",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:05.940Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a2073d202560a94a3f80498636c455f0dfab70cd872ce361074ed77dcd4b38e",
+      "kind": "own-words",
+      "url": "https://pahouse.com/friel/InTheNews/NewsRelease/?id=130931",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "“Parents absolutely have the right to determine what is appropriate for their child,” Friel said. “They just do not have the right to determine what is appropriate for everybody else’s child.”",
+      "note": "Quoted in Friel's office news release on a Harrisburg hearing on book bans in school and public libraries, as state representative.",
+      "subjects": [
+        "parents and school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:50.332Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -438,6 +480,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Friel\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/amid-book-banning-efforts-house-085719342.html?fr=sycsrp_catchall (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/55680/race/1790/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55680/race/1790/election/948 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

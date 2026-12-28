@@ -1089,6 +1089,31 @@
           "sha256": "95263d93f07c843e665d09cc8fe91c4a024d27849643182be0faf6d013c8f0ae"
         }
       }
+    },
+    {
+      "id": "f8eef869f07a44a4031b3448f8b53081dc3334d86267bb6d10c0f1cad6e00e7b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1222,6 +1247,26 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Timothy Moffitt\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/30816/election/1457 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/8501/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/8501/election/946 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/11207/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/11207/election/718 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2265/race/1728/election/72 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

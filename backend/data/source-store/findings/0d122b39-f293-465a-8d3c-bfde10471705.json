@@ -898,6 +898,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bb3967ebe851cb8c39dccb81c4695ac59909ee281565488d256b316217839a0e",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/wp-content/uploads/2022/05/RE-Reminder-Short-Deadline-Co-Sponsorship-of-LRB-6117-1-relating-to-pupil-or-minor-access-to-harmful-material-in-public-libraries-and-publi.pdf",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "This bill is designed to protect children from unwanted harmful content that parents don’t want them viewing.",
+      "note": "Co-sponsorship memo under Tittl's name, on bill LRB-6117 about minors' access to harmful material in public libraries and schools.",
+      "subjects": [
+        "harmful material",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:59.608Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f3705c60a51098e473fbc708289dcd0c72879f1ea5aaf571874a50c5bdae7de",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/wp-content/uploads/2022/05/RE-Reminder-Short-Deadline-Co-Sponsorship-of-LRB-6117-1-relating-to-pupil-or-minor-access-to-harmful-material-in-public-libraries-and-publi.pdf",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "The public library or public school may allow a pupil or minor to access harmful material if the parent or guardian consents.",
+      "note": "Co-sponsorship memo under Tittl's name, on bill LRB-6117 about parental consent for access.",
+      "subjects": [
+        "parental consent",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:59.608Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1024,6 +1066,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Tittl\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://wpr.org/wisconsin-libraries-would-have-notify-parents-about-books-their-kids-check-out-under-gop-proposal (NOT OPENED bars Claude by name)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1169,6 +1169,49 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7c5569a71a4935520efc63e6cbba3978c5f4d515b44eb71a8e6c4c712b91a201",
+      "kind": "own-words",
+      "url": "https://www.vindy.com/news/local-news/2024/06/cutrona-targets-library-material/",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "There are a lot of books that parents frankly believe to be obscene and should not be out in public for their children to see,",
+      "note": "Quoted in the Vindicator on Cutrona's bill on public library materials 'harmful to juveniles', as state representative.",
+      "subjects": [
+        "public library books",
+        "parents' permission",
+        "limits by age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:17.660Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8bfca440b4932144156ece7d7121ee7b237cb6c1b8459ac824693dfc261188bb",
+      "kind": "own-words",
+      "url": "https://www.vindy.com/news/local-news/2024/06/cutrona-targets-library-material/",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "The amount of calls I've received from my constituents for the past year, year and a half, concerned with materials at eye level that are accessible to young people is great,",
+      "note": "Quoted in the Vindicator on Cutrona's bill on library materials for minors, as state representative.",
+      "subjects": [
+        "public library books",
+        "limits by age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:17.660Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1334,6 +1377,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Al Cutrona\" Ohio state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.dailykos.com/stories/2024/6/7/2245116/-Ohio-Republican-proposes-bill-to-defund-libraries-over-harmful-materials (NOT OPENED bars Claude by name)",
+        "blocked: https://abc6onyourside.com/newsletter-daily/new-ohio-bill-could-restrict-minors-libraries-seeing-any-book-deemed-harmful-law-borrowing-read-viewing-books-stories-juveniles-kids-children-penalties-law-public-teachers-librarians-unions-adult-content-parental-approval-minors-lgbtq-diversity-equality (NOT OPENED bars Claude by name)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

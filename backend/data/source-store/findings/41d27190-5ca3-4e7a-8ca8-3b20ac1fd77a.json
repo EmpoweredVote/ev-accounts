@@ -1628,6 +1628,90 @@
         "fetched_at": "2026-12-24T05:37:09.619Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bbdeee36edc2e9f1941d9dce35ebb468b9dad3a987e81f476ad11e8429206132",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-moves-forward",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "passage": "This bill is about preserving student access to books, including those that share the stories and voices of marginalized people,",
+      "note": "Colorado House Democrats release on House preliminary vote on SB25-063, as State Representative.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:41.029Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dd56b6876642c3281a6b3c6577c2075c7bf4a02306d393534898d9f3a57571be",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/house-passes-%E2%80%9Cfreedom-to-read-act%E2%80%9D-",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "passage": "Free societies don’t ban books. This bill maintains access to a wide range of literature, including books that share the experiences and voices of marginalized communities,",
+      "note": "Colorado House Democrats release on House passage of SB25-063, as State Representative.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:37.863Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e66ffe29e65f799cc96b7e48836522af1e0a0f8243607e16c02d118c370f638",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-signed-into-law",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "This law ensures a transparent policy to avoid discriminatory censorship and protects students’ access to books that share the voices and experiences of marginalized communities,",
+      "note": "Colorado House Democrats release on the signing of SB25-063, the Freedom to Read Act, as State Representative.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:43.272Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a8dbe2877c5995d658c43b49b78540d062d94338c88fd405c51bb0551a3bde7e",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-signed-into-law",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Books offer a window to the world where students can explore new places, discover different cultures and dive deep into a new experience. The freedom to read is a cornerstone to a strong democracy, and we’re making sure our students have access to age-appropriate literature.",
+      "note": "Colorado House Democrats release on the signing of SB25-063, as State Representative.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:43.272Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1779,6 +1863,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lorena Garcia\" Colorado state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/76491/race/9975/election/1232 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

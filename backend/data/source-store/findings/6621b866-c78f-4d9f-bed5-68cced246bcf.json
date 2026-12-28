@@ -305,6 +305,80 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e94bff4921471708591b955945c2357969369c53f735656a80ec43aea9ec218c",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "nay",
+      "motion": "Motion to amend",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SD Senate, Motion to amend, 2025-03-10: nay (tally 18–16); census gate: none.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29797ed452a5390abe1a87bcf6957f93010bd929c751c45cb6800ada7c3b0822",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-03-10: yea (tally 32–2); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3837c1729daf73fe1b898a8a9bdeb0caa24df44ed46d644eee40abfc64dbc392",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -454,6 +528,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tamara Grove\" South Dakota state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/bill-removing-librarian-defense-heads-230841299.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

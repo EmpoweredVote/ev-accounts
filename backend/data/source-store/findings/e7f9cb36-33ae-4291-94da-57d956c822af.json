@@ -1866,6 +1866,68 @@
           "sha256": "605d89f6b41063ebc88cb2a9f6303a3fe0a9989bf7be4297e7bd18416c78f524"
         }
       }
+    },
+    {
+      "id": "006cd9b4dd3876d1c2a514a03337917b2be20641d33a6e206a4c34c265796fa1",
+      "kind": "own-words",
+      "url": "https://shontelbrown.house.gov/media/press-releases/congresswoman-brown-statement-burned-books-beachwood-library",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "passage": "Burning books that explore Black, Jewish, and LGBTQ experiences is not just censorship—it is an act of hate, plain and simple.",
+      "note": "Press release statement on shontelbrown.house.gov about burned Beachwood public library books, as U.S. Representative.",
+      "subjects": [
+        "public library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:29.182Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "80bf88c0bd9c79ebb35dba7cf252bb553e763529cfcf52c45884bc610cc51761",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-19/html/CREC-2025-05-19-pt1-PgH2139-5.htm",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "It is part of a disturbing wave we are seeing across the country, a wave fueled-- sometimes with a wink and a nod, sometimes with a bullhorn--by leaders who should know better than to fan the flames of division for political gain, a wave normalized by the Secretary of Defense banning books about diversity and deleting Pentagon websites highlighting the service of women, LGBTQ people, and minority servicemembers, including Major League Baseball legend Jackie Robinson.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative; mentions book banning.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:08.404Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d204463bd10a7bd651d8f0a01d30f6bdf6e4d1e9955121dd05b79721c133646",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-19/html/CREC-2025-05-19-pt1-PgH2139-5.htm",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "Florida also launched a comprehensive effort to ban advanced placement courses on Black history, while local school districts were newly empowered to ban books on Black history.",
+      "note": "Congressional Record, House floor speech on Black history education, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:08.404Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1963,6 +2025,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shontel Brown\" Ohio Congress school library books book ban: finished",
+        "13 pages listed, 11 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.upi.com/Top_News/US/2023/12/05/book-bans-Democrats-legislation/8431701805118/ (NOT OPENED bars Claude by name)",
+        "blocked: https://bookriot.com/fight-book-bans-act-introduced-in-us-congress/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

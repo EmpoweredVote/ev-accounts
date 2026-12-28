@@ -2530,6 +2530,27 @@
           "sha256": "1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd"
         }
       }
+    },
+    {
+      "id": "64e6441425c00d21590178fb283de1e7eec25fcef89ea8e985fd2194819e4a43",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1334-8.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "As others have worked to ban books from schools across the country, Julie has fought against harmful proposals that will ban LGBTQ+ books in Wake County.",
+      "note": "House floor remarks in the Congressional Record honoring a school librarian in Wake County.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.248Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2598,6 +2619,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Deborah Ross\" North Carolina Congress school library books book ban: finished",
+        "10 pages listed, 1 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

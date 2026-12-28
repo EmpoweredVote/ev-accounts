@@ -790,6 +790,106 @@
         "fetched_at": "2026-12-24T23:15:52.098Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "2fcdf700cb778109780232f2ad2269b78db06e09c439bb323efca4e3114bd267",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (62-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Read third time and passed House (62-Y 35-N 0-A), 2026-02-10: nay (tally 62–35); census gate: none.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67af338f0e7763d4ea9654820bcb6c7d982d47692ad46324165a6522b56ebc58",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB571",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-571-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (55-Y 40-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (55-Y 40-N), 2024-02-13: nay (tally 55–40); census gate: none.",
+      "subjects": [
+        "HB 571 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c49d9269f7ba2bd43958d5de465a3aa76438a9ed22fb6cf833c5d93b722409c3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB19",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-19-2026",
+      "act": "nay",
+      "motion": "Passed House (62-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Passed House (62-Y 34-N 0-A), 2026-02-23: nay (tally 62–34); census gate: none.",
+      "subjects": [
+        "SB 19 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explicit "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a65385a29d69b020e3bdea368318262d2ef3234c23a9241e079f7c8149e2cf1f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (53-Y 46-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (53-Y 46-N), 2024-02-19: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "SB 235 (2024 Virginia Regular Session): Sexually explicit content; policies on parental notification of instructional ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -896,6 +996,22 @@
       "found": 1,
       "at": "2026-12-24T23:15:52.098Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Timothy Griffin\" Virginia state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75833/race/18980/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/75833/race/18980/election/1054 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

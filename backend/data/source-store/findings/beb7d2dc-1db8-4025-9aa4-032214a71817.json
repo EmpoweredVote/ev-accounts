@@ -1,6 +1,28 @@
 {
   "politician_id": "beb7d2dc-1db8-4025-9aa4-032214a71817",
-  "findings": [],
+  "findings": [
+    {
+      "id": "04674df81525f3cf31a438e4c7a1cd0ef4f5100166e84ae9e3ee77b19c0497e4",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/elections/mom-on-a-mission-can-district-88-flip-the-wisconsin-assembly/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Part of the reason why I decided to join the school board was because there were two members of our school board coming out of COVID that were Moms for Liberty, and were starting to push for things like banning pride flags and banning books and putting a lot of stress on our community and especially on our administration and teachers",
+      "note": "Up North News interview, about why Tollefson joined the De Pere school board, as Assembly candidate.",
+      "subjects": [
+        "book bans",
+        "school board"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-24T23:45:11.230Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -151,6 +173,21 @@
       "found": 0,
       "at": "2026-12-28T07:26:59.214Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brandy Tollefson\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/97007/race/34281/election/1497 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

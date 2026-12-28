@@ -1747,6 +1747,26 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "5c0c3bc4ee4a7eb31e1ae82b2afbd6359987af6d13c1b7eda3566b2ccb0baeb4",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-30/html/CREC-2023-03-30-pt1-PgH1662-4.htm",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "Right now, top Texas officials are considering new laws to, one, create vigilante bounty hunter groups to go after immigrant families; two, defund our public schools; three, bar doctors from providing healthcare to transgender Texans; four, cap how much renewable energy our State can create; five, ban books and drag shows; six, block water breaks for construction workers; seven, ban citizens from Asian countries from attending public college; eight, they have already banned abortion and now they are going after emergency contraception.",
+      "note": "House floor remarks in the Congressional Record about Texas proposals, including a book ban.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:58.975Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1853,6 +1873,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Greg Casar\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

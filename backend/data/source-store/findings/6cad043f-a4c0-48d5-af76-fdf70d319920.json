@@ -1571,6 +1571,86 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "4566ff70161b8be6a24437dc5a5a3108988872a7b228537d341648c58f2bc844",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "I believe that this government that they are proposing has become too big for most Americans. It is too intrusive. They are banning books. You can't say this, you can't say that.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "93a2242704a377874f54430ff5c50306b2b66fbd644f19a9f05136b10881a9cc",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-19/html/CREC-2023-04-19-pt1-PgH1858.htm",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "You are in our classrooms banning books and what teachers can and can't say.",
+      "note": "House floor remarks in the Congressional Record on a bill about schools, mentioning book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:59.651Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9337a12013c4b2e409558a61c4f1dc6b44c3e5fa4d09ec99314dc4a523b763f6",
+      "kind": "own-words",
+      "url": "https://www.citybeat.com/news/greg-landsman-embraces-wave-of-super-normal-people-in-congress-sends-message-to-extremists-no-more-14400092/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“Book bans do not help children. They’re also un-American. Going after kids because of how they’re identifying or who they are or who they’re talking about being is not best for children and is also un–American.",
+      "note": "CityBeat interview, as U.S. Representative-elect, about book bans and the Education and Labor committee.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:58:37.140Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "696c8a5eebd3c8a5c972b75744398b542425175d4cda82e4ec914f16cffad390",
+      "kind": "own-words",
+      "url": "https://www.citybeat.com/news/greg-landsman-embraces-wave-of-super-normal-people-in-congress-sends-message-to-extremists-no-more-14400092/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“As a Jew, I know how this ends, I also know how this starts. It starts with book bans, it starts with people’s votes being thrown out, and honestly, it does start with people attacking the legislature.",
+      "note": "CityBeat interview, as U.S. Representative-elect, on book bans and extremism.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:58:37.140Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1679,6 +1759,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Greg Landsman\" Ohio Congress school library books book ban: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

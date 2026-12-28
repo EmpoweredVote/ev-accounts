@@ -3230,6 +3230,48 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "1c09e7e967a4c5b6513b99be112eac361e0e9390709980696e26d2be9b945b35",
+      "kind": "own-words",
+      "url": "https://www.welch.senate.gov/as-nationwide-book-bans-top-10000-welch-joins-bicameral-legislation-condemning-book-bans",
+      "date": "2024-09-27",
+      "date_precision": "day",
+      "passage": "America’s story is founded on freedom of expression. Restricting students’ ability to learn and discover new ideas is not just an attack on our freedoms, it’s censorship—plain and simple,",
+      "note": "Press release on Welch's Senate site about a resolution condemning book bans, as U.S. Senator.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:47.114Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6565a60f69408c143e704dd1f1b2341e6272d2d803339aaabc48a9ff95914c50",
+      "kind": "own-words",
+      "url": "https://www.welch.senate.gov/as-nationwide-book-bans-top-10000-welch-joins-bicameral-legislation-condemning-book-bans",
+      "date": "2024-09-27",
+      "date_precision": "day",
+      "passage": "We must continue to stand up against book bans to ensure that every student can access and explore diverse stories.",
+      "note": "Press release on Welch's Senate site about a resolution condemning book bans, as U.S. Senator.",
+      "subjects": [
+        "book bans",
+        "student access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:47.114Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3275,6 +3317,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peter Welch\" Vermont U.S. Senate school library books book ban: finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -2715,6 +2715,26 @@
           "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
         }
       }
+    },
+    {
+      "id": "144b224fff27b06aafb1994aaaa41dea53aff13b190971fa66cc91f2241c6a8c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1336-5.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Alarmingly and sadly, in Florida, today, lawmakers are banning books. They are threatening to jail teachers. They are bullying LGBTQ+ students, and they are suppressing history. In Florida, a teacher can actually go to jail for putting a book about Rosa Parks or the Holocaust on a child's table.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and Florida book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.650Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2864,6 +2884,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lois Frankel\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

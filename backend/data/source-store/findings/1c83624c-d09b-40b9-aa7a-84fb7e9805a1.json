@@ -2383,6 +2383,47 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "a79bc692d92c70a12ac2e33fb44be3dd309e55cd60b62e4abfee5abe15e6c99c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-23/html/CREC-2023-05-23-pt1-PgH2511-4.htm",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "passage": "Sadly, last semester alone, there were 1,477 instances of book banning. Sadly, these efforts chill speech. They are part of a national education scare, a campaign to foment anxiety and anger with the goal of suppressing free expression in public education. America is not Communist China or authoritarian Russia that ban books or Nazi Germany that burns books. Indeed, Anne Frank's ``The Diary of a Young Girl'' is now a banned book. Over 70 percent of Americans oppose book bans. Americans know education is about learning. It is not about censorship.",
+      "note": "House floor remarks in the Congressional Record about book bans in libraries and classrooms.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:00.260Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf14611d0e456238f27378a6aba46983e2347187db9a749f703779b4ee3adb80",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-16/html/CREC-2024-05-16-pt1-PgH3283.htm",
+      "date": "2024-05-16",
+      "date_precision": "day",
+      "passage": "Sadly, some fearful politicians want to limit our curiosity and knowledge. They are now banning books.",
+      "note": "House floor remarks in the Congressional Record about a literary festival and book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:05.438Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2552,6 +2593,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Teresa Leger Fernandez\" New Mexico Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

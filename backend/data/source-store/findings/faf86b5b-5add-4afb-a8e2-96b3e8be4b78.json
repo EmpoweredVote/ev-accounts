@@ -3324,6 +3324,46 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "9e6fc8148894be6bd56f6103ffcc2e1290eff5a8145bd0a351cf5019b011a665",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/html/CREC-2026-09-30-pt1-PgS5207-2.htm",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "While families are facing the affordability crisis, the Trump administration and my Republican colleagues care more about limiting Americans' access to vaccines and healthcare, dictating school curriculum and banning books, overruling the judgment of experts when the facts do not align with their extremist agenda, and even policing what sports kids can play.",
+      "note": "Congressional Record, Senate floor remarks on a resolution, as Senator; mentions banning books.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:11.631Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2b1a63d63e5056146282d4f3ca09cffe44ca351b2f478657eb0aaf7ed75a86f",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/html/CREC-2026-09-30-pt1-PgS5207-2.htm",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "Here in America, we know that freedom must be fought for. It is fought for by people who say ``no more'' in the face of discrimination; ``no more'' in the face of invasive laws that seek to limit what healthcare you can get; ``no more'' to restrictions on whom you can love, what books you can read, what fields you can play on.",
+      "note": "Congressional Record, Senate floor remarks on a resolution, as Senator.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:11.631Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3453,6 +3493,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Edward Markey\" Massachusetts U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

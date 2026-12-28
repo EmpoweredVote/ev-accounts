@@ -798,6 +798,27 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "19ed5a19addcf1635f144267fa935f01226423a14b596f5e5240684a8991c796",
+      "kind": "own-words",
+      "url": "https://peck4utah.com/?p=170",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "There isn’t time to list all of the bills I’ve helped move or stop over the years, but one issue that everyone has surely heard about in the state and nation, that was identified by me in the state of Utah, was pornography in school resources like databases and books. In 2018, I found graphic sexual content in the Utah school databases that children are told to use for their school research reports. I recognized that the problem wasn’t the teacher’s fault, it was the curators’ faults, so I went to work trying to get curators to comply with Utah obscenity laws related to children.",
+      "note": "Campaign site 'My Story' page, about sexual content in school books and databases, as state representative candidate.",
+      "subjects": [
+        "school library books",
+        "content bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-24T23:40:43.649Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -882,6 +903,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nicholeen Peck\" Utah state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

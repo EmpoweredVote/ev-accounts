@@ -151,6 +151,73 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cdb8e153b20ac552ca12f87514efb9ccb647b37ae265ed6677789102709f4097",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: nay (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b040a16b589fe0ee1a55e89291518b2e67bdcf32bde626882e38ebb60491d41",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senaterepublicans/Documents/2025-3-31%20Senate%20Democrats%20Undermine%20Local%20Control%20and%20Parental%20Rights%20by%20Passing%20SB%201098.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "“We need parents to encourage their children to read from school libraries without having to worry about them finding inappropriate books on their shelves,”",
+      "note": "Quoted in Oregon Senate caucus press release on SB 1098 about school library content, as state senator.",
+      "subjects": [
+        "school library books",
+        "age appropriateness"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:48.973Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5789f2163341041f991f70c392322fc6648ec6220b990b0fd2b1c5cf39c13d0e",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senaterepublicans/Documents/2025-3-31%20Senate%20Democrats%20Undermine%20Local%20Control%20and%20Parental%20Rights%20by%20Passing%20SB%201098.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "“Instead, SB 1098 handcuffs local school districts and parents, forcing them to accept materials that may be graphic, violent, or simply inappropriate for young minds. This isn’t about censorship. It’s about common sense.”",
+      "note": "Quoted in Oregon Senate caucus press release on SB 1098 about school library content, as state senator.",
+      "subjects": [
+        "school library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:48.973Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -305,6 +372,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Noah Robinson\" Oregon state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

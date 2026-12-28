@@ -2260,6 +2260,68 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "1d7b5b81be2239fda5526056ba203dfe8ccffdd73e82f884c268fa0e3f021ef6",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-27/html/CREC-2023-07-27-pt1-PgH4061-5.htm",
+      "date": "2023-07-27",
+      "date_precision": "day",
+      "passage": "As we fight book bans and the perverse culture wars of the far right, I wonder how my boys will feel when they see less and less of themselves in what is represented as history, and in the books that are on the library shelves.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "library shelves"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:02.116Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd6fc7ea51d9247c4b57a8084dac68979e283b73f19db87cc9ece859523b860b",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-13/html/CREC-2024-06-13-pt1-PgH3990.htm",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "This amendment is yet another attempt to broadly ban entire categories of books, forcing educators to second-guess and censor themselves.",
+      "note": "Congressional Record, House floor speech against an amendment on books in DODEA schools, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:05.561Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a990cc452f93244a31b14fbb19e938fc9f85182fac13aa084d8490086c4d5b60",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-13/html/CREC-2024-06-13-pt1-PgH3990.htm",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "We know that the people most hurt by book bans are ultimately students and kids, and this amendment undermines the quality of education and experience that military children receive at our DODEA schools.",
+      "note": "Congressional Record, House floor speech on the same amendment, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:05.561Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2419,6 +2481,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jill Tokuda\" Hawaii Congress school library books book ban: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

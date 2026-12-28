@@ -1484,6 +1484,67 @@
           "sha256": "d29c3ef659008a5bcb5f42c0cd25c3c00e929afb5f65b03228959abce584195e"
         }
       }
+    },
+    {
+      "id": "4300aae292dac9db2d4d658203d609441a45f2aecb844dae111dc40bc31ad586",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-19/html/CREC-2024-09-19-pt1-PgH5515.htm",
+      "date": "2024-09-19",
+      "date_precision": "day",
+      "passage": "Project 2025 wants to continue to ban books about slavery and the civil rights movement and prosecute teachers and librarians for assigning them.",
+      "note": "Congressional Record, House floor speech on Project 2025, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:06.687Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9429fb4a888f2a2875a46fc6617a812994312ff7ea0bb6185930a84b3f3a5898",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-19/html/CREC-2024-09-19-pt1-PgH5515.htm",
+      "date": "2024-09-19",
+      "date_precision": "day",
+      "passage": "MAGA Republicans believe that books are dangerous for children, but automatic rifles are not.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative.",
+      "subjects": [
+        "books for children"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:06.687Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9c258cf1c3ab3c687617560ee5a79578f8deab0acdff496347fc6a8c7b468844",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-29/html/CREC-2025-04-29-pt1-PgH1721.htm",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "passage": "These policies also coincide with the banning of books. I ask, when does a society move forward banning books?",
+      "note": "Congressional Record, House floor speech on diversity policies, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:08.014Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1589,6 +1650,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jonathan Jackson\" Illinois Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

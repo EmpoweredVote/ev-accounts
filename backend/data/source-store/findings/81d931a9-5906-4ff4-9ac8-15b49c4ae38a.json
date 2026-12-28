@@ -756,6 +756,30 @@
         "fetched_at": "2026-12-27T16:33:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "956d2fdf0bc3ed28e573c94ed6d50173cf8000a24d64c259fd742d5976b40482",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB5091",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "TX-HB-5091-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "removing classroom books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

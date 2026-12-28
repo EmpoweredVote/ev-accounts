@@ -722,6 +722,106 @@
           "sha256": "278b3ac2495e38fdecf1d41961b33c1307d0c6fbc155736dbc8d05a5c0823b26"
         }
       }
+    },
+    {
+      "id": "7ca36702f9c8ab1e5b8d8a7b12c4b26b0c07a01547898d06adc82fb035ac8c45",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2023-02-08: nay (tally 83–34); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6aea14a7387f00fe700912d03ea70e10a91c72657721750c9f1c09ad3eae174f",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2023-02-09: nay (tally 79–30); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29d7ed196e68cbf6da5cc3e435bbeb1124c6e5ba352119f659a1b793b8fba5f4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "Senate to grant free conference powers",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to grant free conference powers, 2024-06-26: nay (tally 25–13); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e8d7a69e1bb745047b85f8629db793e9f7dad815abbd698e425c07d3fee93d2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5183&session=124&summary=B",
+      "date": "2022-04-21",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5183-2022",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2022-04-21: nay (tally 73–40); census gate: none.",
+      "subjects": [
+        "H 5183 (2021-2022 South Carolina Regular Session): South Carolina Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -899,6 +999,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Deon Tedder\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/58543/race/16393/election/958 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

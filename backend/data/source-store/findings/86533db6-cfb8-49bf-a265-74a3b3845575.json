@@ -3266,6 +3266,46 @@
           "sha256": "fef26f270ba5f0e2380a4778343304f07713374f624eb1789898481e27e3c85a"
         }
       }
+    },
+    {
+      "id": "473669491c257e2df781426aee8b5409dfae5af95dcef5339e08760b45b5c0c3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Before they claim that this is not about banning books and not about harming the LGBT community, let's just look at the impacts of similar Republican legislation that has already passed on the State level. Look at these books that have already been banned due to Republican measures: ``The Life of Rosa Parks''; this apparently is too woke by the Republican Party. ``Song of Solomon'' is unacceptable to Republican politics. Forty percent of banned books reported are significantly addressing and specifically addressing LGBT issues.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and banned books.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47b3edf6b3afeb397bbc00335f5936b27659d3ed78accafd7905f853bd7061b3",
+      "kind": "own-words",
+      "url": "https://salon.com/2023/03/27/aoc-slams-for-banning-childrens-book-life-of-rosa-parks-for-being-woke_partner",
+      "date": "2023-03-27",
+      "date_precision": "day",
+      "passage": "Before [Republicans] claim that this is not about banning books and not about harming the LGBT community, let’s just look at the impact of similar Republican legislation that has already passed on the state level. Look at these books that have already been banned due to Republican measures,",
+      "note": "Salon/Truthout report quoting House floor speech on H.R. 5, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:03.049Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3369,6 +3409,20 @@
       "found": 5,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alexandria Ocasio-Cortez\" New York Congress school library books book ban: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

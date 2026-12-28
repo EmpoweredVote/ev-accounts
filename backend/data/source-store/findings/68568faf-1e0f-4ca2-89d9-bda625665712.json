@@ -1444,6 +1444,48 @@
           "sha256": "9fffa76a8415c464d959bd928d399225d552e795cbc1991170a8dd8053a8accd"
         }
       }
+    },
+    {
+      "id": "b0e8c44932df2033d98832926c420b11e9fee756e6a4594983f4994065e6cf85",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Now, these goals are hard to fight against, but we have heard critics say this bill is somehow politicizing education or that bureaucrats know better than parents or that we are encouraging the banning of books. Let me be clear. Nothing in this bill has anything to do with banning books or even that parent engagement is somehow a better model than parental rights.",
+      "note": "House floor remarks in the Congressional Record supporting H.R. 5, about book bans and parents' rights.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "494aa4f4976803756a54e27631e00d75dc471b2ed9a9c996c8817926859327c4",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "We must empower parents to be in the driver's seat with respect to their children's education. This isn't about banning books or politicizing education.",
+      "note": "House floor closing remarks in the Congressional Record on H.R. 5.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1510,6 +1552,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erin Houchin\" Indiana Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

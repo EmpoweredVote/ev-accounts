@@ -37,6 +37,14 @@ describe('saved_pages.py', () => {
     expect(hit[5]).toContain('Alan Doe');
   });
 
+  it('prints one line per hit when the page has a bare carriage return in it (2026-12-28: a page start with one broke the row, and the reader stopped)', () => {
+    const f = page('cr.html', '<html><p>Name of the paper 33 Coppee Drive&#13;Bethlehem</p><p>Should teachers carry guns?</p></html>');
+    run('add', '--manifest', manifest([f, 'https://paper.org/a', 'p1', 'abortion', 'opened with the runner present', '2026-12-28']));
+    const out = run('find', '--words', 'guns', '--person', 'p1').stdout;
+    expect(out).toContain('Bethlehem');
+    expect(out.trim().split(/[\r\n\v\f\u0085\u2028\u2029]+/)).toHaveLength(2);
+  });
+
   it('reads a scanned page only when robots.txt let us, and a hand-added page always', () => {
     const f = page('b.txt', 'guns');
     const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];

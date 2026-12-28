@@ -213,6 +213,52 @@
           "sha256": "dfc2de69d86f465c0414baf024e3e33771881df809421be2f863b6631cad649d"
         }
       }
+    },
+    {
+      "id": "ec0db59bc493a1a46e518596644a207ba6202d44af3a4f421eef1237dacb8147",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: nay (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0401df9541eaf8f143aa8c4b515f2d28450a9cbb239c2556adba0c9d8aabbe6",
+      "kind": "own-words",
+      "url": "https://senatorsophiachitlik.substack.com/p/welcome-to-sincerely-sophia",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book banning in H636 : Not surprising, Durham believes that teachers, parents and librarians – not legislators – should decide what books our kids should have access to. I think H636 reeks of fascism; this bill will have my strong opposition if we see it in committee.",
+      "note": "Newsletter on the senator's Substack, about House Bill 636 on school book challenges, as state senator.",
+      "subjects": [
+        "school library books",
+        "book banning bill"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:17:17.128Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -410,6 +456,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sophia Chitlik\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80440/race/11246/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80440/race/30790/election/1457 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

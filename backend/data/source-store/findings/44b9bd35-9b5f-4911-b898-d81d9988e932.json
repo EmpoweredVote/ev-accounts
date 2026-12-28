@@ -421,6 +421,30 @@
           "sha256": "071e0dc9fbd31662e8138410220fd02edbf7ab1ebeea332b29e0a4b6d2408a56"
         }
       }
+    },
+    {
+      "id": "48e8b5a70a0b0c4e39365b83733c86d30d76ea8a1a4904f0ff5fe473f2afa41d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1374",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "PA-HB-1374-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -562,6 +586,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melissa Cerrato\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71549/race/1915/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71549/race/1915/election/948 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

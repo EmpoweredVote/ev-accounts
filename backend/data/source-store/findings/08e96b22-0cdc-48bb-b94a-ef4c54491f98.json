@@ -265,6 +265,31 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2ea0d90d4725b80c6d6cc9b7b8621b27008fd003fc4c632d1e1ccfc08bb8a01",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB412",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-412-2025",
+      "act": "nay",
+      "motion": "Read 3rd time RV#1343",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1343, 2025-05-02: nay (tally 92–39); census gate: none.",
+      "subjects": [
+        "SB 412 (2025-2026 Texas Regular Session): Relating to defenses to prosecution for certain offenses involving material or"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -476,6 +501,20 @@
       "found": 1,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Linda Garcia\" Texas state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -435,6 +435,27 @@
           "sha256": "f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7"
         }
       }
+    },
+    {
+      "id": "3da5efe16e830688f26f9773ed57642e8cb3d7cf8bb819e39d7c018103fbd15b",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3d7e7d9",
+      "date": "2025-03-21",
+      "date_precision": "day",
+      "passage": "Once again, our children are under attack. The Democrats are pushing for books containing sexually explicit material to be in K-12 libraries. SB 1098 moved out of committee this week and will be voted on in the Senate before making its way to the House. This proposed legislation would prevent schools from removing sexually explicit material by “prohibiting discrimination” based on the inclusion of a protected class — race, sex, gender, sexual orientation, disability, etc.",
+      "note": "E-newsletter on SB 1098 and K-12 library books, as state representative.",
+      "subjects": [
+        "school library books",
+        "removal of books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:30:32.579Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -591,6 +612,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Virgle Osborne\" Oregon state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 3 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

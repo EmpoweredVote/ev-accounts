@@ -648,6 +648,31 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "4e20107cc6345fc1584745ec051fa595a2f6bc0670422f7f814b25c6ee0f54e7",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1112.pdf",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1112-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed, 2025-03-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 1112 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -845,6 +870,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jessie Seal\" Tennessee state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80820/race/20603/election/1116 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80820/race/20603/election/1242 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

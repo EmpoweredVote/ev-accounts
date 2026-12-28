@@ -1547,6 +1547,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5e0b896a6b046cd5cd1be4ea8962462e3d48f3a5b6d191b946d7c381fd503df9",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/kent-smith/news/smith-condemns-beachwood-book-burning-incident",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "“This nation was founded on the right to free speech and open expression, and our libraries are the embodiment of that promise. Libraries are designed to be community-based safe harbors of free thought.",
+      "note": "Ohio Senate statement on the burning of public library books in Beachwood, as state senator.",
+      "subjects": [
+        "public library books",
+        "free speech"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:30:49.539Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1772,6 +1793,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kent Smith\" Ohio state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/23026/race/2782/election/478 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/23026/race/2782/election/285 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

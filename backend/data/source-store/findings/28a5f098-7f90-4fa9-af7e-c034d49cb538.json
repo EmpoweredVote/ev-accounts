@@ -2172,6 +2172,26 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "192afb7593e7edf09d20dcd1f9a0cde66fe5875b81eb36fc6ea7452d1c80a598",
+      "kind": "own-words",
+      "url": "https://www.metroweekly.com/?p=224340",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ron DeSantis is literally a more competent version of Donald Trump, and he is literally enacting laws in Florida to attack trans kids, to roll back women&#8217;s rights, to ban books, to dismantle public education.",
+      "note": "Metro Weekly interview, about Florida laws that ban books, as U.S. representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-22T21:35:34.831Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2286,6 +2306,20 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Robert Garcia\" California Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -3942,6 +3942,27 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "1bb779c0875efe1771e7cba811b24a60e6fea47f050910ea568793ead6eb738d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "This bill is an attempt by House Republicans to attack public education in America and restrict the free exchange of ideas that fosters critical thinking. It is part of a harmful, nationwide extreme Republican march toward censorship and book bans. For example, in the 2021-2022 School Year, the most banned book titles included `Beloved' and `The Bluest Eye' by the groundbreaking author and Nobel Laureate Toni Morrison--not unlike the way `To Kill a Mockingbird' by Harper Lee has been the subject of book bans since the 1960s. This censorship deprives students of opportunities to learn, grow, and obtain information from a variety of perspectives.",
+      "note": "House floor remarks in the Congressional Record opposing H.R. 5, about book bans.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4046,6 +4067,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Betty McCollum\" Minnesota Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

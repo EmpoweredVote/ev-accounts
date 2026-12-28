@@ -2273,6 +2273,68 @@
           "sha256": "8996d87a7ac8add832569282ce719ea850a11f1fd3bc51eeb0e19e7724701e49"
         }
       }
+    },
+    {
+      "id": "0f42c1734017baefd53672dd99862dd6e4c0049268fc64690af892c6a2efae54",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-17/html/CREC-2024-09-17-pt1-PgS6075-2.htm",
+      "date": "2024-09-17",
+      "date_precision": "day",
+      "passage": "The Republican Party's platform today is maybe the most unpopular agenda of any major political party in recent memory: ban abortion, cut taxes for corporations and millionaires, ban books, loosen gun laws.",
+      "note": "Congressional Record, Senate floor speech, as Senator; mentions banning books in general.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:06.585Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f0ec676c1b850ce7b6226e2a9c389914c4ef0b08acb7e31dff73b2046c6f2b96",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-blumenthal-schatz-raskin-introduce-bicameral-resolution-condemning-right-wing-censorship-as-book-bans-nationwide-top-10000",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "Republicans’ crusade to ban books and turn libraries into cultural battlegrounds deprives students of the chance to explore new ideas, challenge their perspectives, and grow into the critical thinkers we need to lead the next generation,",
+      "note": "Senator's press release quote on a resolution condemning book bans in schools and libraries.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:14.521Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "86c4f130723b845320ea8c38b7355d5f3da3a387686360a8ab87695c85304659",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-blumenthal-schatz-raskin-introduce-bicameral-resolution-condemning-right-wing-censorship-as-book-bans-nationwide-top-10000",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "Instead of censorship, we should trust teachers and parents to help kids navigate new topics and learn to think for themselves.",
+      "note": "Same press release, on book bans and parents' and teachers' role.",
+      "subjects": [
+        "censorship",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:14.521Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2380,6 +2442,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Christopher Murphy\" Connecticut U.S. Senate school library books book ban: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

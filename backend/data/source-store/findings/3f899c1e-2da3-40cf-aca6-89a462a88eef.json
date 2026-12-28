@@ -1105,6 +1105,27 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5dd5c0f479064cc5e670135068ce7f6141573b7589b3977d013642c60c943f72",
+      "kind": "own-words",
+      "url": "https://jeremyengland.ms/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe that parents should have access to the materials their children are being taught in school, and that parents should not only have the right – but be expected – to question and challenge information and programs developed for children in our schools and communities. I also believe that we as legislators should work with educators and libraries to ensure that only age-appropriate material is available to our children, and that we are always vigilant and determined to prevent pornographic materials from being accessed by students.",
+      "note": "Issues page of England's campaign site, on parents' say over school materials and age-appropriate library material.",
+      "subjects": [
+        "school library materials",
+        "parental rights"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:17:34.355Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1217,6 +1238,23 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeremy England\" Mississippi state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/44749/race/7016/election/1069 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44749/race/7016/election/660 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44749/race/8302/election/712 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

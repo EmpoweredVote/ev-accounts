@@ -2325,6 +2325,110 @@
           "sha256": "ef5828093cc5de3844de5a97d1fff70c68f8ab321872a255e8935cd9016eee5a"
         }
       }
+    },
+    {
+      "id": "bc614fa5cdea8d317ac7e5631bf6a6a457ad8915cb76aa04a38643c8c7f000df",
+      "kind": "own-words",
+      "url": "https://a60.asmdc.org/press-releases/20230606-assemblymember-dr-corey-jackson-fights-preserve-inclusivity-and-knowledge",
+      "date": "2023-06-06",
+      "date_precision": "day",
+      "passage": "This legislation mandates that any school within the K-12 system must secure a super majority on the school board to vote in favor of banning a book. This ensures that decisions regarding the removal of books from educational settings are made with careful consideration and broad consensus. Furthermore, AB 1078 grants parents the right to appeal such decisions to the County Board of Education, ensuring a fair and transparent process for addressing concerns.",
+      "note": "Office press release unveiling AB 1078, as assemblymember, on removal of books and parent appeals.",
+      "subjects": [
+        "book ban",
+        "review after complaint"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:34:32.021Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5a97bf6be65d0e3c8e5413cfc3b670b9bfdfbf042c9080c88e127e9643f66942",
+      "kind": "own-words",
+      "url": "https://jackson.asmdc.org/press-releases/20230907-assembly-bill-1078-passes-california-state-assembly-and-senate",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "passage": "We're taking a firm stand against book banning in California's schools, ensuring that our students have access to a broad range of educational materials that accurately represent the rich cultural and racial diversity of our society.",
+      "note": "Office press release on AB 1078, as assemblymember, on book banning in schools.",
+      "subjects": [
+        "book ban",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:34:23.181Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b38b1a7fdaca9990cdebb23ede5a33a23b95ff575987eb738f5579f845b2a117",
+      "kind": "own-words",
+      "url": "https://jackson.asmdc.org/press-releases/20230907-assembly-bill-1078-passes-california-state-assembly-and-senate",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "passage": "AB 1078 now extends to cover school libraries, prohibiting any censorship or removal of books, instructional materials, or curriculum resource that state law requires be reflected in instructional materials.",
+      "note": "Office press release on AB 1078 passing, as assemblymember, on school libraries.",
+      "subjects": [
+        "school library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:34:23.181Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b911b788820d05ab7cd4190a0434969854b3391b70ad598a410bcbe5946343b",
+      "kind": "own-words",
+      "url": "https://a60.asmdc.org/press-releases/20230925-ab-1078-ends-book-banning-california",
+      "date": "2023-09-25",
+      "date_precision": "day",
+      "passage": "It is the responsibility of every generation to continue the fight for civil and human rights against those who seek to take them away. Today, California has met this historical imperative, and we will be ready to meet the next one,",
+      "note": "Quoted in press release on governor signing AB 1078, a bill on book banning in California schools, as Assemblymember (jackson.asmdc.org).",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:34:26.254Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "969e2023075bcf4022fcb4baf33350d180dc2a23978dde90925d1242afc74294",
+      "kind": "own-words",
+      "url": "https://victoryfund.org/candidate/jackson-corey-2/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I passed the law to stop the banning of books and stop foster care children from living in business offices and detention centers.",
+      "note": "LGBTQ+ Victory Fund candidate biography, as assemblymember, on a law against book banning.",
+      "subjects": [
+        "book ban"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-25T02:18:35.191Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2503,6 +2607,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Corey Jackson\" California state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

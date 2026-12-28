@@ -643,6 +643,81 @@
           "sha256": "4aea930c61213fb6c13f1aa4a95ce5f2894defa1485832ed77f78ea3dd769f3a"
         }
       }
+    },
+    {
+      "id": "acdfb9eb9becb27e2ec044e5292812c4eef06436c5e9b0ee035a2515b2d8ac54",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "yea",
+      "motion": "Senate to adopt",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to adopt, 2023-05-10: yea (tally 28–11); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0d3b0660272f7653cf0eeea196d634b7cd037c1bda5c671e2d0fbf26d8434b4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "Senate to adopt",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to adopt, 2023-05-10: nay (tally 10–27); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "578fbd35ea65330b6544cdcbd41ccf823b2688c08eb1f6066cf74c1ca4bd066e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "yea",
+      "motion": "Senate to grant free conference powers",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to grant free conference powers, 2024-06-26: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -801,6 +876,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Richard Cash\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 0 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19686/race/160/election/258 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19686/race/21224/election/1229 (closed to us)",
+        "blocked: https://scdailygazette.com/2026/02/06/sexually-explicit-books-in-public-library-draw-gop-outrage-days-after-their-removal-from-shelves/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

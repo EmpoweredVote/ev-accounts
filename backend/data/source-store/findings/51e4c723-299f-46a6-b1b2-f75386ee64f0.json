@@ -2413,6 +2413,48 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "b575c1641c8c37f415ed507142ef6128c106692ea8102025222a42196187d946",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1386.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "H.R. 5 doesn't give all parents and guardians the tools for constructive involvement and unfairly empowers a very narrow set to dictate what all students learn about. It will open the door to book bans and censorship to control what students learn and read about, neglecting important parts of history like the civil rights movement and learning about people's identities.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.990Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "680839a4f4cbbe5e7ea38ed5485b379458ec95cdace625520a37f710e930ffc7",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/rep-sara-jacobs-votes-against-hr-5",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "It will open the door to book bans and censorship to control what students learn and read about, neglecting important parts of history like the civil rights movement and learning about people’s identities.",
+      "note": "Rep. Jacobs, floor speech quoted in Jacobs's office press release on H.R. 5, as official.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:53.300Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2487,6 +2529,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sara Jacobs\" California Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

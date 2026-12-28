@@ -296,6 +296,47 @@
           "sha256": "c5efd5426550e0d1f35bb95850ca30c3ad0cc82da7cda13b87dc9377f0c578f7"
         }
       }
+    },
+    {
+      "id": "d8fbac73eb735b1c104018950f3c784fc06d36465d4690bfeff4f60574eea259",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Denying others the right to read LGBTQ-affirming books is just another way of telling LGBTQ people they don’t belong — and that’s dead wrong. Everyone has the right to read what they want, but absolutely no one has the right to keep others from reading books that reflect their experiences and backgrounds.",
+      "note": "Campaign website news item, as candidate for Congress, on removing LGBTQ content from libraries.",
+      "subjects": [
+        "public library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-26T19:31:48.848Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c35ba6caf25352ca8e568788263d8b54299825d4be8aa1d83b7a7c9ff864a25b",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She will fight book bans that target LGBTQ+ voices, defend full Title IX protections, and protect the freedom to build a family through marriage, adoption, or assisted reproductive care.",
+      "note": "Campaign website issues page, as candidate for Congress, on book bans.",
+      "subjects": [
+        "book ban"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-26T19:31:56.583Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -370,6 +411,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marni von Wilpert\" San Diego California candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.law.fordham.edu/blog/2023/07/24/new-york-times-marni-von-wilpert-condemns-california-library-protest (REFUSED)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

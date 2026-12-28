@@ -2868,6 +2868,89 @@
           "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
         }
       }
+    },
+    {
+      "id": "7310cc779a9a85213abf84ba7008dd770fadca2615181a28e24c4704a51d1845",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "What this bill does is open the door to allowing a noisy minority to dictate what all students can and cannot read or learn, and that hurts both our kids and our communities. We have already seen in Florida and other States that have passed versions of this bill that the provisions buried in this legislation have allowed rightwing bullies to ban books, gut history lessons, and marginalize some of our communities.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "540468588d405f290bf46c83838a42a7c73a357874dbc8726e79e2c4f74b5366",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "We should give young people the resources they need to learn and grow, not stifle their ideas, threaten their civil rights, censor their classrooms and teachers, or take books off library shelves.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and library books.",
+      "subjects": [
+        "library shelves",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3cc691bd96ec1ae91963f021bcd2d1a0efcd26fa1f6e6a9e7d44fe3ef6d8f27f",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Overwhelmingly, these parents are appalled that bills like H.R. 5 threaten to open the floodgates to book bans, more restrictions on what can be said in the classroom, and attempts to rewrite history and censor facts, all at the expense of our students.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "676f8efb4177246f7677bf74cd43c9645268e4c1251b8ff185af1fd92ab66079",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Mr. Speaker, I ask unanimous consent to enter into the Record a letter from the American Library Association opposing H.R. 5, saying that the bill would create a catalyst for more book banning and censorship.",
+      "note": "House floor remarks in the Congressional Record introducing a library association letter on H.R. 5.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.709Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2942,6 +3025,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Gay Scanlon\" Pennsylvania Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1543,6 +1543,56 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c1aa05f0f7005fb59e5b4c66b6d08515544498d66f554e786bb134914cdb90e9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB890",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-890-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#349",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#349, 2023-04-20: yea (tally 148–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 890 (2023-2024 Texas Regular Session): Relating to parental rights and public school responsibilities regarding instr"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2cf670db841b8cb9cf4e699614280af4e72f9cfcf9369d4566b99086bff44fe0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB412",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-412-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1343",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1343, 2025-05-02: yea (tally 92–39); census gate: none.",
+      "subjects": [
+        "SB 412 (2025-2026 Texas Regular Session): Relating to defenses to prosecution for certain offenses involving material or"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1680,6 +1730,21 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tony Tinderholt\" Texas state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19468/race/6673/election/1214 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ],
   "set_aside": [

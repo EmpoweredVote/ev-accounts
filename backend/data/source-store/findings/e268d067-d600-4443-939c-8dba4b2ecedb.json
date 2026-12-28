@@ -3004,6 +3004,26 @@
           "sha256": "259a40f0e17a594e73a7da3fda28bb41090e0a372fc8395dfa4f68076e0c459b"
         }
       }
+    },
+    {
+      "id": "d483ead3906f1e841fdac78c5d6e1bf1df301a31261a313128aafc295a92b621",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-07/html/CREC-2025-04-07-pt1-PgH1447.htm",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "passage": "I rise to oppose book banning.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:07.752Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3145,6 +3165,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Gwen Moore\" Wisconsin Congress school library books book ban: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

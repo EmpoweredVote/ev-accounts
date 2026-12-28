@@ -1073,6 +1073,110 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "34d6bb441c7bc36c4fd9fad22cf23d127228613b8b85bcb3094f7811fb116c03",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Schweyer/NewsCenter/?pg=7",
+      "date": "2023-12-04",
+      "date_precision": "day",
+      "passage": "But it's a book ban and you don't need my word for it.",
+      "note": "LehighValleyNews.com, quoted on Schweyer's office news page, as state representative, on a Senate bill requiring schools to identify sexual content in books.",
+      "subjects": [
+        "book ban",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:55:07.478Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "557a91fb03aa00b7246181ae8bdb73bdc8a09056bef7d769841ec3713ccfa3c8",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Schweyer/NewsCenter/?pg=7",
+      "date": "2023-12-04",
+      "date_precision": "day",
+      "passage": "They couch it in language to soften the blow because the politics around book bans are so fraught right now,",
+      "note": "LehighValleyNews.com, quoted on Schweyer's office news page, as state representative, on a Senate bill requiring schools to identify sexual content in books.",
+      "subjects": [
+        "book ban",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:55:07.478Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc329f955c97b30638a7832ec1c358945517dc4995b7b315912913bf0de63be7",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=131265",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Instead, just this week, they passed legislation that – you guessed it – would ban books like The Bluest Eye .",
+      "note": "Opinion piece by the House Education Committee chair on pahouse.com, about a Senate bill on banning books.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:24.583Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7878a3c521d1a7438d12a057850f2dac0dc4fad1496421e164990a98a938e37",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=131265",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "By embracing this form of government censorship, the Senate is actively undermining teachers, librarians, and parents who are always looking for effective ways to educate children.",
+      "note": "Same opinion piece on pahouse.com, about the Senate bill on banning books.",
+      "subjects": [
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:24.583Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34f1aa3e60a948286d9361a2292a3069246f13af3c97e96404875e3d175bfd75",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=131265",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And we will make sure that kids have all the books they want, need, and deserve.",
+      "note": "Same opinion piece on pahouse.com, as House Education Committee chair, on access to books.",
+      "subjects": [
+        "keeping books available"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:24.583Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1318,6 +1422,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peter Schweyer\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 5 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

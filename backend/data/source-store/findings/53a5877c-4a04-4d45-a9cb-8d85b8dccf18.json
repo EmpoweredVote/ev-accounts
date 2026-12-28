@@ -1109,6 +1109,48 @@
           "sha256": "f346671940c911876212e9c365297586f3684e41e4ed1374f405f43276d363f3"
         }
       }
+    },
+    {
+      "id": "1ed1698c39c608a61f56cc6fe51e6d3bc98ea00caf9e8bfa7c76fbb7d9872d84",
+      "kind": "own-words",
+      "url": "https://chescodems.org/?p=232989",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "The timeliness of this historical reference is painfully obvious as we are witnessing a growing cry for censorship, even book burning.",
+      "note": "Op-ed by the representative on the Chester County Democratic Committee site, about censorship and book bans.",
+      "subjects": [
+        "censorship",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:01.488Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3746a06c772a1e56252db6fdae71c723e10be6d77563ba96eee4cc6863f5c2ac",
+      "kind": "own-words",
+      "url": "https://chescodems.org/?p=232989",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "And today, we find ourselves in similar circumstances, bending to the meritless calls from shameless demagogues to ban certain books in public schools.",
+      "note": "Same op-ed by the representative on the Chester County Democratic Committee site, about banning books in public schools.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:01.488Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1345,6 +1387,23 @@
       "found": 2,
       "at": "2026-12-27T14:52:26.000Z",
       "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kristine Howard\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/42729/race/1931/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/42729/race/1931/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/42729/race/1931/election/610 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

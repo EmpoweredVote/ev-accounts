@@ -3098,6 +3098,28 @@
           "sha256": "087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b"
         }
       }
+    },
+    {
+      "id": "ec4c5292089ce98ee4f10b98b9382393bef49e6fbd5cd43471e438a434457164",
+      "kind": "own-words",
+      "url": "https://www.booker.senate.gov/news/press/during-banned-books-week-booker-introduces-bill-to-fight-book-bans-and-support-educators-librarians",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "Ideologically-driven book ban efforts are being weaponized against educators and are undermining our children's education. We must not let political agendas dictate what our children can read. The Fight Book Bans Act will empower our schools, libraries, and educators to fight back against radical agendas so that our students have access to diverse narratives and can maintain their freedom to read stories and enter new worlds through literature.",
+      "note": "Sen. Booker's statement in Booker's Senate press release on the Fight Book Bans Act, as official.",
+      "subjects": [
+        "book bans",
+        "freedom to read",
+        "school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:56.210Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3215,6 +3237,23 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cory Booker\" New Jersey U.S. Senate school library books book ban: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://newjerseymonitor.com/2023/09/12/u-s-senate-hearing-on-book-bans-probes-censorship-attempts-in-local-libraries/ (NOT OPENED bars Claude by name)",
+        "blocked: https://www.aol.com/bookers-fight-book-bans-act-205607102.html (NOT OPENED bars Claude by name)",
+        "blocked: https://minnesotareformer.com/2023/09/12/u-s-senate-hearing-on-book-bans-probes-censorship-attempts-in-local-libraries/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

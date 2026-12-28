@@ -2618,6 +2618,26 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "7ad6abb8a59dd7f7578e139858d53782adc9dfec49ca52c47cd2c398297f75c6",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-09/html/CREC-2024-02-09-pt1-PgS594.htm",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "Leah, a junior at Essex High School, wrote about the impact that banning books has on our society.",
+      "note": "Congressional Record, Senate statement on a student essay contest winner, as Senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:04.101Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2698,6 +2718,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bernie Sanders\" Vermont U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

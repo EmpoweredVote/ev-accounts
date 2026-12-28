@@ -896,6 +896,31 @@
           "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
         }
       }
+    },
+    {
+      "id": "8e6c79cb9abafb14f17aa1cf560249f088dcdd0b0e133f40b426a063e9d94fa4",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24817",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1197-2024",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass, 2024-02-23: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1197 (2024 South Dakota Regular Session): require the publication of measures taken to restrict the access of obscene"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1020,6 +1045,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Red Dawn Foster\" South Dakota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

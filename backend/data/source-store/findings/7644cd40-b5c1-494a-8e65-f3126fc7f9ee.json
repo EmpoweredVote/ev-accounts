@@ -2555,6 +2555,26 @@
           "sha256": "1768e6ff3ba0e3bf1651df543f6a46c0bcb4e683329ec7f505c3359297701a55"
         }
       }
+    },
+    {
+      "id": "44b3cd2a3892ff4d76e045a6d8d74e41bba1c31f7698694124a98efa287343df",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-13/html/CREC-2023-07-13-pt1-PgH3515-2.htm",
+      "date": "2023-07-13",
+      "date_precision": "day",
+      "passage": "Mr. Chair, while the Republicans and their friends across the country try to ban books and erase our history from school textbooks, we are fighting to defend the truth and our history.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative; mentions book bans in general.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:01.216Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2657,6 +2677,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steven Horsford\" Nevada Congress school library books book ban: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

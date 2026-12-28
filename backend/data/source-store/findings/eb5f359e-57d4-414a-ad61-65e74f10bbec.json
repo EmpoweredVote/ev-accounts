@@ -1556,6 +1556,26 @@
         "fetched_at": "2026-12-24T05:37:09.621Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ddc58895201a2a2c093800acae7d7387e749df4c3cf813c030bd4f9f0c5952e1",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/bill-to-protect-colorado-libraries-from-book-bans-passes-house",
+      "date": "2024-05-07",
+      "date_precision": "day",
+      "passage": "Books offer a diverse perspective from many voices, and banning certain books would limit Coloradans’ ability to read and research a variety of topics,",
+      "note": "House Democrats press release, May 7, 2024, on SB24-216 and book bans in Colorado libraries, as representative.",
+      "subjects": [
+        "library book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:24.920Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1678,6 +1698,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eliza Hamrick\" Colorado state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71727/race/32857/election/1475 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71727/race/10017/election/950 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71727/race/10017/election/1232 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

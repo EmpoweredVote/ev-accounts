@@ -4072,6 +4072,67 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "d10488472673c1cbb8ba6dda19987c3a7abd3fe40a8c9d866908650c794c45e8",
+      "kind": "own-words",
+      "url": "https://tlaib.house.gov/posts/tlaib-statement-on-republicans-anti-lgbtq-book-banning-bill",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "If Republicans really wanted to protect our children, instead of passing legislation to ban books, censor school curriculum, and target trans youth, they would be banning assault weapons and passing gun violence prevention.",
+      "note": "Statement on tlaib.house.gov about H.R. 5, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "school curriculum"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:53.784Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "493358234bdaffb69c8422044ea91af84af40d933352cadc78625b48a5ab2250",
+      "kind": "own-words",
+      "url": "https://tlaib.house.gov/posts/tlaib-statement-on-republicans-anti-lgbtq-book-banning-bill",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "Others go to school in districts attempting to erase Black history from our classrooms by banning books like The Life of Rosa Parks .",
+      "note": "Statement on tlaib.house.gov about H.R. 5, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:53.784Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8660ca7d31ce59114b108154b2b0a919c60c5374a5883ce199b0109d680ff72a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-27/html/CREC-2023-07-27-pt1-PgH4061-5.htm",
+      "date": "2023-07-27",
+      "date_precision": "day",
+      "passage": "Across the country, far-right extremists, elected officials like the Governor of Florida, are attempting to whitewash Black history and ban books in our children's classrooms.",
+      "note": "Congressional Record, House floor speech on Black history standards, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:02.116Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4143,6 +4204,22 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rashida Tlaib\" Michigan Congress school library books book ban: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://foxnews.com/politics/tlaib-not-backing-arab-american-parents-dearborn-objecting-allegedly-sexually-explicit-books-school (NOT OPENED bars Claude by name)",
+        "blocked: https://noticias.foxnews.com/politics/tlaib-not-backing-arab-american-parents-dearborn-objecting-allegedly-sexually-explicit-books-school.print (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -194,6 +194,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d0647287d59db11160cb6e550a9d8abdbceade2adbc630b5328c6d8baba0803",
+      "kind": "own-words",
+      "url": "https://www.freedomincorporated.org/assets/capitolreports/Mark-Sharp/Mark-Sharp-Monday-October-24th-2022.pdf",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "While executive branch agencies can promulgate administrative rules to assist them with carrying out their statutory duties, Ashcroft’s proposed rule appears to be an attempt to legislate by rule-making by purporting to grant his office the authority to withhold state funding from local libraries he deems not in compliance with his proposed rule. In addition, key sections of the rule are vaguely written, including one prohibiting the use of state funds “to purchase or acquire materials in any form that appeal to prurient interest of any minor” without specifying a standard for determining this or making a distinction regarding whether such materials are only intended for adult readers.",
+      "note": "Capitol report published under this state representative's name on Freedom Incorporated's site, about a proposed rule on public library materials for minors.",
+      "subjects": [
+        "public library materials",
+        "minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:17:04.401Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -342,6 +363,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Sharp\" Missouri state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56401/race/12013/election/800 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

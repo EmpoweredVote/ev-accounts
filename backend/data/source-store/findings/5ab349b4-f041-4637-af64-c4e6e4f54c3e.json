@@ -1904,6 +1904,31 @@
           "sha256": "1f344f8b54e75aef136884d3053b9f761f942cae538222e9fa5edb147a4e5794"
         }
       }
+    },
+    {
+      "id": "eca7232c945aaa45a6e089bd3523a50b164d07331edae9a6a4b48bfbf3c2efa2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate, 2024-02-22: nay (tally 29–20); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2044,6 +2069,27 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Drew MacEwen\" Washington state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 1 opened and read, 11 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/2693/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/18096/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/18096/election/899 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/28905/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/4050/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/4050/election/422 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24154/race/4050/election/587 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }
