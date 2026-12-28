@@ -1734,6 +1734,11 @@ cannot confirm (`below-threshold`), in this order:
      On fossil fuels (2026-12-27) 212 people waited only for one guide, and 115 saved pages showed that its energy questions ask about climate, the grid
      and "support fracking", which place nobody on that ladder; three newsroom guides asked nothing near the topic. Rank such pages last, as `later`:
      the people stay "not written", never "nothing found".
+     Look by election AND by kind of office: on school library books (2026-12-28) one guide asked its question on school libraries in at least 25 elections,
+     mostly only of school board, university and city candidates. Of 1,533 people who waited for that guide, about 800 ran for an office it did not seem to ask.
+   - 🔴 **Never ask the runner for a page that any topic already opened.** `list` leaves out every page saved by hand and writes it to
+     `unread-pages.tsv.on-file.tsv`, with the place of our copy: read those copies. On 2026-12-28 three guide pages opened with the runner for other
+     topics stood at the top of a new list, and two results had waited for them.
    - **Before you list a council's old roll call, check who sat then.** A 2017 county resolution was on the list for ten commissioners; none of them was in office in 2017.
    - **Look also at the unread pages of people who fit no answer.** Their pages come after those of people without any result, but on fossil fuels
      a senator's and a governor's own words on drilling stood among them.

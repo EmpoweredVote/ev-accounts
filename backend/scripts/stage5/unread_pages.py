@@ -10,6 +10,8 @@
        under 400 characters, never well, about somebody with "nothing found", is unread. `list` adds those with the topic's words or a
        questionnaire in the address; `check --words` exits 1 for one with the words that stands on no row, and counts the questionnaires
 Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
+A page that any topic saved by hand (hand-pages.tsv, 400 characters or more) is not unread: `list` writes it to <out>.on-file.tsv with the
+place of our copy. A lead on such a page stays on the list and says so.
 It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
 Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds the topic's words; 2 = a questionnaire, debate or voter guide;
 3 = the rest (directories, result tables): kept in the file, never shown by `next`. A page that was not read is never "nothing found"."""
@@ -46,6 +48,16 @@ def short_saved(lists, codes):
     import saved_pages
     L = saved_pages.short_pages(lists, os.path.dirname(os.path.abspath(lists))) if os.path.isdir(lists) else {}
     return [(g['url'], ids, g['why'], g['date']) for g in L.values() if (ids := sorted(i for i in g['people'] if codes.get(i) == 'no-stance'))]
+
+
+def by_hand(lists):
+    """{address key: row} of every page a person or a browser saved for ANY topic and that can be read (a file gone from here stands in the store)."""
+    import page_store, saved_pages
+    out = {}
+    for r in saved_pages.rows(os.path.join(lists, 'hand-pages.tsv')):
+        f = os.path.join(os.path.dirname(os.path.abspath(lists)), r['file'])
+        if not os.path.exists(f) or saved_pages.body_length(f) >= page_store.SHORT: out[key(r['address'])] = r
+    return out
 
 
 def named_by(words, title, url): return words.search(title + ' ' + re.sub(r'[-_/+]', ' ', up.unquote(url))) and not JUNK.search(up.urlparse(url).netloc)
@@ -92,10 +104,12 @@ def cmd_list(a):
         if key(u) not in pages and (named_by(words, '', u) or named_by(ASKED, '', u)):
             seen += 1
             for i in ids: add(u, i, '', why, date)
-    rows = []
+    rows, hand, on_file = [], by_hand(a.lists), []
+    def filed(url, who, ids): h = hand[key(url)]; on_file.append(dict(url=url, who=who, ids=ids, file=h['file'], topic=h['topic'], how=h['how'], date=h['date_saved']))
     for g in pages.values():
         ids = [i for i in g['ids'] if codes.get(i) != 'seated']
         if not ids: continue
+        if key(g['url']) in hand: filed(g['url'], '; '.join(names.get(i, (i, ''))[0] for i in ids[:6]), ' '.join(ids)); continue
         text = f"{g['title']} {g['why']} " + re.sub(r'[-_/+]', ' ', up.unquote(g['url'])); hits = len({m.group(0).lower() for m in words.finditer(text)})
         if JUNK.search(up.urlparse(g['url']).netloc): pr = 3
         elif hits and not (TABLE.search(text) and hits < 2): pr = 1
@@ -107,14 +121,18 @@ def cmd_list(a):
         for r in csv.DictReader(open(f), delimiter='\t'):
             if not r.get('lead'): continue
             u = re.search(r'https?://[^\s,;)]+', r['lead'])
-            rows.append((0, 0, 0, dict(priority=0, state=r.get('state') or '', who=r.get('who') or '', title=r['lead'], date='', why_not_read='a lead: the page is still to be found', url=u[0] if u else '', ids='')))
+            if u and key(u[0]) in hand and key(u[0]) not in {key(x['url']) for x in on_file}: filed(u[0], r.get('who') or '', '')
+            rows.append((0, 0, 0, dict(priority=0, state=r.get('state') or '', who=r.get('who') or '', title=r['lead'], date='', why_not_read='a lead: a copy is on file, read that first' if u and key(u[0]) in hand else 'a lead: the page is still to be found', url=u[0] if u else '', ids='')))
     rows.sort(key=lambda r: (*r[:3], r[3]['state'], r[3]['url'], r[3]['title'])); same = lambda r: key(r['url']) if r['url'] else r['title']
     old = {same(r): r for r in csv.DictReader(open(a.out), delimiter='\t') if r['result']} if os.path.exists(a.out) else {}
     out = [r for *_, r in rows]; now = {same(r) for r in out}
     out += [r for k, r in old.items() if k not in now]   # a finished row is never dropped, also when its person has a rung by now
+    if on_file or os.path.exists(a.out + '.on-file.tsv'):
+        with open(a.out + '.on-file.tsv', 'w', newline='') as h: w = csv.DictWriter(h, ['url', 'who', 'ids', 'file', 'topic', 'how', 'date'], delimiter='\t'); w.writeheader(); w.writerows(on_file)
     write(a.out, [{**r, 'n': i, 'result': old.get(same(r), {}).get('result', ''), 'note': old.get(same(r), {}).get('note', '')} for i, r in enumerate(out, 1)])
     c = [sum(int(r['priority']) == p for r in out) for p in range(4)]
     print(f'{seen} notes and pages not read -> {len(out)} rows: {c[0]} leads, {c[1]} with the topic\'s words, {c[2]} questionnaires and debates, {c[3]} others; {len(old)} done before')
+    if on_file: print(f'{len(on_file)} pages are on file, saved by hand or with the runner for some topic: read those copies ({a.out}.on-file.tsv), never ask for them again')
     if not seen and not c[0]: print('NOTHING LISTED: check --topic, --store and --pages before you believe it', file=sys.stderr); return 2
     return 0
 
