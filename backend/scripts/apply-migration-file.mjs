@@ -21,6 +21,9 @@
  *   --allow-big-table-read "<reason>"   run a refused statement anyway (printed and recorded in the output)
  *   --statement-timeout 10min           change the timeout (30s default; 0 = none)
  * What the plan check cannot see (DO blocks, reads inside functions): scripts/lib/big-table-plan-guard.mjs.
+ *
+ * After the COMMIT, a migration that writes people, seats or terms gets the live checks CI runs on master only. They
+ * report and never change the exit code: the data is already in. See scripts/lib/post-apply-checks.mjs.
  */
 // dotenv, not a hardcoded path. This script previously read the connection string from
 // 'C:/EV-Accounts/backend/.env', which exists on exactly one machine and throws ENOENT on every
@@ -35,6 +38,7 @@ import { assertSingleTransaction, stripOwnTransaction, unsafeDropTargets } from 
 import {
   guardSummary, loadIndexLeads, parseGuardArgs, runGuardedSql, setStatementTimeout, timeoutHint,
 } from './lib/big-table-plan-guard.mjs';
+import { postApplyReport } from './lib/post-apply-checks.mjs';
 
 let guard;
 try {
@@ -85,6 +89,7 @@ const pool = new pg.Pool({ connectionString: url, ssl: { rejectUnauthorized: fal
 const client = await pool.connect();
 
 let notices = [];
+let applied = false;
 client.on('notice', (n) => notices.push(n.message));
 try {
   // Session-level, on this connection only — never ALTER ROLE (Supabase internals run as postgres).
@@ -96,6 +101,7 @@ try {
     .map((r, i) => (r.rowCount != null ? `stmt${i}:${r.command}=${r.rowCount}` : null))
     .filter(Boolean).join('  ');
   await client.query('COMMIT');
+  applied = true;
   console.log(`APPLIED — ${file}`);
   console.log(`  ${counts}`);
   for (const n of notices) console.log(`  NOTICE: ${n}`);
@@ -109,3 +115,6 @@ try {
   client.release();
   await pool.end();
 }
+
+// Outside the try: nothing here may reach the catch above, which says ROLLED BACK.
+if (applied) for (const line of await postApplyReport(raw)) console.log(line);
