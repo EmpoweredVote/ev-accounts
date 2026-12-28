@@ -1,0 +1,28 @@
+{
+  "politician_id": "3e7b4f09-2611-4bf6-a808-53acc288dcea",
+  "sources": [
+    {
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Kopp,%20Charles%20M.%20Chuck_HD10_Eng_v1.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): House Representative, District 24, 2017-2021",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2017",
+      "end": "2021",
+      "precision": "year",
+      "source": "https://www.elections.alaska.gov/doc/oep/2024/Kopp,%20Charles%20M.%20Chuck_HD10_Eng_v1.pdf"
+    }
+  ]
+}

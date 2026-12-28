@@ -1,0 +1,40 @@
+{
+  "politician_id": "e29af4f6-42c6-43a5-b0b6-86b820a3ceab",
+  "sources": [
+    {
+      "url": "https://elections.alaska.gov/doc/oep/2026/RAUSCHER,%20GEORGE_Sen%20E_Eng_v2.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): \"Alaska State Representative District - 29 - 8 years; Alaska State Senator District O - 6 months\" (2026)",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf",
+      "kind": "record",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): Official results of November 2018: George Rauscher won House District 9 (5,209 votes, 67.49%).",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "precision": "unknown",
+      "source": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf"
+    }
+  ]
+}
