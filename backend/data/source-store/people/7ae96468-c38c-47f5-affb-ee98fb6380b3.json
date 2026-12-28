@@ -1,0 +1,40 @@
+{
+  "politician_id": "7ae96468-c38c-47f5-affb-ee98fb6380b3",
+  "sources": [
+    {
+      "url": "https://www.elections.alaska.gov/election/2020/General/OEPBooks/2020%20AK%20Region%20II%20pamphlet_FINAL-web.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): 2020 candidate statement, House District 11: \"House of Representatives, Minority Whip, Legislative Council, Rules, Education, Resources, Energy and State Affairs Committee.\"",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf",
+      "kind": "record",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): Official results of November 2018: DeLena M. Johnson won House District 11 (5,739 votes, 71.76%). The only other Johnson on the ballot for the House, Bill Johnson, lost District 9. Jennifer Johnston (District 28) is another surname, printed with a t.",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "precision": "unknown",
+      "source": "https://www.elections.alaska.gov/results/18GENR/data/results18.pdf"
+    }
+  ]
+}
