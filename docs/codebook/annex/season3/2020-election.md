@@ -168,6 +168,12 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
 - A vote for an audit, a study or audit money → no conclusion about the result _(proposed)_.
 - Refusals to certify later elections, impeachment and January 6 votes, unless the person's words address 2020.
 
+**Cases from the officials elected in November 2026 (step 68, 2026-12-28), all _(proposed)_:**
+- Calls claims of election fraud in 2020 "debunked", and faults calls to throw out valid votes, without naming the winner → 1.
+- Explains January 6 by a "rigged election" as a fact → 4. Four readers with the full quote agreed; with a clipped quote they split.
+- Signed a paper in 2020 that doubts the result, later says that the claims have no facts behind them, and never says who won → blank.
+- First named the loser, and in newer words answers "I don't know" on whether the election was fair → blank: the newer words govern.
+
 **Records on two rungs:** neighbouring claims sit on the furthest one stated (`coding.furthest-act`). Claims on both
 sides of the middle in one record → blank, `adjacent-chairs`. The middle here falls between 2 and 3 _(proposed)_.
 

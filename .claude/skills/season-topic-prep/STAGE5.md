@@ -591,6 +591,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
   store with its reason; a merge never brings it back, except from a page a person saved. Then judge everybody whose
   result cited it again, and take its passages out of the draft: `check-explained.ts` names every row that still quotes one.
+  **Words said at a hearing of Congress:** look for the official printed hearing on govinfo.gov before you store them from a profile or news
+  page. It has the full question and answer. Get the full quote of a speech too: a clipped one split two blind readers, and
+  four readers agreed on the full one (2020-election, 2026-12-28).
 - **Look up our own votes and bills before any search** (gun-policy, 2026-12-24: 16 of 99 new finds, 8 of 23 placements).
   A script that copies a roll call to another member must compare the chamber of the vote with the member's chamber.
 - **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
