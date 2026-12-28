@@ -113,7 +113,8 @@ for (const raw of lines) {
       found = stateRollCallLinesFor(url, await page(url), lastName, fullName, otherNames.get(fullName.toLowerCase()) ?? []);
     } else {
       const id = idOf.get(fullName.toLowerCase());
-      found = legiscanLinesFor(url, await records(url), { fullName, lastName, governorTerms: id ? terms.get(id) : undefined });
+      found = legiscanLinesFor(url, await records(url), { fullName, lastName, governorTerms: id ? terms.get(id) : undefined,
+        aliases: (otherNames.get(fullName.toLowerCase()) ?? []).map((n) => n.fullName) });
     }
   } catch (err) {
     console.warn(`${fullName} ${url}: ${(err as Error).message}`);
