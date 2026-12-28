@@ -1997,6 +1997,56 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "be2ab981aa97f9a8753d78df167fa079dbabcb368eb27f879ff2deedad3b45ee",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "nay",
+      "motion": "AB 1078 Jackson Assembly Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 Jackson Assembly Third Reading, 2023-05-30: nay (tally 62–16); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6544f72338a717e62f4f8f9dfd080df35f3bbf0849b9c12c1986e5e852a771c",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "nay",
+      "motion": "AB 1078 JACKSON Concurrence - Urgency Added",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 JACKSON Concurrence - Urgency Added, 2023-09-07: nay (tally 61–17); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2232,6 +2282,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joe Patterson\" California state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

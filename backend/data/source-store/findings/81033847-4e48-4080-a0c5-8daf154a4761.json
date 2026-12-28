@@ -703,6 +703,27 @@
           "sha256": "a0d31e1ef45ce89035bfc2869801754541d43b4552a004cb17760f73211aff62"
         }
       }
+    },
+    {
+      "id": "a5e3d67ccdde2764e9a14f074d3112ebf82b89a9b80ba2386334c2823878ae36",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62A-Aisha-Gomez.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to protect students and teachers’ rights to inclusive learning materials and resist censorship.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 62A.",
+      "subjects": [
+        "censorship",
+        "learning materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:05.257Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -887,6 +908,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aisha Gomez\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

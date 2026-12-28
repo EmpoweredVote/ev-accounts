@@ -802,6 +802,119 @@
           "sha256": "7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a"
         }
       }
+    },
+    {
+      "id": "c261a5c205517c47d8a58ea338a2ffe844d5b1a025ea93fed472807ef5034a77",
+      "kind": "own-words",
+      "url": "https://www.route-fifty.com/management/2023/04/idaho-doesnt-need-library-bounty-says-gov-little-vetoing-bill-restrict-library-materials/384906/?oref=rf-author-river",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "passage": "Allowing any parent, regardless of intention, to collect $2,500 in automatic fines creates a library bounty system",
+      "note": "Route Fifty/Idaho Capital Sun: quoted from Little's veto letter on HB 314a, a bill on library and school materials harmful to minors, as Governor. Signed paper.",
+      "subjects": [
+        "library books",
+        "parents suing libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:29.933Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a29e32e2fb33dcd57a58cdbcbfdc6c336ceade8d7731ddee11dc1746f5a2b1a",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-04-10/gov-little-i-signed-that-stinkin-library-bill-according-to-report",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "This legislation makes sweeping, blanket assumptions on materials that could be determined as \"harmful to minors\" in a local library, and it will force one interpretation of that phrase onto all the patrons of the library.",
+      "note": "Boise State Public Radio: Little's 2023 veto letter on a library materials bill, quoted in a report on Little's 2024 signing, as Governor. Signed paper.",
+      "subjects": [
+        "library books",
+        "harmful to minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:29.520Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "21a9447a4dabdf1689beb198862255dd24ad265ef42bf5ae9fb8bcc99e14fe88",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-04-10/gov-little-i-signed-that-stinkin-library-bill-according-to-report",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "I share the [bill's sponsors'] desires to keep truly inappropriate library materials out of the hands of minors.",
+      "note": "Boise State Public Radio: Little's letter explaining why Little signed the 2024 library bill, as Governor. Signed paper.",
+      "subjects": [
+        "library books",
+        "minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:29.520Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e0fc21e5762daf804b2864b8e91546698bf4b051a2b016b380bb8a811b7cc2a5",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 327",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-04-10.",
+      "subjects": [
+        "material harmful to minors in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e75368396b874809b759fc3ceacd37371f376eb1138874c26be5abb7f3b809bb",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 343",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2026-04-10.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -888,6 +1001,23 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brad Little\" Idaho Governor candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://idahocapitalsun.com/2023/04/05/idaho-doesnt-need-a-library-bounty-says-gov-little-vetoing-bill-to-restrict-library-materials/ (NOT OPENED bars Claude by name)",
+        "blocked: https://idahocapitalsun.com/2024/04/10/idaho-libraries-must-move-materials-deemed-harmful-to-children-or-face-lawsuits-under-new-law/ (NOT OPENED bars Claude by name)",
+        "blocked: https://news.yahoo.com/idaho-soon-restrict-harmful-library-190850941.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

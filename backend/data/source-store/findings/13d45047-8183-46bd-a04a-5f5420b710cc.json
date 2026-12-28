@@ -447,6 +447,48 @@
           "sha256": "41a9f8871803544a7a3950a4ca33e8b59aa9c7277093cadc08a935a75e6e5cee"
         }
       }
+    },
+    {
+      "id": "30661484c3565c1dd3b74adc8d6f8a01bfe00082bfc748e050ae9c8ba32c7650",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/nh-news/2025-07-15/ayotte-vetoes-republican-backed-public-school-book-ban-bill",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "I do not believe the State of New Hampshire needs to, nor should it, engage in the role of addressing questions of literary value and appropriateness,",
+      "note": "Veto message quoted by New Hampshire Public Radio, on a bill to let parents request removal of materials from schools, as governor. Signed paper.",
+      "subjects": [
+        "book removal bill",
+        "school materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:45.857Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59acd31117d43bf4867b49247594c4b6ffdc527414689068926da76795e3b73f",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2025/07/16/ayotte-vetoes-gop-book-banning-proposal-cd1b4f40-2cb2-5b16-b4d2-0a456513da30/",
+      "date": "2025-07-16",
+      "date_precision": "day",
+      "passage": "“If the Legislature determines that [the current statute] is not being implemented or enforced adequately, the more suitable and narrow way to address these concerns would be to modify that statute,” Ayotte added.",
+      "note": "Veto statement quoted by The Center Square (via Colorado Politics), on a bill for parent challenges to school materials, as governor. Signed paper.",
+      "subjects": [
+        "book removal bill",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:19:22.555Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -552,6 +594,22 @@
       "found": 2,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kelly Ayotte\" New Hampshire Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.bostonglobe.com/2025/07/15/metro/ayotte-vetoes-nh-book-ban/?event=event12 (NOT OPENED bars Claude by name)",
+        "blocked: https://pen.org/press-release/with-her-veto-of-a-book-banning-bill-n-h-gov-ayotte-recognizes-the-damage-it-would-have-caused/ (REFUSED)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -3743,6 +3743,26 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "4c3afb7ec71a1685022c5a71bd08d1d099387da1498db3959db7814f89b3ccc3",
+      "kind": "own-words",
+      "url": "https://www.jeffmerkley.com/2023/03/10/education-not-indoctrination",
+      "date": "2023-03-10",
+      "date_precision": "day",
+      "passage": "But today books are being banned across the country by local school boards, county governments, and even state legislatures. Book banning is a sign of rising authoritarianism. I am standing against banning books and I need you to stand with me. Will you donate now to help us build this movement? Books open our eyes to new worlds and possibilities, and help us understand a little bit of how other people live. And that's exactly what some people don't want. They're banning books to try to ensure kids think a certain, narrow way. That's censorship, and it's wrong. Education changed my life and created many opportunities. Now we have to protect access to books so our children can have those same opportunities.",
+      "note": "The campaign page.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:34:28.885Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3883,6 +3903,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Merkley\" Oregon U.S. Senate candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2557/race/141/election/282 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

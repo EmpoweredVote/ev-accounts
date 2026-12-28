@@ -761,6 +761,27 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "320314379b5583ca8a398449501a45157f148745882016727a94fdb922a85a37",
+      "kind": "own-words",
+      "url": "https://thebeaconnews.org/?p=17224",
+      "date": "2023-10-25",
+      "date_precision": "day",
+      "passage": "Winn: USD 500 reviews books and curriculum, and we have not had problems.",
+      "note": "The Beacon, school board candidate questionnaire, answer under 'Book removals'.",
+      "subjects": [
+        "book review",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:29:55.539Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -971,6 +992,23 @@
       "found": 1,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Valdenia Winn\" Kansas state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 1 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48697/race/31781/election/1468 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48697/race/12559/election/987 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48697/race/12559/election/797 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

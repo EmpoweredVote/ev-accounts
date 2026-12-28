@@ -316,6 +316,55 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "565722757af1cd266efd9c702fb2f6c834f1c752b9b4c4e85dc93a0bbf8465c7",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "yea",
+      "motion": "Senate Senate Vote #125 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #125 - 2025-2026 Regular Session, 2025-03-03: yea (tally 32–23); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2b3c19fdc2dffa7ae07078576b6defaa049320da99ef4a62345c395b0bb9727",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -440,6 +489,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Timothy Bearden\" Georgia state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

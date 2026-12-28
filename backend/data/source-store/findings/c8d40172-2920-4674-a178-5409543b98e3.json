@@ -1,6 +1,28 @@
 {
   "politician_id": "c8d40172-2920-4674-a178-5409543b98e3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c27b6645975e02cb880400c6d4276165ed68d3810a726c1446cd2554e4fffff",
+      "kind": "own-words",
+      "url": "https://lehifreepress.com/2026/03/02/state-school-board-candidate-profiles-shared/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "During my 8 years as a local Board member, our Board built several schools (due to rapid growth) without raising taxes, changed our building process to pay-as-you-go (saving tens of millions of dollars per year in interest); worked with the administrative system (improving its accountability to the community and increasing the quality of its new hires); protected parents’ rights and led the fight in Utah to remove inappropriate materials from our school libraries.",
+      "note": "Candidate profile in Lehi Free Press (State School Board candidate profiles), describing removal of materials from school libraries during their local board service.",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:26:46.925Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -191,6 +213,22 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.856Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tracy Nuttall\" Utah State Board of Education candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/92068/race/33699/election/1486 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/92068/race/25426/election/1383 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -219,6 +219,27 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1ce86d681394e5d1754c8aa796350688639ed601f20919c71935b63e3525637",
+      "kind": "own-words",
+      "url": "https://bleedingheartland.com/?p=125484",
+      "date": "2023-04",
+      "date_precision": "month",
+      "passage": "I think that really underscores the point that it is wrong to remove other books, just because someone’s determined them not age-appropriate, or that there is some sexuality noted in it. I mean, that’s part of life, and learning how to live life together, and how to be a healthy person. Those are topics that are part of our world, and we do need to be learning about as part of a supportive and healthy community, with teachers, with supportive adults.",
+      "note": "Bleeding Heartland, on Garriott's Iowa Senate floor remarks about Senate File 496 school library book restrictions, as state senator.",
+      "subjects": [
+        "school library books",
+        "age-appropriate"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:36.047Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -338,6 +359,22 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.843Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sarah Trone Garriott\" Iowa Congress school library books book ban: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/iowa-law-banning-school-library-220630360.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/bill-proposes-removing-obscenity-law-221208603.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -886,6 +886,31 @@
           "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
         }
       }
+    },
+    {
+      "id": "165511a5088dbea23ad6c216372b9f7ace9e5c6b32bc23f72078b14fb9d5a3fc",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1035,6 +1060,23 @@
       "found": 1,
       "at": "2026-12-27T18:39:07Z",
       "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joanna King\" Indiana state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29659/race/30698/election/1456 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29659/race/4948/election/1096 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29659/race/4873/election/392 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ],
   "set_aside": [

@@ -3373,6 +3373,26 @@
           "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
         }
       }
+    },
+    {
+      "id": "910aaa61aefefd5633abca4d4aea8a76194049d5589804c73549088b271caaad",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-13/html/CREC-2024-06-13-pt1-PgH3990.htm",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "Mr. Chair, the problem with this is that many think that a radical gender ideology is that trans and gay people exist.",
+      "note": "House floor debate, Congressional Record, on an amendment about school library and classroom materials in Defense Department schools.",
+      "subjects": [
+        "school library materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-27T01:26:09.403Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3480,6 +3500,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Smith\" Washington Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

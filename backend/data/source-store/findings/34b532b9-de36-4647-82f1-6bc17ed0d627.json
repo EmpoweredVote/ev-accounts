@@ -791,6 +791,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9ffbf72a6793f8a83c51d34d03f36f52ace28ff78f42cdacda5809964ab9bd2c",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/42B-Ginny-Klevorn.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I do not believe in any book ban. Books are critical for exploring the world through story and history. I am supportive of protecting our students' access to books our professional librarians choose without interference.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as representative.",
+      "subjects": [
+        "book bans",
+        "librarians",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:48.956Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -940,6 +962,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ginny Klevorn\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46121/race/12198/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46121/race/12245/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46121/race/12198/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

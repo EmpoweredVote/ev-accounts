@@ -213,6 +213,31 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "61faff89c8d76422902144c20b8ef7cacdcf4ef1f3e10c4055322d98c82ebc03",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "nay",
+      "motion": "House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu, 2026-04-02: nay (tally 54–11); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -367,6 +392,21 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Monica Church\" Idaho state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82293/race/13324/election/1209 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

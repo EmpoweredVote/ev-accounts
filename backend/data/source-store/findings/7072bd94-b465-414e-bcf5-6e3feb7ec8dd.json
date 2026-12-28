@@ -742,6 +742,48 @@
           "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
         }
       }
+    },
+    {
+      "id": "ea6dc8549151e5b9d2c1b046f775878db910099088c45067cb909370425835a9",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Every person and student within the Commonwealth deserves access to a strong and diverse selection of books professionally curated and set by national standards, not dictated by ideology or politics,",
+      "note": "Quoted in Massachusetts Legislature press release on final passage of S.2696, as House Chair of the Joint Committee on Tourism, Arts and Cultural Development.",
+      "subjects": [
+        "school library books",
+        "public library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90d0852cd4dfe43d523939e56b872df2fde1f1d3e237238dc977f1bb4b3a82ce",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "By ensuring librarians are protected when performing their duties, the Legislature today does its job in protecting what we pioneered here — the ability to freely access books and information in an ever-expanding world.",
+      "note": "Quoted in Massachusetts Legislature press release on final passage of S.2696, about librarians and access to books.",
+      "subjects": [
+        "librarians",
+        "access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -861,6 +903,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sean Garballey\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.mass.gov/news/governor-healey-signs-freedom-to-read-law-keeping-book-bans-out-of-massachusetts-schools-and-libraries (NOT OPENED not readable)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

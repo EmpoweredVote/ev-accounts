@@ -633,6 +633,31 @@
           "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
         }
       }
+    },
+    {
+      "id": "ebbc01ef383c01a5c0b71e93251cc2d3b24ff1f12755645bf3fda2140a677a3b",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: nay (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -776,6 +801,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rachel Hunt\" North Carolina Lieutenant Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

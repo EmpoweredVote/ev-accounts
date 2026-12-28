@@ -953,6 +953,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e1459865fba4c4cde1af1715b321558705415d258d6f6ef4098922f725b35b0",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/49B-Carlie-Kotyza-Witthuhn.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? I voted in support of banning book bans this year.",
+      "note": "Education Minnesota 2024 candidate endorsement questionnaire, answer on students' freedom to read, as candidate.",
+      "subjects": [
+        "book bans",
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:41.309Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1100,6 +1122,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carlie Kotyza-Witthuhn\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46123/race/12311/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46123/race/12311/election/1249 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

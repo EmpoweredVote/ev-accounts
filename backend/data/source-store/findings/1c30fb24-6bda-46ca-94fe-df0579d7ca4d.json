@@ -815,6 +815,27 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "e021ec878e8c3ae6c222c942ab617cb0ae3e5293c15aaef8a77389a0b4bb281b",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/66A-Leigh-Finke.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We should protect our books and the freedom of our students in every way possible. Specifically, we should update our 'opt-out' language in statute to be less permissive of challenges and pulling students. All students should be aware of the world and have the ability to see themselves reflected in our books.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for House District 66A.",
+      "subjects": [
+        "school library books",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:20.371Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -946,6 +967,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Leigh Finke\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

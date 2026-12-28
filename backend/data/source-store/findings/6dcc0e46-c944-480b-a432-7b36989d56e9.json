@@ -1005,6 +1005,31 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "505e050a82d82740693b0472192ebb0df35aeab167930df6d38e6a6839e9a54a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79820?SessionId=128",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1007-2024",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-04-03: nay (tally 31–21); census gate: none.",
+      "subjects": [
+        "SB 1007 (2024 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1229,6 +1254,22 @@
       "found": 1,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Betty Villegas\" Arizona state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/77445/race/30495/election/1455 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/77445/race/9815/election/1243 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

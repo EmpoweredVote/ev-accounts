@@ -279,6 +279,27 @@
           "sha256": "318545451d498bb38e54ba06db536536860f7e898c674c627918502d0a322e35"
         }
       }
+    },
+    {
+      "id": "e1359c269f0fb3763c00e16aaac653a3aa55b42e6d5145b81adcb19acbc99a1f",
+      "kind": "own-words",
+      "url": "https://www.jubileeforstatehouse.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Created a citizen library advisory group to make sure criminally indecent content is not accessible in our school libraries and to also make sure age appropriate books are located in their respected places.",
+      "note": "Campaign site for Alaska House, about a school library advisory group.",
+      "subjects": [
+        "school library books",
+        "age-appropriate books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-25T02:19:39.384Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -422,6 +443,24 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jubilee Underwood\" Alaska state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80993/race/34141/election/1493 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80993/race/27471/election/1416 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80993/race/15042/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80993/race/15042/election/1255 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

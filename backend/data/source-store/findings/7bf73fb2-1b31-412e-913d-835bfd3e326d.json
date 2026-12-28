@@ -2513,6 +2513,46 @@
           "sha256": "d22e8f99d6a1ae84163e28e3485ee80b15acc99f3d3b881d1d54a487e84fcd79"
         }
       }
+    },
+    {
+      "id": "a223441e733364d87f24041971308c17a46c60e1bd1ed612a7cb629728c12388",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Parents know that building a better future means teaching our country's history. They know we have to address our teacher shortage, but demonizing educators, banning books like ``To Kill a Mockingbird,'' that is politics over parents.",
+      "note": "House speech on H.R. 5, a parents' rights bill.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:31.916Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1f504be264750167686310135351cdc57fb28347a704e06e89187c7c056977d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-12-06/html/CREC-2023-12-06-pt1-PgH6189.htm",
+      "date": "2023-12-06",
+      "date_precision": "day",
+      "passage": "They have done nothing to promote freedom, but they do not miss an opportunity to vote for abortion bans, book bans, and tax cheats.",
+      "note": "House speech, about the other party.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:37.639Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2618,6 +2658,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Katherine Clark\" Massachusetts Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

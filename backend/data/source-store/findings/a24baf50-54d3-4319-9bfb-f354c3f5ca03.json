@@ -1,6 +1,27 @@
 {
   "politician_id": "a24baf50-54d3-4319-9bfb-f354c3f5ca03",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2b331d7b8eddcdce2e4dabef10331439ec6d29eb572024c1fae5ccc6bef7f23d",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/brian-lapierre-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Marked answer to a written questionnaire that a group sent to city candidates.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-26T20:32:41.323Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

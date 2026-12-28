@@ -631,6 +631,89 @@
           "sha256": "e7394a436057220926e0343c75be2bbcb1fbc925852659b534a90b3ea864a841"
         }
       }
+    },
+    {
+      "id": "19ddb7a9ba7acf100d5ab87aa1cb1a08d5e5cae0a2425c09b69b914353fda715",
+      "kind": "own-words",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-bird-response-to-court-ruling-on-law-to-prohibit-inappropriate-books-in-schools",
+      "date": "2023-12-29",
+      "date_precision": "day",
+      "passage": "Sexually explicit books do not belong in our elementary-school libraries or classrooms.",
+      "note": "Iowa Attorney General news release statement on federal court ruling about Iowa's school books law, as Attorney General.",
+      "subjects": [
+        "school library books",
+        "content bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:16.472Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "710bc2e9e6c7f6a869c324df25fa44b86859a0aa3f7293af8d616efb2af51b49",
+      "kind": "own-words",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-bird-files-appeal-to-protect-students-from-inappropriate-books-in-schools",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "Iowa’s law is clear; sexually explicit books and materials have no place in our elementary school classrooms or libraries.",
+      "note": "Iowa Attorney General news release statement on appeal of court decision blocking Iowa's school books law, as Attorney General.",
+      "subjects": [
+        "school library books",
+        "content bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:21.190Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b9b08c54f6ccf8c261e1bf50fdcdc4d75fb15e33eda47eda7d7a70e6aee44e75",
+      "kind": "own-words",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-bird-defends-law-keeping-inappropriate-books-out-of-schools",
+      "date": "2024-06-11",
+      "date_precision": "day",
+      "passage": "Inappropriate books do not belong in the hands of school children. As a mom, I know how important it is for parents to have a say in what books and materials their kids have access to.",
+      "note": "Iowa Attorney General news release statement on defending Iowa's school books law in federal appeals court, as Attorney General.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:18.839Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "26111ced074ad8fba7e0b9213f0e0ca89203fafac7f64f56e3b18a66dc5c06b5",
+      "kind": "own-words",
+      "url": "https://www.alabamaag.gov/wp-content/uploads/2025/12/2025.12.18-Amicus-Br.-Penguin-Random-House-v.-Gibson-File-Stamped-Version.pdf",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "The Free Speech Clause has no application when States and their political subdivisions make editorial choices about what materials to include and what materials to omit from public-school libraries.",
+      "note": "Court brief of 21 state attorneys general for a Florida law that bars school libraries from having books that describe sex acts. The brief argues what the First Amendment allows. Signed paper, as attorney general. Signed paper.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:39.734Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -766,6 +849,21 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brenna Bird\" Iowa Attorney General candidate questionnaire library book bans: finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/61165/race/33531/election/1485 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

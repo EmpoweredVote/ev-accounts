@@ -728,6 +728,26 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "9fe9c0d964bfb2515dddb9283ad232f62845ba18474086cdf943891601b58915",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/08-Jen-McEwen.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We should protect our students’ freedom and teachers’ academic freedom with all of the tools at our disposal, including through passing laws enshrining our students’ free speech and expression rights, constitutional amendments as we deem necessary, and the active participation of the office of the attorney general to enforce our rights as well.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on protecting students' freedom to read.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:00.942Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -861,6 +881,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jennifer McEwen\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56715/race/34315/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56715/race/11389/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

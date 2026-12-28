@@ -589,6 +589,27 @@
           "sha256": "23e4302a1f1ab7ad9f83bf92b576c25fe8d4bfbc051fb00b1afd99273d4b6b2d"
         }
       }
+    },
+    {
+      "id": "5d8d194804d273047e2f5fb1a805f5067b66da432a6b086d04bb53e7b99bb9c0",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/52-Liz-Reyer.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "To start, book banning must not be allowed, and we need to ensure that we have protections for teachers to use materials that reflect the diversity of Minnesota families.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "book bans",
+        "school materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:24.608Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -736,6 +757,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Liz Reyer\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56822/race/12209/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56822/race/34359/election/1498 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

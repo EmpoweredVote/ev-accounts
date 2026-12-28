@@ -497,6 +497,28 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "84cc28a1cd85fb870064d75a466d8eda3375f00dcf977527667ded3321e42e47",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/50A-Julie-Greene.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I adamantly oppose the removal of any books for students in our public school and library system. We should be providing more access to a broad range of age-appropriate books, ideas, and perspectives that reflect the diverse experiences of our communities. Educators, librarians, students, and families all play an important role in guiding reading choices, but decisions about what students can access should not be driven by censorship.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:14.317Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -641,6 +663,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Julie Greene\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86482/race/34424/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/86482/race/12344/election/1249 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

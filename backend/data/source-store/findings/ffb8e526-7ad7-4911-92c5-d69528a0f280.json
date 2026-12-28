@@ -788,6 +788,28 @@
           "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
         }
       }
+    },
+    {
+      "id": "264e5fd34ed3f41293fe78c978a3795793b18ba64bff9e66aac4bd47675ce2bd",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/dave-rogers-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, answer on book removal in school and public libraries, as representative.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:17.998Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -901,6 +923,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Rogers\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

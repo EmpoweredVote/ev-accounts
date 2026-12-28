@@ -602,6 +602,27 @@
           "sha256": "255d7bcd89b2b2d09feec2dc230fb1fb46e3effb411a6cb1021ff8d791d78bc3"
         }
       }
+    },
+    {
+      "id": "4d5c40a3836f061ee5b84fb5f771f28b193fff8c436b3dbd2a93be4d32d3fa75",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/18B-Luke-Frederick.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Q16. Most educators believe students should have access to a wide range of age- appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students' freedom to read? We put a ban of book banning in place in 2024.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on book banning.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:08.648Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -723,6 +744,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Luke Frederick\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56790/race/12136/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56790/race/12136/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56790/race/12270/election/801 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

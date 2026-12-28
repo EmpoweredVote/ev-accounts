@@ -887,6 +887,28 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "a2969609a66fe1768269f7dc18879999331c5651f0bcc5fc0688573a31c266ed",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/54A-Brad-Tabke.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Minnesota students deserve an inclusive curriculum and access to resources, such as books, that will allow them to grow as curious, thoughtful, and empathetic leaders. I am proud that our caucus passed a bill to ban book bans during the DFL trifecta, and I will continue to oppose any legislation or local action to remove books from local libraries. Furthermore, I am committed to ensuring that teachers, librarians, and students have the resources they need to courageously stand up for students' access to age-appropriate, inclusive, and historically accurate books.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 54A.",
+      "subjects": [
+        "book bans",
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:29.851Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1021,6 +1043,24 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brad Tabke\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46562/race/12211/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46562/race/12211/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46562/race/34428/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46562/race/12213/election/801 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

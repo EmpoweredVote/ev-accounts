@@ -724,6 +724,27 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "10e23fc53c1cb6d07f884b36d427c0709f635e56fd1a2d845e4cf0f31994aecb",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/59B-Esther-Agbaje.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In past legislative sessions we worked on a policy that would prohibit the banning of books. This would leave education in the hands of educators and also keep a variety of books in school libraries. There should not be statewide limitations on access to books, and I will continue to work with legislators and agencies to implement policies that maintain access to information.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 59B.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:52.454Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -857,6 +878,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Esther Agbaje\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

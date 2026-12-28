@@ -987,6 +987,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2ba3c3eb82a52604da8a07c6af955977b5375c76bb7e1fb2a93c9c98bd85427e",
+      "kind": "own-words",
+      "url": "https://housedems.com/byrnes-stands-against-banning-books/",
+      "date": "2023-09-25",
+      "date_precision": "day",
+      "passage": "Banning books is simply another step toward oppression. It is the responsibility of educators to broaden children’s minds, and censorship runs directly contrary to that. From providing insight into different cultures and beliefs to informing us about the history of the world and so much more, books provide us with knowledge that we might not be able to obtain otherwise. Banning books takes away someone’s right and ability to seek out knowledge and expand their worldview.",
+      "note": "Michigan House Democrats site, statement on a West Michigan district reviewing eight books for school ban, as representative.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:15.131Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1134,6 +1155,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erin Byrnes\" Michigan state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74225/race/8557/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74225/race/8557/election/976 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

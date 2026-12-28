@@ -446,6 +446,27 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "80562ee73bb28cc8e3172761d1dcbb09d301bccbff6d40c9742586d958c67fc6",
+      "kind": "own-words",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/permanent_journal_house_2024.pdf",
+      "date": "2024-03-26",
+      "date_precision": "day",
+      "passage": "MR. SPEAKER: I stand in opposition of SB 394 based on the following unintended consequences: • Security issues of data collection-most of those collecting the data are located outside of the U.S. • Government overreach • Possible avenue leading to book banning • First amendment concerns • Targeting certain groups Based on these things and on closing remarks by the carrier of the bill, “This bill is powerful to us,” I vote no on SB 394.",
+      "note": "Kansas House Journal, March 26, 2024: statement explaining a no vote on SB 394, signed with two other members, as a state representative. Signed paper.",
+      "subjects": [
+        "book banning",
+        "SB 394"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T00:13:38.129Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -633,6 +654,23 @@
       "found": 2,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lynn Melton\" Kansas state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74534/race/12267/election/1246 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74534/race/12267/election/987 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74534/race/31783/election/1468 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -177,6 +177,50 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ced30c182d23ccb474a12a632fb4d896b54f098569d1928e792c63199c310fa9",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/uyterhoeven-2024",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Learn. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES. We must defend the foundational values of access to information and diverse perspectives in our public and school libraries. Librarians and educators are under attack from the right in their ever expanding culture war and need to be protected from retaliation.",
+      "note": "Progressive Massachusetts 2024 questionnaire, answer on book removal and librarians, as office holder.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:48.750Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f5fd30a13943ff9deee656168c900ea438b4cdffffe94c86e2ddff9150f82fce",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/erika-uyterhoeven-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, answer on book removal in school and public libraries, as office holder.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:39.093Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -308,6 +352,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erika Uyterhoeven\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 5 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

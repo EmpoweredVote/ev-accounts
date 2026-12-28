@@ -998,6 +998,27 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "5639ad1b13b0706f810069ba761716730332b47a44ec1d438d4a197393552a76",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/25-Liz-Boldon.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have done some work on this front and need to protect it. We should continue to protect educators and schools to provide a wide variety of books for students that reflect our history accurately and allow kids to see themselves in the pages. I expect we'll continue to see attacks on this from the federal level, we need to be very clear about upholding these rights at the state level.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on students' freedom to read.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:13.742Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1162,6 +1183,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Liz Boldon\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56804/race/12104/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56804/race/34332/election/1498 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

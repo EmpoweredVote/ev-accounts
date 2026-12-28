@@ -874,6 +874,27 @@
           "sha256": "0c86a4a9348064d4dc7c0e401d72ae3380546c3bf595a922b7b82250a1f72ef2"
         }
       }
+    },
+    {
+      "id": "6b9f90197fc089d115dc6577e36bfa9fd05ef98d02ba9f74e36051f1cf477cb0",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/56B-John-Huot.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that teachers have the background and the knowledge to determine what is age-appropriate and what they should use in their classrooms. The state should really stay out of this part of education and really let the teachers have the autonomy to decide what should be used in their classrooms.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 56B.",
+      "subjects": [
+        "classroom materials",
+        "age-appropriate books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:42.469Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1020,6 +1041,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Huot\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46117/race/34496/election/1498 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

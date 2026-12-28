@@ -195,6 +195,26 @@
           "sha256": "74f24f4af7022d849da6c40282a0f472da5f12a2b84197080d94cffdbcdaffc9"
         }
       }
+    },
+    {
+      "id": "2faebeec0da2ed77bbbac3ca637a3c4ac0f42b42bf3aa1869c6fc2ea7f4025e2",
+      "kind": "own-words",
+      "url": "https://therealannieandrews.com/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "In January 2024, Andrews wrote that “culture war distractions like book bans and bullying LGBTQ+ youth are here to distract us from their active attempts to divert public money to private schools, benefiting the wealthy.”",
+      "note": "January 2024 post on X, quoted on therealannieandrews.com, a site critical of Andrews, about book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T03:28:25.235Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -326,6 +346,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.845Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Annie Andrews\" South Carolina U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

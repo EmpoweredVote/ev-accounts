@@ -1001,6 +1001,27 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "33b976a815bbafa1c670b9f7ff80bda4215aa2c7e76a00a152ddca9b051d5b75",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=400",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "On March 8, a senator offered an amendment to Senate Bill 775 to protect Missouri students from the influence of pornographic books in school libraries. I support this amendment. The innocence of the minds of our youth must be protected, and we should not allow books to be displayed in public that depict explicit scenes.",
+      "note": "Missouri Senate news release statement on an amendment about books in school libraries, as senator.",
+      "subjects": [
+        "school library books",
+        "explicit content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:47.730Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1129,6 +1150,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Moon\" Missouri state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/6005/race/11367/election/690 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/6005/race/11367/election/800 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

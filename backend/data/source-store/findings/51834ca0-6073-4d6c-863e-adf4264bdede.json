@@ -327,6 +327,70 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dc7fa63c503e96f86e66880bdebd3f95560098d88fb240b348fe7b77d2b7f8b1",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/8A-Pete-Johnson.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? Minnesota is off to a great start with the new legislation that was passed last session that bans book bans, but there are more proactive steps we can take that go beyond the freedom to read, that ensure students have books they can see themselves in.",
+      "note": "Education Minnesota 2024 candidate endorsement questionnaire, answer on students' freedom to read, as candidate.",
+      "subjects": [
+        "book bans",
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:53.806Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f88cf557c8448ca90faf2ef95508261f879eaf052b330022399ac872ef0a08e5",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/08A-Pete-Johnson.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "First, Minnesota can continue to protect students freedom to read by protecting against any rollbacks of current laws. Additionally, we can strengthen and standardize the review process so all school districts have to follow the same practices when reviewing books. With this the State could provide clear guidance and expectations to the school districts.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on review of school library books.",
+      "subjects": [
+        "book review process",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:03.543Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d637712831fd8bc771d8e988911e354f42b5c2ff3e7715b4ccc3bff7f48aedcf",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/08A-Pete-Johnson.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In 2024, Minnesota enacted the Access to Library Materials and Rights Protected Act, making Minnesota a state with some of the strongest statutory protections in the country for students' access to library materials, including books that feature LGBTQ+ characters or discuss racism, civil rights, and other controversial topics.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on the 2024 library materials law.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:03.543Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -474,6 +538,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pete Johnson\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/85815/race/34382/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/85815/race/12084/election/1249 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

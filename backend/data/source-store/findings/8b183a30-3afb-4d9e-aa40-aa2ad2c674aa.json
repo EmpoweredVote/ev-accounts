@@ -2457,6 +2457,27 @@
           "sha256": "c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6"
         }
       }
+    },
+    {
+      "id": "508a276b5662bcb779323d46afff55fe99085e8ea1b416b3897e16c88a6e8e02",
+      "kind": "own-words",
+      "url": "https://www.oag.ca.gov/news/press-releases/illegal-book-bans-attorney-general-bonta-governor-newsom-and-state",
+      "date": "2023-06-01",
+      "date_precision": "day",
+      "passage": "“In the first half of this school year alone, 1,477 books were banned nationally, with teachers and librarians threatened with prison time for shelving the wrong book,” said Governor Newsom, Attorney General Bonta, and Superintendent Thurmond . “As state leaders elected to represent the values of all Californians, we offer our response in one shared voice: Access to books — including books that reflect the diverse experiences and perspectives of Californians, and especially, those that may challenge us to grapple with uncomfortable truths — is a profound freedom we all must protect and cultivate.”",
+      "note": "California Attorney General press release on a joint letter to school officials cautioning against book bans, as Attorney General.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:13.201Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2556,6 +2577,20 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rob Bonta\" California Attorney General candidate questionnaire library book bans: finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

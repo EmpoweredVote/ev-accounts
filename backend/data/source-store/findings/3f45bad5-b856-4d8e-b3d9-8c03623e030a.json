@@ -463,6 +463,27 @@
           "sha256": "5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf"
         }
       }
+    },
+    {
+      "id": "eff773729c57a2f78accb6aecf8aaf2460b3df13a81e6c8ca23137fb06df279b",
+      "kind": "own-words",
+      "url": "https://www.dylanbehler.com/on-the-issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must stand firmly against book bans, censorship, and efforts to erase the diverse experiences that make our communities strong.",
+      "note": "Candidate's own site, On the Issues page, on schools and book bans.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:49.262Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -587,6 +608,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dylan Behler\" Maryland state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

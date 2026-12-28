@@ -1216,6 +1216,27 @@
           "sha256": "64c7fe8b10de57b1ac624232f05b248aecae649f92669c485017fa7e74419107"
         }
       }
+    },
+    {
+      "id": "8cba3d1dfd88b398717ddd2560fe9f85fd02eaf49dbffde4938195d238a20483",
+      "kind": "own-words",
+      "url": "https://www.votenatalieprice.com/public-schools",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Keep politicians out of our classrooms. That means no book bans, no state interference in curriculum, and no threatening schools with funding cuts for teaching honest history or supporting every student.",
+      "note": "Public schools page of Price's campaign site votenatalieprice.com, as candidate.",
+      "subjects": [
+        "book bans",
+        "public schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:24.700Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1466,6 +1487,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Natalie Price\" Michigan state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74230/race/8570/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74230/race/8533/election/1244 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

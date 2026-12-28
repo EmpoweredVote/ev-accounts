@@ -1529,6 +1529,51 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "2b7a337d3aca48c22110e5acd4cdd7274b40cab7dfd25ab8b6dd7296f12a7b33",
+      "kind": "own-words",
+      "url": "https://www.theblaze.com/news/desantis-book-ban-scott-wiener",
+      "date": "2025-08-25",
+      "date_precision": "day",
+      "passage": "Florida banning the Diary of Anne Frank tells you everything you need to know about the MAGA movement",
+      "note": "Social media post quoted by Blaze Media, about book banning in Florida, as state senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:20.581Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c548a11589c7308ee8417d3def567623b8090e51a4ede7fa9c6df701f336481f",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "yea",
+      "motion": "3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause, 2023-09-07: yea (tally 31–9); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1708,6 +1753,22 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Wiener\" California Congress school library books book ban: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/book-bans-california-lawmakers-book-120000723.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.courthousenews.com/bill-to-fine-book-banning-california-schools-headed-to-governors-desk/ (REFUSED)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

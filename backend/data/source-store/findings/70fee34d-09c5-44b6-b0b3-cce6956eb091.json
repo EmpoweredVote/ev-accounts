@@ -780,6 +780,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "15c8400f866ea72106be6c12b77f020fd8d953ad76814e9b60e3cc7d504fa21a",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/kansas-gop-senator-demands-immediate-removal-of-gender-queer-book-from-school-library/",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "This visit highlights what parents should be doing and the reason for the parents’ bill of rights",
+      "note": "Kansas Reflector via Raw Story, as Senate Majority Leader, on a senator's call to remove a book from a school library.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:31:10.171Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -875,6 +896,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Larry Alley\" Kansas state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82513/race/11247/election/1246 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

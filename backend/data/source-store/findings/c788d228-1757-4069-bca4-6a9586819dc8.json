@@ -269,6 +269,48 @@
           "sha256": "794dfbbbf2c1de40a4d9da439f84d37bf08e949679927d05265cc311f28cdd4c"
         }
       }
+    },
+    {
+      "id": "c5a514e96294a1546b1371527a0e0eb18c0248e8628b8325622d1920673dbb35",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2024/03/21/ban-on-book-bans-introduced-in-minnesota-legislature",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "It is a powerful, powerful tool, so the fact that folks are trying to take that away from our students, I just don’t get it. When my kid is excited about a book, it is a win. Right?",
+      "note": "MPR News report on a Como Park Senior High School event backing a bill against book bans in public and school libraries, as Lieutenant Governor.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:21.647Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8929fcd8a08dce9418a7676aa28274169e62429dc6ecd0650bbd2b49d25dc81",
+      "kind": "own-words",
+      "url": "https://lptv.org/?p=298108",
+      "date": "2024-03-23",
+      "date_precision": "day",
+      "passage": "As books disappear from our shelves, so do the stories of those who have fought the hardest to get there. The select removal of voices is not serving our children. This legislation will protect the access to information and knowledge that our kids deserve.",
+      "note": "Lakeland News report on a St. Paul school event on a bill to prohibit book bans in public and school libraries, as Lieutenant Governor.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:21.017Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -364,6 +406,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peggy Flanagan\" Minnesota U.S. Senate school library books book ban: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

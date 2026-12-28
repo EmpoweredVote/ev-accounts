@@ -1091,6 +1091,27 @@
           "sha256": "43a0d1573fe70a448dd4e1c4c3081290523890de0f55b4b82c284cbd9ff7e31d"
         }
       }
+    },
+    {
+      "id": "014fc3b6f96aec6e0abf65a61acde9f22b70c0e43c6b29b76ee4fe0b05669cd5",
+      "kind": "own-words",
+      "url": "https://www.ksjd.org/2025-04-03/colorado-lawmakers-approve-new-rules-for-schools-facing-calls-to-remove-books",
+      "date": "2025-04",
+      "date_precision": "month",
+      "passage": "“We have police, we have school board members, we have teachers, that have been arrested for not having the best interest of children in mind,” said Rep. Ken DeGraaf, R-Colorado Springs. “So let’s just pretend that one of them could be a librarian.”",
+      "note": "Quoted by KUNC/KSJD in House debate on Senate Bill 25-063 on school library book challenges and librarians, as state representative.",
+      "subjects": [
+        "librarians",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:18:13.652Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1223,6 +1244,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ken DeGraaf\" Colorado state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 2 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

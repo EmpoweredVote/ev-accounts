@@ -1840,6 +1840,56 @@
           "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
         }
       }
+    },
+    {
+      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "165511a5088dbea23ad6c216372b9f7ace9e5c6b32bc23f72078b14fb9d5a3fc",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2041,6 +2091,21 @@
       "found": 1,
       "at": "2026-12-27T18:39:07Z",
       "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Speedy\" Indiana Commissioner of Labor candidate questionnaire library book bans: finished",
+        "6 pages listed, 0 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29534/race/4984/election/392 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ],
   "set_aside": [

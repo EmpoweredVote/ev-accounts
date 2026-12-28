@@ -391,6 +391,27 @@
           "sha256": "7f72355a0351a6b9a338f6b3dae2ced710a871cb42e90841bd5455114a305255"
         }
       }
+    },
+    {
+      "id": "388c08c79ab9d7755c68ad357455b5b6bf570f540d2728d8916c3569cc114fd0",
+      "kind": "own-words",
+      "url": "https://micahlasher.com/platform-and-policies/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Today, that commitment is more important than ever as Donald Trump moves to dismantle the Department of Education, slash funding for school-based social services, ban books from school libraries, and garnish wages of those struggling to pay back their student loan debt.",
+      "note": "Campaign site for Congress, platform page; on banning books from school libraries.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:40:41.311Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -496,6 +517,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.860Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Micah Lasher\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

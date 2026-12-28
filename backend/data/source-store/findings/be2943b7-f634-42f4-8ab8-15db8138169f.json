@@ -1323,6 +1323,26 @@
           "sha256": "6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520"
         }
       }
+    },
+    {
+      "id": "fab8ac66f3fe87b95f623116e19839235cc0f41d07bb9fe362365b723ecda5c6",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/_cache/files/3/1/3175e2ca-d9d5-4ab0-9603-98ea16b89fd9/69E3022DCEA70332C76862233E841AF5.2025-03-17-final-letter-to-secretary-hegseth-condemning-censorship-in-dodea-operated-schools.pdf",
+      "date": "2025-03-17",
+      "date_precision": "day",
+      "passage": "We ask that you immediately restore full access to the books and learning materials that you have restricted in DoDEA school libraries and stop any ongoing “reviews” into any other learning materials or school activities that you believe are “potentially related to gender ideology or discriminatory equity ideology topics,” or any other “politically incorrect” ideology.",
+      "note": "Letter of 26 members of Congress to the Defense Secretary about the libraries of schools run by the Defense Department. Signed paper. Signed paper.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:54:41.119Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1413,6 +1433,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Gil Cisneros\" California Congress school library books book ban: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

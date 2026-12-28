@@ -448,6 +448,70 @@
           "sha256": "30081942bfced6abd6c4a19922e68d9064552ff72d71e09d4855b70de73adc94"
         }
       }
+    },
+    {
+      "id": "42fa83c4da19a7dd991832a694cfb4252d6c689deda56f8c889453f55faac7e8",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/kawasaki/031026_juneau_note.htm",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Alaskans Deserve the Freedom to Read On March 2, the Senate Education Committee heard SB238 , which my office calls the Freedom to Read Act . This bill would establish a statewide policy for the consideration of library materials for public and school libraries. Included in the policy would be a process to reconsider library material if a patron of the library has an objection to it being included in the collection.",
+      "note": "Senator's e-newsletter on the Alaska Senate site, about SB238 and reconsideration of library materials.",
+      "subjects": [
+        "freedom to read",
+        "reviewing a book after a complaint"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:42.947Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4e5b7be7f247556d8bda6ec5588efd5b0778ba82c79578fe24bbbd35c05710e",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/kawasaki/031026_juneau_note.htm",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Parents have the right to monitor their children and what library materials choose but everyone enjoys the right to access curated library materials. As stated previously in this article, library collections serve a diverse range of people, so their collections need to be just as diverse. Not every patron will agree with every viewpoint expressed in a library; that disagreement doesn’t mean the library should restrict access to a controversial viewpoint. Censorship is a slippery slope.",
+      "note": "Senator's e-newsletter on the Alaska Senate site, about SB238 and access to library materials.",
+      "subjects": [
+        "freedom to read",
+        "censorship",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:42.947Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f9094f7096a307bf17c864842b08e9bbd5bcb328a60fc6bacc9cedb5f17085e",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/kawasaki/031026_juneau_note.htm",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "SB238 would also provide security and protection for librarians and teachers who are simply performing their duty by providing curated materials to the public. I have been working with local librarians and they requested that these protections be added to SB238 due to the increased harassment they have experienced. Lastly, SB238 would create a private right of action for individuals who experience censorship of library materials. This empowers parents to advocate for their children if they are denied access to a piece of literature.",
+      "note": "Senator's e-newsletter on the Alaska Senate site, about librarian protections and SB238.",
+      "subjects": [
+        "librarians",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:42.947Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -611,6 +675,24 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Kawasaki\" Alaska state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/61664/race/15980/election/1255 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/61664/race/15980/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/61664/race/15980/election/989 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/61664/race/15980/election/914 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

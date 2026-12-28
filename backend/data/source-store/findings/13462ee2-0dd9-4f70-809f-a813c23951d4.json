@@ -459,6 +459,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "11474d62e0983a60655035f2ea5ab3a008b8644bcaba5826300e7e5a674bd2dc",
+      "kind": "own-words",
+      "url": "https://www.thebanner.com/anne-arundel-county/school-board-book-ban-OSKNMKX33BGL3G2OIXZRVRK4C4/",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "What I am advocating for is a focus on selecting books that offer the best academic value for our students,",
+      "note": "Baltimore Banner, quoted on book removal and selection in school libraries, as school board candidate.",
+      "subjects": [
+        "school library books",
+        "book selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:01.758Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -531,6 +552,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"LaToya Nkongolo\" Maryland state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

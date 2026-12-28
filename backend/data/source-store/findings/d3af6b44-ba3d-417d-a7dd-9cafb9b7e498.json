@@ -72,6 +72,28 @@
           "sha256": "37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68"
         }
       }
+    },
+    {
+      "id": "8db3dc7659eccb00642c8329487806c004aba817a813e099a2a6983b4925d71e",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jack-richardson-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, on book removal in school and public libraries.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:43:00.878Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -174,6 +196,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.842Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jack Peter Richardson\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

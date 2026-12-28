@@ -2042,6 +2042,56 @@
           "sha256": "d3341b82e584d2d0ba08998cd08594a31ca35f3ff975b794b83eabed3ac7f0d0"
         }
       }
+    },
+    {
+      "id": "be2ab981aa97f9a8753d78df167fa079dbabcb368eb27f879ff2deedad3b45ee",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "nay",
+      "motion": "AB 1078 Jackson Assembly Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 Jackson Assembly Third Reading, 2023-05-30: nay (tally 62–16); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6544f72338a717e62f4f8f9dfd080df35f3bbf0849b9c12c1986e5e852a771c",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "nay",
+      "motion": "AB 1078 JACKSON Concurrence - Urgency Added",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 JACKSON Concurrence - Urgency Added, 2023-09-07: nay (tally 61–17); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2274,6 +2324,20 @@
       "found": 1,
       "at": "2026-12-27T17:51:07.000Z",
       "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kate Sanchez\" California state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

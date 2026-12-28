@@ -507,6 +507,69 @@
           "sha256": "7cdcdec309c14c7fc11157f301fd925a930a643dbb538fcdf13da1b84d4e9499"
         }
       }
+    },
+    {
+      "id": "22fd02b9f04030effb21381828972ce0482b4c823e0809786f1b2696cece07fb",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "For school libraries, an appropriate process for considering whether to remove a book would include assurance that a challenged book remains available to library patrons while the process plays out, guarding against frivolous or unfounded complaints.",
+      "note": "Senator's own site, press release on Senate passage of S.2696, process for removing a school library book, as official.",
+      "subjects": [
+        "school library books",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fb4fda2bac6a9033b9a85f4efd698af948d10e162aa0d723b34e0a8e292c9a0c",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "The legislation requires that school library materials be age-appropriate, serve an educational purpose, and be chosen based on a teacher or employee’s professional training—leaving aside personal, political, or doctrinal views which could affect their decision to place the book on the shelf.",
+      "note": "Senator's own site, press release on S.2696, selection of school library books, as official.",
+      "subjects": [
+        "school library books",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "72e669190f4b574d2c0558f59844fd010c65facde5bfadae40b59529cd36b94a",
+      "kind": "own-words",
+      "url": "https://cindyfriedman.org/2025/11/13/senate-passes-bill-guarding-against-politically-motivated-book-bans/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "The Massachusetts Senate today took action to protect freedom of thought in Massachusetts schools and public libraries and safeguard open access to books and other educational materials as part of its Response 2025 initiative to respond to federal threats.",
+      "note": "Senator's own site, press release on S.2696, access to books, as official.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:33.274Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -626,6 +689,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cynthia Friedman\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

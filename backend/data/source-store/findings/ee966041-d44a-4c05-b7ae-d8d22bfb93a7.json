@@ -647,6 +647,31 @@
           "sha256": "2c1693136c48871be3210fc2e231239028cdd793229f68d0e505bdc260f666d0"
         }
       }
+    },
+    {
+      "id": "a820eb57535c33edb6822125e479488bcbfa8eed0d638048236dc5a7e67e2000",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#3",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#3, 2023-05-03: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -766,6 +791,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jay Collins\" Florida Lieutenant Governor candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

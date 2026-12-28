@@ -2589,6 +2589,72 @@
           "sha256": "3ee94fd00fe67d0c7a06d0d375ed9988f03e34205312d93d7e0472e9f965098f"
         }
       }
+    },
+    {
+      "id": "aa59594f21e35b57b03f2e97fbbc1e0a4339021feff8f98dce5e2c0e461f4bbd",
+      "kind": "own-words",
+      "url": "https://sr19.senate.ca.gov/content/senate-education-committee-fails-protect-children",
+      "date": "2024-04-18",
+      "date_precision": "day",
+      "passage": "If these guidelines are good enough to protect kids outside of school, then it should be reasonable and good enough to protect our kids within our schools. SB 1435 is not about censorship. It is about updating state library content for the first time in 30 years",
+      "note": "Senator's office press release on SB 1435 failing in Senate Education Committee, on school library standards.",
+      "subjects": [
+        "school library books",
+        "harmful matter"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:26.086Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dde482d383c57e8e6c3ac5b3158246fe66ec8ab2ac0928323ae6fcadf4eb2dbc",
+      "kind": "own-words",
+      "url": "https://sr19.senate.ca.gov/content/senate-education-committee-fails-protect-children",
+      "date": "2024-04-18",
+      "date_precision": "day",
+      "passage": "I am extremely disappointed with my colleagues for failing to take a stand to protect our youngest and therefore most vulnerable youth and set expectations for our schools libraries.",
+      "note": "Same press release on SB 1435, as senator.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:26.086Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "160bdd13008245f5c0be6b7468c3b838d14f86579549c9499278b8ea70f7d2d8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "nay",
+      "motion": "3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause, 2023-09-07: nay (tally 31–9); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2782,6 +2848,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rosilicie Ochoa Bogh\" California state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.courthousenews.com/bill-to-fine-book-banning-california-schools-headed-to-governors-desk/ (REFUSED)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

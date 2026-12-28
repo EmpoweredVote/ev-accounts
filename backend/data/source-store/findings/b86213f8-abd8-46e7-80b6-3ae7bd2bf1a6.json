@@ -847,6 +847,119 @@
           "sha256": "9bab9262e4add55bdbd83d02eafe14f81ed249b02136fc8d2f4ae1139384ef3b"
         }
       }
+    },
+    {
+      "id": "d632d8aa1c8fa4c20e6fd3218f4468fbbfa24d2da5047fa80cfcae5bfae394cf",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50286780/governor-says-utahns-should-pump-the-brakes-over-banning-books-in-schools",
+      "date": "2021-11-18",
+      "date_precision": "day",
+      "passage": "\"Any student of history knows that banning books never ends up well,\"",
+      "note": "KSL.com report of monthly PBS news conference, about banning books in school libraries, as governor.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:36.474Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4011f7116f10c057fda5c0bc3840df1070b692d4a0eb9030bb2feba5ddfd195c",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50286780/governor-says-utahns-should-pump-the-brakes-over-banning-books-in-schools",
+      "date": "2021-11-18",
+      "date_precision": "day",
+      "passage": "\"There are probably some books that shouldn't be in our schools. But let's be thoughtful about it. Let's take a step back, take a deep breath and make sure that we're not doing something we'll regret.\"",
+      "note": "KSL.com report of monthly PBS news conference, about which books belong in schools, as governor.",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:36.474Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d605e1515e45e3645f9c7ecaeefc67af2e96f07accf38377f7bd33bac4435c1",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50286780/governor-says-utahns-should-pump-the-brakes-over-banning-books-in-schools",
+      "date": "2021-11-18",
+      "date_precision": "day",
+      "passage": "But we really should pump the brakes on the idea of getting rid of books.",
+      "note": "KSL.com report of monthly PBS news conference, about pulling books from school libraries, as governor.",
+      "subjects": [
+        "removing books",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:36.474Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "041e9912b31268fbafefe6a634a276333e71cac31c601eb9655fc15a4dec3b11",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "signed",
+      "motion": "signed into law as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2022-03-24.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "058449af6cf8bb60b31ab8ef88b31d03b23172cf4f951f99cc930aff8dc06576",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-03-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "signed",
+      "motion": "signed into law as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-03-18.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -986,6 +1099,23 @@
       "found": 2,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Spencer Cox\" Utah Governor candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.deseret.com/utah/2021/11/18/22790141/book-banning-governor-says-utahns-should-pump-brakes-over-pulling-books-schools (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/76974/race/20345/election/1107 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/76974/race/20345/election/1233 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1116,6 +1116,48 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "36edbc7fd9d6b0ccb22ad20155d101c85384812468f0b26944ce322614d524ed",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/51A-Michael-Howard.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "22. Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? I support legislation that was introduced last session to \"ban book banning\" and will support efforts to make sure that students and families have access to age-appropriate books that reflect the diversity of Minnesota families.",
+      "note": "Education Minnesota candidate questionnaire (edmnvotes.org), answer on protecting students' freedom to read, as state representative.",
+      "subjects": [
+        "freedom to read",
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:51:10.814Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a94c9808622992b016697c9d3b89cc35038aca8abf12bc4b94a83bba381ddf19",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/51A-Michael-Howard.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This is one of a growing list of areas where we do not need the federal government telling our educators and schools what to do. We need to use our levers at the state level to protect Minnesota students' freedome to read.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:19.362Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1259,6 +1301,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Howard\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46116/race/12208/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46116/race/12208/election/981 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

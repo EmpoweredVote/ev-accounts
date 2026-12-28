@@ -655,6 +655,27 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "36d7237ed946ec7d1fe4a56a6fd77ece387c42bae9d6294246d24e24876e0ad7",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/64-Erin-Murphy.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have generally been wary of the legislature using it's power to preempt local communities. In this case I'd want to get into the details. If there are ways we can ban book bans, certainly those book bans that seek to erase our history or limit telling our stories, with some reasonable exceptions as needed, and without so many loopholes as to make them toothless, I'd be very interested in that discussion.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for Senate District 64.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:15.255Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -728,6 +749,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erin Murphy\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://senatedfl.mn/senate-majority-leader-erin-murphy-senate-passed-education-policy-bill-improves-student-literacy-prevents-book-bans-cuts-teacher-paperwork/ (NOT OPENED not readable)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

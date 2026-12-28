@@ -868,6 +868,48 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f5d1a9d913d680b1bdcbea65ac7296d19717c1d58b07134476a78d2b3726e9c6",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/marjorie-decker-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, answer on book removal in school and public libraries, as representative.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:03.267Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cbbd4a57f69af430e6a488c8f090be6e19d47930eb7edbe14ed93e8a99c31771",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/marjorie-decker-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must also ensure that our curriculum is anti-racist, gender expansive, and rooted in science, standing against efforts to rewrite history and ban books.",
+      "note": "Progressive Massachusetts 2026 questionnaire, answer on education principles, as representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:03.267Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -986,6 +1028,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marjorie Decker\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -239,6 +239,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2ae19831b91f68123477cfba723931b838653859607be3e0cd48b32a765e2a08",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "yea",
+      "motion": "House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu, 2026-04-02: yea (tally 54–11); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -393,6 +418,23 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shawn Dygert\" Idaho state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/32954/election/1476 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/16011/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79950/race/16011/election/1106 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

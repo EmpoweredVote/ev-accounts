@@ -779,6 +779,32 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "92d992a53e1593fe45b6110b9b986d3239653042a5762b9523c9c76e2344f0b5",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025-05-28",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "nay",
+      "motion": "Acc Maj Ought Not To Pass Rep RC #222",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME House, Acc Maj Ought Not To Pass Rep RC #222, 2025-05-28: nay (tally 76–65); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination o"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -909,6 +935,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mathew McIntyre\" Maine state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

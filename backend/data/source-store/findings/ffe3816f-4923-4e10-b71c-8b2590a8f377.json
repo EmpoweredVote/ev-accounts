@@ -1603,6 +1603,27 @@
           "sha256": "92816ec5028cdd12c76fdea259e1ba3a57566af623629eb80d14906d3ff919ef"
         }
       }
+    },
+    {
+      "id": "771615346035692a58fb130debfb3136a606b4b9ced4cc95ef7ba0e477aca666",
+      "kind": "own-words",
+      "url": "https://advocate.com/politics/john-kennedy-explicit-senate-hearing",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "I’ve got some more books I can read!",
+      "note": "Advocate report of the Senate Judiciary Committee hearing on book bans, said after Kennedy read passages from two books aloud, as U.S. Senator.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:54.348Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1708,6 +1729,23 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Kennedy\" Louisiana U.S. Senate school library books book ban: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://abcnews4.com/news/nation-world/senator-reads-explicit-passage-from-book-during-judiciary-hearing-to-make-point-on-book-bans-john-kennedy-all-boys-arent-blue-gender-queer-political-battle-public-libraries (NOT OPENED bars Claude by name)",
+        "blocked: https://www.wafb.com/2023/09/15/sen-kennedy-reads-graphic-excerpts-novels-during-discussion-book-bans-senate-committee/?outputType=amp (NOT OPENED bars Claude by name)",
+        "blocked: https://cnycentral.com/news/nation-world/senator-reads-explicit-passage-from-book-during-judiciary-hearing-to-make-point-on-book-bans-john-kennedy-all-boys-arent-blue-gender-queer-political-battle-public-libraries (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

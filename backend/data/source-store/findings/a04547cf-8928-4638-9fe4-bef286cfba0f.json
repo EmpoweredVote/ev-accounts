@@ -946,6 +946,27 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "e408d283ed3526e327a01a25ae3cc53bf709bdb6b794d2c5dbe19e63759be6b5",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/35A-Zack-Stephenson.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I don’t support banning books or removing them from school libraries, and I was proud to support our prohibition on book bans in 2024. I would support additional legislation if needed in this area.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on book bans.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:26.287Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1097,6 +1118,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Zack Stephenson\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

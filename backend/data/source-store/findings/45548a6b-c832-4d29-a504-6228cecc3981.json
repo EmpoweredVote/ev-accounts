@@ -145,6 +145,49 @@
           "sha256": "403d815602d5a6471f2f466f5ae0fd6f6ce462013b99ccdc076cd7e4de2e1216"
         }
       }
+    },
+    {
+      "id": "637253243870bee461db86461104e2f15ce6e5e8faa01fed8ee4077ab5965499",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/celina-reyes-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Answer on the Progressive Massachusetts 2025 municipal questionnaire (Lawrence City Council), on opposing book-banning efforts.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:43:38.211Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7946bdd4aa63a28b6f3544b909e7db13e0ef73a033fc562e24877e0013e6011",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/celina-reyes-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, on book removal in school and public libraries.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:43:22.727Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -260,6 +303,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.849Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Celina Reyes\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

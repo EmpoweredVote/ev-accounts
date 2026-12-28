@@ -1,6 +1,29 @@
 {
   "politician_id": "bd75c0e9-d066-42a1-94d2-68289fe2325f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1b269214d527421f89e867b30a9ade3e26002962318119a3ec9acf08d49e4a62",
+      "kind": "own-words",
+      "url": "https://www.penbaypilot.com/article/rsu-71-school-board-candidate-madison-cook/263979?source=rs",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Are there books that you would want pulled off the school library/classroom shelves? No. I believe students should have access to a wide range of ideas and perspectives in our libraries and classrooms. While individual families may make a choice not to have their child read a certain book, nobody should deny that choice for other students and their families. I trust the expertise and professional education of librarians to make determinations regarding the books and media available on our library and classroom shelves.",
+      "note": "Penobscot Bay Pilot, answer to candidate questionnaire on removing school library books, as RSU 71 school board candidate.",
+      "subjects": [
+        "school library books",
+        "parent choice",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:41.976Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -184,6 +207,20 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Madison Crissey Cook\" Maine state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 3 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

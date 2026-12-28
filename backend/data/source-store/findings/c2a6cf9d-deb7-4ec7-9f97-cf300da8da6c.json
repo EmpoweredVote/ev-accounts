@@ -634,6 +634,48 @@
         "fetched_at": "2026-12-26T23:30:00Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "3c473e1fbd867967321e4a00c9d2b9ba44cd6b368387c94ac12bfaf594ab801e",
+      "kind": "own-words",
+      "url": "https://wbrz.com/news/landry-takes-aim-at-sexually-explicit-library-books-he-says-minors-should-not-have-access-to",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "“I welcome parents, guardians, librarians, lawmakers, local officials to read and view this report and decide for themselves if the information it contains – if they believe this sexually-explicit material is appropriate for all children,” Landry told reporters during a press conference.",
+      "note": "WBRZ, on Landry's Protecting Innocence Report about public library books and minors, as Attorney General running for governor.",
+      "subjects": [
+        "library books",
+        "minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:18.278Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4339892502dc400d5071637ef28b136f8cd439f5faa67d94151cbe2f2a391c7b",
+      "kind": "own-words",
+      "url": "https://wbrz.com/news/landry-takes-aim-at-sexually-explicit-library-books-he-says-minors-should-not-have-access-to",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "Landry, who is running for governor, says solutions are not about banning books or censorship, but about \"protecting the innocence of children in this state.\"",
+      "note": "WBRZ, on Landry's report on library books and possible library card controls for minors, as Attorney General.",
+      "subjects": [
+        "book bans",
+        "library cards for minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:18.278Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -752,6 +794,21 @@
       "found": 2,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Landry\" Louisiana Governor candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.the74million.org/article/louisiana-attorney-general-legislators-call-for-restricting-minors-access-to-library-materials/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

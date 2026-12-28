@@ -500,6 +500,27 @@
           "sha256": "4602ab54706827b22f4c0914104fd078b6b3d0be88dca387047c63e32c7f6fa2"
         }
       }
+    },
+    {
+      "id": "ff2be46bd2a1ffda8550d7d6a80f73047df581e1881bb5cbad2b08b44da4476c",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/25A-Kim-Hicks.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We should ensure that our school library's reflect our diverse community, reading adn access to books is access to knowledge.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on access to books in school libraries.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:16.312Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -649,6 +670,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kim Hicks\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -451,6 +451,28 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "cabb8627cf0025a5f8218f99047827b810a4a9e9cc3c634b5ce506ac21b2c173",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/56-Erin-Maye-Quade.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was proud to support the Book Ban Ban bill and as the chief author of the READ Act, ensured our highly aligned curriculum reflects the diversity of Minnesota. To protect Minnesota students' freedom to read, we must ensure our laws prohibit removing books from schools and public libraries based on the beliefs of a few people; fully fund our school and public libraries; and keep our standards inclusive.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 56.",
+      "subjects": [
+        "book bans",
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:37.505Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -587,6 +609,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Erin Maye Quade\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

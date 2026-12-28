@@ -311,6 +311,68 @@
           "sha256": "5bb472f6f4a841fc83239d0d8cb6a43430ca1e333373393dee969401747e0707"
         }
       }
+    },
+    {
+      "id": "2e36e72c16afcb16d727a30dd76b525298b63066e798ceeada95cbd89186aba8",
+      "kind": "own-words",
+      "url": "https://lgtobin.substack.com/p/alaskas-children-deserve-to-learn",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "The idea of banning books is beyond repugnant to me and something I find to be fundamentally anti-Alaskan.",
+      "note": "Senator's Substack post for Banned Books Week, about book bans and school library removals, as state senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:33.937Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c18701869b3e3cb80c7f485c80aeea03d08c70020b6dc9948b5ccd9bc81f132",
+      "kind": "own-words",
+      "url": "https://lgtobin.substack.com/p/alaskas-children-deserve-to-learn",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "As Banned Book Week approaches, I am dismayed by the increasing efforts to ban books and deny people the right to read what they want to read.",
+      "note": "Senator's Substack post for Banned Books Week, about book bans, as state senator.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:33.937Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "17897d0422b2d919b9a45e62d562591dceee7d4a89d1e89d39a6e58f26fbdca4",
+      "kind": "own-words",
+      "url": "https://lgtobin.substack.com/p/alaskas-children-deserve-to-learn",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I think the efforts at censorship we are seeing across the country are misguided, politically motivated, and often bigoted.",
+      "note": "Senator's Substack post for Banned Books Week, about censorship of books, as state senator.",
+      "subjects": [
+        "censorship",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:33.937Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -468,6 +530,21 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Loki Tobin\" Alaska state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://alaskawatchman.com/2023/10/02/sen-tobin-blasts-alaskans-as-repugnant-and-bigoted-for-opposing-sexualized-library-books (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

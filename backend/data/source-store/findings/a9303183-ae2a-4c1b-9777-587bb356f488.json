@@ -1269,6 +1269,48 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "f20d6d0112f98f591fc37821e299709f9025fba31ae682770ce7804a8ba1a671",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/63B-Emma-Greenman.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Academic freedom and inclusive curriculum are cornerstones of public education and the role that it plays in our democracy. I'm proud that we passed a bill to ban book bans and I will oppose any legislation or local action to remove books from school libraries.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for House District 63B.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:12.750Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22aa2f225d8f04d9d483004232c359884d6e22a51f762114baea3ac9a0f9c478",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/63B-Emma-Greenman.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Additional we should stand up and support our school librarians, teachers and educators everywhere, and especially the ones in areas where they are coming under pressure and political attack for courageously standing up to ensure that our students get age-appropriate, inclusive, and historically-accurate books.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for House District 63B.",
+      "subjects": [
+        "librarians",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:12.750Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1388,6 +1430,22 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Emma Greenman\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54948/race/12246/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54948/race/12246/election/801 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

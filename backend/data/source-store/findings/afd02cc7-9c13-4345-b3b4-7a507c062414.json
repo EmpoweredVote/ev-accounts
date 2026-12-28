@@ -842,6 +842,28 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "6214ab7d12a3ee23af2bdbd45f066edc41d188c3a859f7d485e23b75f06162c2",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/60B-Mohamud-Noor.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Students should have access to a wide range of age appropriate books that reflect the diversity of Minnesota's communities, cultures, and experiences. Decisions about school library collections should be guided by educators, librarians, parents, and local school districts, not political pressure or special interest groups. I support protecting students' freedom to read while ensuring materials remain age appropriate.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 60B.",
+      "subjects": [
+        "school library books",
+        "freedom to read",
+        "age-appropriate books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:57.641Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -975,6 +997,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mohamud Noor\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46444/race/12357/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46444/race/12357/election/801 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

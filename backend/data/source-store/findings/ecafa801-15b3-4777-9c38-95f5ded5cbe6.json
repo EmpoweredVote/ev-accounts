@@ -471,6 +471,48 @@
           "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
         }
       }
+    },
+    {
+      "id": "384642cdf8a33affc8dda5921a37c3d3de039c27f336e5553642e3a11d407ec6",
+      "kind": "own-words",
+      "url": "https://repmindydomb.com/responding-to-book-bans/",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "As the former House Chair of the Joint Committee on Tourism, Arts and Cultural Development, I had the opportunity last session to work on this bill and contribute to its current state. I’m so proud that our legislature has acted on the need to put these urgent protections in place – for our communities, our public and school libraries, our readers, our students, and especially for our librarians,",
+      "note": "Representative's own site, quoted on S.2696 free expression bill on school and public library books, as official.",
+      "subjects": [
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:27.728Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61e53bd3f45b8b143ca2f2f2fcd306d114910419fb38518e52d5ebd673f6dcd0",
+      "kind": "own-words",
+      "url": "https://repmindydomb.com/responding-to-book-bans/",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Sets the Threshold for Removing a Book. Guards against spurious or unfounded challenges to school library books by keeping a book in question on the shelves unless and until a public hearing process has taken place and the appropriate authority has voted to remove it.",
+      "note": "Representative's own site, page on S.2696, removal of school library books, as official.",
+      "subjects": [
+        "book removal",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:27.728Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -586,6 +628,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mindy Domb\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 5 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }
