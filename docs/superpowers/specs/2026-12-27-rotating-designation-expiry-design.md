@@ -2,7 +2,8 @@
 
 **Date:** 2026-12-27
 **Status:** design, awaiting approval. Operator answered §9.3's three questions 2026-12-28;
-answers folded into §6.1, §7.1, §7.2 and the new §7.7.
+answers folded into §6.1, §7.1, §7.2 and the new §7.7. Operator then directed that the
+work be built for the **planned** city list rather than the current one → §7.8–§7.10.
 **Repo:** EmpoweredVote/ev-accounts (schema, function, schedule, data). **No frontend change.**
 **Supersedes:** `2026-12-17-rotating-council-designations-design.md`, whose approach was overtaken
 by migration 1863's parenthetical rule actually shipping (migration 1962, PR #2306, merged
@@ -294,12 +295,29 @@ a successor is chosen. One city page still describes an April selection, which t
 practice has evidently replaced. The end date is therefore `projected`, not `sourced`, and
 upgrading it is a reason to ask the City Clerk directly.
 
-### 7.6 Phase 2 — the other 33
+### 7.6 The other 33 — and why hand-sourcing them is not the plan
 
-Out of scope for the first change, in scope for the work. Once the mechanism is live and has
-survived one real expiry, the remaining 19 governments get sourced the same way: find the governing
-rule or the observed pattern, write the row, mark the basis honestly. A city whose pattern cannot
-be evidenced gets **no row** and keeps today's behaviour rather than an invented date.
+The first draft of this document proposed sourcing the remaining 19 governments by hand, the same
+way Culver City was. **That was reconsidered on 2026-12-28 and rejected as the destination**, though
+it remains the fallback for any city automation cannot read.
+
+The operator's direction: *"the plan is to keep adding every city, our current list of cities is far
+from our complete list of planned cities and I'd like us to build infrastructure serving the
+latter."* A per-city hand-sourcing pass is sized for 20 governments and does not survive 200. So
+§7.8 onward describes infrastructure, and hand-written rows become the exception rather than the
+method.
+
+**The addressable universe, measured 2026-12-28:**
+
+| | |
+|---|---|
+| City / town / village governments | **312** |
+| Have a standalone *elected* Mayor — need none of this | **244** |
+| Carry a rotating designation today | **20** |
+| No Mayor recorded at all — the likely rotators | **52** |
+| **Addressable** | **~72** |
+
+### 7.7 The review queue — raising a hand, weekly
 
 ### 7.7 The review queue — raising a hand, weekly
 
@@ -333,6 +351,81 @@ larger piece of work.
 
 🔑 The queue is **separate from the daily assert** and should be able to go unread for a week
 without anything breaking. The assert protects the data; the queue protects the calendar.
+
+### 7.8 Phase 2 — the source registry, health and healing
+
+**This, not the scraper, is the durable asset.** Per-city HTML parsing is expensive and transfers
+to nothing. "Which page is authoritative for this body, and does it still name our people" is cheap,
+lasts, and serves headshots, contacts, vacancies, seat changes and term dates as much as it serves
+mayors.
+
+**Why healing is load-bearing, measured 2026-12-28.** Of the 15 council URLs already recorded in
+`essentials.chambers.website_url` for addressable cities, **only 4 returned 200**:
+
+| result | n | note |
+|---|---|---|
+| `200` | 4 | Bainbridge Island, Bangor, Cambridge, Indian Wells |
+| `404` | 4 | Brewer, Old Town, Rockland, South Portland — **moved** |
+| `403` | 2 | blocked a plain fetch; not proof of death |
+| `502` / `000` | 5 | unreachable at fetch time |
+
+At least **27% have definitively moved.** URL rot is the normal state, so a registry without healing
+would be stale before it was finished. ⚠ Only the 404s are *proven* moved — a 403 or a
+connection failure means "could not read", since Legistar 403s a bare curl and a dead site can still
+answer 200. The health check must distinguish the two.
+
+🔑 **The discriminator needs no human knowledge: we already know who sits on each council.**
+A candidate page naming **≥3 known sitting members** of that body *is* that body's page. This is
+mechanical, in the same spirit as migration 1863's checkable discriminator, and it gives both halves
+at once:
+
+- **Health** — a registered page that stops naming our members has moved, or our roster is wrong.
+  Both are worth knowing, and the two are distinguishable by whether *any* candidate page names them.
+- **Healing** — on failure, search for candidates, score each by known-member hits, promote the
+  winner automatically, and queue only when nothing scores.
+
+Phase 2 ships the registry, the health check, the healing search, and **fetch-and-show**: the weekly
+queue stops being a bare reminder and instead reports what the page says next to what we hold —
+*"Culver City's council page now lists X as Mayor; our row says Y."* It does not write.
+
+### 7.9 Phase 3 — tiered writing, not a binary
+
+A human confirming every city does not scale, and the operator is currently the only human. But
+"confirm" here is a **reading task, not a knowledge task** — it asks whether the city's own page
+says a thing, never whether the reader knows it independently. The burden is therefore lower than it
+looks, and the right answer is to spend it only where it buys something.
+
+**Write automatically only when all four hold:**
+
+1. the registered page still names **≥3 known sitting members** (right page, and current);
+2. it labels **exactly one** person Mayor;
+3. that name matches **exactly one** sitting member of that body;
+4. **two readings ≥6 days apart agree** — Bloomington's existing rule, which needs no second
+   source.
+
+Anything else goes to the queue. The human queue becomes the hard cases, not every city.
+
+⚠⚠ **The failure this cannot fix, and must not paper over.** A city page that is simply
+never updated reads as truth, and a two-reading rule will *confirm* it. That is exactly the failure
+`leadershipDrift/localBodies.ts` already records for LA County's Legistar `OfficeRecords` — stale
+since 2022-01-14, never recording three chair years, so *"it could only ever answer 'no change'."*
+
+Therefore: **past the expected reorganization window with the same name still showing is "possibly
+stale page", not "confirmed holdover", and it must never auto-write.** Freshness is a separate
+signal from agreement, and conflating them would rebuild the exact bug this project has already been
+bitten by once.
+
+⚠ Automation also cannot read a charter. Whether a city is `holdover` (§7.2), and what its
+reorganization rule is, stays a human reading — but it is read **once per city**, not annually.
+
+### 7.10 Ingest — where this is cheapest to get right
+
+**A city is not fully ingested until it has a validated roster URL in the registry.** Added at
+ingest, the cost is minutes and the page is verifiable immediately against the members just seeded.
+Retrofitted later it is the research pass §7.6 rejected, at whatever the city count has grown to.
+
+This is the single highest-leverage item in the whole design, and it is also the cheapest — which
+is why it belongs in phase 2 rather than waiting for phase 3.
 
 ## 8. Verification — what must be proven, not asserted
 
