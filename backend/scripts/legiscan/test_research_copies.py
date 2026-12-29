@@ -110,7 +110,7 @@ class T(unittest.TestCase):
               ('stage5/search-18/pages/a.txt', 'stage5/search-18/w/a.json', 'stage5/search-18/bt/x.html', 'stage5/bills/texts/x.html', 'stage5/step48-six/pages/x.pdf', 'stage5/pages-opened-2026-12-27d/ak-sb271-bill.html', 'stage5/step37/sp/out/pages/x.html',
                'stage5/step41/t/evid.py', 'stage5/step28/codes-before/a.json', 'stage5/step40/acts.tsv', 'stage0/raw/x.pdf', 'stage5/step36/src/x.txt', 'stage5/roster.tsv'),
               ('stage5/search-18/html/00274da75601906f986a841f', 'stage5/search-19/robots/a.com', 'stage5/step44/pages/some-other.pdf', 'stage5/step42/t/hits.tsv', 'stage5/step34/src/x.pdf')),
-             's3-prep-2020-presidential-election': (('stage5/state-scan/ids.txt',),
+             's3-prep-2020-presidential-election': (('stage5/state-scan/ids.txt', 'stage5/search-all/pages/414fc3c08cd4412fbbc81546'),
               ('stage5/search-all/pages/8a419510a6d46f56dac52108', 'stage5/e58/tool/pages/CREC-1.htm', 'stage5/winners-333/pages/a.txt', 'stage5/pages-opened-2026-12-26/a.pdf', 'stage5/e64/otr/a.wav', 'stage5/g3/leads-not-coded.tsv', 'stage5/e30/sen/a.json'),
               ('stage5/e58/gran/CREC-1.htm', 'stage5/e58/tool/pages/m.xml', 'stage5/g3/press-kelo.com.json', 'stage5/papers/raw/x.pdf', 'stage5/trackers/raw/abc')),
              's3-prep-ranked-choice-voting': (('stage0/raw/ds-rollcalls-worker1.json', 'stage5/gate-blanks/db-votes.json'),

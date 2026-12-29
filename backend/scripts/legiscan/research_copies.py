@@ -88,7 +88,7 @@ TOPICS = {'s3-prep-voting-rights': (
     r'|stage5/step44/pages/(?:051d975e04855ff0\.2026\-12\-27\.txt|209392dba14c8039\.2026\-12\-27\.txt|37eabc0ef483e545\.2026\-12\-27\.txt|cc6aef44e4911ac6\.2026\-12\-27\.txt|ff83ab541b65db47\.2026\-12\-27\.txt)$'
     # pages with no text beside them, and what scripts of other topics read
     r'|stage5/step37/sp/out/pages/|stage5/(?:write/[^/]+|career)/pages/|stage5/step28/arc/|stage5/step23/fallback/|stage4/')),
-    's3-prep-2020-presidential-election': (r'stage5/state-scan/',
+    's3-prep-2020-presidential-election': (r'stage5/state-scan/|stage5/search-all/pages/414fc3c08cd4412fbbc81546$',   # the second: a public page that prints an address of our .env
     only(r'stage5/g\d/press-[^/]*\.json$',
     # e58: the same bytes as e58/gran and e58/mods, under a second name; the search for people named elsewhere reads them here
     r'stage5/e58/tool/pages/[^/]*(?<!\.xml)$|stage5/(?:release|e60|write/[^/]+)/pages/|stage5/e64/|stage5/e70/|stage5/statewide/|stage5/full/robots/')),
