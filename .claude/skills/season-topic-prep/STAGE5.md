@@ -1223,8 +1223,8 @@ opened again, add `--no-page-requests` here and to the same command in the write
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
 runner: "we should allow rewrites of evidence or summaries even if the stance itself did not change". `--apply`
-rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets; 🔴 it never
-writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
+rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets, but keeps hand-checked quotes
+and words a repair script stored (step 16); 🔴 it never writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
 preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's write covers the
 new wording. It is left alone (`unchanged`, with the reason) for a row that holds a written position summary
 (`summary-written`; section 7b owns it) and for a pair with a pending review row (`pending-review`). A blank with no
@@ -1286,6 +1286,11 @@ The same happens to everyone placed on a **paper they signed**: the run stores t
 paper's words once per paper by script and keep the row with the names. Cut from the right place on the page: the first hit was another
 state's certificate in a file of five, and another candidate's answer to the same question in a questionnaire. A bill's page often
 lacks the bill's words: cite the text beside it when the placement is written.
+🔴 **Every script that stores missing words writes them with a `batch_id` that starts `words-not-stored-`** (then the date). A later refresh
+keeps rows with that name, and their address. Before 2026-12-28 it would have deleted all 784 of them on eight topics, because the batch never
+proposes them (`isScriptRepaired` in `scripts/lib/stanceRefresh.ts`; the older repairs are listed there by name). Never use `quote-checked-`: that name says
+that somebody checked the quote at approval. The refresh lets a repaired quote go only when the old explanation quoted it and the new one does not: it was
+stored to back that quotation. Then `refresh-preview.md` names it, the undo file holds it, and this step tells you if the new words are missing.
 It also runs `npm run page -- check --topic <key>`: `PAGES` means that a page of this topic waits for the store or has no address, and
 the topic stays open until it is sent (`npm run page -- sync`) or handed over with its address (`save --manifest`).
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
@@ -1427,7 +1432,9 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
 - Group people by the finding itself, never by a note on it. Grouping by note gave one person another person's quote.
   Compare every quote with that person's own source before any check runs.
 - A bill or policy known only by its title gets no description. Say what the record does not show.
-- A checker call costs about 6,000 tokens before its text. Count that and the full bill texts in the estimate, and
+- What a check costs depends on how you call it. A tool-less call through the command-line tool costs about 6,000 tokens
+  before its text. A check run as its own agent (the Agent tool, step 4 below) costs about **55,000 in all** (four runs on
+  2026-12-28: 55,015 to 56,017), so two checks on one text cost 110,000. Count the shape you use, add the full bill texts, and
   start calls in groups of four, adding up after each group (reference/head-session.md).
 
 | # | Step | Command or agent | Leaves |
