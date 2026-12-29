@@ -21,7 +21,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Finding } from './sourceStore.js';
-import { signedLetter, type Stage5Code } from './stage5Code.js';
+import { LOCAL_LEVER_TOPICS, ownOrdinance, signedLetter, type Stage5Code } from './stage5Code.js';
 import { actForBill, parseSides, sideOf, type Sides } from './stage5LadderHealth.js';
 
 export type RungRow = { rung: number | null; per_vote?: unknown; settled_at?: string };
@@ -112,7 +112,7 @@ export function rungProblem(code: Stage5Code, cited: Finding[], ctx: RungContext
   return further.length ? `the code says ${word(code.value)}, but a cited bill on the same side goes further (${further.map((x) => `${x.b} ${word(x.rung)}`).join(', ')}): ${fix}` : null;
 }
 
-/** What carries a placement's rung: the cited bills that stand at it with their pages, and the pages with the person's own words. */
+/** What carries a placement's rung: the cited bills that stand at it with their pages, and the pages with the person's own words or their Yes on their body's own ordinance (ruling local.lr1). */
 export type RungCarrier = { bills: string[]; pages: string[] };
 
 /**
@@ -120,13 +120,14 @@ export type RungCarrier = { bills: string[]; pages: string[] };
  */
 export function rungCarrier(code: Stage5Code, cited: Finding[], ctx: RungContext): RungCarrier | null {
   if (code.outcome !== 'seated' || code.value === undefined) return null;
+  const alone = cited.filter((f) => said(f) || (LOCAL_LEVER_TOPICS.has(code.topic_key) && ownOrdinance(f)));
   const yes = yesBills(code, cited);
   const at = yes.filter((b) => { const r = ctx.table.get(b.bill); return r && !r.per_vote && r.rung === code.value; });
   const bills = [...new Set(at.map((b) => b.bill))];
-  const pages = [...new Set([...at.map((b) => b.url), ...cited.filter(said).map((f) => f.url)])];
+  const pages = [...new Set([...at.map((b) => b.url), ...alone.map((f) => f.url)])];
   if (!bills.length && yes.some((b) => { const r = ctx.table.get(b.bill); return !r || !!r.per_vote; })) {
     // The table cannot say which bill holds the rung. When nothing else is cited, one of these acts or words carries it.
-    if (yes.length + cited.filter(said).length < cited.length) return null;
+    if (yes.length + alone.length < cited.length) return null;
     return { bills: [...new Set(yes.map((b) => b.bill))], pages: [...new Set(cited.map((f) => f.url))] };
   }
   return bills.length || pages.length ? { bills, pages } : null;
