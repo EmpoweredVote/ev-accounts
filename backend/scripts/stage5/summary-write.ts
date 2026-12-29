@@ -338,6 +338,17 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
   return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length, withheld: withheld.length };
 }
 
+const BASELINE = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'stance-source-baseline.json');
+
+/**
+ * `<politician_id>:<topic_id>:<season_id>` of the one-page sites recorded as exceptions. topic-stage5-write.ts already
+ * honoured them; this write did not, so a person got an outcome and no explanation (homelessness-response, 2026-12-28).
+ */
+export function recordedBareSites(): Set<string> {
+  const baseline = JSON.parse(readFileSync(BASELINE, 'utf8')) as { rows: Record<string, string[]> };
+  return new Set(baseline.rows.PRIMARY_SITE_NO_PATH ?? []);
+}
+
 export interface WriteResult { written: string[]; created: string[]; refused: { politician_id: string; reason: string }[] }
 
 /**
@@ -349,7 +360,7 @@ export interface WriteResult { written: string[]; created: string[]; refused: { 
  * review queue; a summary never creates a seat. `commit: false` (--check-db) runs the same statements, writes no file
  * and ends in ROLLBACK.
  */
-export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string; editorId?: string; commit?: boolean; runId?: string }): Promise<WriteResult> {
+export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string; editorId?: string; commit?: boolean; runId?: string; bareAllowed?: ReadonlySet<string> }): Promise<WriteResult> {
   const commit = o.commit ?? true;
   const written: string[] = [];
   const created: string[] = [];
@@ -377,8 +388,9 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
       const sources = keepPreciseSources(e.summary.sources, rows[0]?.sources ?? null);
       const broken = brokenSources(sources);
       if (broken.length > 0) { refuse(`a source is not one plain address (${broken.join(' ; ')}); correct it in the finding and the summary`); continue; }
-      if (wouldBecomeBare(sources, rows[0]?.sources ?? null)) {
-        refuse(`every source is a bare site address (${sources.filter(isBareRoot).join(', ')}); cite the page or section that carries the words`);
+      if (wouldBecomeBare(sources, rows[0]?.sources ?? null) && !o.bareAllowed?.has(`${pid}:${topicId}:${o.seasonId}`)) {
+        refuse(`every source is a bare site address (${sources.filter(isBareRoot).join(', ')}); cite the page or section that carries the words. `
+          + 'If the site has only one page, add the row to data/stance-source-baseline.json (PRIMARY_SITE_NO_PATH) through a PR first');
         continue;
       }
       if (e.summary.code_outcome === 'seated' && onlyPlainBallotpedia(sources)) {
@@ -511,7 +523,7 @@ export async function run(o: { profile: string; batch: string; q?: Query; apply?
     if (!o.q) throw new Error('--check-db needs a database connection');
     const season = await resolveSeasonTarget('draft', o.q);
     assertDraftSeason(season);
-    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, commit: false });
+    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, commit: false, bareAllowed: recordedBareSites() });
   } else if (o.apply) {
     if (!o.q) throw new Error('--apply needs a database connection');
     const season = await resolveSeasonTarget('draft', o.q);
@@ -519,7 +531,7 @@ export async function run(o: { profile: string; batch: string; q?: Query; apply?
     // created-rows.jsonl is written before the INSERTs, so a rolled-back run leaves lines there; only a run_id that
     // write-log.jsonl also carries (written after COMMIT) names rows that exist. An undo trusts nothing else.
     const runId = randomUUID();
-    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, runId });
+    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, runId, bareAllowed: recordedBareSites() });
     appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ run_id: runId, at: new Date().toISOString(), yes: allowedBy, written: result.written, created: result.created, refused: result.refused }) + '\n');
   }
   return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, cases, problems: b.problems };

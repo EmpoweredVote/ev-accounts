@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import type { SummaryCheck } from '../lib/stage5Summary.js';
-import { REQUIRED, applyWrite, evaluate, loadBatch, run, summaryLine, writeReports } from './summary-write.js';
+import { REQUIRED, applyWrite, recordedBareSites, evaluate, loadBatch, run, summaryLine, writeReports } from './summary-write.js';
 
 const AT = '2026-11-22T10:00:00Z';
 const mkText = (n: string) => `${n} voted for the bill [1].`;
@@ -310,6 +310,24 @@ describe('summary-write', () => {
     expect(r.written).toEqual(['p1', 'p3']);
     expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringMatching(/bare site address \(https:\/\/elsewhere\.org\)/) }]);
     expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+  });
+
+  it('a one-page site recorded in the baseline may be the only source, for that person, topic and season alone (2026-12-28)', async () => {
+    const { dir } = setup();
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    for (const e of rows) e.summary.sources = ['https://onepage.org'];
+    const db = fakeDb();
+    // p3 is recorded for another season only, so it is still refused.
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir, bareAllowed: new Set(['p2:T1:S3', 'p3:T1:S2']) });
+    expect(r.written).toEqual(['p2']);
+    expect(r.refused.map((x) => x.politician_id)).toEqual(['p1', 'p3']);
+  });
+
+  it('reads the recorded one-page sites from the real baseline file', () => {
+    const all = recordedBareSites();
+    expect(all.size).toBeGreaterThan(0);
+    for (const k of all) expect(k).toMatch(/^[0-9a-f-]{36}:[0-9a-f-]{36}:[0-9a-f-]{36}$/);
   });
 
   it('keeps a survey link over the plain Ballotpedia page, and never leaves a seat on plain Ballotpedia alone (2026-12-27)', async () => {
