@@ -24,6 +24,9 @@ Two possible topics passed their wording exams and were then recommended for dro
   words in view, and the same readers sort the biggest ones with the old words too. On `same-sex-marriage` (2026-12-29)
   the forecast was 1,221 people placed and the reading gave 982: the verb of the new rung shut out a federal law that
   only recognizes marriages, which no recorded fact had shown.
+- **A cut text can hide the deciding words, and two readers of the same cut will agree on the wrong sort.** Before the count,
+  read again on a longer cut every bill that readers put on no answer or only nearest and that carries people. On
+  `same-sex-marriage` (2026-12-29) this placed 23 more people.
 - Take bill numbers from a file and check each title against the official record. Five numbers typed from memory were
   other bills, and a wrong finding reached the owner.
 
