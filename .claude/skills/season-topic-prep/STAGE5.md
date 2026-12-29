@@ -284,6 +284,9 @@ rest were a rival's or a colleague's words, page menus, or a voter guide's summa
 🔴 **When the top of a hit's page names the person, read the whole page; never drop the hit because the name is far from the words**
 (abortion step 41, 2026-12-27). `find` prints the top in the column `page_starts`. A questionnaire names the candidate once, at the top. A
 "name within 700 characters" rule of step 37 threw away the pages of 6 people, all opened with Chris present, that answer the question of the topic itself.
+Look on the page whether the name stands before or after each answer: a cut that assumed "before" took another candidate's answer (homelessness-response, 2026-12-29).
+🔴 **Before a "fits no answer" text is saved, compare the extract the readers saw with the whole saved page, by script,** and give the readers
+every sentence on the topic that nobody was shown. On homelessness-response (2026-12-29) 57 of 532 such people had more words on their page, and 12 of the 57 had an answer.
 🔴 **A short word filter over the hits is a filter on wording, not on evidence** (abortion step 42, 2026-12-27). A first filter hid 111 pages
 of one voter guide, because its printed question used other words ("except when it is necessary to prevent the death of the mother").
 For each saved questionnaire or guide, look up how it prints this topic's question, and search for that sentence. Do it for people with an
