@@ -217,7 +217,10 @@ def to_production_archive(st, sid, h, zip_bytes):
 def unzstd(data):
     try:
         from compression import zstd  # Python 3.14+
-        return zstd.decompress(data)
+        out = io.BytesIO()   # in pieces: zstd.decompress(data) never gives its memory back (Python 3.15.3, 2026-12-29: 400 MB more for each session of Congress)
+        with zstd.ZstdFile(io.BytesIO(data)) as z:
+            while piece := z.read(2**22): out.write(piece)
+        return out.getvalue()
     except ImportError:
         pass
     try:

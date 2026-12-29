@@ -6,7 +6,7 @@
  * dataset, named <ST>-<session_id>, each laid out as LegiScan's zip unpacks:
  *   <ST>-<session_id>/<ST>/<session folder>/{bill,vote,people}/<…>.json
  * LEGISCAN_DATASET_STATES=TN,WA (optional) limits the folders read. A session the folder names that is not on this computer
- * comes back from our storage first (sessionDoor.ts), or the query throws.
+ * is read from its packed copy in memory (packedSession.ts), or the query throws.
  *
  * Why (gun-policy Stage 5, Tennessee, 2026-11-14): the key reached its November cap, and the runner
  * ruled "Use on-file roll calls". The bulk files carry the same bill, roll-call and person objects
@@ -16,9 +16,10 @@
  * Answers getSessionList, getMasterListRaw, getBill, getRollCall and getSessionPeople. Any other
  * operation throws, never falling back to the API.
  */
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { listedSessions, sessionFolders, sessionNames, sessionOfRollCall, sessionPath } from './sessionDoor.js';
+import { exists, list, readText, sessionDirs } from './packedSession.js';
+import { listedSessions, sessionNames, sessionOfRollCall } from './sessionDoor.js';
 
 /** Roll call numbers from here on are convert.py's own. */
 const MADE_UP_ROLL_CALL = 90_000_000;
@@ -34,7 +35,7 @@ interface Session {
   bills?: Map<number, string>;
 }
 
-const readJson = (p: string): Json => JSON.parse(readFileSync(p, 'utf8'));
+const readJson = (p: string): Json => JSON.parse(readText(p));
 
 const opened = new Map<string, Session[]>();
 /** The sessions in one session folder (one; none when it holds no bill or names another session). */
@@ -44,10 +45,10 @@ function open(folder: string): Session[] {
   const m = /([A-Z]{2})-(\d+)$/.exec(folder);
   const out: Session[] = [];
   const stDir = m ? join(folder, m[1]) : '';
-  for (const s of m && existsSync(stDir) ? readdirSync(stDir).sort() : []) {
+  for (const s of m && exists(stDir) ? list(stDir).sort() : []) {
     const dir = join(stDir, s);
     const billDir = join(dir, 'bill');
-    const first = existsSync(billDir) ? readdirSync(billDir).find((f) => f.endsWith('.json')) : undefined;
+    const first = exists(billDir) ? list(billDir).find((f) => f.endsWith('.json')) : undefined;
     if (!first) continue;
     const meta = readJson(join(billDir, first)).bill?.session;
     if (!meta || Number(meta.session_id) !== Number(m![2])) continue;
@@ -63,10 +64,10 @@ const states = (): string[] | null => {
 };
 
 const ofState = new Map<string, Session[]>();
-/** Every session of the state that the folder names, each one on this computer (sessionDoor.ts brings back a missing one, or throws). */
+/** Every session of the state that the folder names, from its folder or its packed copy (packedSession.ts), or it throws. */
 function stateSessions(root: string, st: string): Session[] {
   const key = `${root}|${st}`;
-  const got = ofState.get(key) ?? sessionFolders(st, root).sort().flatMap(open);
+  const got = ofState.get(key) ?? sessionDirs(st, root).sort().flatMap(open);
   ofState.set(key, got);
   return got;
 }
@@ -84,7 +85,7 @@ function billIndex(s: Session): Map<number, string> {
   if (!s.bills) {
     s.bills = new Map();
     const billDir = join(s.dir, 'bill');
-    for (const f of readdirSync(billDir)) {
+    for (const f of list(billDir)) {
       if (!f.endsWith('.json')) continue;
       const p = join(billDir, f);
       s.bills.set(Number(readJson(p).bill.bill_id), p);
@@ -98,7 +99,7 @@ function sessionById(root: string, id: string, all: boolean): Session {
   const only = states();
   const names = [...new Set([...sessionNames(root), ...(all ? listedSessions().keys() : [])])]
     .filter((n) => n.slice(3) === String(id) && (!only || only.includes(n.slice(0, 2))));
-  const s = names.flatMap((n) => open(sessionPath(n, root)))[0];
+  const s = names.flatMap((n) => sessionDirs(n, root).flatMap(open))[0];
   if (!s) throw new Error(`LegiScan session ${id}: no dataset on disk`);
   return s;
 }
@@ -141,20 +142,20 @@ export function datasetQuery(root: string, op: string, params: Record<string, st
       // The list names the session, so one that is not on this computer comes back. It must then hold the roll call.
       const name = sessionOfRollCall(Number(params.id));
       if (name && (!only || only.includes(name.slice(0, 2))) && (all || sessionNames(root).includes(name))) {
-        const s = open(sessionPath(name, root)).find((x) => existsSync(file(x)));
+        const s = sessionDirs(name, root).flatMap(open).find((x) => exists(file(x)));
         if (!s) throw new Error(`LegiScan roll call ${params.id}: ${name} should hold it (rollcalls.gz) and does not. No LegiScan call made.`);
         return { status: 'OK', ...readJson(file(s)) };
       }
       // A session not in the list yet. Whatever is in the list and away is ruled out by the list.
-      for (const s of searchable(root).sessions) if (existsSync(file(s))) return { status: 'OK', ...readJson(file(s)) };
+      for (const s of searchable(root).sessions) if (exists(file(s))) return { status: 'OK', ...readJson(file(s)) };
       if (all && Number(params.id) >= MADE_UP_ROLL_CALL) throw new Error(`Roll call ${params.id}: a number of our own Open States conversion, in no session we hold. LegiScan does not know it.`);
       throw new Error(`LegiScan roll call ${params.id}: not in the datasets on disk`);
     }
     case 'getSessionPeople': {
       const s = sessionById(root, params.id, all);
       const peopleDir = join(s.dir, 'people');
-      const people = existsSync(peopleDir)
-        ? readdirSync(peopleDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJson(join(peopleDir, f)).person)
+      const people = exists(peopleDir)
+        ? list(peopleDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJson(join(peopleDir, f)).person)
         : [];
       return { status: 'OK', sessionpeople: { session: s.meta, people } };
     }
