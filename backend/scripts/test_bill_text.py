@@ -345,6 +345,23 @@ class T(unittest.TestCase):
         L = [{'type': 'Introduced', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Bill/SB1240.pdf'}, {'type': 'Amended', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Amend/HA0400.pdf'}]
         self.assertEqual(bt.wanted(L, None), L[0])
 
+    def test_an_amendment_or_a_vote_sheet_is_not_taken_for_the_bill(self):
+        """They stand last in the lists, so `get` asked for them in the place of the bill (campaign-finance, 2026-12-29)."""
+        for bill, papers in {
+            'https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/0304H.02P.pdf': ['https://documents.house.mo.gov/billtracking/bills251/amendpdf/0304H02.05H.pdf',
+                'http://www.house.mo.gov/billtracking/bills201/rollcalls/028.003.pdf', 'http://www.senate.mo.gov/22info/BTS_Web/ShowAmendment.aspx?Id=4805'],
+            'https://www.leg.state.nv.us/Session/82nd2023/Bills/AB/AB190.pdf': ['https://www.leg.state.nv.us/Session/82nd2023/Bills/Amendments/A_AB190_384.pdf'],
+            'http://billstatus.ls.state.ms.us/documents/2023/pdf/HB/1300-1399/HB1310SG.pdf': ['http://billstatus.ls.state.ms.us/documents/2023/pdf/sam/HB1310_S_Cmte_Amend_01.pdf', 'http://billstatus.ls.state.ms.us/documents/2023/pdf/ham/HB1310_H_Amend_02.htm'],
+            'https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3390/Introduced': ['https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/29710',
+                'https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3390/House%20Amendments%20to%20Introduced', 'https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB3390/Senate Amendments to A-Engrossed'],
+            'https://le.utah.gov/Session/2025/bills/introduced/HB0300S04.pdf': ['https://le.utah.gov/Session/2025/bills/amended/HB0300S04.Samd.1.pdf', 'https://le.utah.gov/~2024/bills/hbillamd/HB0214.pdf'],
+            'https://docs.legis.wisconsin.gov/document/proposaltext/2021/REG/SB213.pdf': ['https://docs.legis.wisconsin.gov/document/amends/2021/REG/SB213-SA2.pdf'],
+            'https://www.azleg.gov/legtext/55leg/2r/bills/sb1460s.pdf': ['https://www.azleg.gov/legtext/55leg/2r/adopted/s.1460floorshope.pdf'],
+        }.items():
+            for x in papers:
+                L = [{'type': 'Introduced', 'date': '', 'state_link': bill}, {'type': 'Amended', 'date': '', 'state_link': x}]
+                self.assertEqual(bt.wanted(L, None), L[0], x)
+
     def test_one_session_listed_by_two_sources_is_one_bill(self):
         """Wisconsin's and Georgia's two-year sessions are one year long in Open States' lists: 17 bills stopped as "2 sessions" (2026-12-24)."""
         b = {'id': 'WI-AB-689-2023', 'special': None}; x = {'state': 'WI', 'kind': 'AB', 'number': '689', 'special': '', 'title2': '', 'session': 's', 'texts': [{'state_link': 'https://x'}]}
