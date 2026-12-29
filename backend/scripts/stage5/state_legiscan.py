@@ -28,6 +28,7 @@ legiscan-rollcalls.ts matches a vote to every session whose span covers its year
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _args.py sits beside this file
 from _args import opt, positional
 from _onfile import newest_roll_call
+from _barred import bars_claude  # a site whose robots.txt shuts Claude out: never requested
 import _door
 import csv, datetime, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
@@ -212,6 +213,7 @@ def _text_line(bill_file, cited, full_name, pick=None):
     if not tl or tl == cited or not has_intro or not (tl.lower().endswith('.pdf') or ST in ('OR', 'ME')): return None, None, None
     f = f'{B}/pages/{hashlib.sha1(tl.encode()).hexdigest()}.txt'
     if os.path.exists(f): t = open(f).read()
+    elif bars_claude(tl): return tl, None, f'the site of {tl} bars Claude by name: a person opens it and saves it in pages/'
     else:
         time.sleep(1)
         r = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-w', '\n%{http_code}', '-A', 'Mozilla/5.0', tl], capture_output=True)
@@ -299,6 +301,7 @@ def hi_introducer_line(cited, full_name):
     rd = re.sub(r'^https?://www\.capitol\.hawaii\.gov', 'https://data.capitol.hawaii.gov', cited.split('#')[0])
     f = f'{B}/pages/{hashlib.sha1(rd.encode()).hexdigest()}.txt'
     if os.path.exists(f): t = open(f).read()
+    elif bars_claude(rd): return cited, None, f'the site of {rd} bars Claude by name: a person opens it and saves it in pages/'
     else:
         time.sleep(1)
         r = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-w', '\n%{http_code}', '-A', 'Mozilla/5.0', rd], capture_output=True)
@@ -345,6 +348,7 @@ def ma_petitioner_line(cited, full_name):
     if not m: return None, None
     pdf = m.group(1) + '.pdf'; f = f'{B}/pages/{hashlib.sha1(pdf.encode()).hexdigest()}.txt'
     if os.path.exists(f): t = open(f).read()
+    elif bars_claude(pdf): return None, None
     else:
         time.sleep(1)
         body = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-A', 'Mozilla/5.0', pdf], capture_output=True).stdout

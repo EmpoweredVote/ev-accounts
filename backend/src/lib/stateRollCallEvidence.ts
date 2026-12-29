@@ -3590,6 +3590,18 @@ export function meMajorityReport(q: string): 'for' | 'against' | null {
   return /not|ontp|otnp/.test(way) ? 'against' : 'for';
 }
 
+/**
+ * A House roll call whose PDF names the report without saying which one ("acc otp-am by ca "a""), where the bill's own official
+ * history names it: one entry a roll call, with the history's words. The bare wording stays a motion everywhere else.
+ */
+const ME_REPORT_BY_HISTORY: Record<string, { question: RegExp; history: string }> = {
+  '132/738/2208': { question: /^acc otp-am by ca "a"$/i,
+    history: 'LD 2208, 2026-04-07: "On motion of Representative MATHIESON of Kittery, the Majority Ought to Pass as Amended Report was ACCEPTED. ROLL CALL NO. 738 (Yeas 77 - Nays 70)"' },
+};
+export function meMajorityByHistory(legislature: number, rollNum: number, ld: number, q: string): boolean {
+  return ME_REPORT_BY_HISTORY[`${legislature}/${rollNum}/${ld}`]?.question.test(squash(q)) ?? false;
+}
+
 /** Is a Maine question read? A vote on the bill (meQuestionIsOnTheBill), or on its Majority report (meMajorityReport). */
 export function meQuestionIsRead(q: string): boolean {
   return meQuestionIsOnTheBill(q) || meMajorityReport(q) !== null;
@@ -3679,7 +3691,7 @@ function readMaineHouse(body: string, r: MeVoteRef): MeVoteRecord {
   const motions = items.filter((i) => i.y > tallyAt + 2 && /^MOTION: /.test(i.s));
   if (motions.length !== 1) throw new Error('the vote prints no question, or more than one');
   const question = squash(motions[0].s.slice('MOTION: '.length));
-  if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
+  if (!meQuestionIsRead(question) && !meMajorityByHistory(r.legislature!, r.rollNum, r.ld, question)) throw new Error(`the question is not a vote on the bill: ${question}`);
   // the header: the rows above the tally hold only what is read above, the bill's title and the votes required
   const known = new Set([title.it, leg.it, sess.it, no.it, ld.it, dt.it, motions[0]]);
   for (const i of items.filter((x) => x.y > tallyAt + 2 && !known.has(x))) {

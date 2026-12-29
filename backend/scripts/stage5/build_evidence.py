@@ -84,6 +84,7 @@ def text_of(url):
         if is_barred(url): return None  # a page a person saved is read from pages/, never fetched
         if is_iga(url): return iga_text(url, f'{B}/pages')
         if is_congress(url): return congress_text(url, f'{B}/pages')
+        if bars_claude(url): print('NOT READ, the site bars Claude by name:', url, file=sys.stderr); return None  # nor its archive copy
         time.sleep(1)
         r = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-w', '\n%{http_code}', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36', url], capture_output=True)
         body, _, status = r.stdout.rpartition(b'\n')
@@ -156,7 +157,7 @@ norm = lambda s: re.sub(r'\s+', ' ', s.replace('’', "'").replace('‘', "'").r
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _party.py sits beside this file
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
 from _window import menu_like, verifiable_window  # a passage the verifier itself accepts; the website-menu test (window-check.ts)
-from _barred import is_barred  # a site that bars our tools: never requested
+from _barred import bars_claude, is_barred  # a site that bars our tools: never requested
 from _iga import is_iga, iga_text  # iga.in.gov through the official API, never the browser UA
 from _congress import is_congress, congress_text  # congress.gov through api.congress.gov, never the browser UA
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)

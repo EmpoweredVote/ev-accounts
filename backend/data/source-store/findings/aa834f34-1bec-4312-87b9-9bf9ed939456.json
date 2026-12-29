@@ -308,6 +308,72 @@
         "fetched_at": "2026-12-28T16:02:10.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dff7b4b5dbc66128e462b277763c7e13d8681502a3920db79a47eb2d578e4eda",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0887&item=1&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1274-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of LD 1274 (2017): An Act To Promote Universal Health Care, Including Dental, Vision And Hearing Care",
+      "subjects": [
+        "create one public health program that pays for care for Maine residents, including dental, vision and hearing care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1cb71654c1992ee56d97c948dbc44b951ce9c3c809477e7cc84762d81145e0f2",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0251&item=1&snum=129",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-815-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of LD 815 (2019): An Act To Regulate The Issuance Of Short-Term, Limited-Duration Health Insurance Policies In The State",
+      "subjects": [
+        "limit short-term health plans to three months and require insurers to say in writing what these plans do not cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e58eccc91c2969dda8b80c76d2a2c1a3975ad5378047622335c7148d8796d07d",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0586&item=1&snum=129",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1755-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of LD 1755 (2019): An Act To Move Maine Toward Affordable Health Care For Everyone",
+      "subjects": [
+        "seek federal permission to let people with incomes too high for MaineCare, the state Medicaid program, buy coverage through it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

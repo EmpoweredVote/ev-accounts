@@ -1011,6 +1011,11 @@ describe('the legislature\'s own vote list — Maine', () => {
     expect(() => meHouseRows(swap(LIST, '<strong>4</strong> roll call', '<strong>5</strong> roll call'), '132')).toThrow(/the list prints 5 roll calls and 4 read/);
     expect(() => meHouseRows(LIST, '131')).toThrow(/not the House's roll-call list of the 131st/);
     expect(() => meHousePdfs(swap(PDFS, '<strong>4</strong> PDF', '<strong>3</strong> PDF'), '132')).toThrow(/the PDF list prints 3 files, links 4 and 4 read/);
+    // 2026-12-29: the House filed the 133rd's first roll call in the 132nd's folder. A file that names another Legislature is
+    // not a vote of this one: it is left out, and the list is still read. An odd name of THIS Legislature still refuses it.
+    const next = meHousePdfs(swap(PDFS, '034.574.132S1.pdf', '009.999.133R1.pdf'), '132');
+    expect(next.get(999)).toBeUndefined();
+    expect(next.size).toBe(meHousePdfs(PDFS, '132').size - 1);
     expect(() => meHousePdfs(swap(PDFS, '034.574.132S1.pdf', '034.574.132X1.pdf'), '132')).toThrow(/the PDF list prints 4 files, links 4 and 3 read/);
     // two PDFs for one roll call: neither is read, and the vote is reported
     const twice = swap(PDFS, '033.541.132S1.pdf', '033.574.132S1.pdf');

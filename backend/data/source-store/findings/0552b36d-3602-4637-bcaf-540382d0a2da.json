@@ -224,6 +224,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ed2dd78e03cbb726224f6f021b5b5a3793a13f4e47ff004c7ecc82d88f7087f2",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB26-178",
+      "date": "2026-05-12",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-178-2026",
+      "act": "yea",
+      "motion": "Third Reading - BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, Third Reading - BILL, 2026-05-12: yea (tally 43–22).",
+      "subjects": [
+        "let a state program issue bonds to help lower premiums, with the goal of giving buyers the same premium help as in 2026"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

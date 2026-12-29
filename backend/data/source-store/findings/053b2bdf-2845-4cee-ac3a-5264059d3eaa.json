@@ -222,6 +222,28 @@
           "sha256": "77d850d0c2ef49791aba3565f00d87b51f7eb027b4d7389cedb1d34944a92a76"
         }
       }
+    },
+    {
+      "id": "dff7b4b5dbc66128e462b277763c7e13d8681502a3920db79a47eb2d578e4eda",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0887&item=1&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1274-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of LD 1274 (2017): An Act To Promote Universal Health Care, Including Dental, Vision And Hearing Care",
+      "subjects": [
+        "create one public health program that pays for care for Maine residents, including dental, vision and hearing care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
