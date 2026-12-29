@@ -1,6 +1,27 @@
 {
   "politician_id": "85455ae1-4b99-438a-a186-c6f686cfff51",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3feaf8f00007d96531adcced6dc5a89d2b21c72c60cfa3a42182875861d583ed",
+      "kind": "own-words",
+      "url": "https://www.adn.com/alaska-news/anchorage/2023/06/21/anchorage-assembly-rejects-3-bronson-nominees-to-library-advisory-board/",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "passage": "“I understand that behavior is not on these appointees before us, but I am concerned that pattern that is continuing and may continue with the expansion of this board,” she said.",
+      "note": "Anna Brawley, Anchorage Daily News, on three people named to the Library Advisory Board of the city's public library. About the board's meeting, not books. Source type: news.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

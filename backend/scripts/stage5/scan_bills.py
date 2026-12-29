@@ -130,6 +130,25 @@ TOPICS["same-sex-marriage"] = (re.compile(r"\b(marriages?|marital|marry|married|
     re.compile(r"(property tax|homestead|disabled veteran|surviving spouse|military spouse|spouses? of (military|service|first responders?|veterans?))|(child|underage|minimum age)[^.;]{0,40}marriage|marriage (and family )?(therap\w+|counsel\w+)|"
                  r"(abuse|assault|violence|battery|stalking)[^.;]{0,60}spous\w+|spous\w+[^.;]{0,60}(abuse|assault|violence|battery)|alimony|spousal (support|maintenance)|horse|livestock", re.I),
     r"same.?(sex|gender)|opposite.?sex|civil union|domestic partner|obergefell|gender.?neutral|solemni|definition of marriage|sexual orientation|marriage equality|equal treatment|lawfully married|freedom of marriage")
+# campaign-finance (2026-12-29): who may give to campaigns, how much, and what outside groups may spend. Titles are often only "elections; campaign
+# finance" or name an act by number, so reporting, public money and use-of-funds words are kept too: the title sort cuts those, not this list.
+# Lobbyist, contractor and utility bans often say "political contribution" only. Checked against the bills read for the forecast; counts are in the pull request.
+TOPICS["campaign-finance"] = (re.compile(r"\b(campaign.{0,3} (financ\w*|contribut\w*|fund\w*|donat\w*|spending|expenditures?|disclosure|reports?|money|cash|account\w*|committees?|treasurers?|practices|reform|act)|"
+                 r"(political|electoral|election|corporate|candidate|partisan) (contribut\w*|donat\w*|spending|expenditures?|action committees?|committees?|campaign\w*|fundrais\w*|giving|money|activit\w*)|"
+                 r"(contribut\w*|donat\w*|expenditures?|money|gifts?|payments?)[^.;]{0,80}(candidates?|campaigns?|political (part(y|ies)|committees?|purposes?)|PACs?|elections?|ballot (measures?|questions?|issues?)|electioneering|elected officials?|officeholders?)|"
+                 r"(candidates?|campaigns?|political (part(y|ies)|committees?)|elections?|ballot (measures?|questions?))[^.;]{0,60}(contribut\w*|donat\w*|expenditures?|fund.?rais\w*|financ\w*|money)|"
+                 r"contributions?[^.;]{0,20}prohibit\w*|interest groups?[^.;]{0,60}(elections?|government\w*)|contribution (limit\w*|cap\w*|restriction\w*|prohibition\w*)|(limit\w*|cap\w*|prohibit\w*|ban\w*|restrict\w*)[^.;]{0,40}contributions?|"
+                 r"independent (expenditures?|spending|committees?)|(coordinated|electioneering) (expenditures?|communications?|spending)|(super |leadership )?PACs?|small donor\w*|clean elections?|fair elections?|"
+                 r"citizens united|money in politics|dark money|(big|special interest|outside|soft) money|democracy for all|corporate personhood|"
+                 r"(constitutional rights|rights protected|rights)[^.;]{0,80}(natural persons|human beings|individual human)|(artificial entit\w+|corporations?)[^.;]{0,60}(not (people|persons)|constitutional rights|personhood)|money[^.;]{0,30}(is not|not) (free )?speech|"
+                 r"federal election (campaign|commission)|fair political practices|political reform act|(raising and spending|raise and spend)[^.;]{0,30}(money|influence|elections?)|"
+                 r"foreign (contribut\w*|donat\w*|spending|funding)|(spend\w*|influenc\w*|interfer\w*|expend\w*|limits?)[^.;]{0,60}(elections?|ballot (issues?|measures?|questions?)|political (campaigns?|purposes?))|"
+                 r"political purposes|inaugura(l|tion)\w*[^.;]{0,60}(fund|committee|donat\w*|contribut\w*|integrity)|(limits?|regulat\w*)[^.;]{0,30}(spending|expenditures? of funds)|(prohibit\w*|limit\w*)[^.;]{0,20}donations?|"
+                 r"article v\b[^.]{0,250}(elections?|corporat\w*|money|contribut\w*)|limited national convention|disclose act|shield act|for the people act|freedom to vote act|super ?pacs?|shareholders? (united|protection) act|"
+                 r"foreign[- ](influenced|national\w*|money|principal\w*|government\w*|owned|corporation\w*)[^.;]{0,80}(elections?|contribut\w*|political|ballot|campaign\w*)|pay.to.play)\b", re.I),
+    re.compile(r"(advertising|public awareness|awareness|education|outreach|information(al)?|marketing|vaccin\w+|safety|capital|enforcement|eradication) campaign|charitable contribut|"
+                 r"retirement contribut|(pension|employer|employee|matching|health savings|college savings) contribut|combined (federal|charitable) campaign|contribut\w* (to|toward) (climate|global|pollution)", re.I),
+    r"campaign (financ|contribut|fund|expend|spend|committee|report|disclos)|political (contribut|committee|action|part|purpose)|candidate|independent expenditure|citizens united|electioneering|election")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)

@@ -24,6 +24,31 @@
           "sha256": "331c86f4dc23e5728fadc511ae8c0916084011c9216a5bedd5f7c283ad16fbd9"
         }
       }
+    },
+    {
+      "id": "19d9aa2d7d5b9cdfbbf6747cb62865949148cb6a181a235a1e77a0779885ca11",
+      "kind": "record",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481975",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Austin City Council item 70: resolution declaring the city a \"Book Safe Harbor\" (11 to 0, on the consent agenda)",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "Austin City Council, official minutes. All 11 members of the council voted for it, together with other items on the consent agenda; this member is not named as a sponsor. The item: \"Approve a resolution declaring the City of Austin as a Book Safe Harbor, signifying the City's commitment to safeguarding equitable access to library materials\". It is about the city's public library.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page saved in the shared store",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

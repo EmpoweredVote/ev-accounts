@@ -2100,6 +2100,32 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "f3baf489361a1a596b15eb1fc4e5364d0b89a1c2efc00b7de1eb03abe24b2e9c",
+      "kind": "record",
+      "url": "https://file.lacounty.gov/SDSInter/bos/sop/1144918_062723.pdf",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Los Angeles County Board of Supervisors item 2: plan for digital library cards for teens and other residents of California (4 to 0)",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "Los Angeles County, official statement of proceedings, item 2, \"Stand with the Banned: Digital Library Cards for California Teens\", a motion by two other supervisors. It asks the County Librarian for a plan to make \"digital library cards available to all residents and teens in California\", with money for an \"eBook collection, including commonly banned books\". The vote was 4 to 0, and this supervisor is named under \"Ayes\". About the county's public library.",
+      "subjects": [
+        "public libraries",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page saved in the shared store",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
