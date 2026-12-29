@@ -19,7 +19,11 @@ Two possible topics passed their wording exams and were then recommended for dro
 - Count people per rung, not bills, and write the marks and the stop rule first. Suggested marks: 40% of the people
   tried get a rung, and no rung holds over 60% of them. Report also how many rest on one bill, and which rungs are empty.
 - To place many people from bills, have two clean readers record **what each bill does, without showing them the rungs**
-  (about 900 tokens a bill for the pair). A reworded ladder can then be counted again with no new reading.
+  (about 900 tokens a bill for the pair). A reworded ladder can then be counted again with no new reading. That count is a
+  **forecast**: before the owner hears it as a result, two clean readers sort the bills near the changed rung with the new
+  words in view, and the same readers sort the biggest ones with the old words too. On `same-sex-marriage` (2026-12-29)
+  the forecast was 1,221 people placed and the reading gave 982: the verb of the new rung shut out a federal law that
+  only recognizes marriages, which no recorded fact had shown.
 - Take bill numbers from a file and check each title against the official record. Five numbers typed from memory were
   other bills, and a wrong finding reached the owner.
 
