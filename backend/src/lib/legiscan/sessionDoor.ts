@@ -37,6 +37,10 @@ export const sessionsOnHand = (state: string, folder?: string): string[] => ask(
 /** The same, but [] when the folder is there and names no session of the state: the caller then says so itself. */
 export const sessionFolders = (state: string, folder: string): string[] => ask(['all', state.toUpperCase(), '--or-none'], folder);
 
+/** Where each session is, without putting any back: [name, 'folder', path] or [name, 'packed', file, sha256, cut, marker]. For packedSession.ts. */
+export const sessionPlaces = (what: string, folder: string): string[][] =>
+  ask(['where', what, ...(NAME.test(what) ? [] : ['--or-none'])], folder).map((l) => l.split('\t'));
+
 let homes: Map<string, string> | null = null;
 /** Every session we hold: name -> where it belongs, relative to the .planning folder (sessions.tsv). */
 export function listedSessions(): Map<string, string> {
