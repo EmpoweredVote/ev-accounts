@@ -282,6 +282,8 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
     name); the folders of saved bill texts that the source store points at (`saved_copy`: `git grep <topic folder> -- backend/data`),
     because `bill_readers.py` and `bill_table.py` open them; every folder of coded results; and what a link in a kept folder points at.
 - `free` prints what is left out. Read that list and the plan before `--go`.
+- 🔴 Pages without an address stay here. Run `npm run page -- check --topic <key>` before and after `free --go`: the number that "have no saved page" must be
+  the same. It prints only the first ten, so do not guess the folder (homelessness: 33 of 138 lay in other folders, went, and were put back).
 - When other topics read the folder in many places, name what MAY go (`only(...)` in the tool; `s3-prep-abortion` is the example): originals of pages
   and raw downloads go, everything else stays. Page texts always stay: `named_elsewhere.py` reads only the copies on this Mac. Look for hard links
   first (`e58/gran` and `e58/tool/pages` were one file under two names): the space comes back only when every name is gone.
