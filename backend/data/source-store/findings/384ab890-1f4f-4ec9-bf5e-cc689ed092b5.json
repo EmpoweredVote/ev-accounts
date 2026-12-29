@@ -27,6 +27,65 @@
           "sha256": "c5efd5426550e0d1f35bb95850ca30c3ad0cc82da7cda13b87dc9377f0c578f7"
         }
       }
+    },
+    {
+      "id": "129ae08599b2ba7657cd7201fa4ad46fb346cc1cc342a22eb95631ae6fb786fe",
+      "kind": "record",
+      "url": "https://baldwinpark.granicus.com/DocumentViewer.php?file=baldwinpark_261d981a4cb95410dc951f784dc914aa.pdf&view=1",
+      "date": "2022-12-21",
+      "date_precision": "day",
+      "passage": "Accept Completed Improvements and Authorize Close-Out of Project Expenditures for the Serenity Homes Family Bridge Housing Site Project",
+      "act": "yea",
+      "motion": "Baldwin Park item 5: pay the last costs of the Serenity Homes site, temporary housing for homeless families",
+      "local_record": true,
+      "note": "Baldwin Park City Council, 2022-12-21: yea, and seconded the motion (5-0), with a request for more reports. The minutes print a tally, not names; the roll call shows this person present. It pays the final costs of one finished site of tiny homes for families.",
+      "subjects": [
+        "homelessness",
+        "tiny homes",
+        "one site"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.099Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e5a8db33555091adddb369d1bc19eb72f26e85bbea648bfc17dc728cd92d95a4",
+          "sha256": "e5a8db33555091adddb369d1bc19eb72f26e85bbea648bfc17dc728cd92d95a4"
+        }
+      }
+    },
+    {
+      "id": "f49afdc418c2985647ccd4e117c4d87da0b7da9ccc22ba884cb64e3318a57dc0",
+      "kind": "record",
+      "url": "https://baldwinpark.granicus.com/DocumentViewer.php?file=baldwinpark_a9a90e75cec9d83914b25246e0400228.pdf&view=1",
+      "date": "2024-07-17",
+      "date_precision": "day",
+      "passage": "Directed Staff to continue to lead our interaction with unhoused individuals with an offer for supportive services, including transitional housing.",
+      "act": "other",
+      "motion": "Baldwin Park item 10: tell staff to prepare camping enforcement and to keep offering services, including transitional housing",
+      "local_record": true,
+      "note": "Baldwin Park City Council, 2024-07-17: a direction of the whole council after the Supreme Court ruling on camping bans. The minutes print no vote and no mover; the roll call shows this person present. The council also told staff to bring back policy changes on enforcement and cleanups of encampments.",
+      "subjects": [
+        "homelessness",
+        "supportive services",
+        "transitional housing",
+        "camping"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.099Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/1854d46ba83bc69b5a401ae01d81e039a1ff4f97e4b60d8cce39d6fd6256f9b6",
+          "sha256": "1854d46ba83bc69b5a401ae01d81e039a1ff4f97e4b60d8cce39d6fd6256f9b6"
+        }
+      }
     }
   ],
   "searches": [
@@ -128,6 +187,23 @@
       "found": 0,
       "at": "2026-12-28T12:19:46.219Z",
       "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "opened by a person on 2026-12-29 because the site refuses our tools, and read whole: Baldwin Park council minutes of 2022-12-21 and 2024-07-17 and the staff report on camping enforcement of 2024-07-17",
+        "gap: the other minutes of the council were not read"
+      ],
+      "found": 2,
+      "at": "2026-12-29T18:16:56.099Z",
+      "by": "late-additions-step20"
     }
   ]
 }
