@@ -155,6 +155,11 @@ class T(unittest.TestCase):
             self.assertEqual(bt.live_url(old + '/~2018/bills/sbillenr/SB0191.pdf'), 'https://le.utah.gov/~2018/bills/sbillenr/SB0191.pdf')
         self.assertEqual(bt.live_url('http://example.org/le.utah.gov/x'), 'http://example.org/le.utah.gov/x')
 
+    def test_louisiana_answers_only_over_https(self):
+        """legis.la.gov stopped answering http, so every Louisiana text listed under http:// read as "no answer" (2026-12-29)."""
+        for old in ('http://www.legis.la.gov', 'http://legis.la.gov', 'https://www.legis.la.gov'):
+            self.assertEqual(bt.live_url(old + '/legis/ViewDocument.aspx?d=1286073'), 'https://www.legis.la.gov/legis/ViewDocument.aspx?d=1286073')
+
     def test_texas_and_pennsylvania_moved(self):
         """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
         self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')

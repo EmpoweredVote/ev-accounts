@@ -1,0 +1,61 @@
+{
+  "id": "LA-HB-595-2026",
+  "scope": "state:la",
+  "title": "HB 595 (2026): state control over natural resource permits",
+  "urls": [
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478008",
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1469521",
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1477711"
+  ],
+  "version": "enrolled",
+  "operative_text": "{+ENROLLED+}\n2026 Regular Session\nHOUSE BILL NO. 595\nBY REPRESENTATIVE JACOB LANDRY\n1 AN ACT\n2 To enact R.S. 30:4.4, relative to development of the state's natural resources; to prohibit\n3 local governing authorities from taking actions that impede the state's ability to\n4 develop natural resources, including local road permitting; and to provide for related\n5 matters.\n6 Be it enacted by the Legislature of Louisiana:\n7 Section 1. R.S. 30:4.4 is hereby enacted to read as follows:\n8 {+§4.4. Exclusive jurisdiction+}\n9 {+It is the intent of the legislature that this Subtitle vests the department with+}\n10 {+exclusive jurisdiction over the natural resources of the state, including but not limited+}\n11 {+to regulations, permitting, and related fee schedules. No other political subdivision,+}\n12 {+local governing authority, or municipal or parochial permitting body may use+}\n13 {+inaction on local permitting decisions to unreasonably interfere with activities+}\n14 {+permitted by the department. Any application for a local road permit related to a+}\n15 {+department-permitted activity which has not been approved or denied, with written+}\n16 {+reasons for denial provided to the applicant, within thirty days of submission shall+}\n17 {+be deemed approved.+}\nSPEAKER OF THE HOUSE OF REPRESENTATIVES\nPRESIDENT OF THE SENATE\nGOVERNOR OF THE STATE OF LOUISIANA\nAPPROVED:\nPage 1 of 1\nCODING: Words in [-struck through-] type are deletions from existing law; words {+underscored+}\nare additions.",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2026-05-06",
+      "body": "LA House",
+      "motion": "Final Passage (#905)",
+      "kind": "roll-call",
+      "yes": 93,
+      "no": 1,
+      "note": "Read from the official roll call, https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1469521. Only the two members we needed are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Gabe Firment",
+          "politician_id": "7e7a807f-4c4a-40d6-bcdf-90ecf35dc6ff",
+          "vote": "yea"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "body": "LA Senate",
+      "motion": "Final Passage (#1442)",
+      "kind": "roll-call",
+      "yes": 36,
+      "no": 0,
+      "note": "Read from the official roll call, https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1477711. Only the two members we needed are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Blake Miguez",
+          "politician_id": "1c9edb0f-f3b9-480b-b04b-fd20908fcaae",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "the state's own site, through the shared bill text store; votes read from the state's own roll-call pages (late additions step 10)",
+    "fetched_at": "2026-12-29T14:30:00.000Z",
+    "method": "curl"
+  }
+}
