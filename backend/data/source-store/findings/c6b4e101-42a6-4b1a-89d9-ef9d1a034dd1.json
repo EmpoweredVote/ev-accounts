@@ -472,7 +472,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T02:42:52.870Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6df4a38ef7b630eeef792f05d8b10ae61e96e732ef01ebdc581cf0b14e2bd283",
+          "sha256": "6df4a38ef7b630eeef792f05d8b10ae61e96e732ef01ebdc581cf0b14e2bd283"
+        }
       }
     },
     {
@@ -596,6 +600,31 @@
         "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "d0fba6abde378afda2efb2c789d5d315b024d72cd4ccafd007a58dbe025db038",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#house-2026-04-15",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "nay",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed, 2026-04-15: nay (tally 74–20).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],

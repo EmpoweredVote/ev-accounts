@@ -432,7 +432,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T22:05:03.391Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab789f1262b71b658bfa37e6139d672906ac337842579954e6f37239157d7c75",
+          "sha256": "ab789f1262b71b658bfa37e6139d672906ac337842579954e6f37239157d7c75"
+        }
       }
     },
     {
@@ -452,7 +456,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T22:05:03.391Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab789f1262b71b658bfa37e6139d672906ac337842579954e6f37239157d7c75",
+          "sha256": "ab789f1262b71b658bfa37e6139d672906ac337842579954e6f37239157d7c75"
+        }
       }
     },
     {
@@ -525,6 +533,31 @@
           "path": "saved-pages/1f9888090ec4d356dc5e635a4fcaaac0624ca3c9eedb27c88785a61b644131b1",
           "sha256": "1f9888090ec4d356dc5e635a4fcaaac0624ca3c9eedb27c88785a61b644131b1"
         }
+      }
+    },
+    {
+      "id": "523be863e3cb5bb8a4f4455b31eb95afd21e899f65b8688fbc078cb6a0698c7f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "nay",
+      "motion": "Final Passage, 1st Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Final Passage, 1st Reprint (Final Passage), 2021-05-24: nay (tally 12–9).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],

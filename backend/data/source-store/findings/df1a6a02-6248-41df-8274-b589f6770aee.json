@@ -125,6 +125,81 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9568ab64bd81dcbd219cfb88482f09c9ab29674d8361e76f3f7b743966327d85",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "nay",
+      "motion": "Senate Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Senate Final Passage, 2017-06-02: nay (tally 12–9).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "a6255d9df320e8c37c183695b97c96e131de33d293b96de647a5f2fb3a71ec65",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-05-17",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "nay",
+      "motion": "Senate Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Senate Final Passage, 2017-05-17: nay (tally 12–9).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "523be863e3cb5bb8a4f4455b31eb95afd21e899f65b8688fbc078cb6a0698c7f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "nay",
+      "motion": "Final Passage, 1st Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Final Passage, 1st Reprint (Final Passage), 2021-05-24: nay (tally 12–9).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

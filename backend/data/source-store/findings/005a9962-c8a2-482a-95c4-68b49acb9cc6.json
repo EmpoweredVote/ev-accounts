@@ -2754,6 +2754,56 @@
           "sha256": "97a8ca152103df84c7cb06832270a6814e7b1bb46a5d106a05a6fc7ac4a380a7"
         }
       }
+    },
+    {
+      "id": "60f1d8a2156005cca53e118d298d6c33f76ccbc87ae94df7ea47362bc05199a9",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#house-2023-03-23",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "nay",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  3/23/2023  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  3/23/2023  Passed (1), 2023-03-23: nay (tally 76–17).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "d0fba6abde378afda2efb2c789d5d315b024d72cd4ccafd007a58dbe025db038",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#house-2026-04-15",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "nay",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed, 2026-04-15: nay (tally 74–20).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

@@ -769,6 +769,31 @@
           "sha256": "ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d"
         }
       }
+    },
+    {
+      "id": "33eb7b081f7583ded57f9a4f952334a83a32760c798e5489a353945544cfe8a8",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "nay",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: nay (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
