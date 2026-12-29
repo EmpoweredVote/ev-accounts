@@ -318,10 +318,10 @@ a fetch script of your own: 10,078 files of earlier steps have no address, so no
 🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
 "interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those
 misses the old wording found 0 known pages, four short ones found 9. In the test the new search found words that count for 33 of 40 known people (mark 32).
-The four, one person each: `<name> <place> <office> official website issues <topic>`; `What has <office> <name> of <place> said about
+The four, one person each: `<name> <place> campaign website issues` (never with the topic's words: on campaign-finance they brought money filings and no own site for 48 of 72 people, 2026-12-29); `What has <office> <name> of <place> said about
 <topic>?`; `<name> <place> <topic> op-ed interview letter` (these three in `extended` mode); `<name> <place> <topic>` (`standard`). The
 searcher only runs them. A script takes every result from the saved session, crawls the person's own site, opens the pages and looks
-for every person of the run on every page. Run 3 searchers at a time: more gave "too_many_requests", which looks like "nothing found".
+for every person of the run on every page. It keeps questionnaire answers that have no quotation marks. Run 3 searchers at a time: more gave "too_many_requests", which looks like "nothing found".
 Finding words is not placing people: of 7 found people who already had a rung, 3 got words that give it again. And it finds little
 where nothing was found before: 3 of 40 border-state officials, 0 of 40 in other states, 1 of 40 local. Test 40 before you search a whole group.
 New federal people are the exception: 28 of 47 had evidence that counts (step 37, 2026-12-27; mostly winners of the November election, on their own sites). Four more lessons of step 37:
