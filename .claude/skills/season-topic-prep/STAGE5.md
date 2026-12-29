@@ -1279,7 +1279,9 @@ people on education-library-books, 2026-12-27). Replace those rows with the exac
 with its address when no other passage of that page passes (290 people in eight topics, 2026-12-28). Do not loosen the rule: it keeps out another person's words.
 The approval prints the same `WORDS NOT STORED` line with the page and the reason. Read that line after each write and store the words then. If the address was
 left out too, add it at the END of the sources, because the text counts them as [1], [2]. A survey statement goes in only together with the person's answer:
-alone it reads as the opposite. No text comes from a copy marked not usable; an approved finding whose passage we linked to its copy may be used.
+alone it reads as the opposite. An answered questionnaire on a copy we already
+hold counts even when the copy is marked not usable, as the voter guide ruling says (RULINGS.md); nothing else from such a copy does. If the words are on no page
+we hold, look for them on an open page, or quote the person's stored words instead. A written summary (it has a `summary_sha256`) changes only through section 7b.
 The same happens to everyone placed on a **paper they signed**: the run stores the list of names (299 people on 2020-election, 2026-12-28). Add the
 paper's words once per paper by script and keep the row with the names. Cut from the right place on the page: the first hit was another
 state's certificate in a file of five, and another candidate's answer to the same question in a questionnaire. A bill's page often
