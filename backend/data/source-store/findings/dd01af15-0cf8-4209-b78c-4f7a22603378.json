@@ -24,6 +24,71 @@
           "sha256": "979e17d9e5bb10be913f70b6efafb0a38f1ec09d4bbe2696da53d4ff9e824923"
         }
       }
+    },
+    {
+      "id": "b42bcdf5b983e4d8129d5bf66781980343a3ef69b29f9c2b5a711fb9f9ddced4",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/64835/race/26045/election/1395",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexual grooming including drag shows, explicit materials in schools and libraries, and other public venues. Strongly Agree",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "270306585b46999c259cc95c5212d7d3f33b4537cbcf48cf8ff0eade3cf047f9",
+      "kind": "own-words",
+      "url": "https://www.newsfromthestates.com/node/233346",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "“Porn doesn’t disappear if you read the whole book,” Jones said.",
+      "note": "Quoted in a Nebraska Examiner report on the state board meeting of March 8, 2024. The report says the proposed rule would define and ban sexually explicit books and materials from school libraries. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8c35b48bdb16961438431892327c21ac443c2bfe30c54d61f5933614be8fbde3",
+      "kind": "record",
+      "url": "https://www.education.ne.gov/wp-content/uploads/2024/03/Draft-Minutes-March-7-8-2024.pdf",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "NE-SBE-RULE10-2024",
+      "act": "yea",
+      "motion": "State Board of Education: direct the Commissioner to propose revisions to Rule 10 on the content of library, media, and technology resources",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebraska State Board of Education, 2024-03-08: yea (tally 3–5, motion lost). The motion does not say what the revisions would be.",
+      "subjects": [
+        "rules on school library resources"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "minutes on the state education department's own site (education-library-books step 26)",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

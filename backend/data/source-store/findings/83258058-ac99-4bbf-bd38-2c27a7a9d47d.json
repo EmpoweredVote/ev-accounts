@@ -1,6 +1,27 @@
 {
   "politician_id": "83258058-ac99-4bbf-bd38-2c27a7a9d47d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "86c52b4c4602b369986d6722117177af42662ec64b76592ee74b8f0353cd03c5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/87361/race/22976/election/1272",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexually explicit materials in publicly funded libraries, including school libraries. Agree Because of the internet and wide use of cell phones, sexually explicit materials are at the finger tips of everyone. I do have a problem with making these materials available in schools. Not sure that any questions relating to sexual materials are on any state required tests.",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "a40a32cd-6d1f-43d4-aac3-f5b730b7ebb0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bbffe5e12da589cb3d403c9bd13df5ca0c14b4c1cc86e1abe150fec06b36f5cf",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/3733/race/15112/election/1214",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexual grooming including drag shows, explicit materials in schools and libraries, and other public venues. Strongly Agree I will always fight to protect our children from inappropriate content. I stand firm to continue to ensure a quality, education for all Texas students.",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "border-security",
