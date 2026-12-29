@@ -632,10 +632,22 @@ def maine_items(texts):
     return [dict(t, type=f'Item {i}, not as filed') if i > 1 and t.get('type') == 'Introduced' else t for i, t in L]
 
 
+CO_NAME = re.compile(r'(?i)leg\.colorado\.gov/.*/\d{4}[a-z]_(?:[a-z]+)?\d+(\w*)\.pdf$')
+CO_STEP = {'_01': ('Introduced', 0), '_eng': ('Engrossed', 2), '_en2': ('Engrossed', 2), '_ren': ('Reengrossed', 3), '_rev': ('Revised', 4), '_rer': ('Rerevised', 5), '_enr': ('Enrolled', 6), '_signed': ('Enrolled, signed act', 7)}
+
+
+def colorado_names(texts):
+    """Colorado's file names say which version it is; Open States calls most of them Introduced, the signed act first. In the order they were made; a committee's paper is never "Introduced"."""
+    n = [CO_NAME.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = [(CO_STEP.get(m[1].lower()) or ('Committee version, not as filed' if t.get('type') == 'Introduced' else t.get('type'), 1), t) for m, t in zip(n, texts)]
+    return [dict(t, type=name) for (name, _), t in sorted(L, key=lambda x: x[0][1])]
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = maine_items(by_print(texts))
+    texts = colorado_names(maine_items(by_print(texts)))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':
