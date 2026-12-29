@@ -1,6 +1,32 @@
 {
   "politician_id": "68e65a7c-8b61-4c6b-8016-2732daf2ff15",
-  "findings": [],
+  "findings": [
+    {
+      "id": "829cab7219a7ad735964788fe3a886a4b740b12f201fa47cc9949079ddfde6ce",
+      "kind": "record",
+      "url": "https://dane.legistar.com/View.ashx?M=F&ID=13359044&GUID=20685F56-1DBD-49F4-BBCE-1CAEF500F5EA",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "seconded the motion to adopt Dane County resolution 2024 RES-148 for Banned Books Week (adopted by voice vote)",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Dane County Board. The county's record of the item: \"A motion was made by FRIES, seconded by BROWER, that the Special Resolution be adopted. The motion carried by a voice vote.\" The resolution says that \"the act of banning books poses a significant threat to intellectual freedom\" and \"encourages community members to explore challenged banned books\". It sets no rule for school libraries.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
