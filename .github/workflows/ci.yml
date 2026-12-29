@@ -767,7 +767,9 @@ jobs:
       # Skips itself (exit 0) when DATABASE_URL is absent — forks get no secrets, and a green skip is
       # better than a red build nobody can fix.
       - name: Check every seeded officeholder is reachable by address
-        run: npm run check:reachability
+        # A push tests polygon validity only when a boundary changed in the last 72 h; the daily run tests every
+        # polygon. That test read ~0.7 GB on every push (2026-12-29). Rule: backend/scripts/lib/shape-check-mode.mjs.
+        run: npm run check:reachability -- --shapes ${{ github.event_name == 'push' && 'auto' || 'full' }}
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
