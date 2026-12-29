@@ -1,0 +1,450 @@
+{
+ "checked": "2026-12-28",
+ "sources": {
+  "registers": "state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)",
+  "harrison_minutes": "Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison)",
+  "hinds_minutes": "Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes)",
+  "hinds_results": "Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+ },
+ "turnover": [],
+ "open": [
+  "Herman F. Cox",
+  "Toni Jo Diaz",
+  "Albert J. Fountain",
+  "Dianne Ladner",
+  "John Brown",
+  "Beverly Wade-Green"
+ ],
+ "people": [
+  {
+   "name": "Rebecca Powers",
+   "office": "Supervisor, District 2, Harrison County, MS",
+   "politician_id": "699afdf5-18f8-4ad7-92d6-04b466fcd8fa",
+   "was": "2024-01-02",
+   "current_term_start": "2024-01-02",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "supervisor since 2020: Kibler-Middleton held District 2 in the 2019 directory, Powers from the 2020 one; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Marlin R. Ladner",
+   "office": "Supervisor, District 3, Harrison County, MS",
+   "politician_id": "e304bc6f-805e-405c-8af8-f98df3bd79ee",
+   "was": "2024-01-02",
+   "current_term_start": "2024-01-02",
+   "first_start": "2000-01-01",
+   "precision": "year",
+   "evidence": "\"Supervisor Since: 2000\" on the county board page of 2002 (web.archive.org, co.harrison.ms.us); in every later register"
+  },
+  {
+   "name": "Kent Jones",
+   "office": "Supervisor, District 4, Harrison County, MS",
+   "politician_id": "01cc7a9d-f427-49c2-ba90-928163a4eaad",
+   "was": "2024-01-02",
+   "current_term_start": "2024-01-02",
+   "first_start": "2016-01-04",
+   "precision": "day",
+   "evidence": "sworn in 2016-01-04 (wxxv25.com/?p=17951); state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "James Morgan",
+   "office": "Constable, District 1, Harrison County, MS",
+   "politician_id": "6c2abc2b-b199-40c5-8838-b634038f4411",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "constable since 2016: W. S. Swetman Jr. in the 2012-16 register, Morgan from the 2016-20 one; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Angel Kibler-Middleton",
+   "office": "Constable, District 2, Harrison County, MS",
+   "politician_id": "09598c46-65cc-4c62-b9c9-55ed2347f762",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "constable since 2020: not in the 2019 directory (then a supervisor), constable from the 2020 one; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Alan Weatherford",
+   "office": "Constable, District 3, Harrison County, MS",
+   "politician_id": "51ccda31-48bb-4dd4-881a-943aa755bd13",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "constable since 2016: William Phelps retired in 2015 and his wife served out the year (wxxv25.com/?p=9401); state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Sammie Taylor",
+   "office": "Constable, District 4, Harrison County, MS",
+   "politician_id": "0392e603-add1-4d4b-9c3d-8913f7838376",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2009-08-01",
+   "precision": "month",
+   "evidence": "appointed interim constable, District 4, 2009-08-24 after Joshua Spann resigned, later elected; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison), 2009-08-24"
+  },
+  {
+   "name": "Jeff Migues",
+   "office": "Constable, District 5, Harrison County, MS",
+   "politician_id": "ebd6652c-0726-4a4c-bfd7-3aac2434c636",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2005-04-04",
+   "precision": "day",
+   "evidence": "sworn in as interim constable, District 5, 2005-04-04, later elected; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison), 2005-04-04"
+  },
+  {
+   "name": "Brian Switzer",
+   "office": "Coroner, Harrison County, MS",
+   "politician_id": "954f2b25-9fe6-4786-a452-0341db7795b7",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "coroner since 2020: Gary Hargrove retired; Switzer from the 2020 directory; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Herman F. Cox",
+   "office": "County Prosecuting Attorney, Harrison County, MS",
+   "politician_id": "979f1205-ab07-439e-a24c-c8972a860611",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "already the county prosecutor on 2008-01-07 (Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison)); first start not established"
+  },
+  {
+   "name": "Paula Ladner",
+   "office": "Tax Assessor, Harrison County, MS",
+   "politician_id": "234c3d33-38f4-4a0d-a682-1fd0b7cb7b52",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "tax assessor since 2020; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Sharon Nash Barnett",
+   "office": "Tax Collector, Harrison County, MS",
+   "politician_id": "fe783b4b-b409-4223-8a7e-0a72ef0c3b6c",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-04-10",
+   "precision": "day",
+   "evidence": "appointed tax collector effective 2020-04-10, elected November 2020 (wxxv25.com/?p=110119)"
+  },
+  {
+   "name": "Toni Jo Diaz",
+   "office": "Election Commissioner, District 1, Harrison County, MS",
+   "politician_id": "8b28e0fe-41bb-4c90-948a-9780822a9dfe",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "sworn in 1997-01-06, 2005-01-04 and 2009-01-05 as District 1 commissioner and already on the commission letterhead before 1997; first start not established; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison)"
+  },
+  {
+   "name": "Becky Payne",
+   "office": "Election Commissioner, District 2, Harrison County, MS",
+   "politician_id": "c80ff733-f8c4-4954-83e0-493dfe1e7ca8",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2013-01-01",
+   "precision": "year",
+   "evidence": "certified candidate 2012-06-11; Andrea Dedeaux Haley was interim for the unexpired term of Phyllis Sisson from 2012-09; Payne named as commissioner for January 2013 on 2012-12-10; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison)"
+  },
+  {
+   "name": "Jennifer Smith",
+   "office": "Election Commissioner, District 3, Harrison County, MS",
+   "politician_id": "77b1b97c-1c5a-4e76-a58c-2832d65792a5",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": "2025-01-01",
+   "precision": "year",
+   "evidence": "unopposed for District 3 in November 2024 (wxxv25.com/2024-november-5th-general-election-results1); Barbara Kimball before; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Christene F. Brice",
+   "office": "Election Commissioner, District 4, Harrison County, MS",
+   "politician_id": "3638e33f-a49a-4db6-921b-0c206a83dee1",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2005-01-04",
+   "precision": "day",
+   "evidence": "oath of office 2005-01-04, after the November 2004 election against incumbent Aurabelle Caggins; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison), 2004-12-06 and 2005-01-04"
+  },
+  {
+   "name": "Carolyn Handler",
+   "office": "Election Commissioner, District 5, Harrison County, MS",
+   "politician_id": "591e5627-f8e0-43f6-adca-cca9e157d051",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": "2013-01-01",
+   "precision": "year",
+   "evidence": "certified candidate 2012-06-11; Tommy Esposito Sr. still commissioner 2012-10-08; Handler named as commissioner for January 2013 on 2012-12-10; Harrison County Board of Supervisors minutes (cms9files.revize.com/harrison)"
+  },
+  {
+   "name": "Albert J. Fountain",
+   "office": "Justice Court Judge, District 1, Harrison County, MS",
+   "politician_id": "b0987e1b-bc87-467a-83d9-4120ef496f98",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "already Justice Court Judge, District 1, on the county page of 2004-08-06 (web.archive.org, co.harrison.ms.us/departments/justice); first start not established"
+  },
+  {
+   "name": "Brandon Ladner",
+   "office": "Justice Court Judge, District 2, Harrison County, MS",
+   "politician_id": "9b35432b-23aa-4569-9710-a7f3f0a2cf53",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2012-01-01",
+   "precision": "year",
+   "evidence": "judge since 2012: Gene Dedeaux held District 2 on the county page of July 2010, Ladner in the 2012-16 register; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Dianne Ladner",
+   "office": "Justice Court Judge, District 3, Harrison County, MS",
+   "politician_id": "88952fc2-867c-4112-8330-6a36c114d438",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "already Justice Court Judge, District 3, on the county page of 2004-08-06 (web.archive.org, co.harrison.ms.us/departments/justice); first start not established"
+  },
+  {
+   "name": "Nick Patano",
+   "office": "Justice Court Judge, District 5, Harrison County, MS",
+   "politician_id": "a31d77c1-bf43-4ac2-8852-442eb8fe6edf",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "judge since 2020: Bruce Strong in the 2016-20 register, Patano from the 2020 directory; state registers and county directories (sos.ms.gov, Blue Book 2012-2028, directories 2019-2026)"
+  },
+  {
+   "name": "Robert Graham",
+   "office": "Supervisor, District 1, Hinds County, MS",
+   "politician_id": "9b667610-fecd-45b5-9f82-605e6d8efb22",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2008-01-01",
+   "precision": "year",
+   "evidence": "first elected 2007-11-06, on the board from January 2008; Hinds County official election results (co.hinds.ms.us/pgs/elections); Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2008-03-03"
+  },
+  {
+   "name": "Bobby McGowan",
+   "office": "Supervisor, District 5, Hinds County, MS",
+   "politician_id": "c362e95f-e4ac-444c-acfa-fef21dbb4e54",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "first elected 2015; new official in the swearing-in of 2015-12-30 (themississippilink.com); Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Jerry Moore",
+   "office": "Constable, District 1, Hinds County, MS",
+   "politician_id": "8ff7d7f7-88b9-4515-88e1-0c609541dbae",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2008-01-01",
+   "precision": "year",
+   "evidence": "beat incumbent Lloyd Paxton 2007-11-06, 7,027 to 6,960; Hinds County official election results (co.hinds.ms.us/pgs/elections); \"Constable Elect\" in Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2008-03-03"
+  },
+  {
+   "name": "John Brown",
+   "office": "Constable, District 2, Hinds County, MS",
+   "politician_id": "cbc03fc1-00aa-49c2-92f0-764b4ddaa285",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "constable with 20 years of service in January 2004 and 25 in January 2009 (Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2004-01-20 and 2009-01-20); whether all of it was in District 2 is not established"
+  },
+  {
+   "name": "Lawrence Funchess",
+   "office": "Constable, District 3, Hinds County, MS",
+   "politician_id": "89edd1a5-99ed-4248-a7c3-7b8892a03ef2",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2008-01-01",
+   "precision": "year",
+   "evidence": "won the special election of 2008-11-04 for the seat of Rubin Isaac, who died; Hinds County official election results (co.hinds.ms.us/pgs/elections); vacancy in Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2008-08-04"
+  },
+  {
+   "name": "Leon Seals",
+   "office": "Constable, District 4, Hinds County, MS",
+   "politician_id": "7158a2c7-88bc-46bd-8d4b-53cf975bca72",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "first elected 2015; new official in the swearing-in of 2015-12-30 (themississippilink.com); Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Beverly Wade-Green",
+   "office": "Constable, District 5, Hinds County, MS",
+   "politician_id": "bb972728-ffc7-46ae-8f8b-f4b55ed321a2",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": null,
+   "precision": "unknown",
+   "evidence": "won the special runoff of 2021-11-23 (as Beverly Green; Hinds County official election results (co.hinds.ms.us/pgs/elections)); to be sworn in January 2022 (jacksonadvocateonline.com); the day she took office is not established"
+  },
+  {
+   "name": "Eddie Jean Carr",
+   "office": "Chancery Clerk, Hinds County, MS",
+   "politician_id": "a05804ff-e112-4cbe-afb7-8b566daa9e9a",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2004-01-01",
+   "precision": "year",
+   "evidence": "first elected 2003-11-04; Hinds County official election results (co.hinds.ms.us/pgs/elections); five years of service in January 2009 (Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2009-01-20)"
+  },
+  {
+   "name": "Zack Wallace",
+   "office": "Circuit Clerk, Hinds County, MS",
+   "politician_id": "e99709ab-92a1-4200-82bd-8b492a0e827b",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "first elected 2015; new official in the swearing-in of 2015-12-30 (themississippilink.com); Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Gerald A. Mumford",
+   "office": "County Attorney, Hinds County, MS",
+   "politician_id": "0a15aa05-ecfe-4f15-9c59-432591ffddbc",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2017-01-01",
+   "precision": "year",
+   "evidence": "won the special runoff of 2017-11-28; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Tyree D. Jones",
+   "office": "Sheriff, Hinds County, MS",
+   "politician_id": "d0697130-c722-4401-9a5e-098b2ae1059d",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2021-12-03",
+   "precision": "day",
+   "evidence": "sworn in 2021-12-03 after the special runoff of 2021-11-23 (wlbt.com/2021/12/03/jones-be-sworn-hinds-co-sheriff-friday-1-pm); Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Charles E. Stokes",
+   "office": "Tax Assessor, Hinds County, MS",
+   "politician_id": "96f6bee3-c4ce-4795-92ed-6939adb12ea3",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2008-01-01",
+   "precision": "year",
+   "evidence": "first elected 2007-11-06; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Eddie J. Fair",
+   "office": "Tax Collector, Hinds County, MS",
+   "politician_id": "b90bf116-89af-4451-951e-88fa6ea3342c",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2004-01-01",
+   "precision": "year",
+   "evidence": "first elected 2003-11-04; Hinds County official election results (co.hinds.ms.us/pgs/elections); five years of service in January 2009 (Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), 2009-01-20)"
+  },
+  {
+   "name": "Kidada Brown",
+   "office": "Election Commissioner, District 1, Hinds County, MS",
+   "politician_id": "55976f6e-fd23-45e4-ad80-fc30137d6255",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": "2021-01-01",
+   "precision": "year",
+   "evidence": "first elected 2020-11-03, re-elected 2024-11-05; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Jermal Clark",
+   "office": "Election Commissioner, District 3, Hinds County, MS",
+   "politician_id": "5ef2e271-5d56-4aec-9d45-dfbb7e9806ee",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": "2021-01-01",
+   "precision": "year",
+   "evidence": "won the runoff of 2020-11-24, re-elected 2024-11-05; also elected 2004 and 2008 but lost in 2012 and 2016, so this run began in 2021; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Yvonne R. Horton",
+   "office": "Election Commissioner, District 4, Hinds County, MS",
+   "politician_id": "6dd31514-ade4-4443-9375-ff73944e8393",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2017-01-01",
+   "precision": "year",
+   "evidence": "beat incumbent Connie Cochran in November 2016; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Felicia McClinton",
+   "office": "Election Commissioner, District 5, Hinds County, MS",
+   "politician_id": "ef488195-0c83-4b8a-8f5e-951f813d6916",
+   "was": null,
+   "current_term_start": "2025-01-01",
+   "first_start": "2025-01-01",
+   "precision": "year",
+   "evidence": "first elected 2024-11-05 (as Felicia Heming-McClinton); Shirley Varnado before; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Don Palmer",
+   "office": "Justice Court Judge, District 1, Hinds County, MS",
+   "politician_id": "4e325bfe-04c5-4ae3-948d-ba581791b55d",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2008-01-01",
+   "precision": "year",
+   "evidence": "first elected 2007-11-06; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Tabitha Britton-Porter",
+   "office": "Justice Court Judge, District 2, Hinds County, MS",
+   "politician_id": "399edfff-e7ad-4910-b595-1090ca29d36b",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2016-01-01",
+   "precision": "year",
+   "evidence": "judge on the county page of 2016-03-19 (web.archive.org, hindscountyms.com/court-systems/justice-court-judges) and in the 2016-20 register; Ivory Britton held the seat in the 2012-16 one"
+  },
+  {
+   "name": "Frank L. Sutton, Sr.",
+   "office": "Justice Court Judge, District 3, Hinds County, MS",
+   "politician_id": "7bd5b88a-818f-432c-995f-4a0cced6b244",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2005-01-01",
+   "precision": "year",
+   "evidence": "appointed Justice Court Judge, District 3, 2005-04-18, ratified 2005-05-02, later elected; Hinds County Board of Supervisors minutes (co.hinds.ms.us/pgs/boardminutes), both dates"
+  },
+  {
+   "name": "Kenny W. Lewis",
+   "office": "Justice Court Judge, District 4, Hinds County, MS",
+   "politician_id": "c582507e-0197-4500-a374-8dffd6142796",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2020-01-01",
+   "precision": "year",
+   "evidence": "first elected 2019-11-05; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  },
+  {
+   "name": "Pearlie Brown Owens",
+   "office": "Justice Court Judge, District 5, Hinds County, MS",
+   "politician_id": "b29e1ac0-d376-41e6-9dcd-6015b45f17e5",
+   "was": "2024-01-01",
+   "current_term_start": "2024-01-01",
+   "first_start": "2012-01-01",
+   "precision": "year",
+   "evidence": "first elected 2011-11-08; Hinds County official election results (co.hinds.ms.us/pgs/elections)"
+  }
+ ]
+}
