@@ -1,0 +1,261 @@
+-- CA_0843_campaign_finance_s3_limits_revision.sql
+-- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-29.
+--
+-- =============================================================================
+-- CA_0843: campaign-finance — Season 3 revision 4, approved
+--           and pinned in the DRAFT season
+-- =============================================================================
+-- Template: .claude/skills/season-topic-prep/templates/stage4-revision.sql (structure of CA_0314,
+-- education-equity-programs, applied 2026-10-20). Fill every placeholder (a name in double curly
+-- braces); a grep of the filled file for two opening curly braces must print nothing before the dry
+-- run. Recipe: .claude/skills/season-topic-prep/STAGE4-RECIPE.md.
+--
+-- Drafted 2026-12-29, offline, as the Stage 4 package of the Season 3 prep for this
+-- topic. Actor 854fbc06-40fc-458d-b523-20ef8e5ad1b2 (Chris Andrews).
+--
+-- APPLIED: 2026-12-29, yes from Chris Andrews, revision e3dfddcf-15d3-4220-9f8a-41fdc4f91dcd
+-- Dry run on prod 2026-12-29 (body twice inside BEGIN, forced RAISE): gate OK,
+-- second run skipped propose/approve, 8 voter answers invalidated as expected, rolled back. Read back after the
+-- apply: Season 1 and 2 rows, voter answers and the open pin identical; only the draft pin and revision 4 differ.
+--
+-- WHAT THIS DOES
+--   1. Proposes revision 4 of campaign-finance: change_class substantive, version 3.
+--      Rungs:
+--        1  Limit all political money, including what outside groups spend.
+--        2  Ban some donors from giving to campaigns, such as companies.
+--        3  Set or lower limits on how much donors can give to campaigns.
+--        4  Raise the limits on giving to campaigns, or let more donors give, such as companies.
+--        5  Let anyone give any amount.
+--      Rung map (key = the OLD rung of revision ae53ba29-79eb-420f-aac6-ec99f8031ec6; "invalidated" allowed): {"1": "invalidated", "2": "invalidated", "3": "invalidated", "4": "invalidated", "5": 5}
+--   2. Sets the new guidance on the draft row. guidance is NOT a propose parameter; the trigger would
+--      otherwise copy the previous revision's line. guidance is outside the immutable-content trigger.
+--   3. Approves it and PARKS it (approved, NOT published; is_current stays on the previous revision).
+--      The open season keeps serving the previous revision.
+--   4. Pins it into the draft season. The pin is inert until that season opens.
+--   Writes nothing to politician_answers, politician_context or compass_responses.
+--
+-- L1 POLES (stored internally as the first line of rationale, not shown to voters)
+--   All political money is limited, including what outside groups spend  <->  Anyone can give any amount
+--
+-- EVIDENCE: no Stage 3 run; reader exams, bill readings and a first research round (s3-prep-campaign-finance/TRAIL.md (T1-T14), ladder/test-S25, test-S26, records-S-13, records-S-14, stage5/review, stage4/).
+-- SEAT COST (T5): 6 Season 2 seats, all on old rung 2, are not carried; each person is researched again on the new rungs. The draft season holds none.
+-- EXPERT REVIEW: owed, not done; 0 seated rows queued.
+--
+-- 🔴 Do not push `--season draft` research for this topic before this is applied: rows written earlier
+--    pin the previous revision in the draft season, and the precondition below refuses to re-pin.
+-- 🔴 Season question counts in the gate (60 open, 60 draft) were read on 2026-12-29.
+--    RE-READ THEM just before the dry run and again before applying.
+--
+-- Idempotent: steps are guarded on revision number 4 with the five new rung texts (on any
+-- revision other than the previous one, so a clarifying revision with unchanged rungs works); a re-run
+-- is a no-op and the gate still asserts the full shape.
+-- =============================================================================
+
+BEGIN;
+
+-- ── 0. Preconditions ─────────────────────────────────────────────────────────────────────────────
+DO $$
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM inform.compass_topics
+                 WHERE id = '92730f69-ae57-401c-8ad1-2d07834a895d' AND topic_key = 'campaign-finance') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: campaign-finance topic id/key mismatch';
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM inform.seasons
+                 WHERE id = '7b3a066c-815d-43b2-a6a0-6a3029778075' AND status = 'draft') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: the target season is not a draft (its pins would be frozen)';
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM inform.seasons
+                 WHERE id = '86d893a1-c1a2-4bbf-b4e5-69ec43221194' AND status = 'open') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: 86d893a1-c1a2-4bbf-b4e5-69ec43221194 is not the open season';
+  END IF;
+  -- The open season's pin for this topic. It is usually ae53ba29-79eb-420f-aac6-ec99f8031ec6, but not when a clarifying
+  -- revision was published after the open season locked its pins (the season keeps the older pin and
+  -- is served the newer text by version). Fill ae53ba29-79eb-420f-aac6-ec99f8031ec6 from the facts query's 'pin' row.
+  IF NOT EXISTS (SELECT 1 FROM inform.season_questions
+                 WHERE season_id = '86d893a1-c1a2-4bbf-b4e5-69ec43221194' AND topic_id = '92730f69-ae57-401c-8ad1-2d07834a895d'
+                   AND topic_revision_id = 'ae53ba29-79eb-420f-aac6-ec99f8031ec6') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: the open season does not pin ae53ba29-79eb-420f-aac6-ec99f8031ec6 for this topic';
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM inform.compass_topic_revisions
+                 WHERE id = 'ae53ba29-79eb-420f-aac6-ec99f8031ec6' AND is_current AND status = 'published') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: ae53ba29-79eb-420f-aac6-ec99f8031ec6 is not the current published revision';
+  END IF;
+  -- A draft-season answer on this topic carries the previous revision in its pin key; re-pinning
+  -- under it would strand the row. There must be none.
+  IF EXISTS (SELECT 1 FROM inform.politician_answers
+              WHERE topic_id = '92730f69-ae57-401c-8ad1-2d07834a895d' AND season_id = '7b3a066c-815d-43b2-a6a0-6a3029778075') THEN
+    RAISE EXCEPTION 'CA_0843 precondition: the draft season already holds politician answers for this topic';
+  END IF;
+END $$;
+
+-- ── 1. Lifecycle: propose → set guidance → approve (park) → pin in the draft season ─────────────
+DO $$
+DECLARE
+  v_actor    CONSTANT uuid := '854fbc06-40fc-458d-b523-20ef8e5ad1b2';
+  v_key      CONSTANT text := 'campaign-finance';
+  v_topic    CONSTANT uuid := '92730f69-ae57-401c-8ad1-2d07834a895d';
+  v_draft    CONSTANT uuid := '7b3a066c-815d-43b2-a6a0-6a3029778075';
+  v_guidance CONSTANT text := $g$"Outside groups" spend money to help or oppose a candidate without giving it to the campaign.$g$;
+  v_rungs    CONSTANT jsonb := jsonb_build_array(
+    jsonb_build_object('value', 1, 'text', $r1$Limit all political money, including what outside groups spend.$r1$),
+    jsonb_build_object('value', 2, 'text', $r2$Ban some donors from giving to campaigns, such as companies.$r2$),
+    jsonb_build_object('value', 3, 'text', $r3$Set or lower limits on how much donors can give to campaigns.$r3$),
+    jsonb_build_object('value', 4, 'text', $r4$Raise the limits on giving to campaigns, or let more donors give, such as companies.$r4$),
+    jsonb_build_object('value', 5, 'text', $r5$Let anyone give any amount.$r5$)
+  );
+  v_open     uuid;
+  v_new      uuid;
+BEGIN
+  -- The new revision is the approved/published revision 4 whose five rungs match these texts
+  -- exactly. Requiring the number stops an older revision that happens to share the rung texts from
+  -- being taken for it.
+  SELECT r.id INTO v_new FROM inform.compass_topic_revisions r
+   WHERE r.topic_id = v_topic AND r.id <> 'ae53ba29-79eb-420f-aac6-ec99f8031ec6' AND r.revision = 4
+     AND r.status IN ('approved','published')
+     AND (SELECT count(*) FROM inform.compass_stance_revisions s
+           JOIN jsonb_array_elements(v_rungs) AS x(elem) ON (x.elem->>'value')::int = s.value AND x.elem->>'text' = s.text
+          WHERE s.topic_revision_id = r.id) = 5
+   ORDER BY r.revision DESC LIMIT 1;
+
+  IF v_new IS NOT NULL THEN
+    RAISE NOTICE 'CA_0843: approved revision already present (%) — skipping propose/approve.', v_new;
+  ELSE
+    SELECT id INTO v_open FROM inform.compass_topic_revisions
+     WHERE topic_id = v_topic AND status IN ('draft','approved');
+    IF v_open IS NOT NULL THEN
+      RAISE EXCEPTION 'CA_0843: topic already has an open revision % — resolve it first', v_open;
+    END IF;
+
+    v_new := inform.admin_propose_topic_revision(
+      v_key, v_actor, 'substantive',
+      $t$Campaign Finance Reform$t$, $st$Campaign Finance$st$,
+      $q$How should the government limit money in politics?$q$,
+      v_rungs,
+      $rat$L1 poles: 1 = "All political money is limited, including what outside groups spend"; 5 = "Anyone can give any amount".
+Rungs: 1 limits reach outside spending; 2 a ban on giving by some kinds of donors; 3 a first or lower limit on gifts; 4 higher limits, or more kinds of donors allowed; 5 no limit on amounts.
+Why the earlier ladder changed: old rung 1 (a ban on all private money) held nobody in the Season 2 research. Old rung 2 joined company money and spending by groups that hide their donors. Old rung 3 ("keep contribution limits at current levels") leaned on the present. Old rung 5 also ended the laws that make donors' names public, which is another question.
+Accepted by Chris Andrews: rungs 2 and 3 mix who may give with how much. Public money for campaigns, donor names and privacy are outside this ladder. No rung says "keep things as they are".
+Rung map: old 5 (end all campaign finance laws and limits) carries to 5, the same position on a narrower subject. Old 1 (ban all private money) is not a limit. Old 2 (strict limits on corporate and dark-money spending) falls between the new 1 and 2. Old 3 kept limits where they were, the new 3 sets or lowers them. Old 4 also covered spending, the new 4 is about giving only. All four are invalidated.
+Reader tests, 2026-12-29: this wording MISSED its mark. Two exams with six clean readers each found 21 of 24 neighbour comparisons easy, twice; the mark is 22 of 24 in each. Opinions were placed as expected in 24 of 24 cases. Readers mix up 1 and 2 most. It was approved with that known.
+Bill texts read by three clean readers without rules: 27 texts on this wording. Payroll and similar bills landed on rung 4 in 2 of 9, against 5 of 9 on the wording before it.
+First research, files only: votes and bills of Congress, Michigan, Kansas, Colorado, Oregon, Minnesota and Georgia, read on the wording with an earlier rung 4. 765 of the 1,295 people with an act fit a rung (59%, mark 40%): 358 / 128 / 90 / 186 / 3. The largest rung holds 46% overall but 96% in Congress, over the 60% mark; as first read, all 349 people on rung 1 rested only on constitutional amendments that would allow limits. 60 people drawn at random were searched for own words: 10 had some and 7 fit a rung, too few to judge by.
+Not run: no Stage 3 seatability run and no adversarial check exist for this topic. The reader exams, the bill readings and the first research stand in their place. People have not yet been placed again under the new rung 4.
+The wording is reviewed again after all states' bills and a second sample of own words, before any result about a person is written.
+Ruling (Chris Andrews, 2026-12-29): "yes, lets go with that; then lets test it on bills and our stance research and then re-evaluate".
+Seats and answers that move (T5): 6 Season 2 seats are not carried. All 8 stored voter answers are asked again.
+Expert review is owed: 0 seated rows that rest on a bill or ordinance are queued (no Stage 3 queue exists); disputes ruled: 0.$rat$,
+      $pub$The question now asks how the government should limit money in politics. Each new answer names one approach: limit all political money, ban some donors, set or lower limits on gifts, raise the limits or let more donors give, or let anyone give any amount. Some of the old answers mixed gifts to campaigns with other spending, and one of them only kept things as they were. If you picked the last answer before, it carries over, and you can change it at any time. If you picked any other answer, we will ask you again, because none of the new answers says the same thing.$pub$,
+      $ref$s3-prep-campaign-finance/TRAIL.md (T1-T14), ladder/test-S25, test-S26, records-S-13, records-S-14, stage5/review, stage4/$ref$,
+      '{"1": "invalidated", "2": "invalidated", "3": "invalidated", "4": "invalidated", "5": 5}'::jsonb
+    );
+
+    -- guidance is not a propose parameter: set it on the draft row BEFORE approving.
+    UPDATE inform.compass_topic_revisions SET guidance = v_guidance
+     WHERE id = v_new AND status = 'draft';
+    IF NOT FOUND THEN RAISE EXCEPTION 'CA_0843: could not set guidance on draft revision %', v_new; END IF;
+
+    PERFORM inform.admin_approve_topic_revision(v_new, v_actor);  -- approve, NOT publish (park)
+    RAISE NOTICE 'CA_0843: proposed + approved (parked) substantive revision %', v_new;
+  END IF;
+
+  PERFORM inform.admin_season_pin_revision(v_draft, v_topic, v_new, v_actor);
+  RAISE NOTICE 'CA_0843: draft season pinned to revision %', v_new;
+END $$;
+
+-- ── 2. Post-verify gate ──────────────────────────────────────────────────────────────────────────
+DO $$
+DECLARE
+  v_topic CONSTANT uuid := '92730f69-ae57-401c-8ad1-2d07834a895d';
+  v_openS CONSTANT uuid := '86d893a1-c1a2-4bbf-b4e5-69ec43221194';
+  v_draft CONSTANT uuid := '7b3a066c-815d-43b2-a6a0-6a3029778075';
+  v_prev  CONSTANT uuid := 'ae53ba29-79eb-420f-aac6-ec99f8031ec6';
+  v_openPin CONSTANT uuid := 'ae53ba29-79eb-420f-aac6-ec99f8031ec6';
+  v_rungs CONSTANT jsonb := jsonb_build_array(
+    jsonb_build_object('value', 1, 'text', $r1$Limit all political money, including what outside groups spend.$r1$),
+    jsonb_build_object('value', 2, 'text', $r2$Ban some donors from giving to campaigns, such as companies.$r2$),
+    jsonb_build_object('value', 3, 'text', $r3$Set or lower limits on how much donors can give to campaigns.$r3$),
+    jsonb_build_object('value', 4, 'text', $r4$Raise the limits on giving to campaigns, or let more donors give, such as companies.$r4$),
+    jsonb_build_object('value', 5, 'text', $r5$Let anyone give any amount.$r5$)
+  );
+  v_new   uuid;
+  v_ver   int;
+  v_num   int;
+  v_stat  text;
+  v_curr  boolean;
+  v_title text;
+  v_short text;
+  v_q     text;
+  v_g     text;
+  v_rat   text;
+  v_map   jsonb;
+  v_n     int;
+  v_pin   uuid;
+  v_disp  text;
+BEGIN
+  SELECT r.id, r.version, r.revision, r.status::text, r.is_current, r.title, r.short_title,
+         r.question_text, r.guidance, r.rationale, r.rung_map
+    INTO v_new, v_ver, v_num, v_stat, v_curr, v_title, v_short, v_q, v_g, v_rat, v_map
+  FROM inform.compass_topic_revisions r
+  WHERE r.topic_id = v_topic AND r.id <> 'ae53ba29-79eb-420f-aac6-ec99f8031ec6' AND r.revision = 4
+    AND (SELECT count(*) FROM inform.compass_stance_revisions s
+          JOIN jsonb_array_elements(v_rungs) AS x(elem) ON (x.elem->>'value')::int = s.value AND x.elem->>'text' = s.text
+         WHERE s.topic_revision_id = r.id) = 5
+  ORDER BY r.revision DESC LIMIT 1;
+
+  IF v_new IS NULL THEN RAISE EXCEPTION 'CA_0843 verify: new revision not found (rung text mismatch?)'; END IF;
+  IF v_num <> 4 THEN RAISE EXCEPTION 'CA_0843 verify: revision number is % (expected 4)', v_num; END IF;
+  IF v_ver <> 3 THEN RAISE EXCEPTION 'CA_0843 verify: version is % (expected 3)', v_ver; END IF;
+  IF v_stat <> 'approved' THEN RAISE EXCEPTION 'CA_0843 verify: status is % (expected approved — must NOT be published)', v_stat; END IF;
+  IF v_curr THEN RAISE EXCEPTION 'CA_0843 verify: new revision is is_current (the open season would drift)'; END IF;
+  IF v_title <> $t$Campaign Finance Reform$t$ OR v_short <> $st$Campaign Finance$st$ THEN
+    RAISE EXCEPTION 'CA_0843 verify: title/short title are "%" / "%"', v_title, v_short;
+  END IF;
+  IF v_q <> $q$How should the government limit money in politics?$q$ THEN RAISE EXCEPTION 'CA_0843 verify: question text is "%"', v_q; END IF;
+  IF v_g IS DISTINCT FROM $g$"Outside groups" spend money to help or oppose a candidate without giving it to the campaign.$g$ THEN
+    RAISE EXCEPTION 'CA_0843 verify: guidance is "%" (the previous line was inherited?)', v_g;
+  END IF;
+  IF v_rat NOT LIKE 'L1 poles: %' THEN RAISE EXCEPTION 'CA_0843 verify: rationale does not start with the L1 poles line'; END IF;
+  IF v_map <> '{"1": "invalidated", "2": "invalidated", "3": "invalidated", "4": "invalidated", "5": 5}'::jsonb THEN RAISE EXCEPTION 'CA_0843 verify: rung map is %', v_map; END IF;
+  SELECT count(*) INTO v_n FROM inform.compass_stance_revisions WHERE topic_revision_id = v_new;
+  IF v_n <> 5 THEN RAISE EXCEPTION 'CA_0843 verify: new revision has % rungs (expected 5)', v_n; END IF;
+
+  -- The previous revision is still the current published one (the open season is unaffected).
+  IF NOT EXISTS (SELECT 1 FROM inform.compass_topic_revisions
+                  WHERE id = v_prev AND is_current AND status = 'published') THEN
+    RAISE EXCEPTION 'CA_0843 verify: ae53ba29-79eb-420f-aac6-ec99f8031ec6 is no longer current/published';
+  END IF;
+
+  -- The open season's pin is unchanged (ae53ba29-79eb-420f-aac6-ec99f8031ec6); the draft season pins the new one.
+  SELECT topic_revision_id INTO v_pin FROM inform.season_questions WHERE season_id = v_openS AND topic_id = v_topic;
+  IF v_pin IS DISTINCT FROM v_openPin THEN RAISE EXCEPTION 'CA_0843 verify: open-season pin is % (expected ae53ba29-79eb-420f-aac6-ec99f8031ec6, unchanged)', v_pin; END IF;
+  SELECT topic_revision_id INTO v_pin FROM inform.season_questions WHERE season_id = v_draft AND topic_id = v_topic;
+  IF v_pin IS DISTINCT FROM v_new THEN RAISE EXCEPTION 'CA_0843 verify: draft-season pin is % (expected %)', v_pin, v_new; END IF;
+
+  -- Season sizes unchanged: a re-pin, not an add. RE-READ these counts before the dry run and before
+  -- applying: another season migration may have run since 2026-12-29.
+  SELECT count(*) INTO v_n FROM inform.season_questions WHERE season_id = v_openS;
+  IF v_n <> 60 THEN RAISE EXCEPTION 'CA_0843 verify: open season holds % questions (expected 60)', v_n; END IF;
+  SELECT count(*) INTO v_n FROM inform.season_questions WHERE season_id = v_draft;
+  IF v_n <> 60 THEN RAISE EXCEPTION 'CA_0843 verify: draft season holds % questions (expected 60)', v_n; END IF;
+  IF NOT EXISTS (SELECT 1 FROM inform.seasons WHERE id = v_draft AND status = 'draft') THEN
+    RAISE EXCEPTION 'CA_0843 verify: the target season is no longer a draft';
+  END IF;
+
+  -- No answers written into the draft season by this migration.
+  SELECT count(*) INTO v_n FROM inform.politician_answers WHERE topic_id = v_topic AND season_id = v_draft;
+  IF v_n <> 0 THEN RAISE EXCEPTION 'CA_0843 verify: % draft-season politician answers on this topic (expected 0)', v_n; END IF;
+
+  -- What opening the draft season will do to voter answers (report only; the open season is not touched).
+  -- Counts ANSWER ROWS of compass_responses (not deleted), not voters: take the expected figure from the
+  -- 'voter_answer_rows' lines of templates/stage4-facts.sql, never from compass_answer_dispositions.
+  SELECT string_agg(d || ' x' || c, ', ') INTO v_disp FROM (
+    SELECT inform.compass_answer_disposition(r.answered_revision_id, v_new, r.value) AS d, count(*) AS c
+      FROM inform.compass_responses r
+     WHERE r.topic_id = v_topic AND r.deleted_at IS NULL
+     GROUP BY 1) z;
+  RAISE NOTICE 'CA_0843: voter answers against the new revision at season open: % (expected, as answer rows: 8 rows, all invalidated: 4 given on revision 1 (values 1, 2, 2, 3) and 4 on revision 3 (values 1, 1, 2, 3.5))', coalesce(v_disp, 'none');
+
+  RAISE NOTICE 'CA_0843 post-verify OK: revision % approved/parked (v3, is_current=false), draft season -> new, open season -> previous.', v_new;
+END $$;
+
+COMMIT;
