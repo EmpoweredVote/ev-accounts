@@ -1,6 +1,27 @@
 {
   "politician_id": "c3154157-47d3-4301-ad75-5711b82c0d41",
-  "findings": [],
+  "findings": [
+    {
+      "id": "021e2b526a2dc0b41af0fd567094bb834974baee6779e716de8d2000ba8d845a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/87295/race/22828/election/1272",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexually explicit materials in publicly funded libraries, including school libraries. Strongly Agree",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

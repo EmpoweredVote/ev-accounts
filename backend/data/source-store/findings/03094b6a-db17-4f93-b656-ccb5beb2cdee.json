@@ -1,6 +1,27 @@
 {
   "politician_id": "03094b6a-db17-4f93-b656-ccb5beb2cdee",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3a3c12e1dc63498b5d54eba61f235561e60bddfa41bfcb9fcaf62003eaaaf394",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/75030/race/15229/election/1244",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexual grooming including drag shows, explicit materials in schools and libraries, and other public venues. Strongly Agree This has no place in our schools.",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -306,6 +306,31 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "95dde0fead1ddbf9ff76108ced2ce2287cb76cf5be963e64378c6aa2ac983885",
+      "kind": "record",
+      "url": "https://legislature.vermont.gov/Documents/2024/Docs/ACTS/ACT150/ACT150%20As%20Enacted.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "instrument_id": "VT-S-220-2024",
+      "act": "signed",
+      "motion": "signed into law as governor, Act 150",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Printed at the end of the act: \"Date Governor signed bill: June 3, 2024\".",
+      "subjects": [
+        "public libraries, with a rule on removing school library material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the act on the state's own site (education-library-books step 26)",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
