@@ -250,15 +250,15 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
 - Links are never followed. Look first whether another folder links INTO this one: `s3-prep-gun-policy/stage5/legiscan/ds` is the
   place of the LegiScan sessions of most topics, and `s3-prep-voting-rights/stage5/remaining-states/{ky,tn,sc}/bills/legiscan` of more.
   🟢 **Since 2026-12-29 the bill sessions live on the Mac packed, one small file each, in `legiscan-cache/packed-copies` (0.6 GB in the place of 25).**
-  Python tools read them in memory at the SAME paths as before (`backend/scripts/legiscan/packed.py`): use `_door` and the old paths, and never unpack, copy
+  Python tools and the evidence tools in TypeScript (`LEGISCAN_DATASETS`) read them in memory at the SAME paths as before (`backend/scripts/legiscan/packed.py`): use `_door` and the old paths, and never unpack, copy
   or download a session. An empty or missing folder at such a path is normal and never means "no votes". `ls`, `grep`, `find` and `jq` do NOT see a packed
   session: use Python, or bring one folder back by hand (below). A worktree older than this rule fills the disk again: merge origin/master first.
   🔴 Never delete `packed-copies`: it is what the tools read.
   🔴 Never delete a `ds` folder, a link, `_lists`, `_masterlists`, anything else in `legiscan-cache/`, or `bill-history/`. A session folder
   that is not in `sessions.tsv`, or that is not equal to its stored copy, has no second copy: it stays.
 - A script that reads sessions uses the one door, never `glob(<ds>/<ST>-*)`: `_door.files` (Python) or `sessionFolders` (TypeScript), see
-  `scripts/legiscan/README.md`. By hand: `npm run session --silent --prefix backend -- session <ST>-<id>` (this puts a real folder on the disk; so does a
-  TypeScript tool). When done: `npm run session --silent --prefix backend -- tidy --go` deletes the folders that equal their packed copy and that no tool asked for in 24 hours. A link in a `ds` folder stays when
+  `scripts/legiscan/README.md`. By hand: `npm run session --silent --prefix backend -- session <ST>-<id>` (this puts a real folder on the disk; so do the
+  bill-history and member-ids scripts). When done: `npm run session --silent --prefix backend -- tidy --go` deletes the folders that equal their packed copy and that no tool asked for in 24 hours. A link in a `ds` folder stays when
   its session leaves the Mac; never delete the links.
 - 🔴 A loose Python script in `.planning/research` that globs session folders sees one that left as "no votes". Put this line at its top:
   `import sys;sys.path.insert(0,'/Users/chrisandrews/Documents/GitHub/.planning/tools');import bill_sessions`. Then `glob`

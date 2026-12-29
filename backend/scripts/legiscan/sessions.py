@@ -11,7 +11,7 @@
 WHY: the session folders take 20 GB on one Mac, and each has a stored copy in our private bucket. A tool that opens the
 folders itself and finds one gone sees "no votes", or goes on to ask LegiScan, and one more repeat download ends our access.
 PACKED (2026-12-29): in Python a session without a folder is read from its packed copy, in memory, at the same path (packed.py), and nothing
-is put on the disk. BILL_SESSIONS_PACKED=0 turns that off. This command line and TypeScript still get a real folder; `tidy` takes it away again.
+is put on the disk. BILL_SESSIONS_PACKED=0 turns that off. So does datasetQuery.ts (packedSession.ts). This command line and sessionPath in TypeScript still get a real folder; `tidy` takes it away again.
 So: a session on this computer = its path. Not here = our stored copy, put back at its OLD path (hundreds of links in the
 topic folders point there), compared with the list first. No stored copy, or no network = Missing, never an empty answer.
 
@@ -31,7 +31,7 @@ Python: `sys.path` to this folder (stage5: `import _door`), then sessions.sessio
 sessions.on_hand(state, folder), and sessions.files(folder, state, 'XX', '*', 'bill', '*.json') in the place of
 glob(<folder>/<ST>-*/...).
 TypeScript: src/lib/legiscan/sessionDoor.ts, which runs this file."""
-import argparse, csv, functools, glob, gzip, io, json, os, re, shutil, sys, tarfile, tempfile, time, zipfile
+import argparse, csv, functools, glob, gzip, hashlib, io, json, os, re, shutil, sys, tarfile, tempfile, time, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -245,6 +245,23 @@ def relist():
     os.replace(tmp, LIST); write_calls(sorted(have), have); print(len(have), 'sessions in the list'); return 1 if bad else 0
 
 
+def where(what, folder, or_none):
+    """For TypeScript (packedSession.ts): one line a session, `name, folder, <path>`, or `name, packed, <pack>, <its sha256>, <part of the names to cut>, <marker>`.
+    Nothing is put back on the disk. The pack was compared with the list the first time; its sum is kept beside it, and TypeScript compares that."""
+    import packed; packed.S = sys.modules[__name__]
+    names = [r['name'] for r in held(what[0], folder, or_none)] if re.fullmatch('[A-Za-z]{2}', what[0]) else what; out = []
+    for n in names:
+        r, here = listed().get(n), Path(folder) / n if folder else None
+        place = here if here and whole(here) else root() / r['home'] if r else None
+        how = os.environ.get('BILL_SESSIONS_PACKED')
+        if not r or how == '0' or place and whole(place) and how != 'force': out.append((n, 'folder', str(session(n, folder)))); continue
+        at = root() / 'research/legiscan-cache/packed-copies' / packed._listed_copy(r)[0]; note = at.with_name(at.name + '.sha256')
+        if not at.is_file() or not note.is_file():
+            packed.load(r); packed._open.clear(); tmp = note.with_name(f'{note.name}.{os.getpid()}'); tmp.write_text(hashlib.sha256(at.read_bytes()).hexdigest()); os.replace(tmp, note)
+        used(n); out.append((n, 'packed', str(at), note.read_text().strip(), n + '/' if r['kind'] == 'openstates' else '', r['marker']))
+    return out
+
+
 def tidy(go, hours):
     """Take the session folders off the disk again. Only one that no tool asked for in `hours`, and whose every file equals the packed
     copy on this computer, read at that moment. Links stay, `partial` ones stay, a session that is not in the list stays."""
@@ -274,15 +291,16 @@ def tidy(go, hours):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist', 'tidy']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); p.add_argument('--go', action='store_true'); p.add_argument('--hours', type=float, default=24); a = p.parse_args()
+    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist', 'tidy', 'where']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); p.add_argument('--go', action='store_true'); p.add_argument('--hours', type=float, default=24); a = p.parse_args()
     if a.cmd == 'relist': return relist()
     if a.cmd == 'tidy': return tidy(a.go, a.hours)
-    if not a.what or a.cmd != 'session' and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ({'session': 'a session name', 'rollcall': 'one roll call number'}.get(a.cmd, 'one state')))
+    if not a.what or a.cmd not in ('session', 'where') and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ({'session': 'a session name', 'rollcall': 'one roll call number'}.get(a.cmd, 'one state')))
     try:
         if a.cmd == 'rollcall':
             n = session_of_call(a.what[0])
             if not n: raise Missing(f'roll call {a.what[0]}: in none of our sessions')
             print(n)
+        elif a.cmd == 'where': print('\n'.join('\t'.join(x) for x in where(a.what, a.folder, a.or_none)))
         elif a.cmd == 'sessions':
             for r in held(a.what[0], a.folder, a.or_none):
                 here = whole(Path(a.folder) / r['name'] if a.folder else root() / r['home'])

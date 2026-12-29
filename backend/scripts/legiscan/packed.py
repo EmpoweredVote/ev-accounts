@@ -69,12 +69,12 @@ def _unpack(r, b, c):
                 if i.is_dir(): dirs.append(i.filename.strip('/'))
                 else: files[i.filename] = z.read(i)
     else:
-        raw = S.fetch.unzstd(b)
-        with tarfile.open(fileobj=io.BytesIO(raw), mode='r:') as t:
+        raw = S.fetch.unzstd(b); part = memoryview(raw)   # the files are windows on it, not copies
+        with io.BytesIO(raw) as whole, tarfile.open(fileobj=whole, mode='r:') as t:   # closed at the end: a tarfile is a ring of references and would hold the bytes
             for m in t:
                 n = m.name.rstrip('/')
                 if m.isdir(): dirs.append(n)
-                elif m.isreg() and not m.issparse(): files[n] = raw[m.offset_data:m.offset_data + m.size]
+                elif m.isreg() and not m.issparse(): files[n] = part[m.offset_data:m.offset_data + m.size]
                 else: raise S.Missing(f'{n} is not a plain file')
     if r['marker']: files['.legiscan.json'] = json.loads(r['marker']).encode()
     sha = lambda x: hashlib.sha256(x).hexdigest()
@@ -92,6 +92,7 @@ def load(r, note=True):
     """The session in memory. Its pack comes from our storage when packed-copies has none, and is kept only after the check."""
     n = r['name']
     if n in _open: _open.move_to_end(n); return _open[n]
+    while _open and sum(x.size for x in _open.values()) > ROOM // 2: _open.popitem(last=False)   # room first, then the next one
     try:
         place, get, c = _listed_copy(r); at = S.root() / 'research/legiscan-cache/packed-copies' / place
         here = at.is_file(); b = at.read_bytes() if here else get()
@@ -100,8 +101,7 @@ def load(r, note=True):
             at.parent.mkdir(parents=True, exist_ok=True); fd, tmp = tempfile.mkstemp(dir=at.parent, prefix='.coming-')
             with os.fdopen(fd, 'wb') as f: f.write(b)
             os.replace(tmp, at)
-    except Exception as e: raise S.Missing(f'{n}: no folder on this computer, and not brought back: {type(e).__name__} {e}') from e
-    except S.Missing as e: raise S.Missing(f'{n}: no folder on this computer, and not brought back: {e}') from e
+    except (Exception, SystemExit) as e: raise S.Missing(f'{n}: no folder on this computer, and not brought back: {e if isinstance(e, SystemExit) else repr(e)}') from e
     if note: S.used(n)
     _open[n] = p
     while len(_open) > 1 and sum(x.size for x in _open.values()) > ROOM: _open.popitem(last=False)

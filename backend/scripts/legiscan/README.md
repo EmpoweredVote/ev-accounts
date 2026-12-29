@@ -57,7 +57,8 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   `cache_copies.py save --only session-<ST>`; `restore session-<ST>-<id>` puts one back where the tools read it.
 - 🟢 **Python reads sessions packed, in memory** (2026-12-29, `packed.py`): the paths are the same, no folder is put on the disk, and each pack is compared with the
   list when it is opened. `BILL_SESSIONS_PACKED=0` turns it off; `BILL_SESSIONS_MEMORY_MB` (300) is the room for unpacked sessions. Another program (`grep`, `ls`) cannot
-  see them; Python stops if it hands one over. The command line below and TypeScript still get a real folder; `tidy --go` takes unused ones away again. Tests: `test_packed.py`.
+  see them; Python stops if it hands one over. TypeScript: `src/lib/legiscan/packedSession.ts`, used by
+  `datasetQuery.ts`. The command line below, `diskHistory.ts` and the scripts that call `sessionPath` or `sessionFolders` still get a real folder; `tidy --go` takes unused ones away again. Tests: `test_packed.py`.
 - 🟢 **To open a session, ask the door, never the folder** (2026-12-27): `npm run session --silent --prefix backend -- session <ST>-<id>`
   prints its path and brings our stored copy back if it is gone; `sessions <ST>` lists all we hold; `all <ST> --in <topic ds folder>` brings
   back what that folder names. Exit 3 = STOP: never read it as "no votes", never download instead. Code: `sessions.py`, TypeScript
