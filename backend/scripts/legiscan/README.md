@@ -98,3 +98,10 @@ dataset over 45 MiB), and it refuses repeat downloads. Every API call is counted
 - New legislators get old votes only after a `LEGISCAN_FORCE=1` run.
 - Sponsors and committees are written for new bills only; existing bills get status and
   roll-call refreshes.
+
+## Where the copies are since 2026-12-28
+
+The session folders in `sessions.tsv` left the Mac (all but the 13 small partial ones in `winners21/ds21`), each after its stored copy was read back and was equal to the folder. The door
+(`sessions.py`) brings one back when a tool asks for it. Our bucket holds the packed copies. A second copy of the 280 packed LegiScan files
+(0.35 GB) is on Chris Andrews's Mac in `.planning/research/legiscan-cache/packed-copies`, with a `MANIFEST.tsv` of their sha256.
+Open States sessions are only in the bucket: that data is public. A LegiScan session is never downloaded again.
