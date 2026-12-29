@@ -540,10 +540,10 @@ const ksTag = (s: string): string => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/
 export const CO_FLOOR_ACTION = /^(?:Third Reading\|BILL|(?:House|Senate) Amendments\|(?:CONCUR|REPASS)|Conference Committee Report\|(?:ADOPT|ADOPT CCR|REPASS)|(?:Veto|Governor's Veto)\|OVERRIDE)$/i;
 /**
  * A Colorado bill-page vote on something other than the bill: a Committee of the Whole amendment or report, a third-reading
- * amendment, a motion to refer, lay over, reconsider, limit debate, not concur, adhere, or a conference report going
+ * amendment, a motion to refer, lay over, reconsider, limit debate ("PREV ?", the previous question: HB25B-1006), not concur, adhere, or a conference report going
  * beyond the scope (BYD SCP) or to a second committee; and a miscellaneous roll call.
  */
-export const CO_MOTION_ACTION = /^(?:Committee of the Whole\|.*|Third Reading\|(?:AMD|AMEND) \([A-Z]?\.\d{3}\)|Third Reading\|(?:RE)?REFER\b.*|Third Reading\|(?:PERM|LO)|(?:House|Senate) Amendments\|(?:NOT CONCUR APPT CC|NOT CNCR|ADHERE)|Conference Committee Report\|(?:ADHERE|NOT CONCUR APPT CC|BYD SCP|2nd COMM)|MISC\|.*|Miscellaneous\|.*)$/i;
+export const CO_MOTION_ACTION = /^(?:Committee of the Whole\|.*|Third Reading\|(?:AMD|AMEND) \([A-Z]?\.\d{3}\)|Third Reading\|(?:RE)?REFER\b.*|Third Reading\|(?:PERM|LO|PREV \?)|(?:House|Senate) Amendments\|(?:NOT CONCUR APPT CC|NOT CNCR|ADHERE)|Conference Committee Report\|(?:ADHERE|NOT CONCUR APPT CC|BYD SCP|2nd COMM)|MISC\|.*|Miscellaneous\|.*)$/i;
 
 /**
  * A Colorado bill page's votes (/bills/hb19-1177): two accordions, "House Votes (22)" and "Senate Votes (5)", each a table

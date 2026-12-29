@@ -2912,31 +2912,6 @@
       }
     },
     {
-      "id": "88d98c419677c690d8a7511bc09638cb4f028c15a99d773550ddf3a092501f6b",
-      "kind": "record",
-      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
-      "date": "2018-05-31",
-      "date_precision": "day",
-      "instrument_id": "CA-AB-2565-2017",
-      "act": "nay",
-      "motion": "AB 2565 CHIU Assembly Third Reading",
-      "gate_by_topic": {
-        "healthcare": "none"
-      },
-      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-31: nay (tally 59–15).",
-      "subjects": [
-        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
-      ],
-      "topic_keys": [
-        "healthcare"
-      ],
-      "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "7348afbe9a427d2a0d03f2189d6e56c941b49e93ca9d0bd259e11046a35825b8",
       "kind": "record",
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
@@ -3126,6 +3101,31 @@
       "note": "CA House, SB 644 Leyva Senate Third Reading By Luz Rivas, 2022-08-31: yea (tally 68–7).",
       "subjects": [
         "require the state health insurance marketplace to get information on people applying for unemployment, disability or family leave pay and te"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d10b3d174fbf84d29c1bba6a991f71a746e058805a88a3411dd9b984b48de31",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2565-2017",
+      "act": "nay",
+      "motion": "AB 2565 CHIU Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-30: nay (tally 59–15).",
+      "subjects": [
+        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
       ],
       "topic_keys": [
         "healthcare"

@@ -1109,28 +1109,6 @@
       }
     },
     {
-      "id": "8cbf6eaf30016930d4813643809895d642bc95bd7c1819297f5379e297a84da6",
-      "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=851&Bill=HCR17",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "TX-HCR-17-2017",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HCR 17 (2017): Urging Congress to preserve the Patient Protection and Affordable Care Act.",
-      "subjects": [
-        "urge Congress to preserve the federal Affordable Care Act"
-      ],
-      "topic_keys": [
-        "healthcare"
-      ],
-      "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "8ec97af11921d0235f2d0e178e01b64909a4527810f578bb4399e8238f2803de",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB1645",
@@ -1261,6 +1239,28 @@
       "note": "TX House, House passage, 2021-05-05: yea (tally 100–46).",
       "subjects": [
         "let the Texas Mutual workers' compensation insurer offer health coverage to individuals and some businesses, including coverage exempt from "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "901424bad8325f6b627c3301906d039a0c7e28e52564c8b70aba977555b5e386",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=851&Bill=HCR17",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HCR-17-S1-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 17 (2017): Urging Congress to preserve the Patient Protection and Affordable Care Act.",
+      "subjects": [
+        "urge Congress to preserve the federal Affordable Care Act"
       ],
       "topic_keys": [
         "healthcare"

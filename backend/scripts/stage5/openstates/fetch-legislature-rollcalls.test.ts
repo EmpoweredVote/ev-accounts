@@ -618,7 +618,7 @@ describe('the legislature\'s own vote list — Colorado', () => {
     for (const a of ['Third Reading|BILL', 'Senate Amendments|REPASS', 'House Amendments|CONCUR', 'Conference Committee Report|ADOPT CCR']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(true);
     }
-    for (const a of ['Third Reading|AMD (L.023)', 'Committee of the Whole|ADOPT', 'Senate Amendments|NOT CONCUR APPT CC', 'Third Reading|PERM']) {
+    for (const a of ['Third Reading|AMD (L.023)', 'Committee of the Whole|ADOPT', 'Senate Amendments|NOT CONCUR APPT CC', 'Third Reading|PERM', 'Third Reading|PREV ?']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(false);
       expect(CO_MOTION_ACTION.test(a)).toBe(true);
     }
