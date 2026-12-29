@@ -841,6 +841,7 @@ function refreshSummary(p: RefreshPlan) {
     evidence_rewritten: p.change.map((e) => `${e.source_url} #${e.snippet_index}`),
     evidence_removed: p.remove.map((e) => `${e.source_url} #${e.snippet_index}`),
     human_verified_kept: p.keptHuman.map((e) => e.source_url),
+    script_repaired_kept: p.keptRepaired.map((e) => `${e.source_url} #${e.snippet_index}`),
   };
 }
 // refresh-preview.md: old and new reasoning side by side, for the batch's PREVIEW.md and the runner's yes.

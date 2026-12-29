@@ -342,4 +342,58 @@ describe('planRefresh — what a refresh would change', () => {
     expect(p.sources).toEqual(['https://b', 'https://a', 'https://h']);
     expect(p.changed).toEqual([]);
   });
+
+  // DE-338: 290 people had the quoted words added by script. The batch of a re-code never proposes them, because the name rule refuses them.
+  describe('🔴 words a repair script stored', () => {
+    const said = 'Lee wrote "we counted every ballot twice and found nothing" in a letter [2].';
+    const words = ev('https://letter', 3, 'To the board: we counted every ballot twice and found nothing. Thank you.', 'words-not-stored-2026-12-28');
+    const repaired = { ...stored, reasoning: said, sources: [...stored.sources, 'https://letter'], evidence: [...stored.evidence, words] };
+
+    it.each(['words-not-stored-2026-12-28', 'words-not-stored-2026-12-28b', '2020-e70-w1', '2020-e71-w1', '2020-e65-quotes', 'ab-quotes-39b',
+      'hr24-z35-quotes', 'hw-2', 'hw-3', 'rcv-w333-2', 'quote-speaker-3'])('are kept with their address while the explanation quotes them (%s)', (batch) => {
+      const p = planRefresh({ ...repaired, evidence: [...stored.evidence, { ...words, batch_id: batch }] },
+        { ...proposed, reasoning: 'Reworded: ' + said });
+      expect(p.remove).toEqual([]);
+      expect(p.keptRepaired.map((e) => e.id)).toEqual(['https://letter#3']);
+      expect(p.sources).toEqual(['https://b', 'https://a', 'https://letter']); // at the end: the text counts sources as [1], [2]
+      expect(p.changed).toEqual(['reasoning']);
+    });
+    it('the same batch written again changes nothing', () => {
+      expect(planRefresh(repaired, { ...proposed, reasoning: said }).changed).toEqual([]);
+    });
+    it('are not called hand-checked', () => {
+      expect(planRefresh(repaired, { ...proposed, reasoning: said }).keptHuman).toEqual([]);
+    });
+    it('go when the old explanation quoted them and the new one does not', () => {
+      const p = planRefresh(repaired, { ...proposed, reasoning: 'Lee said "the machines were tested in public" at a meeting.' });
+      expect(p.remove.map((e) => e.id)).toEqual(['https://letter#3']);
+      expect(p.keptRepaired).toEqual([]);
+      expect(p.sources).toEqual(['https://b', 'https://a']);
+    });
+    it('stay when the old explanation did not quote them either: a script cannot tell what they stand for', () => {
+      const old = 'Lee signed a letter that defended the count.';
+      expect(planRefresh({ ...repaired, reasoning: old }, { ...proposed, reasoning: old + ' It is from 2020.' }).keptRepaired).toHaveLength(1);
+    });
+    it('go when the batch itself now brings a passage of that page that holds them', () => {
+      const p = planRefresh(repaired, { ...proposed, reasoning: said, sources: [...proposed.sources, 'https://letter'],
+        evidence: [...proposed.evidence, { source_url: 'https://letter', snippet_index: 7, snippet: `Ann Lee. ${words.snippet}` }] });
+      expect(p.remove.map((e) => e.id)).toEqual(['https://letter#3']);
+      expect(p.add.map((e) => e.snippet_index)).toEqual([7]);
+    });
+    it('do not push out a new passage that carries the same page and number: it gets the next free number, and stays there', () => {
+      const batch = { ...proposed, reasoning: said, sources: [...proposed.sources, 'https://letter'],
+        evidence: [...proposed.evidence, { source_url: 'https://letter', snippet_index: 3, snippet: 'Signed by Ann Lee' }] };
+      const p = planRefresh(repaired, batch);
+      expect(p.keptRepaired).toHaveLength(1);
+      expect(p.add).toEqual([{ source_url: 'https://letter', snippet_index: 4, snippet: 'Signed by Ann Lee' }]);
+      const after = { ...repaired, evidence: [...repaired.evidence, ev('https://letter', 4, 'Signed by Ann Lee', 'mn-02')] };
+      expect(planRefresh(after, batch).changed).toEqual([]);
+    });
+    it('an ordinary batch keeps no protection by a similar name', () => {
+      for (const batch of ['2020-e70-w10', 'hw-1', 'my-words-not-stored-1']) {
+        const p = planRefresh({ ...repaired, evidence: [...stored.evidence, { ...words, batch_id: batch }] }, { ...proposed, reasoning: said });
+        expect(p.remove.map((e) => e.id)).toEqual(['https://letter#3']);
+      }
+    });
+  });
 });

@@ -20,12 +20,18 @@
  * - Never creates a row: no stored context row = nothing to refresh.
  * - A person's human-verified citation (batch `quote-checked-…`, before 2026-12-27 `human-review-…`, written on approval) is kept, and its URL stays in
  *   `sources`.
+ * - Words a repair script stored (`isScriptRepaired`) are kept too, with their address at the end of `sources`: the batch never
+ *   proposes them, because the verifier's name rule refuses them (DE-338). When the old explanation quoted them and the new one does
+ *   not, they go like any other quote: they were stored only to back that quotation, and a reader would see words and an address the
+ *   text no longer speaks of. They are named in the preview and saved in the undo file. When the old explanation did not quote them
+ *   either (it only described the paper), nothing here can tell, so they stay.
  * - Undo: before any write, one JSON line goes to the undo file with the old reasoning, sources and every evidence row
  *   removed or rewritten (all columns); a second line with `committed: true` follows the COMMIT. Only a run_id with a
  *   committed line names a change that happened.
  */
 import { appendFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { plain, quotesStored } from '../../src/lib/wordsNotStored.js';
 import type { RefreshField } from './stancePublishPolicy.js';
 import { accumulateEvidence, type EvidenceInsertRow } from '../../src/lib/researchEvidenceService.js';
 import type { Queryable } from '../../src/lib/seasonService.js';
@@ -60,11 +66,22 @@ export interface RefreshPlan {
   change: { id: string; source_url: string; snippet_index: number; oldSnippet: string; newSnippet: string }[];
   remove: StoredEvidence[];
   keptHuman: StoredEvidence[];
+  /** Words a repair script stored that this batch keeps. */
+  keptRepaired: StoredEvidence[];
 }
 
 /** A citation added by hand on approval (resolveResearchReview): never removed by a refresh. `human-review-` is the prefix
  * used until 2026-12-27; many rows still carry it. */
 export const isHumanVerified = (e: StoredEvidence): boolean => /^(quote-checked|human-review)-/.test(e.batch_id ?? '');
+
+/** Every script that stores missing words by hand writes this batch_id prefix (STAGE5.md step 16). */
+const REPAIR_PREFIX = 'words-not-stored-';
+/** Repairs written before the prefix was the rule (2026-12-27 and 28). Do not add to this list: use the prefix. */
+const OLDER_REPAIRS = new Set(['2020-e65-quotes', '2020-e70-w1', '2020-e71-w1', 'ab-quotes-39b', 'hr24-z35-quotes', 'hw-2', 'hw-3',
+  'quote-speaker-3', 'rcv-w333-2']);
+/** Words a script stored from our copy of the page. Not hand-checked: nobody read them again on approval. */
+export const isScriptRepaired = (e: StoredEvidence): boolean =>
+  (e.batch_id ?? '').startsWith(REPAIR_PREFIX) || OLDER_REPAIRS.has(e.batch_id ?? '');
 
 // A blank's context opens "Blank in Season N (reason) — researched on YYYY-MM-DD." (resolveResearchReview). The date
 // is when the row was written, not part of what it says, so it is not a change.
@@ -76,13 +93,27 @@ const key = (e: { source_url: string; snippet_index: number }) => `${e.source_ur
 export function planRefresh(stored: StoredContext, proposed: ProposedContext): RefreshPlan {
   const oldSources = stored.sources ?? [];
   const keptHuman = stored.evidence.filter(isHumanVerified);
-  const machine = stored.evidence.filter((e) => !isHumanVerified(e));
+  const keptRepaired = stored.evidence.filter((e) => isScriptRepaired(e)
+    && !proposed.evidence.some((p) => p.source_url === e.source_url && plain(p.snippet).includes(plain(e.snippet)))
+    && !(quotesStored(stored.reasoning, [e.snippet]) && !quotesStored(proposed.reasoning, [e.snippet])));
+  const machine = stored.evidence.filter((e) => !isHumanVerified(e) && !keptRepaired.includes(e));
   const storedByKey = new Map(machine.map((e) => [key(e), e]));
-  const proposedKeys = new Set(proposed.evidence.map(key));
+  // A kept repair can hold the page and number of a new passage, and the table would drop the new one without an error: give it the number it
+  // already has in the draft, or the next free one on that page.
+  const taken = new Set(keptRepaired.map(key));
+  const used = new Set([...stored.evidence, ...proposed.evidence].map(key));
+  const evidence = proposed.evidence.map((p) => {
+    if (!taken.has(key(p))) return p;
+    let n = machine.find((e) => e.source_url === p.source_url && e.snippet === p.snippet)?.snippet_index;
+    if (n === undefined) for (n = p.snippet_index + 1; used.has(key({ ...p, snippet_index: n })); n++);
+    used.add(key({ ...p, snippet_index: n }));
+    return { ...p, snippet_index: n };
+  });
+  const proposedKeys = new Set(evidence.map(key));
 
   const add: ProposedEvidence[] = [];
   const change: RefreshPlan['change'] = [];
-  for (const p of proposed.evidence) {
+  for (const p of evidence) {
     const s = storedByKey.get(key(p));
     if (!s) add.push(p);
     else if (s.snippet !== p.snippet) {
@@ -91,8 +122,8 @@ export function planRefresh(stored: StoredContext, proposed: ProposedContext): R
   }
   const remove = machine.filter((e) => !proposedKeys.has(key(e)));
 
-  const humanUrls = new Set(keptHuman.map((e) => e.source_url));
-  const sources = [...new Set([...proposed.sources, ...oldSources.filter((u) => humanUrls.has(u))])];
+  const keptUrls = new Set([...keptHuman, ...keptRepaired].map((e) => e.source_url));
+  const sources = [...new Set([...proposed.sources, ...oldSources.filter((u) => keptUrls.has(u))])];
 
   const changed: RefreshField[] = [];
   if (comparable(stored.reasoning) !== comparable(proposed.reasoning)) changed.push('reasoning');
@@ -102,7 +133,7 @@ export function planRefresh(stored: StoredContext, proposed: ProposedContext): R
 
   return {
     changed, oldReasoning: stored.reasoning, oldSources, reasoning: proposed.reasoning, sources,
-    add, change, remove, keptHuman,
+    add, change, remove, keptHuman, keptRepaired,
   };
 }
 
