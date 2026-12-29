@@ -170,6 +170,36 @@ class T(unittest.TestCase):
         d = os.path.join(self.store, 'files'); open(os.path.join(d, os.listdir(d)[0]), 'a').write('x')
         r = self.run_('verify'); self.assertEqual(r.returncode, 1); self.assertIn('DOES NOT MATCH', r.stdout)
 
+    def test_tidy_deletes_only_originals_the_store_gave_back(self):
+        """One page for each reason to stay, and one that goes. The search still finds it, and `original` brings it back whole."""
+        for n in 'abcde': self.run_('save', '--url', f'{self.u}/{n}', '--topic', 'lamps', '--people', A)
+        P = {p['address'][-1]: p for p in self.pages()}; txt = {n: os.path.join(self.d, p['local_file']) for n, p in P.items()}
+        orig = {n: next(t[:-4] + e for e in ('.html', '.htm', '.raw', '.pdf') if os.path.exists(t[:-4] + e)) for n, t in txt.items()}
+        for n in 'bcde': open(orig[n], 'a').write(f'<p>{n}</p>')   # the test site gives one body for every address: make each its own
+        store = ps.FolderStore(self.store); F = lambda: store._t('files')
+        for n in 'cde': b = open(orig[n], 'rb').read(); s = ps.sha(b); store.put({s: ('html', b)}); store._t('files', {**F(), s: dict(sha256=s, byte_size=len(b), file_type='html', body_text='')})
+        whole = open(orig['a'], 'rb').read(); tidy = lambda *a: self.run_('tidy', *a)
+        self.assertIn('would delete 0', tidy('--hours', '0').stdout); self.assertIn('not read back yet', tidy('--hours', '0').stdout)
+        self.assertEqual(self.run_('verify').returncode, 0)
+        os.rename(txt['c'], txt['c'] + '.away')                                                        # c: no text beside it
+        with open(os.path.join(self.d, 'person-pages', 'waiting.jsonl'), 'w') as f: f.write(json.dumps(P['d']) + '\n')   # d waits
+        t = time.time() + 3600; os.utime(orig['e'], (t, t))                                          # e is young; b is not in the store
+        r = tidy('--hours', '0'); self.assertIn('would delete 1 originals', r.stdout, r.stderr); self.assertTrue(all(map(os.path.exists, orig.values())))
+        self.assertIn('would delete 0', tidy().stdout)                                               # 24 hours without being asked
+        r = tidy('--hours', '0', '--go'); self.assertIn('deleted 1 originals', r.stdout, r.stderr)
+        for why in ('no text beside it', 'waits for the store', 'saved in the last', 'not in the store'): self.assertIn(why, r.stdout)
+        self.assertEqual({n for n, p in orig.items() if not os.path.exists(p)}, {'a'}); self.assertTrue(os.path.exists(txt['a']))
+        os.remove(os.path.join(self.d, 'person-pages', 'waiting.jsonl')); os.rename(txt['c'] + '.away', txt['c'])
+        self.assertIn(self.u + '/a', self.run_('find', '--words', 'carry the lamp', '--person', A).stdout)
+        out = os.path.join(self.d, 'back.html'); r = self.run_('original', '--url', self.u + '/a', '--out', out)
+        self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(open(out, 'rb').read(), whole)
+        self.assertEqual(self.run_('original', '--url', self.u + '/zz', '--out', out + '2').returncode, 1)
+
+    def test_tidy_stops_when_the_store_does_not_answer(self):
+        self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A); self.run_('verify')
+        r = self.run_('tidy', '--hours', '0', '--go', store='down'); self.assertEqual(r.returncode, 1)
+        t = os.path.join(self.d, self.pages()[0]['local_file']); self.assertTrue(any(os.path.exists(t[:-4] + e) for e in ('.html', '.htm', '.raw', '.pdf')))
+
     def test_copy_of_needs_the_words_on_the_page(self):
         self.file('p1.txt', 'the lamp is mine'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
         self.assertEqual(json.loads(self.run_('copy-of', '--url', 'http://www.a.org/1/', '--quote', 'The lamp, is mine').stdout)['sha256'], self.pages()[0]['file_sha256'])
