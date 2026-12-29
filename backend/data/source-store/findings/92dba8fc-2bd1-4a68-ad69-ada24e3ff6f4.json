@@ -1,6 +1,28 @@
 {
   "politician_id": "92dba8fc-2bd1-4a68-ad69-ada24e3ff6f4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9768c4341436690d49764b38fc81084f45eb8099a6ebe24e031c46ea61ec6373",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=G_PSR0sfko0&t=1836s",
+      "date": "2026-05-19",
+      "date_precision": "day",
+      "passage": "Uh with books, I'll say quickly, I sat on some of the the very first book committees in Alpine School District and we are doing a really good job locally deciding what books belong in our schools.",
+      "note": "Automatic captions of the Utah State Senate District 21 debate of the American Fork Chamber, at 30:40. Chris Andrews listened on 2026-12-29 and confirmed that Kelly Smith is the speaker; the wording is the caption text and was not checked word for word, so do not quote it.",
+      "subjects": [
+        "school library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
