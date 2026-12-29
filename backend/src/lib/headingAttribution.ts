@@ -9,7 +9,9 @@
  *   section — the nearest person marker above the quote (a heading, a stand-alone bold name, or a
  *             speaker label such as "Ed Flynn:") is this person's;
  *   title   — there is no such marker down to the page's own h1, the h1 names this person and nobody
- *             else, and the quote is an answer under a printed question;
+ *             else, and the quote is an answer under a printed question. A candidate profile counts too:
+ *             the h1 is the name alone, a biography follows, and the quote is under a heading "Answers
+ *             to questionnaire" (the biography's own reported speech is above that heading);
  *   form    — a PDF questionnaire whose one candidate-name field, in its opening, is this person's.
  *
  * 🔴 It fails closed. Anything between the marker and the quote that LOOKS like another person (another
@@ -123,6 +125,12 @@ function labelOf(text: string): string | null {
   return words.length <= 5 && words.every((w) => /^\(?\p{Lu}/u.test(w) || /^(de|del|la|van|von|der)$/.test(w)) ? m[1].trim() : null;
 }
 
+/** A topic printed before a question ("Homelessness: What would you do?"). Never a speaker. */
+const TOPIC_LABEL = new Set(('budget climate economy education environment homelessness housing infrastructure taxes transit '
+  + 'transportation').split(' '));
+const PROFILE_BOX = /^(?:contact information|social media)$/i;
+const ANSWERS_HEADING = /^answers to (?:the |our |this )?(?:candidate )?questionnaire:?$/i;
+
 type Mark = 'ours' | 'other' | null;
 const REPORTED = new RegExp('[”"]\\s*,?\\s*(?:\\S+\\s+){0,5}(?:said|says|told|added|wrote|argued)\\b'
   + '|\\b(?!(?:We|You|People|They|And|But|As|I)\\b)\\p{Lu}[\\p{L}\'’-]+ (?:said|says|told|added|argued)\\b'
@@ -146,7 +154,7 @@ function markOf(l: Line, forms: string[], n: AttributionNames, introduced: boole
     if (introduced && (f === last || forms.some((x) => f === initials(x)))) return rivals.some(short) ? 'other' : 'ours';
     // 🔴 Any other label is another speaker, an outlet or initials included ("Street Roots:", "WE:" for Wes
     // Early); reading "WE" as the word "we" gave an interviewer's question to the mayor. Only form fields are not.
-    if (!f.split(' ').some((w) => FIELD.has(w))) return 'other';
+    if (!f.split(' ').some((w) => FIELD.has(w)) && !(isQuestion(l) && TOPIC_LABEL.has(f))) return 'other';
   }
   const words = l.text.split(' ').length;
   if (l.heading || l.bold) {
@@ -174,6 +182,20 @@ const aboutNotBy = (h1: string, forms: string[]): boolean => {
   return forms.some((f) => new RegExp(` (about|against|on|over|to|after|for|under|than|beat|beats|replace|replaces) (\\S+ )?${f} `).test(t));
 };
 
+/** A one-person profile: h1 = the name alone, then a biography, then "Answers to questionnaire" and the quote. */
+function profileAnswer(lines: Line[], top: number, start: number, end: number, n: AttributionNames): boolean {
+  const forms = nameForms(n);
+  if (!forms.includes(fold(lines[top].text))) return false;
+  let h = start - 1;
+  while (h > top && (!lines[h].heading || isQuestion(lines[h]))) h--;
+  if (h <= top || !ANSWERS_HEADING.test(lines[h].text)) return false;
+  const other = (l: Line) => markOf(l, forms, n, true, []) === 'other';
+  const answers = lines.slice(h + 1, end + 1);
+  // Above the answers only headings and bold lines can hand the page to somebody else.
+  if (lines.slice(top + 1, h).some((l) => (l.heading || l.bold) && !PROFILE_BOX.test(l.text) && other(l))) return false;
+  return lines.slice(h + 1, start).some(isQuestion) && !answers.some((l) => other(l) || REPORTED.test(l.text));
+}
+
 function judge(lines: Line[], start: number, end: number, n: AttributionNames): Attribution {
   const forms = nameForms(n);
   if (lines.slice(start, end + 1).some((l) => l.heading || l.bold || l.caption)) return { ok: false, why: 'the quote is in a heading, a question or a caption' };
@@ -186,6 +208,7 @@ function judge(lines: Line[], start: number, end: number, n: AttributionNames): 
     return label ? forms.includes(fold(label)) : l.heading > 0 && forms.some((f) => has(l.text, f));
   });
   for (let i = end; i > start; i--) if (markOf(lines[i], forms, n, introducedAt(i), names)) return { ok: false, why: `a name inside the quote: "${lines[i].text.slice(0, 60)}"` };
+  if (profileAnswer(lines, top, start, end, n)) return { ok: true, by: 'title' };
   let found = -1;
   for (let i = start; i >= top; i--) {
     const m = markOf(lines[i], forms, n, introducedAt(i), names);
