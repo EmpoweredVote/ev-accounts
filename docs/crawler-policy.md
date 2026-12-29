@@ -50,14 +50,16 @@ and not a training crawler.
 
 ## How we identify ourselves
 
-Our requests carry this user-agent, so you can always recognise us in your logs:
+Our requests carry this user-agent, so you can recognise us in your logs:
 
 ```
 EmpoweredVoteBot/1.0 (+https://empowered.vote/crawler; nonprofit civic citation verification; contact info@empowered.vote)
 ```
 
 We identify ourselves honestly. We do **not** disguise the bot as a person's web
-browser.
+browser. One exception: on public council record sites run by Legistar, which
+refuse our bot's name but publish no rule against robots, our tools use a browser
+name to read public votes and papers.
 
 ## How we crawl — our commitments
 
@@ -68,10 +70,11 @@ browser.
   residential or mobile proxy networks, and we do not rotate fingerprints to
   defeat bot protection.
 - **When a site declines, we stop.** If your `robots.txt` excludes us, or your
-  server blocks us, we do not try to work around it. Where a public archive
+  server blocks us, we do not try to work around it, except on those Legistar
+  council record sites, where we still follow `robots.txt`. Where a public archive
   (such as the Internet Archive's Wayback Machine) holds a copy, we may verify
   against that archived copy instead; otherwise we simply record that the source
-  could not be verified. The one exception: a person, or a session of our
+  could not be verified. The one other exception: a person, or a session of our
   software that a person is supervising, may open a single public page by hand
   in an ordinary web browser, for example to read the text of one bill.
 - **We crawl gently.** We fetch a small number of pages and do not hammer a
