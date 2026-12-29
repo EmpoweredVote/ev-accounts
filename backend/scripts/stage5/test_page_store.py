@@ -1,6 +1,7 @@
 """Tests of the page store and its command: a folder store and a local web server, no database, no outside site."""
 import http.server, json, os, shutil, subprocess, sys, tempfile, threading, unittest, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+from unittest import mock as m
 import page_store as ps  # noqa: E402
 A, B = '7e09d11d-b6cf-5d7d-b90b-8a84838cc9d9', '11111111-1111-4111-8111-111111111111'
 
@@ -369,6 +370,26 @@ class T(unittest.TestCase):
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')
         self.assertEqual(a(g('User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: *\nAllow: /'), 'https://x.org/'), 'bars Claude by name')
         self.assertEqual(a(ps.robots_groups('503', ''), 'https://x.org/'), 'not readable'); self.assertEqual(a(ps.robots_groups('404', ''), 'https://x.org/'), 'allowed (no robots.txt)')
+
+
+    def test_the_browser_name_stays_on_council_record_sites(self):
+        """Founder's decision of 2026-12-29: <city>.legistar.com only. A redirect to another site is not followed."""
+        def curl(sends):
+            asked = []
+            def run(cmd, **k):
+                url, name = cmd[-1], cmd[cmd.index('-A') + 1]; asked.append((url, name, '-L' in cmd)); to = sends.get(url, '')
+                return subprocess.CompletedProcess(cmd, 0, f"page\n{'302' if to else '200'} {url} {to}".encode(), b'')
+            return asked, m.patch.object(ps.subprocess, 'run', run)
+        C = 'https://longbeach.legistar.com/View.ashx?ID=1'; D = 'https://longbeach.legistar.com/D.aspx'; O = 'https://longbeach.legistar1.com/a.pdf'
+        asked, p = curl({C: D})
+        with p: self.assertEqual(ps.Fetcher().get(C), ('200', b'page', D))
+        self.assertEqual(asked, [(C, ps.COUNCIL_UA, False), (D, ps.COUNCIL_UA, False)])
+        asked, p = curl({C: O})
+        with p: self.assertEqual(ps.Fetcher().get(C), ('000', b'', C))
+        self.assertEqual([x[0] for x in asked], [C])
+        asked, p = curl({})
+        with p: ps.Fetcher().get(O)
+        self.assertEqual(asked, [(O, ps.UA, True)])
 
 
 if __name__ == '__main__': unittest.main()

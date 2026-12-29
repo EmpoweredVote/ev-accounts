@@ -15,6 +15,7 @@ from _barred import is_barred  # noqa: E402
 
 BUCKET = 'saved-pages'
 UA = 'EmpoweredVoteBot/1.0'
+COUNCIL_UA = 'Mozilla/5.0'   # founder's decision of 2026-12-29, for council record sites only; the reason and the limits: src/lib/councilSites.ts
 CLAUDE = ('claudebot', 'anthropic-ai', 'claude-web', 'claude-user', 'claude-searchbot')
 EXT = {'html': 'html', 'text': 'txt', 'json': 'json', 'pdf': 'pdf', 'xml': 'xml', 'other': 'bin'}
 MIME = {'html': 'text/html', 'text': 'text/plain', 'json': 'application/json', 'pdf': 'application/pdf', 'xml': 'application/xml', 'other': 'application/octet-stream'}
@@ -47,6 +48,13 @@ def address_key(u):
 
 
 def closed_site(u): return is_barred(u) or 'vote411' in u.lower()
+
+
+def name_for(u):
+    """Our own name, except on <city>.legistar.com and its data service (councilSites.ts holds the same rule)."""
+    try: p = urllib.parse.urlsplit(u)
+    except ValueError: return UA
+    return COUNCIL_UA if p.scheme.lower() in ('http', 'https') and re.fullmatch(r'(?!www\.)[a-z0-9-]+\.legistar\.com', p.hostname or '') else UA
 
 
 def file_type(b):
@@ -156,7 +164,7 @@ def original_site(u):
 
 
 class Fetcher:
-    """One page at a time per site, one honest name, robots.txt first, also for the place a redirect ends.
+    """One page at a time per site, one honest name (name_for), robots.txt first, also for the place a redirect ends.
     Members' own sites on one server count as one site (SHARED). After STOP_AFTER refusals in a row a site is asked nothing more: on
     2026-12-29 a run asked hundreds of <member>.house.gov sites side by side, the server shut us out, and about 2,000 more requests followed."""
     PACE, STOP_AFTER, SHARED = 2.0, 5, ('house.gov', 'senate.gov', 'senate.ca.gov', 'asmdc.org')
@@ -169,10 +177,15 @@ class Fetcher:
         return next((s for s in cls.SHARED if h == s or h.endswith('.' + s)), h)
 
     def get(self, url):
-        r = subprocess.run(['curl', '-sS', '-L', '--compressed', '--max-time', '60', '--max-redirs', '5', '--max-filesize', str(MAX_FILE), '-A', UA,
-                            '-w', '\n%{http_code} %{url_effective}', '--', url], capture_output=True)
-        body, _, tail = r.stdout.rpartition(b'\n')
-        code, _, eff = tail.decode('utf-8', 'replace').partition(' ')
+        name = name_for(url); own = name == UA
+        for _ in range(6):   # under another name curl follows nothing by itself: the name must not reach another site
+            r = subprocess.run(['curl', '-sS', *(['-L', '--max-redirs', '5'] if own else []), '--compressed', '--max-time', '60', '--max-filesize', str(MAX_FILE), '-A', name,
+                                '-w', '\n%{http_code} %{url_effective} %{redirect_url}', '--', url], capture_output=True)
+            body, _, tail = r.stdout.rpartition(b'\n')
+            code, eff, to = (tail.decode('utf-8', 'replace').split(' ') + ['', '', ''])[:3]
+            if own or not to: break
+            if name_for(to) == UA: return '000', b'', url   # leads off the council sites: not followed, no page
+            url = to
         return code or '000', body, eff or url
 
     def _polite(self, url):

@@ -2312,6 +2312,75 @@
           "sha256": "e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba"
         }
       }
+    },
+    {
+      "id": "ad13ee356c343a6f864c7b48b7907d0cf8bedb1a9d2ad58d53ced5a8b1dc622f",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=5400109&GUID=CCA9E713-A15D-46F2-8627-4C38355AE5C5&FullText=1",
+      "date": "2022-02-08",
+      "date_precision": "day",
+      "passage": "Preserving women’s access to quality reproductive health care services is critical.",
+      "act": "signed",
+      "motion": "Long Beach file 22-0145, signed memo to the council: plan with Planned Parenthood for the end of Roe v. Wade",
+      "note": "As mayor of Long Beach. Signed the memo that put this item before the council, and has no vote as mayor; the council passed it (8 to 0, 1 absent). It is about services in the county if other states ban abortion. It names no week.",
+      "subjects": [
+        "abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.170Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9450e1f707330a57b81357467a430ad6c7f68f3215e02198d2641423a7e13b03",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=7186422&GUID=658DE410-62E1-4880-984D-A568B31C36B4",
+      "date": "2013-08-06",
+      "date_precision": "day",
+      "passage": "include language that supports strengthening gun control legislation; and support SB 374 (Steinberg), SB 396 (Hancock), SB 47 (Yee), SB 755 (Wolk) and SB 567 (Jackson)",
+      "act": "yea",
+      "motion": "Long Beach file 13-0390: support five state gun bills of 2013",
+      "local_record": true,
+      "note": "As a member of the Long Beach City Council (District 1). Voted yes (7 to 0, 2 absent). The five bills would have widened the state ban on assault weapons, banned having large magazines, and barred more people from having guns.",
+      "subjects": [
+        "gun laws",
+        "assault weapons",
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.171Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5af026188f162e06f0bd035157e06f926d9974eab3247583d6f367ee620a275",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=4585360&GUID=2F19D9C4-DB23-4834-96DB-36395BD8EAE7&FullText=1",
+      "date": "2020-07-07",
+      "date_precision": "day",
+      "passage": "place a ballot question on the November 2020 ballot for an increase in the Oil Barrel Production Tax",
+      "act": "signed",
+      "motion": "Long Beach file 20-0636, signed memo to the council: ballot question on a higher tax on each barrel of oil",
+      "note": "As mayor of Long Beach. Signed the memo that put this item before the council, and has no vote as mayor; the council passed it (9 to 0). It is about a tax on oil, not about where or whether to drill.",
+      "subjects": [
+        "oil tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.173Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2336,6 +2405,29 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Garcia\" Congress \"voter ID\" OR \"photo ID\"",
+        "search: \"Robert Garcia\" Congress \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Robert Garcia\" Congress voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.aol.com/articles/dem-rep-says-gop-push-230235574.html",
+        "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-on-president-trumps-unconstitutional-attack-on-voting-rights-and-mail-in-voting",
+        "https://robertgarcia.house.gov/issues/defending-democracy",
+        "https://redstate.com/wardclark/2026/06/27/robert-garcias-trump-election-fraud-claims-exposed-as-pure-baloney-n2203773",
+        "https://lcv.org/moc/robert-garcia-2",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     },
     {
       "topic_key": "border-security",
@@ -2391,29 +2483,6 @@
       "by": "claude-sonnet-search"
     },
     {
-      "topic_key": "voting-rights",
-      "season": 3,
-      "subjects": [
-        "voter ID",
-        "proof of citizenship",
-        "search by person"
-      ],
-      "places": [
-        "search: \"Robert Garcia\" Congress \"voter ID\" OR \"photo ID\"",
-        "search: \"Robert Garcia\" Congress \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
-        "search: \"Robert Garcia\" Congress voter ID would support sworn statement utility bill interview questionnaire",
-        "https://www.aol.com/articles/dem-rep-says-gop-push-230235574.html",
-        "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-on-president-trumps-unconstitutional-attack-on-voting-rights-and-mail-in-voting",
-        "https://robertgarcia.house.gov/issues/defending-democracy",
-        "https://redstate.com/wardclark/2026/06/27/robert-garcias-trump-election-fraud-claims-exposed-as-pure-baloney-n2203773",
-        "https://lcv.org/moc/robert-garcia-2",
-        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
-      ],
-      "found": 0,
-      "at": "2026-12-22T23:00:00Z",
-      "by": "voting-rights Stage 5 web search of 2026-12-22"
-    },
-    {
       "topic_key": "fossil-fuels",
       "season": 3,
       "subjects": [
@@ -2440,6 +2509,52 @@
       "found": 1,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 1,
+      "at": "2026-12-29T20:06:35.170Z",
+      "by": "late additions step 15"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun buyback",
+        "ghost guns"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 1,
+      "at": "2026-12-29T20:06:35.171Z",
+      "by": "late additions step 15"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil drilling",
+        "oil tax"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 1,
+      "at": "2026-12-29T20:06:35.173Z",
+      "by": "late additions step 15"
     }
   ]
 }
