@@ -34,6 +34,18 @@ BATCH = 150 * 2**20      # bytes of files in one piece, before packing
 KEEP = re.compile(r'^(?:[^/]+|stage\d[^/]*/[^/]+|stage5/(?:codes|blind-check|legiscan)/.*)$')
 # never stored and never deleted, in every topic: any folder named after LegiScan or Open States
 LEFT_OUT = r'(?:^|/)[^/]*(?:legiscan|open-?states)[^/]*/'
+# Topics whose folders other topics read in many places name what MAY GO, and everything else stays. May go: a page or paper as it came,
+# and what lies in a folder of raw downloads. Never: a text (named_elsewhere.py reads the page texts of every topic on this computer),
+# a script, a coded result, a blind check, a paper opened by hand.
+ORIGINALS = r'(?:[^/]+/)*(?:[^/]+\.(?:html?|raw|pdf|xml|png|wav|jpe?g)|(?:html|robots|linkcache|raw|src|opened)/(?:[^/]+/)*(?![^/]*\.txt$)[^/]+)$'
+ALWAYS = (r'|(?:[^/]+/)*[^/]+\.(?:txt|py|m?ts|mjs|sh|md)$|(?:[^/]+/)*(?:(?:[a-z]+-)?codes|blind)[^/]*/|(?:[^/]+/)*pages-opened[^/]*/')
+
+
+def only(may_go, but=r'(?!)'):
+    """The `stays here` pattern of a topic that names what may go. `but`: stays although it is of that kind."""
+    return f'(?!{ORIGINALS}|{may_go}){ALWAYS}|{but}'
+
+
 # {topic folder: (left out as well, stays here as well)}, matched from the start of the path inside the topic folder
 TOPICS = {'s3-prep-voting-rights': (
     # the KY, TN and SC sessions are linked from eight other folders; the rest are raw answers of the two services or bulk rows of their votes
@@ -64,7 +76,26 @@ TOPICS = {'s3-prep-voting-rights': (
     # every folder of coded results, and the blind checks
     r'|stage5/(?:[^/]+/)*(?:[a-z]+-)?codes[^/]*/|stage5/(?:[^/]+/)*blind[^/]*/'
     # saved bill texts and pages the source store points at (saved_copy)
-    r'|stage1/raw/|stage5/bills/|stage5/congress/texts/|stage5/recode-s(?:77|78|88)/texts/|stage5/recode-s98/(?:journal|pages)/|stage5/recode-s103/pages/|stage5/prior-law/raw/|stage5/summaries/tmp-nm/')}
+    r'|stage1/raw/|stage5/bills/|stage5/congress/texts/|stage5/recode-s(?:77|78|88)/texts/|stage5/recode-s98/(?:journal|pages)/|stage5/recode-s103/pages/|stage5/prior-law/raw/|stage5/summaries/tmp-nm/'),
+    's3-prep-abortion': (
+    # raw answers of LegiScan and Open States, lists of all their bills, and bulk rows of votes
+    r'stage0/supplement-1/sc-[^/]*$|stage0/raw/(?:ds-rollcalls|xcheck[^/]*)\.json$|stage0/merged-laws\.json$|stage0-kinds/cache/|stage0-kinds/moved-from-scratchpad/(?:new2?|old)\.json$'
+    r'|stage0-kinds/(?:os-match|read/os-match-read|read/text/state-meta)\.json$|stage5/step25/(?:ls|os)/|stage5/step(?:29|31)/ls/|stage5/step31/votes\.json$|stage5/bills/os/'
+    r'|stage5/(?:step15/acts|store-build/(?:leaduse|instruments)|step39/disk|career/(?:found|build/instruments)|search-18/held)\.json$',
+    only(r'stage5/step42/t/hits\.tsv$',
+    # what the source store points at (saved_copy)
+    r'stage0/|stage1/|stage5/bills/|stage5/search-\d+/bt/|stage5/step48-six/|stage5/step32/src/|stage5/search-14/pages/'
+    r'|stage5/step44/pages/(?:051d975e04855ff0\.2026\-12\-27\.txt|209392dba14c8039\.2026\-12\-27\.txt|37eabc0ef483e545\.2026\-12\-27\.txt|cc6aef44e4911ac6\.2026\-12\-27\.txt|ff83ab541b65db47\.2026\-12\-27\.txt)$'
+    # pages with no text beside them, and what scripts of other topics read
+    r'|stage5/step37/sp/out/pages/|stage5/(?:write/[^/]+|career)/pages/|stage5/step28/arc/|stage5/step23/fallback/|stage4/')),
+    's3-prep-2020-presidential-election': (r'stage5/state-scan/',
+    only(r'stage5/g\d/press-[^/]*\.json$',
+    # e58: the same bytes as e58/gran and e58/mods, under a second name; the search for people named elsewhere reads them here
+    r'stage5/e58/tool/pages/[^/]*(?<!\.xml)$|stage5/(?:release|e60|write/[^/]+)/pages/|stage5/e64/|stage5/e70/|stage5/statewide/|stage5/full/robots/')),
+    's3-prep-ranked-choice-voting': (
+    r'stage0/raw/(?:ds-rollcalls[^/]*|xcheck[^/]*|official|sponsors)\.json$|stage5/gate-blanks/db-votes\.json$|stage5/companion-people\.json$|stage5/winners-333/(?:names|near)\.json$|stage1/draw\.json$',
+    # ten folders hold the same official pages: write-last keeps them, and write-package its own
+    only(r'(?!)', r'stage1/|stage0/raw/local-governments\.json$|stage5/write-(?:last|package)/official/|stage5/one-reason-s124/|stage5/winners-333/|stage5/early/official/|stage5/words-blanks/leads/'))}
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
 
 

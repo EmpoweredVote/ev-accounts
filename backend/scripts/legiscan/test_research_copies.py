@@ -104,5 +104,24 @@ class T(unittest.TestCase):
                   'stage5/codes-aside-pa-02-held/a.json', 'stage5/recode-s91/old-codes/a.json'): self.assertTrue(keep.search(n), n)
         for n in ('stage5/summaries/pr-all/x.jsonl', 'stage5/recode-s107/br/x.html', 'stage5/recode-s78/prefill/x.json', 'stage5/briefs/x.md', 'stage5/nd/pages/x.html', 'stage0/raw/x.pdf', 'stage5/congress/inst/x.json', 'stage5/recode-s1250/x'): self.assertFalse(keep.search(n), n)
 
+    def test_topics_that_name_what_may_go(self):
+        """Everything stays unless it is an original, a raw download or a named list. (left out, stays, may go) for each topic."""
+        T = {'s3-prep-abortion': (('stage0-kinds/cache/os-bills.tsv', 'stage5/step25/ls/vote/1.json', 'stage5/step25/os/ca.json', 'stage5/bills/os/AZ-HB-1.txt', 'stage0/supplement-1/sc-official.json', 'stage5/step31/votes.json'),
+              ('stage5/search-18/pages/a.txt', 'stage5/search-18/w/a.json', 'stage5/search-18/bt/x.html', 'stage5/bills/texts/x.html', 'stage5/step48-six/pages/x.pdf', 'stage5/pages-opened-2026-12-27d/ak-sb271-bill.html', 'stage5/step37/sp/out/pages/x.html',
+               'stage5/step41/t/evid.py', 'stage5/step28/codes-before/a.json', 'stage5/step40/acts.tsv', 'stage0/raw/x.pdf', 'stage5/step36/src/x.txt', 'stage5/roster.tsv'),
+              ('stage5/search-18/html/00274da75601906f986a841f', 'stage5/search-19/robots/a.com', 'stage5/step44/pages/some-other.pdf', 'stage5/step42/t/hits.tsv', 'stage5/step34/src/x.pdf')),
+             's3-prep-2020-presidential-election': (('stage5/state-scan/ids.txt',),
+              ('stage5/search-all/pages/8a419510a6d46f56dac52108', 'stage5/e58/tool/pages/CREC-1.htm', 'stage5/winners-333/pages/a.txt', 'stage5/pages-opened-2026-12-26/a.pdf', 'stage5/e64/otr/a.wav', 'stage5/g3/leads-not-coded.tsv', 'stage5/e30/sen/a.json'),
+              ('stage5/e58/gran/CREC-1.htm', 'stage5/e58/tool/pages/m.xml', 'stage5/g3/press-kelo.com.json', 'stage5/papers/raw/x.pdf', 'stage5/trackers/raw/abc')),
+             's3-prep-ranked-choice-voting': (('stage0/raw/ds-rollcalls-worker1.json', 'stage5/gate-blanks/db-votes.json'),
+              ('stage5/write-last/official/pages/x.html', 'stage5/write-gov/official/pages/x.txt', 'stage1/raw/docs/x.pdf', 'stage5/early/official/x.html', 'stage0/raw/local-governments.json', 'stage5/nostance/work/a.json'),
+              ('stage5/write-gov/official/pages/x.html', 'stage5/write-package/linkcache/030483f9', 'stage5/write-words/raw/a.raw'))}
+        for t, (left, stay, go) in T.items():
+            out, keep = c.rules(t)
+            for n in left: self.assertTrue(out.search(n), n)
+            for n in stay: self.assertTrue(keep.search(n) and not out.search(n), n)
+            for n in go: self.assertFalse(keep.search(n) or out.search(n), n)
+        self.assertFalse(c.rules('some-other-topic')[1].search('stage5/w/a.json'))   # a topic without a list keeps the old rule
+
 
 if __name__ == '__main__': unittest.main()
