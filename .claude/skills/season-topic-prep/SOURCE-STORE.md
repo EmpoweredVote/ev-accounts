@@ -61,6 +61,11 @@ npm run bill-text --prefix backend -- put <bill> --file <abs file> --url <offici
 ## Local votes and documents: look here before the web
 
 For some places we already hold the council's or board's votes, sponsorships, minutes, memoranda and packet text.
+
+**File a council or county sponsorship as two findings:** a `record` with act `sponsor`, and the resolution's words as `own-words`. Cite the
+`record` for "proposed" or "co-sponsored". Filed only as own words, the summary check reads it as a statement and fails the verb
+(two people on education-library-books, 2026-12-29).
+
 🔴 **For every local or school-board official, run steps 1 to 3 before any web search.** No model call, no request to
 the place's site. From the repo root:
 

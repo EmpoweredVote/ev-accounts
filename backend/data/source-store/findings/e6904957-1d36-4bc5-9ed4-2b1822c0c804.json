@@ -21,6 +21,31 @@
         "fetched_at": "2026-12-29T18:00:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "30efdbda7fc665758722e84a89617d95c55ea7809416df67ef74860659c47ef9",
+      "kind": "record",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481975",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Austin City Council item 70: resolution declaring the city a \"Book Safe Harbor\" (11 to 0, on the consent agenda)",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Austin City Council, official minutes, which name Council Member Zohaib \"Zo\" Qadri as a sponsor. About the city's public library.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page saved in the shared store",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
