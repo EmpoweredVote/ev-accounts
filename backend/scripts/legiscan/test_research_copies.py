@@ -81,6 +81,20 @@ class T(unittest.TestCase):
             self.go('save', 'topic'); self.assertIn('stage5/write/undo.sql', self.go('find', 'topic', '.')[1]); self.go('free', 'topic', '--go')
         self.assertTrue((self.f / 'stage5/write/undo.sql').exists()); self.assertFalse((self.f / 'stage5/step1/y.txt').exists())
 
+    def test_a_folder_with_a_list_gives_up_only_the_files_on_it(self):
+        L = self.d / 'lists'; L.mkdir(); (L / 'topic.txt').write_text('stage5/step1/x.json\nstage5/write/gone.txt\nTRAIL.md\n')
+        before = {str(p.relative_to(self.f)) for p in self.f.rglob('*') if p.is_file()}
+        with mock.patch.object(c, 'LISTS', L):
+            self.go('save', 'topic'); self.assertEqual({n for r in c.index().values() for n in c.entries_checked(r)}, {'TRAIL.md', 'stage5/step1/x.json'})
+            self.go('free', 'topic', '--go')
+            self.assertEqual(before - {str(p.relative_to(self.f)) for p in self.f.rglob('*') if p.is_file()}, {'stage5/step1/x.json'})   # a file at the top stays, listed or not
+            (L / 'topic.txt').write_text('\n'); self.assertRaises(SystemExit, self.go, 'free', 'topic', '--go')
+
+    def test_the_list_of_bill_history(self):
+        L = c.listed_only('bill-history'); self.assertGreater(len(L), 1000)
+        bad = [n for n in L if n.startswith(('2-9/', '54-mn/pages/', 'disk-gaps/', '49-add-only/', '/')) or '/fu6-statefp/' in n or n.endswith('.zip') or '/' not in n or '/ds/' in n or 'rollback' in n]
+        self.assertEqual(bad, [])
+
     def test_the_rules_of_voting_rights(self):
         out, keep = c.rules('s3-prep-voting-rights')
         for n in ('stage5/legiscan/ds/x.json', 'stage5/remaining-states/ky/raw/a.json', 'stage5/remaining-states/ks/legiscan-masterlist/s.json', 'stage5/remaining-states/oh/bills/ga132/masterlist.json',
