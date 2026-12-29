@@ -36,21 +36,31 @@ def pattern(names):
     return re.compile(rf'\b({alt(0)})\s+(?:[a-z.\'"()-]{{1,14}}\s+){{0,2}}?({alt(1)})\b')
 
 
+def flat(text):
+    """Lower case, accents off, and no character moved: the folding is done one character at a time."""
+    return re.sub(r'[^\x00-\x7f]', lambda m: (fold(m[0]) or ' ')[:1], text).lower()
+
+
 def plain(raw):
     if '<' in raw[:3000]:
         raw = re.sub(r'(?s)<(script|style)\b.*?</\1>|<[^>]{0,400}>', ' ', raw)
     return re.sub(r'\s+', ' ', html.unescape(raw))
 
 
-def hits(text, words, by, big, near):
+def hits(text, words, by, near):
     """{politician_id: [(distance, passage)]} for one page."""
-    # Folding must not move a character: it is done one character at a time.
-    t = ''.join(c if c.isascii() else (fold(c) or ' ')[:1] for c in text).lower()
+    t = flat(text)
+    # Only the names whose every part is on the page: one pattern with 679 names took over ten minutes on 180,000 pages.
+    on = set(re.findall(r'[a-z]+', t))
+    names = [n for n in by if on.issuperset(re.findall(r'[a-z]+', n[0] + ' ' + n[1]))]
+    if not names:
+        return {}
+    big = pattern(names)
+    if not big.search(t):
+        return {}
     at = [m.start() for m in words.finditer(t)]
     out = {}
-    if not at:
-        return out
-    for m in big.finditer(t):
+    for m in big.finditer(t) if at else ():
         for p in by.get((m[1], m[2]), ()):
             for k in at:
                 d = k - m.start()
@@ -66,7 +76,7 @@ def surname_hits(text, words, full, near):
     e = ends(full)
     if not e:
         return []
-    t = ''.join(c if c.isascii() else (fold(c) or ' ')[:1] for c in text).lower()
+    t = flat(text)
     at = [m.start() for m in words.finditer(t)]
     out = []
     for m in re.finditer(rf'\b{re.escape(e[1])}\b', t):
@@ -90,19 +100,19 @@ def files(research):
     return sorted(best.values())
 
 
-def start(words, by, big, near):
+def start(words, by, near):
     global JOB
-    JOB = (re.compile(words, re.I), by, big, near)
+    JOB = (re.compile(words, re.I), by, near)
 
 
 def one(path):
-    words, by, big, near = JOB
+    words, by, near = JOB
     try:
         with open(path, errors='replace') as f:
             raw = f.read(4_000_000)
     except OSError:
         return path, None
-    return path, hits(plain(raw), words, by, big, near) if words.search(raw) else {}
+    return path, hits(plain(raw), words, by, near)
 
 
 def main():
@@ -124,7 +134,7 @@ def main():
     F = files(a.research)
     if not F:
         sys.exit(f'no saved pages under {a.research}: this is not "nothing found"')
-    with multiprocessing.Pool(initializer=start, initargs=(a.words, dict(by), pattern(list(by)), a.near)) as pool:
+    with multiprocessing.Pool(initializer=start, initargs=(a.words, dict(by), a.near)) as pool:
         got = list(pool.imap_unordered(one, F, 200))
     rows = [dict(politician_id=p, full_name=people[p], file=os.path.relpath(f, a.research), passages=v)
             for f, h in got if h for p, v in h.items() if (p, os.path.relpath(f, a.research)) not in tied]
