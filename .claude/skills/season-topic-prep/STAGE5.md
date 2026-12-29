@@ -124,6 +124,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   Read the cited news page before writing "nothing found": one of seven people was quoted there. On a page of many interviews,
   read whose answer it is. If nothing is left, move the account to `set_aside` with the reason; `split-codes.ts` refuses
   "nothing found" while the account is still in use.
+- **"Minutes not found" needs two looks on a PrimeGov portal** (`<city>.primegov.com`; robots bars tools, so only in the window with the
+  runner's yes). `/api/v2/PublicPortal/ListArchivedMeetings?year=<year>` lists each meeting's documents. When it shows agendas only, open the agendas
+  of the next two months: the minutes are attached to the item "Approve City Council Minutes" (Torrance, 2026-12-28: May 23 stood in July 8, item 8A).
 - 🔴 **Found the official roll call? File it for everyone who voted, not only for the people on your list.** (Guns step 71,
   2026-12-27.) The list held two Bend councilors. The minutes named seven, and four of the others stood as "nothing found" after
   one search. Check every name in the vote against the roster, both sides and the mover and seconder. The same goes for a county board.
@@ -1705,7 +1708,8 @@ cannot confirm (`below-threshold`), in this order:
   of that person ("no quote check since this code was made"), and the passages stay off the page.
 - **Only the home page as the source:** link the page or section that carries the words. A placement that cites nothing but
   a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
-  section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
+  section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write. It covers
+  a blank's explanation too (`summary-write.ts`, 2026-12-28). A site with other pages qualifies only after each was read and none has the words.
 - **Only a Ballotpedia page as the source:** a survey answer is linked as `<page>#Campaign_themes`, in the finding too. A
   placement on the plain page alone turns master red, so the approval gate and `summary-write.ts` refuse it. Add the
   ending only after `check-survey-passages.ts` says the words are a survey answer.
