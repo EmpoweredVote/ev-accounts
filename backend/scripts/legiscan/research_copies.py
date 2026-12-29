@@ -111,7 +111,18 @@ TOPICS = {'s3-prep-voting-rights': (
     r'|stage5/save29/(?:base|bills)\.json$|stage5/save30/(?:bills|measures)\.json$|stage5/save36/acts-\d\.json$',
     # 138 pages nobody wrote the address of, so the page store does not have them (33 of them went on 2026-12-29 and were put back)
     only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/(?:save36/gov|save30/(?:dl|v)|save31/closed|save32/pages|opened-1228)/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/'))}
+# Folders where only the files of a list are stored, and may go; everything else is neither stored nor deleted. One path a line, in git.
+LISTS = Path(__file__).resolve().parent / 'research-lists'
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
+
+
+def listed_only(topic):
+    """The exact files of research-lists/<topic>.txt, or None when the topic has no list."""
+    f = LISTS / f'{topic}.txt'
+    if not f.exists(): return None
+    names = set(f.read_text().splitlines()) - {''}
+    if not names: sys.exit(f'{f} is empty: nothing is stored or deleted from it')
+    return names
 
 
 def rules(topic):
@@ -123,13 +134,14 @@ def rules(topic):
 def walk(folder):
     """(plain files in name order, folders and files left out, folders gone through). A link is never followed or listed."""
     out, left, dirs, skip = [], [], [], rules(Path(folder).name)[0]
+    only_these = listed_only(Path(folder).name)
     for d, subs, names in os.walk(folder):
         rel = lambda n: str((Path(d) / n).relative_to(folder))
         gone = [n for n in subs if skip.search(rel(n) + '/') and not (Path(d) / n).is_symlink()]
         subs[:] = [n for n in subs if n not in gone]; left += [rel(n) + '/' for n in gone]; dirs.append(d)
         for n in names:
             if n == '.DS_Store' or (Path(d) / n).is_symlink(): continue
-            if skip.search(rel(n)): left.append(rel(n))
+            if skip.search(rel(n)) or only_these is not None and rel(n) not in only_these: left.append(rel(n))
             else: out.append(Path(d) / n)
     return sorted(out, key=lambda p: str(p.relative_to(folder))), sorted(left), dirs
 
@@ -246,7 +258,7 @@ def main(argv=None):
         elif (n, sha_of(f)) in safe: go.append(f)
         else: new.append(n)
     print(f'{len(go)} files can go ({sum(f.stat().st_blocks for f in go) * 512 / 1e9:.2f} GB); {kept} stay for our tools; {len(new)} are not stored in this form and stay', *new[:5], sep='\n  ')
-    print(f'{len(left)} folders and files are left out (never stored, never deleted)', *left, sep='\n  ')
+    print(f'{len(left)} folders and files are left out (never stored, never deleted)', *left[:200], sep='\n  ')
     if a.go:
         for f in go: f.unlink()
         for d in sorted(dirs, key=lambda x: -len(x)):
