@@ -1007,6 +1007,53 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9efb7cb27c54d936eacd81959966290df1d09fe380cbeaeddd8f8612eb83fc3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2011",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2012-05-23: yea (tally 78–33).",
+      "subjects": [
+        "bar health plans sold on the Affordable Care Act marketplace from covering most abortions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3857010fc84c2ba4c85e277ad37796625842d85be0f507071af397d98214d79",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-S-102-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 102 (2013): Freedom of Choice in Health Care Act",
+      "subjects": [
+        "declare the Affordable Care Act void in South Carolina and have lawmakers prevent its enforcement there"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1412,6 +1412,50 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "01d7c1fd78581cf6bb4bf4e72ea37e5e874b9128aa8e2b50abb9965977972561",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1125",
+      "date": "2020-09-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-1125-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 1125 (2019): Protect Act",
+      "subjects": [
+        "bar insurers from excluding health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82bf883fbddc90956f74c775e3686b21e91061cdb9b350aec4a3436d5ff08b34",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3167",
+      "date": "2023-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-3167-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3167 (2023): MEWA Act",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

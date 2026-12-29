@@ -2938,6 +2938,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c587b589e6d4673c1626ce1f61115d8e42058ef44fa931da46557bab4c311228",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/SCR008.html",
+      "date": "2017-03-07",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2017",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-03-07: yea (tally 59–12).",
+      "subjects": [
+        "urge the federal government to give states more freedom to shape their own Medicaid programs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

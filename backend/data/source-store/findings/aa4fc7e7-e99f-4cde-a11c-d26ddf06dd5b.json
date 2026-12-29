@@ -1353,6 +1353,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b06044b9071f4bbb06a4acd369303fffc14ebcd74cd1884fdda07c55f462f488",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=403&year=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-403-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 403 (2017): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "keep Affordable Care Act rules in state law, including a ban on excluding preexisting conditions and a penalty for going without coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d99f91006932259c5118e3486192ece85c40de1e542435faf3daee6ef3bc5b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1199&year=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1199 (2017): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

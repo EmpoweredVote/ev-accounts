@@ -1636,6 +1636,28 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "59dff7fc0d76a8d75f6b1e446bbeeafd05959f8523637aaa31c60a8f443b41b9",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0300.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "UT-SB-300-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 300 (2026): Single Payer Health Insurance Amendments",
+      "subjects": [
+        "create a tax-funded state health program that residents can join, and bar private plans from charging them premiums for services it covers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

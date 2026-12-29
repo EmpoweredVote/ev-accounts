@@ -356,6 +356,72 @@
         "fetched_at": "2026-12-24T06:32:28.291Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2a8997ff49e9282b603184c0fb596bcb32a5cc16807b0b1db41e2c23e40eb50c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70086ff4d01f19a11b4ff4b227dc65f9c94d46101181c851df4789ed14f82138",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2000",
+      "date": "2019-04-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2000-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 2000 (2019): Medicare-X Choice Act of 2019",
+      "subjects": [
+        "offer a public health plan, Medicare-X, on the insurance marketplaces"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be4ca16b21ff356018ff83cd295d0e704d9d78cb3742ac60c73e42299e7829bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1227",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1227-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 1227 (2021): Medicare-X Choice Act of 2021",
+      "subjects": [
+        "offer a public health plan, Medicare-X, on the insurance marketplaces"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

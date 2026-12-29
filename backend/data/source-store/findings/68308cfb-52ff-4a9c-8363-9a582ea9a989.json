@@ -1005,6 +1005,28 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e3792656d95e05851b6d799c13ac9f961fa636d0e22dce192b20776d3b4279b5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83128",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1668-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1668 (2025): Health insurance; requirements; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, including in short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

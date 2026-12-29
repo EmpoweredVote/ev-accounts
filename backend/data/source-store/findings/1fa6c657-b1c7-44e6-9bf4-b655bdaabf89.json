@@ -1354,6 +1354,28 @@
           "sha256": "bbfaf89fb1b85707a2e25b182a6dcb64e0794dd923ecfaf899a92477242244d8"
         }
       }
+    },
+    {
+      "id": "5311e7334a9ecd7d08f9e5275026807d89a4e8d6f8d1b51e93f1b57b5d971b36",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-129-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 129 (2025): Authorize tax credit for employer group health plan premiums",
+      "subjects": [
+        "give employers a state tax credit for a small part of what they pay for group health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

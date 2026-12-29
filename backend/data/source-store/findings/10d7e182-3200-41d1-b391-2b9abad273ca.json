@@ -1652,6 +1652,201 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "b0aba9b3741a7873fc9d5095eae35711d836df7a8b19a17bbac711d979c59682",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63b5d58266fc8ee656f3f8e96b164001f7921fd0c0ce3f69ee5135eae91ef64e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4104",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4104-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4104 (2025): Health Equity and Access under the Law for Immigrant Families Act of 2025",
+      "subjects": [
+        "open the premium tax credits and the insurance marketplaces to more immigrants"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7b0a0b5397e98c6946f989766068a3df40712be7b99a724d41ef55b07410f96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "nay",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: nay (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d36102fab602168bd1055ea01dc1c925f2ccc8c9adef8bf44db99dbdd8431ad",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3923",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3923-2021",
+      "act": "yea",
+      "motion": "Read 3rd time RV#734",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#734, 2021-05-05: yea (tally 93–48).",
+      "subjects": [
+        "let employers in the same region and self-employed owners join shared employer health plans, and apply some insurance laws to those plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e8c2574eb2eed33364ca1b7c5c932802c03491253c7bf6d8504c7fbb5078fcf",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3752",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3752-2021",
+      "act": "nay",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, House passage, 2021-05-04: nay (tally 89–57).",
+      "subjects": [
+        "let the Texas Mutual workers' compensation insurer offer health coverage to individuals and some businesses, including coverage exempt from "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92a7ad3914b2405afd528abdb676eed2e5c718e3182f46fdd62c2b0ef23defab",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3752",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3752-2021",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, House passage, 2021-05-05: yea (tally 100–46).",
+      "subjects": [
+        "let the Texas Mutual workers' compensation insurer offer health coverage to individuals and some businesses, including coverage exempt from "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24ce299713fe8bc906bff70a10943b631a2e2364902aa9a16397b227d651910b",
+      "kind": "record",
+      "url": "https://randall.house.gov/sites/evo-subsites/randall.house.gov/files/evo-media-document/rep-randall-and-house-dems-letter-to-speaker-johnson-on-aca-credits-compressed.pdf",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "permanently extending the Affordable Care Act’s Enhanced Premium Tax Credits will stave off the looming health care affordability crisis that all of our constituents are facing.",
+      "act": "signed",
+      "motion": "Letter of members of the House to the Speaker on the shutdown and the enhanced premium tax credits",
+      "note": "Signed as a member of the House. The letter asks the Speaker to call the House back and extend the larger tax credits that help people pay for health insurance.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba",
+          "sha256": "e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba"
+        }
+      }
     }
   ],
   "searches": [

@@ -370,6 +370,31 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8f60c60b4f0837490394db9ad7d366cb3ea70a9a0dd089c4f06da27304fb1038",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB780&year=2017&code=R",
+      "date": "2017-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-780-2017",
+      "act": "yea",
+      "motion": "HB 780 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MO House, HB 780 HBs FOR THIRD READING, 2017-04-03: yea (tally 147–7).",
+      "subjects": [
+        "create a task force to draft a request for federal permission to waive some Affordable Care Act rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

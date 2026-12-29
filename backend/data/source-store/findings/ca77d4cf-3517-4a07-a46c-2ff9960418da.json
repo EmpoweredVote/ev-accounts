@@ -848,6 +848,56 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ab8cceb0303a1ae2bb6cb81cb455b17391c25deaa26062a3ed2ad86d2a5aa257",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2017/legislation/HJM007/",
+      "date": "2017-03-15",
+      "date_precision": "day",
+      "instrument_id": "ID-HJM-7-2017",
+      "act": "yea",
+      "motion": "Legislature Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, Legislature Read Third Time in Full –, 2017-03-15: yea (tally 60–10).",
+      "subjects": [
+        "urge Congress and the president to let states regulate health insurance again and allow sales of unsubsidized plans under state rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa4e8a5fb4ffdb95963691c4c6a9a8db78c411d507703edde0dd89c32e991cac",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0275/",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "ID-H-275-2019",
+      "act": "yea",
+      "motion": "House Read third time in full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID Senate, House Read third time in full –, 2019-03-29: yea (tally 34–0).",
+      "subjects": [
+        "let insurers offer a new kind of short-term health plan that people can renew, under standards set by the state insurance director"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

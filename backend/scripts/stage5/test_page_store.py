@@ -49,6 +49,20 @@ class T(unittest.TestCase):
         self.assertEqual([u for u, _ in got[:4]], ['https://a.org/0', 'https://b.org/1', 'https://c.org/1', 'https://a.org/1'])
         self.assertEqual(sorted(got), sorted(want)); self.assertEqual(sp.mixed_sites([]), [])
 
+    def test_member_sites_on_one_server_are_one_site_and_refusals_stop(self):
+        """2026-12-29: hundreds of <member>.house.gov sites were asked side by side; the server refused, and 2,000 requests followed."""
+        class F(ps.Fetcher): PACE = 0
+        f, asked = F(), []
+        def get(u):
+            asked.append(u); return ('200', b'', u) if u.endswith('robots.txt') else ('403', b'Access Denied', u)
+        f.get = get
+        r = [f.page(f'https://member{n}.house.gov/issues') for n in range(9)]
+        self.assertEqual([x[1] for x in r[:5]], ['403'] * 5); self.assertEqual(len([u for u in asked if u.endswith('/issues')]), 5)
+        self.assertTrue(all(x[0].startswith('not asked') and x[2] is None for x in r[5:])); self.assertEqual(f.page('https://other.org/a')[1], '403')
+        g = F(); codes = iter(['403'] * 4 + ['200'] + ['403'] * 4); g.get = lambda u: ('200' if u.endswith('robots.txt') else next(codes), b'x', u)
+        self.assertEqual([g.page(f'https://a.senate.gov/{n}')[1] for n in range(9)], ['403'] * 4 + ['200'] + ['403'] * 4)   # an answer in between starts the count again
+        self.assertEqual([ps.Fetcher.site(u) for u in ('https://a.house.gov/x', 'https://nothouse.gov/', 'https://WWW.b.org/')], ['house.gov', 'nothouse.gov', 'www.b.org'])
+
     def test_save_keeps_the_page_here_and_in_the_store(self):
         r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
         self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()

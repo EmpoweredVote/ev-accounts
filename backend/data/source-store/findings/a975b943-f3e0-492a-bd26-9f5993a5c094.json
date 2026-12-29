@@ -2356,6 +2356,56 @@
           "sha256": "98145bc45def6e893d747aee52e72315116bf0cfca98155fde9186961a99cc58"
         }
       }
+    },
+    {
+      "id": "1bde06c31a4f5f56fb354b9ccc319713a95061d6f23eec1832e64c99a5a48263",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2565-2017",
+      "act": "yea",
+      "motion": "AB 2565 CHIU Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-30: yea (tally 59–15).",
+      "subjects": [
+        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46571b55358ce8416911c5e1c22a3500de91c7cbef921f41d87b72d3cbb350f9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-08-16",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "SB 910 Hernandez Senate Third Reading By WOOD",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 910 Hernandez Senate Third Reading By WOOD, 2018-08-16: yea (tally 51–21).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

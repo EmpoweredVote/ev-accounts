@@ -677,6 +677,56 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9efb7cb27c54d936eacd81959966290df1d09fe380cbeaeddd8f8612eb83fc3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2011",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2012-05-23: yea (tally 78–33).",
+      "subjects": [
+        "bar health plans sold on the Affordable Care Act marketplace from covering most abortions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a642976227b7a5b668b9c64819c411167314ead8b89c57211dbab7af0ca2c210",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3096&session=120&summary=B",
+      "date": "2013-01-23",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3096-2013",
+      "act": "nay",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2013-01-23: nay (tally 73–40).",
+      "subjects": [
+        "bar the state from setting up its own health insurance marketplace under the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

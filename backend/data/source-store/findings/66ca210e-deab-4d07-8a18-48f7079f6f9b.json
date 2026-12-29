@@ -1933,6 +1933,31 @@
           "sha256": "3d558f9f96ea3fb2e3d79bc66a937ec8a83480937e5cfb6f93d92a4704f003ed"
         }
       }
+    },
+    {
+      "id": "0458dc1cee053f819aed9ecc02f423676dcef6b9049ac86f6822c02d6054243c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-04-26: yea (tally 31–28).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

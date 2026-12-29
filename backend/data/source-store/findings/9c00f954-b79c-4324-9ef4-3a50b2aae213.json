@@ -990,6 +990,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ae76b3ad181794aacdbbd4845b469c224f24c792a0b07dff6761de0b039f802f",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0786&session=121&summary=B",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "SC-S-786-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 786 (2015): Palmetto Comprehensive Health Care Act",
+      "subjects": [
+        "create a state program that covers all residents, and bar private insurers from selling the same benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -919,6 +919,28 @@
         "fetched_at": "2026-12-28T07:34:04.164Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "201ccffbb4b2693640344bc0e622a3f32ab4df5637b8694cfa2039bb509ec79c",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb78",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-78-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 78 (2025): Establish and operate the Ohio Health Care Plan",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

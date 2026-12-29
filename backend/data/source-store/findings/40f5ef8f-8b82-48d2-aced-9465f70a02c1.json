@@ -820,6 +820,31 @@
           "sha256": "6eea6d93048d84c9e61508ab0a734d89b6f7d5e72e4d61cf06e3014d84b7508d"
         }
       }
+    },
+    {
+      "id": "4e0dd7eb570700949ad3ddb31d3b3a70c15ee682199ab7477090e9e53590c4d9",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0275/",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "ID-H-275-2019",
+      "act": "yea",
+      "motion": "Senate Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, Senate Read Third Time in Full –, 2019-03-22: yea (tally 58–11).",
+      "subjects": [
+        "let insurers offer a new kind of short-term health plan that people can renew, under standards set by the state insurance director"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -897,6 +897,31 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b8cddfc23d3c26fb213b341f54b01f1cca11ac1677b5810efa37679610479141",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/bills/senate/337/details",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-337-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 43–6).",
+      "subjects": [
+        "change many insurance and health care laws, and have the state study changes to its Medicaid program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

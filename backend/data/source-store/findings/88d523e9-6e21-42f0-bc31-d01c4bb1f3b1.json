@@ -1332,6 +1332,50 @@
         "fetched_at": "2026-12-28T07:30:40.633Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0056e909a174eee3ca5c464e49c008771d84a5f1f1c5e8b9780a69966dbd5cf2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/hb292",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-292-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 292 (2019): Provide universal health care coverage",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf1fa5b7e9e41b45527056045eb90b11463e37bf2136dd7ec094258b02c6d53b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb125",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-125-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 125 (2021): Regards health insurance premiums and benefits",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

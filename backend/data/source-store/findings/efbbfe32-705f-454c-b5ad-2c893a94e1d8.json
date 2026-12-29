@@ -1151,6 +1151,56 @@
           "sha256": "72bea599c7e3c71f6cd9bd7958c1949c977c7918030fd5644899597e0d6caa22"
         }
       }
+    },
+    {
+      "id": "c471d9fe59b7cee8ec8b5b959e87a43dbeca7250126ed1161eefda5fc4e7030c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "nay",
+      "motion": "Third Reading RCS#345",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL House, Third Reading RCS#345, 2019-05-01: nay (tally 70–42).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2b41712848ea5400af77bd4b58d68cf6fa4516fde887a62c987c37a5a3b29cc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#6",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#6, 2025-04-03: nay (tally 32–4).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

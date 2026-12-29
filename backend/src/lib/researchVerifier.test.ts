@@ -213,6 +213,13 @@ describe('checkNameProximity when the record holds a middle initial', () => {
     expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Gerald Brown relative to books. ${snippet}`)).toBe('verified');
     expect(check('Anthony Gerald Brown', 'Brown', `Anthony G Brown responded with this statement. ${snippet}`)).toBe('verified');
   });
+  it('verified when a bill sets the first name in brackets after the surname, and only for that first name', () => {
+    // South Dakota SB 186 of 2019: "Representatives Saba, Bordeaux, Healy, Smith (Jamie), and Sullivan".
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith (Jamie), and Sullivan. ${snippet}`)).toBe('verified');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith (Jordan), and Sullivan. ${snippet}`)).toBe('name_not_present');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith, and Jamie Sullivan. ${snippet}`)).toBe('name_not_present');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Goldsmith (Jamie), and Sullivan. ${snippet}`)).toBe('name_not_present');
+  });
   it('still refuses another middle name, or a full middle name the record says nothing about', () => {
     expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Robert Brown relative to books. ${snippet}`)).toBe('name_not_present');
     expect(check('Anthony Gerald Brown', 'Brown', `Anthony R. Brown responded with this statement. ${snippet}`)).toBe('name_not_present');

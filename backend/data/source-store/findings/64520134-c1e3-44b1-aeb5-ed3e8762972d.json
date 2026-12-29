@@ -1120,6 +1120,150 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4b2df1bd6942b085793b302aadc216cc12b9261fa2b086638ecc81cd1f185315",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-11: nay (tally 36–21).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e83d436c7becae349f44df7d7080301a0c93966e4ba54cda13dc7bc0c79066c0",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-04-02",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-04-02: nay (tally 34–24).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a80312229d4b3d817d0c4bf2ef28ce8622b0f00ee0e33d26a632bc79137996d6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2019-02-27: nay (tally 24–6).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11648a5a1130141b41d475e40e37c28a5dc1e831cf9ad1479550391c9a45deb4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74727",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2269-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2269 (2021): Insurance; preexisting conditions; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29988314daea0a53ea76cdd87bfb33e0d29a0e22f0d2abd6ef7db5d011d92d4a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75638",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1523-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1523 (2021): Health insurance; requirements; essential benefits.",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, including in short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5454940f3101ee82df038ec7f9b60f6ea7c003c24b3a21bd05ab77a2071d5c71",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2021-02-22: nay (tally 16–14).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

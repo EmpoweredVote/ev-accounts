@@ -1031,6 +1031,50 @@
           "sha256": "8ebdcb6f4bfb98143196d193ff9a5a3bc7daa62576aaf804739ab07d09b3aeb6"
         }
       }
+    },
+    {
+      "id": "9e5050ee9de4c6f75b137d66001316cb63ff4b35c81d849a2e8b48c63aa91202",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/165/details",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-165-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 165 (2025): Requirements of short term insurance plans.",
+      "subjects": [
+        "bar short-term health plans from excluding preexisting conditions, add services they must cover, and limit them to six months"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7df6ce885f76ec4aa2a95a91e09d4bc1f8f274af4f3ddc820aa8f66c4ae6c574",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/183/details",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-183-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 183 (2026): Income tax deduction for health insurance premiums.",
+      "subjects": [
+        "let people deduct the health insurance premiums they pay from their income for state tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

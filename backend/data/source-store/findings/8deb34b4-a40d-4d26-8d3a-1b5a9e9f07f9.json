@@ -1015,6 +1015,28 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "035a5c787e5e73454d3629e03167e134b5b0b8bf3be14bf91f1c772585dcd8d2",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81260",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1696-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1696 (2024): Health insurance; requirements; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, including in short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

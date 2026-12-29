@@ -1608,6 +1608,281 @@
           "sha256": "8c67aa8202268eb0861ea1402ccdcd1f4bf3d286b2060987da9ec3670c44136f"
         }
       }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b14ff157f1a5ec681b6fba87faef1f418f96056ee5aea01ab24e1ee7770a3ab1",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB1661",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1661-2019",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (57-Y 41-N 1-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (57-Y 41-N 1-A), 2019-02-05: yea (tally 57–41).",
+      "subjects": [
+        "let associations such as farm groups offer health plans outside many of the state's insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0fa8114f4c5b4b57c14c1676226eeeb9d1fb6cc35d01e374a432813c64f6f709",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB1661",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1661-2019",
+      "act": "yea",
+      "motion": "VOTE: ADOPTION (58-Y 41-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (58-Y 41-N), 2019-02-19: yea (tally 58–41).",
+      "subjects": [
+        "let associations such as farm groups offer health plans outside many of the state's insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "87203fd82cb284a9180e826ebc91c0264cf524a7004324a94f4dbf7b1619e975",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1141",
+      "date": "2020-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1141-2020",
+      "act": "nay",
+      "motion": "VOTE: Passage (67-Y 32-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (67-Y 32-N), 2020-02-05: nay (tally 67–32).",
+      "subjects": [
+        "stop insurers from selling new plans that do not meet the Affordable Care Act's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e8253c824e8d958020427ac676038564640d43eb4e1a068b5a02777520f45412",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1141",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1141-2020",
+      "act": "nay",
+      "motion": "VOTE: Adoption (61-Y 37-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (61-Y 37-N), 2020-03-05: nay (tally 61–37).",
+      "subjects": [
+        "stop insurers from selling new plans that do not meet the Affordable Care Act's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "391daefbb9a8dafda7ba74d4c171b388b45e72f9d309fcc497ae50bb44997ead",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Passage (57-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (57-Y 43-N), 2020-02-07: nay (tally 57–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ff76913e4d0b8f6f8cd6a5b7a085d712ab4a830e1d974d58f5114776d5369b2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Adoption (1-Y 94-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (1-Y 94-N), 2020-02-26: nay (tally 1–94).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b65c6564bb8e6cc5e2fbee42826be3a320a6baede92ee56f539686d3972807da",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Adoption (51-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (51-Y 43-N), 2020-03-05: nay (tally 51–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "832eba4fed37f8fea0e2ed4d80d39217197debef6a21185c9061fd8ee82558ae",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB195",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-195-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (63-Y 35-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (63-Y 35-N), 2022-02-25: yea (tally 63–35).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6c59f92bfb5c3e8671241f8fd817a05c4e0b45347d22b97baa61293ad048fc49",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (58-Y 39-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (58-Y 39-N), 2022-02-02: yea (tally 58–39).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82f49409a377e66851fade68a0ec9bed263a36523aa0f29259a9ca8c93b47762",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "yea",
+      "motion": "VOTE: Adoption (64-Y 33-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (64-Y 33-N), 2022-02-28: yea (tally 64–33).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

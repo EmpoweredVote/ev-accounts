@@ -1078,6 +1078,28 @@
           "sha256": "e2f29d487e1f0adb757c540849f4e445e9872f00a2fadda95553d4561079e4ab"
         }
       }
+    },
+    {
+      "id": "98bc0521101f3decfa428144ea8fb457e314aafca58f1bd3b44daca9a9fbaa7b",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0590IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-590-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 590 (2026): Health Care Affordability Fund; create to reduce premiums and cost sharing for health insurance purchased on the exchange.",
+      "subjects": [
+        "create a state fund that lowers premiums and out-of-pocket costs for residents who buy coverage on the federal marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

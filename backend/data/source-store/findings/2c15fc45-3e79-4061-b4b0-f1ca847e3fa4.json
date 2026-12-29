@@ -527,6 +527,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "823eb1853686688ec06d1a21fee829a9b7fac7eb7f9cefa2b5ea0df697f38481",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3434",
+      "date": "2021-05-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3434-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3434 (2021): Territories Health Equity Act of 2021",
+      "subjects": [
+        "give people in U.S. territories with no marketplace plans access to coverage with premium tax credits, and change Medicaid and Medicare rule"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

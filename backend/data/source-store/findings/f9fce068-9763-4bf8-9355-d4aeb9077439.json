@@ -1698,6 +1698,50 @@
           "sha256": "7cdbad2cd05a7bd0258a3456c1afeeb0055b24b3d510780bd79bea201eb3c935"
         }
       }
+    },
+    {
+      "id": "532fa0dd966197cf2e4aaf3b636f83db2e69f0e991ffff7297343f7ef12559dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/sb139",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-139-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 139 (2021): Regards multiple employer welfare arrangements",
+      "subjects": [
+        "drop the rule that a group must exist for five years before it can run a shared health plan for employers, if it has a real purpose besides "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c17d31e83cae7afb4188410ea82955f7861df57419181117d5dfd27ac42cb8f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-129-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 129 (2025): Authorize tax credit for employer group health plan premiums",
+      "subjects": [
+        "give employers a state tax credit for a small part of what they pay for group health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

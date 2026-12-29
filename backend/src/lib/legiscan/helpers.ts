@@ -75,6 +75,8 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   ['art', 'arthur'],
   // fossil-fuels MI, 2026-12-24: LegiScan prints Sen. Sam Singh (SD-028) as "Samir Singh" (people_id 14536).
   ['sam', 'samir'],
+  // Maine's 130th House prints 'Sue Salisbury' and 'Sophie Warren' for Suzanne Salisbury and Sophia Warren (roll call 298, 2021)
+  ['suzanne', 'sue'], ['sophia', 'sophie'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {

@@ -1691,6 +1691,103 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a9e57c1299d7a60523a4dffe71d28ede599f6a259743a23ffbc5a27520673c3b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2017/bills/senate/304/details",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-304-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 304 (2017): Individual out-of-state health insurance. Allows an accident and sickness insurer that is licensed in certain other states, but is not licensed in Indiana, and ",
+      "subjects": [
+        "let insurers licensed in certain other states sell individual health plans in Indiana without following most Indiana insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a17b737785101973972ffb8f016ed6732442bf9b6f3ff8f5401f721ffc986718",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-16",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-16: yea (tally 48–1).",
+      "subjects": [
+        "let short-term health plans last up to a year without being renewed, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4941cece07d64d68dbef32922d4a86de3bdcec4a1dd2cfb64a39827706883d66",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "nay",
+      "motion": "Senate - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Rules Suspended. Conference Committee Report 1, 2019-04-24: nay (tally 26–23).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for three years or longer, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8cddfc23d3c26fb213b341f54b01f1cca11ac1677b5810efa37679610479141",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/bills/senate/337/details",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-337-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 43–6).",
+      "subjects": [
+        "change many insurance and health care laws, and have the state study changes to its Medicaid program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

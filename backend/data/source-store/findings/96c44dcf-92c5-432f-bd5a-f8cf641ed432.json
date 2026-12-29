@@ -295,6 +295,28 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
+    },
+    {
+      "id": "b67abfee94edc3de58d089faec38eb96c5b86fbb008fcc2c6fda1324b70e329c",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1400/details",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1400-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1400 (2026): MEWA for child care facilities.",
+      "subjects": [
+        "let child care facilities join together in a shared benefit plan for employers, and have the state survey and advise them"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -355,6 +355,79 @@
         "fetched_at": "2026-12-28T17:20:16.116Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "570dc5ffd684d57f69c41595e4777f3ca0bce3fe67e43a532ae9d1621f811699",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB25B-1006",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1006-S1-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1006 (2025): Improve Affordability Private Health Insurance",
+      "subjects": [
+        "borrow state money, if Congress does not extend extra federal premium help, to lower costs for people who buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a33ebdbb566a6922a260012ef7a90e5aa86dbf22c5ade8546316ccb4ff61ff5a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB25B-1006",
+      "date": "2025-08-23",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1006-S1-2025",
+      "act": "yea",
+      "motion": "House Third Reading BILL Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, House Third Reading BILL Passed, 2025-08-23: yea (tally 41–22).",
+      "subjects": [
+        "borrow state money, if Congress does not extend extra federal premium help, to lower costs for people who buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5368798ddbd44a1b92c502da3cdecba68984c3f765c3e5c5ea3629de58af2869",
+      "kind": "record",
+      "url": "https://defendamericaaction.org/wp-content/uploads/2025/10/State-Legislators-Health-Care-Letter.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "You must immediately pass a clean extension of the enhanced ACA tax credits before open enrollment begins on November 1",
+      "act": "signed",
+      "motion": "Letter of state legislators to the leaders of Congress on the enhanced premium tax credits",
+      "note": "Signed as a state legislator, one of 41 named in the letter. It asks Congress to extend the larger tax credits that help people pay for health insurance under the Affordable Care Act (ACA).",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba",
+          "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
+        }
+      }
     }
   ],
   "searches": [

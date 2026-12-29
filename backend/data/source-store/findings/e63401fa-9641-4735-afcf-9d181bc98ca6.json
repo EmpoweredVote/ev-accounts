@@ -1624,6 +1624,50 @@
           "sha256": "e859896244eb03e9e121b882a39b6dc8f067cd4b29743aa78941c15a40ceb161"
         }
       }
+    },
+    {
+      "id": "065161c342a34247dbaa783a9f6c4daa400c213416ef66561ba7c6ce0e7fef7c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2728&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2728-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2728 (2024): RELATING TO HEALTHCARE.",
+      "subjects": [
+        "create a task force to plan how the state could offer everyone affordable health care and insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23d6fa72770c1ac13b221590556caf068b433ed483b20a02bf47aae02f497c92",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1789&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1789-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1789 (2026): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "create a state board to design and recommend a plan for universal health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

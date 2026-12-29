@@ -18,3 +18,17 @@ def refused_from(url):
     """The date in REFUSED_FROM for this address, or None."""
     h = (urlsplit(url.strip()).hostname or '').lower()
     return next((d for b, d in REFUSED_FROM.items() if h == b or h.endswith('.' + b)), None)
+
+
+_ask = []
+
+
+def bars_claude(url):
+    """Does the site's robots.txt name Claude and shut it out for this address? Asked once a site. The www.mainelegislature.org,
+    www.leg.state.nv.us and akleg.gov files do since December 2026, after these tools were written: step 7 read nine Maine
+    bill texts there on 2026-12-29 before anybody noticed. A page a person saved is read from <batch>/pages, never asked for."""
+    if is_barred(url): return True
+    if not _ask:
+        import page_store   # here, not above: page_store reads this file
+        _ask.append(page_store.Fetcher())
+    return _ask[0].allowed(url) == 'bars Claude by name'

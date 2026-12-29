@@ -1897,6 +1897,31 @@
           "sha256": "138bf8aaf1d131632022c320a97e3592d5a1993a8ccdde013624cbf170f84a64"
         }
       }
+    },
+    {
+      "id": "ef9ca757635c95e9cff36d99d55323bef0b674e21f0a9f7b489d90ff3b1dfaba",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2348.html",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2348-2025",
+      "act": "yea",
+      "motion": "Motion for Final Passage on SB 2348",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2348, 2025-02-17: yea (tally 44–1).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have colleges accept membership as health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

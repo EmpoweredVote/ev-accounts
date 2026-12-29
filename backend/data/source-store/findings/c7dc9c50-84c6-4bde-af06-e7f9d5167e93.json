@@ -3730,6 +3730,81 @@
         "fetched_at": "2026-12-28T08:35:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4acdab53729d12caed7d5b5d99cc1153720393cf7f3b28e0c76e6c51dc8c9c70",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "yea",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading, 2022-05-23: yea (tally 27–8).",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "00f573baaab8f9af73955be9b370fb9eed0b498888816473cb78fd2bceaa06e6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "yea",
+      "motion": "Unfinished Business SB944 Pan et al. Concurrence",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB944 Pan et al. Concurrence, 2022-08-31: yea (tally 29–8).",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4681fce67b2ed1804a789802dd039f2e57149454fbe4826786006a7b3372b0c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "yea",
+      "motion": "3rd Reading AB2530 Wood et al. By Leyva",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB2530 Wood et al. By Leyva, 2022-08-25: yea (tally 31–9).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

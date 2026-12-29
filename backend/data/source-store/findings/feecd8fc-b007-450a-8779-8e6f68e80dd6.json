@@ -1165,6 +1165,53 @@
           "sha256": "95a55251332c165e7252c50c15970ca1ed98c887a37f24934cc180af98526ac2"
         }
       }
+    },
+    {
+      "id": "85fa6be5dcc9a6a3ff035d9bda656de7da16344c4ae7f7ce45f1d43e037c34a1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-05-01: nay (tally 38–21).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e379a9c435dcfe6f26239516dc1ac0ca115893a4bcd081c54a9a07edef34321",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74071",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2788-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2788 (2020): Insurance; preexisting conditions; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

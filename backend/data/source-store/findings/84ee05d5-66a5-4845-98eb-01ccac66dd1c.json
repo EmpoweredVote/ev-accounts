@@ -1260,6 +1260,28 @@
         "fetched_at": "2026-12-28T20:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "065161c342a34247dbaa783a9f6c4daa400c213416ef66561ba7c6ce0e7fef7c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2728&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2728-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2728 (2024): RELATING TO HEALTHCARE.",
+      "subjects": [
+        "create a task force to plan how the state could offer everyone affordable health care and insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
