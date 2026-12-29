@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-12-28",
+  "_updated": "2026-12-29",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -491,6 +491,26 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-21. FEC H6CO06165 is CLARK, JASON, Republican, Colorado District 06, first filed 2026-06-13 (api.open.fec.gov/v1/candidate/H6CO06165). Jason Clark (d71c4160) is on the CO 2026 general ballot for U.S. Representative District 6 and holds the confirmed link. Lawrence Kyle Clark (ce8aef29, created by CC_0276) is on the same ballot for District 7; FEC has no Clark filing for CO-07. His fec_house link is a needs_research surname guess (score 0.6, written 2026-10-21 06:03) and is wrong: do not confirm it."
+    },
+    "7929543d-8327-5f29-88a3-77d674351928|7c0d3bdd-a363-4d97-93a9-67034c6a0ead": {
+      "names": "Monica Rodriguez ~ Monica Rodriguez",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0835). One is the Los Angeles City Council member for District 7 since 2017; the other joined the Vernon City Council in 2026 (the LA County roster of city officials of 2026-07-29 lists one under each city)."
+    },
+    "77343ceb-ee93-4c1c-8c0d-83dc27bd9f8b|89471531-b070-5e1c-a764-afbb7fc29f36": {
+      "names": "Hector Delgado ~ Hector Delgado",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0836). One sits on the South El Monte City Council (cityofsouthelmonte.org), the other on the Covina City Council since 2022-07-05 (sac.media 2022-07-08). Both are on the LA County roster of city officials of 2026-07-29, each under their own city."
     }
   }
 }
