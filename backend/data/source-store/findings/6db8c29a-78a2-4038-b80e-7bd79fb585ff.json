@@ -253,6 +253,28 @@
           "sha256": "8a95d89630d8fce6bef7fd545a3454af91a6161854359e9e05b44725d2f347fe"
         }
       }
+    },
+    {
+      "id": "8c2e828809dc3652ea5bdf6d0c07bc9a4063dc5528888e7ccfae715059c49dfe",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/234322",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-658-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 658 (2025): Insurance; certain consumer protections contingent upon repeal of Patient Protection and Affordable Care Act; provide",
+      "subjects": [
+        "require insurers to accept people already sick at no higher price and cover preventive care free, but only if the federal health law is repe"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

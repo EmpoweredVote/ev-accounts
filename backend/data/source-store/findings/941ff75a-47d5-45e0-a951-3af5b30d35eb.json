@@ -248,6 +248,28 @@
           "sha256": "adb80431c60260825d28f30142e81d707d4886a42bafd757859729292334a89f"
         }
       }
+    },
+    {
+      "id": "2f49e747701940b6eaecfb1f7a59a7f3de3dc68e7298b424705a1ba25ddcb484",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb91.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-91-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 91 (2026): AN ACT relating to health insurance coverage by out-of-state insurers.",
+      "subjects": [
+        "let insurers approved in a United States territory sell health insurance in Kentucky under that territory's rules instead of Kentucky's"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

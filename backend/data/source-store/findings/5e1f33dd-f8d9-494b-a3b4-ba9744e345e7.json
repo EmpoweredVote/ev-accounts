@@ -1429,6 +1429,166 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0cd9371ecdbc9ef9854ea74717165af2191b9f817ee1078cbd60d3a6182e89dd",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-02-23",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 304, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 304, FINAL PASSAGE, 2015-02-23: yea (tally 30–19).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b701e62c6860cb9af00c839f78ec208594fbd6bea723d2fae115c8329fec564",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS, 2015-06-09: yea (tally 49–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1433f5ed3d661d51d91abe0bd2fb9cd9e4dbcc421c6787d793bd8ed24245ab23",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb905",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-905-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 905 (2017): Authorizing the purchase of health insurance from out-of-State insurers.",
+      "subjects": [
+        "let residents buy health insurance from insurers licensed in other states, even if they do not follow Pennsylvania law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5663b46d8336ff71b4fb539ceaed4849d93e67f124917f76d34a2b0d28ef7e8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb907",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-907-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 907 (2017): Establishing the Pennsylvania High-Risk Health Insurance Pool, the Pennsylvania High-Risk Health Insurance Pool Fund and the State Comprehensive Health Insuranc",
+      "subjects": [
+        "create a state insurance pool for residents who cannot get private coverage for health reasons or meet other conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92d28b0be5d67a3aacfefda4b60ea84aaf9105c00ad8a37b001ca502b4a53bb6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2021/sb235",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-235-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 235 (2021): In regulation of insurers and related persons generally, providing for association health plans.",
+      "subjects": [
+        "set rules that let groups of employers buy health coverage together, counting all their workers as one employer"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4a2f64c0d59e82901ed75b8ebca125e483392b4406de32ecaa5c28ba73ea148",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sr332",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-332-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 332 (2026): Directing the Legislative Budget and Finance Committee to conduct a study and issue a report on the cost to the Commonwealth associated with the defrayal of hea",
+      "subjects": [
+        "direct a legislative committee to study what the state must pay because it requires health plans to cover certain benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fa43c4d8b68e41408386e357527637d39e647e02b4c8d186ab070ebbeaf2ac82",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb608",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-608-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 608 (2025): In regulation of insurers and related persons generally, providing for association health plans.",
+      "subjects": [
+        "set rules that let groups of employers buy health coverage together, counting all their workers as one employer"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

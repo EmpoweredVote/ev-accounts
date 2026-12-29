@@ -352,6 +352,81 @@
           "sha256": "f2c08bb70b321e45c474f2edbec650fc58153a1939e151f5cc39ca719e980b47"
         }
       }
+    },
+    {
+      "id": "3b0f1480ffd16aa82585b905ef7e03cf1b852ad373b67abb450759477651cf71",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2234",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2234-2023",
+      "act": "yea",
+      "motion": "House Floor: HB 2234 PN 3056, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2234 PN 3056, FINAL PASSAGE, 2024-06-05: yea (tally 106–96).",
+      "subjects": [
+        "create financial help for people who buy plans on the state insurance marketplace, which marketplace fees on insurers may fund"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee677748d91e04998f1137b879b0167d902b75c68cbe7864df04a7c85e404f2b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2564",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2564-2023",
+      "act": "yea",
+      "motion": "House Floor: HB 2564 PN 3600, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2564 PN 3600, FINAL PASSAGE, 2024-10-09: yea (tally 174–28).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0c2eae830a11a465438edb510d1d268b4a12004dc8288ef02602d3eae8db6e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "yea",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: yea (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -433,6 +433,28 @@
         "fetched_at": "2026-12-27T16:33:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b0ed00d46d032e1c15209a5db969266015c7deb5e1e242783978af2c0cfbb0de",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4457",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4457-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4457 (2025): Relating to innovation waivers for certain insurance laws, regulations, and requirements; authorizing a fee; creating an administrative penalty.",
+      "subjects": [
+        "let the insurance commissioner temporarily waive some insurance laws so companies can offer new insurance technology products or services"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

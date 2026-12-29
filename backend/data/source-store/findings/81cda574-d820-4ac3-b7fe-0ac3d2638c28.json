@@ -820,6 +820,131 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b5e56b7040ef997d928a9c401f6eb12d761790c5830203810f664e9f3f410be2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB5011",
+      "date": "2019-06-13",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-5011-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Gomberg. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Gomberg. Passed., 2019-06-13: yea (tally 49–11).",
+      "subjects": [
+        "set spending limits for the state consumer and business department, including its health insurance marketplace and a program that helps pay "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "606fb05c6cbfb12a227969922172e695baff0ddcbed9271e129938b5f22f817f",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2010",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Nosse. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Nosse. Passed., 2019-02-19: yea (tally 44–15).",
+      "subjects": [
+        "extend and raise a charge on health insurance premiums, and extend a fund paying part of insurers' large claims for people who buy their own"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dec9c1b50a2b7464e9053a7b2bfffc2acf439553d50568bb4c92263e1890cf59",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2046",
+      "date": "2021-04-27",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2046-2021",
+      "act": "yea",
+      "motion": "Third reading. Carried by Dexter. Passed.",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "OR House, Third reading. Carried by Dexter. Passed., 2021-04-27: yea (tally 55–1).",
+      "subjects": [
+        "set minimum grace periods for late health insurance premiums, including 30 days for plans people buy themselves, and require warnings on sho"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a56ff142306e15cd068df9311b70efc8fcb655d901a5398cc8960d8d04f44c83",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023-06-23",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "nay",
+      "motion": "Third reading. Carried by Nelson, Gamba. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Nelson, Gamba. Passed., 2023-06-23: nay (tally 34–21).",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62b11ca23ba64f164651d58054dfe5e6c27480b0d0c391eb18cc4c7e6bb08c6a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Pham H. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Pham H. Passed., 2025-02-27: nay (tally 40–15).",
+      "subjects": [
+        "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

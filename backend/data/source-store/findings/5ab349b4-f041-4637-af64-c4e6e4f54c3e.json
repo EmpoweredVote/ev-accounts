@@ -1929,6 +1929,256 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2a8cbee86be4b473e80fc5dc47dd2e9bbd5143e293ad06e0ee7270c0d6c05ef6",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2025-02-12: nay (tally 30–19).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3760113208f5b6320905f9401f2857489b465a1dc6f8a7f3eb66985e2bf70378",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2408&Year=2017&Initiative=false",
+      "date": "2018-02-14",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2408-2017",
+      "act": "yea",
+      "motion": "House Final Passage (#14)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "WA House, House Final Passage (#14), 2018-02-14: yea (tally 98–0).",
+      "subjects": [
+        "require some insurers that cover public or school employees to also sell plans on the state marketplace in certain counties"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b929e0ace2269aa3e5a878d2871f8318259a479b38e0c2b0608b44a71134ac3",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2408&Year=2017&Initiative=false",
+      "date": "2018-03-08",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2408-2017",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the Senate (#3)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#3), 2018-03-08: nay (tally 58–40).",
+      "subjects": [
+        "require some insurers that cover public or school employees to also sell plans on the state marketplace in certain counties"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "521d37753682335b85587c6d9ecf3cab7b9a2e87b99484d26be97677a3946674",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1291&Year=2017&Initiative=false",
+      "date": "2017-03-02",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1291-2017",
+      "act": "nay",
+      "motion": "House Final Passage (#27)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage (#27), 2017-03-02: nay (tally 51–47).",
+      "subjects": [
+        "help some Pacific Islanders from Compact of Free Association nations pay for health insurance bought on the state marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eab52d84edda82b3368333243c0d667d8ea2ed7a303b0e0dc5112d9ac68ded45",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#25)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#25), 2019-04-10: nay (tally 54–38).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3703c25397966e4300590e49d46068a793e86d6c49949cd15d8210373a893c3",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-27",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "nay",
+      "motion": "House Final Passage as recommended by the Conference Committee (#1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as recommended by the Conference Committee (#1), 2019-04-27: nay (tally 56–41).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42096cc9c985b88c2a834fc9cc15457188109cf7dbb2d8c707385b71bf24f60f",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2338&Year=2019&Initiative=false",
+      "date": "2020-02-17",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2338-2019",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage (#8)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#8), 2020-02-17: yea (tally 93–5).",
+      "subjects": [
+        "apply rules against discrimination and on mental health coverage to additional kinds of health plans, including short-term and student plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5cc473bcd6c90985445e3738e6cad6f534714912f82672504b9dd52059b576a5",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-03-01",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "nay",
+      "motion": "House Final Passage (#38)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage (#38), 2019-03-01: nay (tally 56–38).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "233e9a0bd3613c29cc5980f3b8f7bd824a2a700461f3ead07bb29cc1f01b239a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-04-01",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the Senate (#2)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#2), 2019-04-01: nay (tally 56–37).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a2a705cda7b3175837fa256e63002cf71a863e1e905e34a8015bcf376723b7b0",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-04-08",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#12)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#12), 2021-04-08: nay (tally 55–43).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1132,6 +1132,78 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9b8aba82253b0abe36ff34ae9866369ecc222fe9847763bf0d12cbb0767b36a3",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "yea",
+      "motion": "Senate Vote #65",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate Vote #65, 2019-02-26: yea (tally 32–20).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca9bae4c914a45d1199e3f83e9ab2b09ead10ae8d79140f32d81359eed24b6f1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013-03-07",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "yea",
+      "motion": "Senate PASSAGE AS AMENDED",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate PASSAGE AS AMENDED, 2013-03-07: yea (tally 36–17).",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d0e24f98f2966e1a90c9b81974117b585e0ee458a065930597f948839eba02f1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/128629",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-63-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 63 (2013): State Government; federal health care reform legislation; legislative findings",
+      "subjects": [
+        "bar state agencies from carrying out any part of the federal health law unless they report to lawmakers and lawmakers approve it by law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

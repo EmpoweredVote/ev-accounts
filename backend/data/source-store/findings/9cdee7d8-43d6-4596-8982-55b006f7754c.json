@@ -1040,6 +1040,72 @@
           "sha256": "735736a679a023d686b02cf687b8131dbf370b4246eaa7ef0d2727a19acfe2c5"
         }
       }
+    },
+    {
+      "id": "a755045b4ff2e8b71e371ce9a3d5a353c757bedafb217ff17de831bf21355093",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/196627",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-83-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 83 (2021): Public Assistance; Medicaid public option program to provide healthcare coverage to individuals not eligible for Medicare, Medicaid, or the PeachCare for Kids P",
+      "subjects": [
+        "create a Medicaid public option, if lawmakers fund it, for people who cannot get Medicare, Medicaid or PeachCare and who pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8c2e828809dc3652ea5bdf6d0c07bc9a4063dc5528888e7ccfae715059c49dfe",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/234322",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-658-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 658 (2025): Insurance; certain consumer protections contingent upon repeal of Patient Protection and Affordable Care Act; provide",
+      "subjects": [
+        "require insurers to accept people already sick at no higher price and cover preventive care free, but only if the federal health law is repe"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5158e55081522b9ef40bf99137868c4de2794ba5ea2dee8eecbe8f1ea4c590d6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/241157",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1152-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1152 (2026): Health Coverage Affordability and Fairness Act; enact",
+      "subjects": [
+        "let people with low and middle incomes deduct job, marketplace or continuation health insurance premiums from state taxable income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

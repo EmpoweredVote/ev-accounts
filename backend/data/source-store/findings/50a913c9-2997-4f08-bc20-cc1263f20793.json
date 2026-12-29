@@ -1173,6 +1173,78 @@
           "sha256": "a5214156f7c68c87eda318f2aaf4e1a29648399b09d7f89427bbc33a0ee029b7"
         }
       }
+    },
+    {
+      "id": "b00e11e26fdff9eb8a286e32ac17d3f1bdfe49584984966224dab6a92df83fd6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 293 (2015): Regulating navigators and assisters in the education and promotion of health insurance exchanges.",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0cd9371ecdbc9ef9854ea74717165af2191b9f817ee1078cbd60d3a6182e89dd",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-02-23",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 304, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 304, FINAL PASSAGE, 2015-02-23: yea (tally 30–19).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b701e62c6860cb9af00c839f78ec208594fbd6bea723d2fae115c8329fec564",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS, 2015-06-09: yea (tally 49–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

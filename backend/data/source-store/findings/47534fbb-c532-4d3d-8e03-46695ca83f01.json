@@ -431,6 +431,119 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "246144f0b4188b1efc91df3fdfd83de5e52288f7096d7debe65c68d72cfa121f",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3936?body=Senate",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3936-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 3936 (2026): Reinsurance assessment authority extension provision and commissioner of commerce application for a waiver continuation requirement provision",
+      "subjects": [
+        "charge group health insurers a fee each year, not just once, for a state program that pays part of insurers' large claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d25dfcb1efa665b548725be876b6054d00f8509cf820b00469ca2fb9121a4d57",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 5 (2017): Premium security plan created, legislative working group established, health care provider system access regulated, premium subsidy program provisions modified,",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be851eed3c9e92b00727053211f70755ad28ba0e1b6f4bff634383e9ce1ac654",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-15",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "Senate Passage of the bill, as amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN Senate, Senate Passage of the bill, as amended, 2017-03-15: yea (tally 37–29).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd4ece0a9b560f275ce56e580a1c6808ed1258f14313c470186a17f5c1ffa2ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0694&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-694-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 694 (2021): Minnesota premium security plan administration by the Minnesota Comprehensive Health Association requirement",
+      "subjects": [
+        "run the state program that pays part of insurers' large claims through the 2022 plan year"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6205ee0253f7bad4f148a499cbc3e18a7acc0c59afe3de29a1ed3e0c928c2704",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/333?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-333-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 333 (2025): Premium security plan account transfer to the commissioner of commerce removal provision; Commerce commissioner requirement to request the continuation of a sta",
+      "subjects": [
+        "seek federal approval to continue a state program paying part of insurers' large claims from 2028, and move $413 million into it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

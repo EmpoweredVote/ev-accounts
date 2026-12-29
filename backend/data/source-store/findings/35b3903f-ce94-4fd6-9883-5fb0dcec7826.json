@@ -97,6 +97,28 @@
           "sha256": "d1fd7ee2e3c9752f69b954ada276d81842a8a353658a84bcffb01db7d51e363a"
         }
       }
+    },
+    {
+      "id": "27fed0aea1b7d64bc2e16158ab2e63da4c592471ad574f1dd8d28c625883ba8c",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=239",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-848-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 848 (2026): Repeals a provision of law relating to state-based health benefit exchanges",
+      "subjects": [
+        "repeal the law that bars a state-run health insurance marketplace unless lawmakers or voters approve it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

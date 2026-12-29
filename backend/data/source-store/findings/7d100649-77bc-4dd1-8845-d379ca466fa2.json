@@ -996,6 +996,53 @@
           "sha256": "547738000668df346a3f8f05c095395fc5e86b5cf8157047511b8a9def4c358b"
         }
       }
+    },
+    {
+      "id": "e9627053c98b91ac2e011b5e36edb01092c5f54560add60edc5321fb47b59ec1",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1471",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1471-2021",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2021-05-14: nay (tally 20–10).",
+      "subjects": [
+        "let employers in the same region and self-employed owners form shared health plans, counting all workers together to decide whether it is a "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aaf63e92bec0cd7c0e9088c4ab13923cfe284c19d3ed9640239fb9af4236ff84",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=SB344",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-344-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 344 (2023): Relating to the creation of the Texas Health Insurance Exchange and premium assistance and cost-sharing reduction programs; authorizing a fee.",
+      "subjects": [
+        "create a state-run health insurance marketplace and state help with premiums and out-of-pocket costs for some buyers, with a fee"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

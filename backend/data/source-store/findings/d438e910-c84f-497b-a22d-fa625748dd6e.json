@@ -1133,6 +1133,78 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9c4ee1c6ea1d77ab3d6c1373ec135fa7858f13568ab6b48a4b2c2852931a4bd8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-S-86-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 86 (2019): Small Business Health Care Act",
+      "subjects": [
+        "let more groups of employers, and people who work for themselves, take part in shared health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5893b051782a3596586d05744b3f5464d5f280ddc608e7b5b47d4fffa7dc7e5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Third Reading, 2019-03-14: yea (tally 38–8).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4235a37e77f17c9fc9744ac9fefda8076ae5a557c29943b6ab3c4da117372be",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-13",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2019-08-13: yea (tally 32–9).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

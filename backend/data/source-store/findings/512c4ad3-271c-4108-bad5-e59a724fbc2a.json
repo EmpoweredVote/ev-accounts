@@ -185,6 +185,28 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "63e046b0d36f0a4b0426ef5b1ee204c2acd677b85a07a4593bf0df47a52bc5a7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/837?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-837-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 837 (2025): Commissioner of commerce required to request the continuation of a state innovation waiver, and money transferred from the general fund to the premium security ",
+      "subjects": [
+        "seek federal approval to continue a state program paying part of insurers' large claims from 2028, and move $413 million into it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

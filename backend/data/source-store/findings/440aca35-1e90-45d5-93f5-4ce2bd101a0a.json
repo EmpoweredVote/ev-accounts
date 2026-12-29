@@ -766,6 +766,31 @@
           "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
         }
       }
+    },
+    {
+      "id": "c2e6ffb7935aecc024fc0cc4a4d972a557a1573ec061b1331d8bb45393ecc7fd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "nay",
+      "motion": "House Vote #288",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA House, House Vote #288, 2019-03-25: nay (tally 104–67).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -670,6 +670,50 @@
         "fetched_at": "2026-12-27T19:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "75830528d7da4cc79dceb2e5e6d75b65bc97e8097c42bbd4ddab88058ecd0ae4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab746",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-746-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 746 (2023): BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7525acac9ed6cfb7f9395b70edc122129453242a47514a19566a089cb0197419",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab1153",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1153-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1153 (2026): Relating to: BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -405,6 +405,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5c8ab486494a9cb3f29e1249ae76c19dd34b25c0014be83092c504c711a1ed89",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4816",
+      "date": "2013-12-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4816-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 507",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 507, 2013-12-12: yea (tally 67–42).",
+      "subjects": [
+        "require health insurers to tell customers how the federal Affordable Care Act affects their premiums and that state officials did not cause "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

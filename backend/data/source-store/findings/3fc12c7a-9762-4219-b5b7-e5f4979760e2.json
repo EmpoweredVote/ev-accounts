@@ -1084,6 +1084,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d34f8a907e231bf1a880dc7fc1148286bce34646fc2bb786fd6b85217c1d970f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb396.html",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-396-2019",
+      "act": "yea",
+      "motion": "Third Reading RSN# 934",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KY Senate, Third Reading RSN# 934, 2019-03-07: yea (tally 37–0).",
+      "subjects": [
+        "let more kinds of employer groups offer health plans to their members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

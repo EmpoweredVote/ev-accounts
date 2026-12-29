@@ -1359,6 +1359,81 @@
           "sha256": "52c099c86dcc62e4b602f97d6a2b6c68148e8f96e0bd285981f73ae364d733b2"
         }
       }
+    },
+    {
+      "id": "5c8ab486494a9cb3f29e1249ae76c19dd34b25c0014be83092c504c711a1ed89",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4816",
+      "date": "2013-12-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4816-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 507",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 507, 2013-12-12: yea (tally 67–42).",
+      "subjects": [
+        "require health insurers to tell customers how the federal Affordable Care Act affects their premiums and that state officials did not cause "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "409ab41e37b9a664b7b824241b985ed89e7507d1b20760b2f0a30701edf3c6ac",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-10-10",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 508",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 508, 2023-10-10: nay (tally 25–13).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c379bec0df99cbc68050e33cace63782df29ee1a48b387b2c769c406bd8d4aa",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0637",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-637-2023",
+      "act": "nay",
+      "motion": "Senate PASSED ROLL CALL # 308 YEAS 20 NAYS 18 EXCUSED 0 NOT VOTING 0",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate PASSED ROLL CALL # 308 YEAS 20 NAYS 18 EXCUSED 0 NOT VOTING 0, 2024-06-26: nay (tally 20–18).",
+      "subjects": [
+        "require the state to seek federal approval for a fund that helps insurers pay claims, and to run it if approved"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

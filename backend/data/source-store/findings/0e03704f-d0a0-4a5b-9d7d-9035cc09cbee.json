@@ -1075,6 +1075,50 @@
           "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
         }
       }
+    },
+    {
+      "id": "fa52758e17626c7b2a6d570cbc231ce694f00dd542d495319b2ceae6d12fe7d8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/244450",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1480-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1480 (2026): Georgia Medicare for All Act; enact",
+      "subjects": [
+        "create a state program that gives all Georgia residents health coverage paid through a single public system"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bbcc11c5ec22c2926d4c3f934c6ea75440184503e83ab4d4bf460140f5d929f",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/241157",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1152-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1152 (2026): Health Coverage Affordability and Fairness Act; enact",
+      "subjects": [
+        "let people with low and middle incomes deduct job, marketplace or continuation health insurance premiums from state taxable income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
