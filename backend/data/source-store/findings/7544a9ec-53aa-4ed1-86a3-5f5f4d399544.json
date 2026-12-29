@@ -1387,6 +1387,31 @@
         "fetched_at": "2026-12-28T05:20:04.576Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

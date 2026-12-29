@@ -2958,6 +2958,131 @@
         "fetched_at": "2026-12-28T08:35:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "20dbaeb0a90083aabeca3cbbbc6f4a90540bc328f8c0d97d49de3fb8ae2e578c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB562",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-562-2017",
+      "act": "nay",
+      "motion": "3rd Reading SB562 Lara et al.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading SB562 Lara et al., 2017-06-01: nay (tally 23–14).",
+      "subjects": [
+        "create Healthy California, a state program giving all residents health coverage paid through a single public system, once money is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "544d1a2b836b009b8fba5d0f6eb6e31e2f847bb6472f862066c88ff167d7b366",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB1255",
+      "date": "2018-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1255-2017",
+      "act": "yea",
+      "motion": "3rd Reading SB1255 Hernandez et al.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading SB1255 Hernandez et al., 2018-05-29: yea (tally 28–10).",
+      "subjects": [
+        "have the state's insurance marketplace help low- and middle-income people pay for coverage, if the legislature provides the money"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7e902f3175b1342cc12015b4ad61540ea975bfc34a7530b08052b2fe55c0a491",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "nay",
+      "motion": "SB 944 Pan Senate Third Reading By Wood Amendment Set #1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 944 Pan Senate Third Reading By Wood Amendment Set #1, 2022-08-22: nay (tally 59–14).",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe71466acaf09a77f61b18d0c708ef4f463c46ea4b783872fb00db5d5291f866",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "nay",
+      "motion": "AB 2530 Wood Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Assembly Third Reading, 2022-05-23: nay (tally 53–15).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "310470da96b8d1c61d0929f3ce5269c33ee53186dcdd37ba6dc83c360b9e234d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "nay",
+      "motion": "AB 2530 Wood Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Concurrence in Senate Amendments, 2022-08-25: nay (tally 56–16).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

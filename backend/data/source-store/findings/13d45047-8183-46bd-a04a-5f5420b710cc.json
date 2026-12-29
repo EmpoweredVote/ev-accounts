@@ -489,6 +489,97 @@
         "fetched_at": "2026-12-28T05:19:22.555Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "170425a89768143ab386663a48045e3c70b5ba87b82d95d10240f8a002378942",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/senate-bill/281",
+      "date": "2011-02-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-281-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 281 (2011): Save Our States Act",
+      "subjects": [
+        "delay the Affordable Care Act until court cases about it ended"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "573f83911862225b5d8939ac548725752a939f721a601acae61971d4ca3f6084",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/senate-bill/254",
+      "date": "2015-01-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-254-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 254 (2015): Small Business Health Relief Act of 2015",
+      "subjects": [
+        "end the employer duty to offer insurance and loosen some insurance rules of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a87494faeb5decc3fe21f9dc317b903a3c90862e43f63f028a9abb699c8a99",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/senate-bill/336",
+      "date": "2015-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-S-336-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 336 (2015): ObamaCare Repeal Act",
+      "subjects": [
+        "repeal the whole Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "984d705b8f5e3def7d47eb580d86113cea3488fa67525a4f9ee362ff2d3d008d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/3762",
+      "date": "2015-12-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3762-2015",
+      "act": "yea",
+      "motion": "On Passage of the Bill: A bill to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US Senate, On Passage of the Bill: A bill to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016., 2015-12-03: yea (tally 52-47).",
+      "subjects": [
+        "end the premium tax credits of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

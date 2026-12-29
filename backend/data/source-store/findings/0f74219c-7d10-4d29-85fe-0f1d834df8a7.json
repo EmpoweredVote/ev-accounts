@@ -976,6 +976,297 @@
         "fetched_at": "2026-12-28T17:20:16.132Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "37e3017049f0c993690b51bf0a328f6b73a7437b771ee9c014b39b15c8de24ce",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-bill/676",
+      "date": "2007-06-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-676-2007",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 676 (2007): United States National Health Insurance Act (or the Expanded and Improved Medicare for All Act)",
+      "subjects": [
+        "cover everyone in the country through one public program, and bar private insurance that duplicates it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d8b7e2e42c3e0bd5fa69aae3bef393b718e293e41b91c492111f03f3d7f4141",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2009-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3590 (2009): Patient Protection and Affordable Care Act",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd3474db24dd5e6008ff4b953b18874e3e413112bd40fe2c1e68aa020bcb24a0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/676",
+      "date": "2011-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-676-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 676 (2011): Expanded & Improved Medicare For All Act",
+      "subjects": [
+        "cover everyone in the country through one public program, and bar private insurance that duplicates it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a155b34936d71bcce6bde0535a890028374e6d4969c2762bd5badb3a305d5ed6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2010-03-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "yea",
+      "motion": "On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act, 2010-03-21: yea (tally 219-212).",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d386d2b8ef4553026b1ed5ef542a4d64edc9a622eace9c18c03ca79a0210cba1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3962",
+      "date": "2009-11-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3962-2009",
+      "act": "yea",
+      "motion": "On Passage: Affordable Health Care for America Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Affordable Health Care for America Act, 2009-11-07: yea (tally 220-215).",
+      "subjects": [
+        "set up a public health insurance option beside private plans, with credits to help people pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5433537e2b8a3da9ce50e22dbdf273b8fa7d9883c32c9b82085931f1c1e0d5c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/3762",
+      "date": "2016-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3762-2015",
+      "act": "nay",
+      "motion": "Passage, Objections of the President To The Contrary Notwithstanding: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, Passage, Objections of the President To The Contrary Notwithstanding: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016, 2016-02-02: nay (tally 241-186).",
+      "subjects": [
+        "end the premium tax credits of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9cb05ce2ef334ddfd846d172b5141197ac3be2393e04ff05a5bad79d0d0e364",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/3762",
+      "date": "2016-01-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3762-2015",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in the Senate Amendment: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016, 2016-01-06: nay (tally 240-181).",
+      "subjects": [
+        "end the premium tax credits of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddbea77e8022783527ae4062256af9afea6f1f2016e145d7f764fac0f1e0214a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2009",
+      "date": "2013-08-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2009-2013",
+      "act": "nay",
+      "motion": "On Passage: Keep the IRS Off Your Health Care Act of 2013",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Keep the IRS Off Your Health Care Act of 2013, 2013-08-02: nay (tally 232-185).",
+      "subjects": [
+        "bar the tax agency from carrying out any part of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "154f796e0a4e49a7914d102202b84fbf7c3146390920bd7675fc2b70db7dc0cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/660",
+      "date": "2003-06-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-660-2003",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2003",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2003, 2003-06-19: nay (tally 262-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55ad52d6ea9a5de9e436949e880e1b4ef849fae8672e1f9737577bfbea2cd38a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2",
+      "date": "2011-01-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2011",
+      "act": "nay",
+      "motion": "On Passage: Repealing the Job-Killing Health Care Law Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Repealing the Job-Killing Health Care Law Act, 2011-01-19: nay (tally 245-189).",
+      "subjects": [
+        "repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1b10013d3692f063df7ed77edaf0414a6f1014efc81bd94c81a4fdc4dc0f7b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/4281",
+      "date": "2004-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4281-2004",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2004",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2004, 2004-05-13: nay (tally 252-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8e3d582b600405c9238196747f2cc649bb9570552f8614891051ca52940d0e0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/596",
+      "date": "2015-02-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-596-2015",
+      "act": "nay",
+      "motion": "On Passage: To repeal the Patient Protection and Affordable Care Act and health care-related provisions in the Health Care and Education Reconciliation Act of 2010, and for other purposes",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: To repeal the Patient Protection and Affordable Care Act and health care-related provisions in the Health Care and Education Reconciliation Act of 2010, and for other purposes, 2015-02-03: nay (tally 239-186).",
+      "subjects": [
+        "repeal the whole Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

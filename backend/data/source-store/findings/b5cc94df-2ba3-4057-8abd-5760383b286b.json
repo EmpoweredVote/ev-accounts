@@ -399,6 +399,28 @@
           "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
         }
       }
+    },
+    {
+      "id": "da399f3231d71fa2efa85fae0fd3812817a8af5433f7d5d3a99e75c335098998",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/hb21.html",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-21-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 21 (2020): AN ACT relating to mandatory benefits for health benefit plans.",
+      "subjects": [
+        "bar health plans from excluding existing health conditions or using health to decide who can enroll or what they pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

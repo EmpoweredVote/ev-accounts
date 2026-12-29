@@ -20,7 +20,8 @@ ruled:
 ---
 - **Ruling:** a healthcare batch whose results rest only on signatures (sponsors and cosponsors of bills) may be written
   to the hidden draft without two compared roll calls, when every signature was found on the official bill. Batches
-  whose signatures were all found: `healthcare/ma-01`, `healthcare/hi-01`, `healthcare/sd-01`.
+  whose signatures were all found: `healthcare/ma-01`, `healthcare/hi-01`, `healthcare/sd-01`,
+  `healthcare/us-10`.
 - **Adding a batch:** list it here only after `desk-check.json` shows every signature found. If one is not found, hold
   that person and run the comparison again without them. A batch with votes compares two roll calls as before.
 - **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in

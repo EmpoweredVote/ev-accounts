@@ -391,6 +391,50 @@
           "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
         }
       }
+    },
+    {
+      "id": "25d380c670293976373289b9fc90b9a979f234d5585a1f69b83c1100fed90d9b",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6062&Year=2017&Initiative=false",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6062-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 6062 (2017): Addressing the establishment of an individual health insurance market claims-based reinsurance program.",
+      "subjects": [
+        "set up a state program that pays part of insurers' largest claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92067c252b36f9ae53c95f5205c5e24bb8dc0a377d3a2a52d9a30413117b012c",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5805&Year=2019&Initiative=false",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5805-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5805 (2019): Making state law consistent with selected federal consumer protections in the patient protection and affordable care act.",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

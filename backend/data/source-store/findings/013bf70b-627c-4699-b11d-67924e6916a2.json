@@ -1255,6 +1255,119 @@
         "fetched_at": "2026-12-29T01:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d967635a2dfc0a3d220c0e480e7b36a792da0519c9f8ac3c2c55226ca04461c2",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1688",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1688-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1688 (2017): Providing for a Statewide comprehensive health care system; establishing the Pennsylvania Health Care Plan and providing for eligibility, services, coverages, s",
+      "subjects": [
+        "create a state health plan for residents, paid by payroll and income taxes, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5581351f73ddca316ca107b96c180dd216e5a19b1bcefabfabcadd4026f50899",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb2552",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2552-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2552 (2018): In health and accident insurance, prohibiting exclusions for preexisting conditions.",
+      "subjects": [
+        "bar health insurers from refusing children, or adults who recently had coverage, because of a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3b9db95c733cc1a26af9b1640d4523985421671026c5f6241c5144049a9a932",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 618 (2025): Providing for health insurance access protections; imposing duties on the Insurance Department and the Insurance Commissioner; and imposing penalties.",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0c2eae830a11a465438edb510d1d268b4a12004dc8288ef02602d3eae8db6e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "yea",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: yea (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a0b8f9eb4126b3ff1b1adbb61b9910ac50390dd10e841f7c663b67dc2077691",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2763",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2763-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2763 (2026): Establishing the Office of Health Care for the purpose of creating a universal single-payer health care system; providing for powers and duties of the Office of",
+      "subjects": [
+        "create a state-run universal health care system in which a single public payer covers residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

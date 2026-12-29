@@ -989,6 +989,50 @@
         "fetched_at": "2026-12-28T17:20:16.131Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b5141b24eb53ff8a8ddfc3bcba01740ba0c104821c18af5ac357a46aa35cf234",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 944 (2022): California Health Benefit Exchange: affordability assistance.",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8321d53d7a1951ddf8d5159a5bd2e4fbea197309e0f1b165992161baa970b128",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320141AB2",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-2-S1-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 2 (2013): Health care coverage.",
+      "subjects": [
+        "require insurers to sell all their individual market health plans to every applicant and their dependents during set enrollment periods"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

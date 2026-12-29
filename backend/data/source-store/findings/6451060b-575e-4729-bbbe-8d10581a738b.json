@@ -501,6 +501,28 @@
         "fetched_at": "2026-12-28T17:20:16.125Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "be7cf3142ee8e1140d55ead117f646ea5357978bd4fc1a669d6c3179de34103d",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/72356",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2712-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2712 (2019): Insurance; preexisting conditions; coverage",
+      "subjects": [
+        "bar health insurers from refusing or limiting coverage of conditions people had before"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

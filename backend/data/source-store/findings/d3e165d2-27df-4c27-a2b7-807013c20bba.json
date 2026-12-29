@@ -321,6 +321,28 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "81c43d45a3dfb8aee3de2326cc7ac0d7badcd4e1f405e5987c274906934125f6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB825",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-825-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 825 (2019): Relating to health benefit plan coverage of preexisting conditions and the guaranteed issue of certain health benefit plans.",
+      "subjects": [
+        "require insurers to sell individual health plans to anyone who applies, and to cover preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
