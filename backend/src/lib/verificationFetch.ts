@@ -38,6 +38,7 @@ import { fetchMaRollCallText } from './adapters/maLegislatureAdapter.js';
 import { fetchStateRollCallText } from './adapters/stateRollCallAdapter.js';
 import { isLocalStateRollCallUrl } from './stateRollCallEvidence.js';
 import { fetchWithHostTrust } from './adapters/hostTrust.js';
+import { fetchCouncilRecord, isCouncilRecordSite } from './councilSites.js';
 
 /**
  * Honest user-agent. Names Empowered Vote, links a public policy page, and
@@ -74,6 +75,8 @@ export const EMPOWERED_VOTE_UA_TOKEN = 'EmpoweredVoteBot';
  * decision. Pretending to be a browser is exactly the profile Cloudflare's
  * 15 Sep 2026 defaults target, and it is indefensible for a civic-trust
  * nonprofit bound by a radical-transparency clause. Use {@link EMPOWERED_VOTE_UA}.
+ *
+ * One such decision exists, for one family of hosts: councilSites.ts (2026-12-29).
  */
 export const LEGACY_BROWSER_UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
@@ -322,6 +325,11 @@ interface RobotsCacheEntry {
   claude: RobotsRule[][];
   expires: number;
 }
+/** The live request: a council record site under its own rule (councilSites.ts), every other site as asked. */
+function liveFetch(url: string, init: RequestInit, fetchImpl: FetchLike): Promise<Response> {
+  return isCouncilRecordSite(url) ? fetchCouncilRecord(url, init, fetchImpl) : fetchImpl(url, init);
+}
+
 const robotsCache = new Map<string, RobotsCacheEntry>();
 
 /** Test seam: drop the in-memory robots cache. */
@@ -407,11 +415,11 @@ export async function robotsBarsClaude(url: string): Promise<boolean> {
 async function fetchRobotsRules(origin: string): Promise<Omit<RobotsCacheEntry, 'expires'> | null> {
   try {
     // fetchWithHostTrust: the global fetch, except for a host that leaves out a middle certificate (hostTrust.ts)
-    const res = await fetchWithHostTrust(origin + '/robots.txt', {
+    const res = await liveFetch(origin + '/robots.txt', {
       redirect: 'follow',
       signal: AbortSignal.timeout(ROBOTS_TIMEOUT_MS),
       headers: { 'user-agent': EMPOWERED_VOTE_UA },
-    });
+    }, fetchWithHostTrust);
     // 404/410 → no robots file → no restrictions. Any other non-2xx → could not read it (null): the
     // caller fails open, except for a known-disallow host.
     if (res.status === 404 || res.status === 410) return { rules: [], claude: [] };
@@ -443,7 +451,7 @@ async function refuseBarredLanding(res: Response, url: string, barsClaude: (url:
 
 /** Tier 1 — plain HTTP fetch + strip. Throws on network error / non-2xx. */
 export async function fetchViaHttp(url: string, barsClaude: (url: string) => Promise<boolean> = async () => false): Promise<string> {
-  const res = await fetchWithHostTrust(url, {
+  const res = await liveFetch(url, {
     redirect: 'follow',
     signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
     headers: {
@@ -451,7 +459,7 @@ export async function fetchViaHttp(url: string, barsClaude: (url: string) => Pro
       accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
       'accept-language': 'en-US,en;q=0.9',
     },
-  });
+  }, fetchWithHostTrust);
   if (!res.ok) throw new Error('HTTP ' + res.status);
   await refuseBarredLanding(res, url, barsClaude);
   const ctype = res.headers.get('content-type') ?? '';
@@ -721,7 +729,7 @@ export async function fetchRawHtmlViaHttp(
 ): Promise<RawLiveResult> {
   const fetchImpl: FetchLike = deps.fetchImpl ?? fetch;
   const allowed = deps.robotsAllows ?? robotsAllows;
-  const res = await fetchImpl(url, {
+  const res = await liveFetch(url, {
     redirect: 'follow',
     signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
     headers: {
@@ -729,7 +737,7 @@ export async function fetchRawHtmlViaHttp(
       accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
       'accept-language': 'en-US,en;q=0.9',
     },
-  });
+  }, fetchImpl);
   if (!res.ok) throw new Error('HTTP ' + res.status);
   // A fake Response (tests) has an empty url; treat that as "not redirected".
   const finalUrl = res.url || url;

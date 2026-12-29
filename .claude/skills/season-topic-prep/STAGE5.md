@@ -1852,6 +1852,8 @@ cannot confirm (`below-threshold`), in this order:
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
      use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
      Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
+     Our fetch tools (`npm run page -- save`, the verifier) open `<city>.legistar.com` and `webapi.legistar.com` under a browser name
+     (founder's decision, 2026-12-29; `src/lib/councilSites.ts`). No other host. `legistar1.com` bars bots: a person opens its papers.
    - **A council site is closed to us:** ask who else must publish the same act. Long Beach's oil plan stood whole, with the vote, in
      the State Lands Commission's report (fossil-fuels, 2026-12-27).
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
