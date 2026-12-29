@@ -99,6 +99,16 @@ describe('rungCarrier', () => {
   it('names every Yes act and own words when the table cannot say which one holds the rung', () => {
     expect(carrier(code(2), [act('NC-Z-1-2023'), words])).toEqual({ bills: ['NC-Z-1-2023'], pages: ['https://x/NC-Z-1-2023', 'https://x/words'] });
   });
+  it("names the page of a Yes on the body's own ordinance where a city sets the rules (local.lr1), and nowhere else", () => {
+    // A council member's motion for an oil ordinance carried rung 4; only the signed tax memo beside it was named, so the seat was held (2026-12-29).
+    const vote = { kind: 'record', act: 'yea', local_record: true, motion: 'File 18-0032: Ordinance No. ORD-18-0002, two oil sites', url: 'https://x/ordinance' } as unknown as Finding;
+    const oil = code(4, { topic_key: 'fossil-fuels' });
+    expect(carrier(oil, [vote])).toEqual({ bills: [], pages: ['https://x/ordinance'] });
+    expect(carrier(oil, [vote, letter])!.pages).toContain('https://x/ordinance');
+    expect(carrier(code(4), [vote])).toBeNull();
+    expect(carrier(oil, [{ ...vote, motion: 'File 1: a resolution on oil' } as Finding])).toBeNull();
+    expect(carrier(oil, [{ ...vote, act: 'nay' } as Finding])).toBeNull();
+  });
   it('is null when another kind of act may carry it', () => {
     table({ 'NC-B-1-2023': { rung: 3, per_vote: {} } });
     expect(carrier(code(2), [act('NC-B-1-2023'), act('NC-C-1-2023', { act: 'other' })])).toBeNull();

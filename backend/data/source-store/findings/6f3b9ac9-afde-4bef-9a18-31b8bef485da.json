@@ -73,6 +73,100 @@
           "sha256": "98235500fe98a980f77839deb7d61f10c7a21c4a331fc006d1f4e66f28ae387f"
         }
       }
+    },
+    {
+      "id": "17fcd0e11035665cf5ed4140477a2a1230d5082702ea6ce12fd688475d885104",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=28758281&GUID=EDDACC47-196B-4815-80F1-DA4066F0A5EE",
+      "date": "2023-09-19",
+      "date_precision": "day",
+      "passage": "amend Contract No. 36237 with Immigrant Defenders Law Center, of Los Angeles, CA, for Legal Representation Services, to increase the contract amount by $133,000",
+      "act": "yea",
+      "motion": "Long Beach file 23-1079: more money for the legal defense fund for immigrants",
+      "local_record": true,
+      "note": "As a member of the Long Beach City Council (District 5). Made the motion and voted yes (6 to 0, 3 absent). The fund pays lawyers for residents in deportation cases. It does not speak of people who ask for asylum at the border.",
+      "subjects": [
+        "legal defense fund for immigrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.172Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc2672df14522eda71301ac3d4ef98e6f2ec95fe68714ca5fd88e1dcf28f938f",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=28011532&GUID=2771A033-910A-47E6-A684-FEA48FBCEC15",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "passage": "conduct a comprehensive audit on fiscal liabilities and economic impacts to the City of Long Beach stemming from California’s transition away from crude oil and natural gas production",
+      "act": "yea",
+      "motion": "Long Beach file 23-0533: audit of what the end of oil and gas production will cost the city",
+      "local_record": true,
+      "note": "As a member of the Long Beach City Council (District 5). Voted yes (9 to 0). The memo that says oil production in the city will end is signed by the mayor alone, so its words are not this person's.",
+      "subjects": [
+        "oil production",
+        "oil money in the city budget"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.173Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1b0953d06903bf81c8a7f70c4e8cd365ef37a825b1572a0b1f03f5ef7ee7954a",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=27031105&GUID=6BF7F4F8-2F26-489B-994E-F94A26AEA1D8",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "passage": "proclaiming the existence of a local emergency caused by conditions and threatened conditions of homelessness within the City of Long Beach",
+      "act": "yea",
+      "motion": "Long Beach file 23-0017: declare a local emergency on homelessness",
+      "local_record": true,
+      "note": "As a member of the Long Beach City Council (District 5). Voted yes (8 to 0). The city manager wrote the item.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.174Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "44a393dc81fe6fa5d58c442fbbf98c319672dacc42ca788b234d0db3e025c753",
+      "kind": "record",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=28275604&GUID=32AD71DF-5D80-4B83-8696-734119F9E7BB",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "passage": "discussing policy options related to unlawful uses of public spaces, including camping, that contribute to public health issues, nuisance, and public safety concerns",
+      "act": "yea",
+      "motion": "Long Beach file 23-0640: report on more options for unsafe use of public places, with camping",
+      "local_record": true,
+      "note": "As a member of the Long Beach City Council (District 5). Voted yes (7 to 2). It asks for a report on rules for camps in public places. The motion that passed was another member's version, which says that the options \"should not focus on criminalization of homelessness\".",
+      "subjects": [
+        "camping",
+        "encampments"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 15",
+        "fetched_at": "2026-12-29T20:06:35.174Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -189,6 +283,53 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "sanctuary law"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 1,
+      "at": "2026-12-29T20:06:35.172Z",
+      "by": "late additions step 15"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil drilling",
+        "oil tax"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 1,
+      "at": "2026-12-29T20:06:35.173Z",
+      "by": "late additions step 15"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping"
+      ],
+      "places": [
+        "Long Beach council record, July 2012 to October 2023: files with the words of the topic, their memos and the votes by name (the city's public data service, webapi.legistar.com), read on 2026-12-29 for every member on our roster",
+        "gap: council votes after October 2023 are not in the public data; resolutions and other papers attached to council files are on a host whose robots file bars our tools"
+      ],
+      "found": 2,
+      "at": "2026-12-29T20:06:35.174Z",
+      "by": "late additions step 15"
     }
   ]
 }
