@@ -489,6 +489,53 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "8cf66baeb4c141dde98195f007e202cebbe5bac2f61e01b144d148fcc27e099e",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Overview",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 420 (2021): Revises provisions relating to health insurance. (BDR 57-251)",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "65faea4dc8ee0566782b069ad030db5e1112c71862e4519937bc8b9df9e57c35",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Final Passage, 1st Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Final Passage, 1st Reprint (Final Passage), 2021-05-24: yea (tally 12–9).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

@@ -144,7 +144,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (2020-election step 47)",
         "fetched_at": "2026-12-23T21:16:59.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/57382c0a7d0a979d674e35f8fc6c23cc7c05794246d56ed580001b233b7a3eeb",
+          "sha256": "57382c0a7d0a979d674e35f8fc6c23cc7c05794246d56ed580001b233b7a3eeb"
+        }
       }
     },
     {
@@ -224,9 +228,9 @@
       }
     },
     {
-      "id": "dff7b4b5dbc66128e462b277763c7e13d8681502a3920db79a47eb2d578e4eda",
+      "id": "0b0e176b2c286f8dd32d200c5c391e095291c2e46de46e4c68bf6874e51df5ed",
       "kind": "record",
-      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0887&item=1&snum=128",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0887&item=1&snum=128",
       "date": "2017",
       "date_precision": "year",
       "instrument_id": "ME-LD-1274-2017",
@@ -240,9 +244,9 @@
         "healthcare"
       ],
       "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
         "fetched_at": "2026-12-29T20:00:00Z",
-        "method": "api"
+        "method": "hand-saved"
       }
     }
   ],

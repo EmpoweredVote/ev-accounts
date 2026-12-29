@@ -550,6 +550,147 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d2e1cf67774a095277452ea8997028c2555e77820f140f22caa62e842ac527fd",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 374 (2017): Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who ",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "236e6dc707d01be5160df4f559e097dafd01be916906a27317aa3fd7baa77590",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-05-30: yea (tally 27–13).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "58072a801214a7367763f64ad8e90541782dc2021da5f3392de41c98432a111c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AJR 9 (2017): Urges Congress not to repeal the Patient Protection and Affordable Care Act or its most important provisions. (BDR R-1084)",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "bf2cbdd2ba6207009b0325a684da990f4369b2140aac2aa71d463ee9efb9d62f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-04-25: yea (tally 27–15).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "eca47172c14feb1f140d1a806b02dad8dafe9951caa616cf82efc42a9bebf417",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Overview",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 420 (2021): Revises provisions relating to health insurance. (BDR 57-251)",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "65faea4dc8ee0566782b069ad030db5e1112c71862e4519937bc8b9df9e57c35",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Final Passage, 1st Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Final Passage, 1st Reprint (Final Passage), 2021-05-24: yea (tally 12–9).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
