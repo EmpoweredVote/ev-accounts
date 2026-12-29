@@ -157,6 +157,28 @@
           "sha256": "15c8b6bbc13d6f79798378878334ed33773977bb31661337f7ce3d197d784851"
         }
       }
+    },
+    {
+      "id": "807a0f886da9a3522cf754f0232488806d9c3fc704d5ee129efacc23f2bb42e4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-379-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 379 (2026): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, unless Congre"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

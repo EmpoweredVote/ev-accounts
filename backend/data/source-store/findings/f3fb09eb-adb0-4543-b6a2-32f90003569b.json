@@ -255,6 +255,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "62b11ca23ba64f164651d58054dfe5e6c27480b0d0c391eb18cc4c7e6bb08c6a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Pham H. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Pham H. Passed., 2025-02-27: nay (tally 40–15).",
+      "subjects": [
+        "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

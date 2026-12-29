@@ -736,6 +736,31 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba759f88c04f821b652165ba11cc2c2039f87b68a93ad57efbe9785124c9a7ec",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, Passage, 2023-03-30: nay (tally 82–44).",
+      "subjects": [
+        "waive premiums for MinnesotaCare, a public health program, through mid-2024, and set rules for the end of the federal COVID-19 emergency"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

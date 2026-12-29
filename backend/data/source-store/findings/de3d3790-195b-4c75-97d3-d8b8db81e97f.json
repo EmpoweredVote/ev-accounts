@@ -286,6 +286,53 @@
           "sha256": "946f92812e92ad8dc6785dd762a59aa4381760837c595d7a5c68bd2508fcd316"
         }
       }
+    },
+    {
+      "id": "9e4d1eee5612336d31fde46058d074c07a78d9fbbb6fff0fee8d191062ddf13c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "nay",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: nay (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2ce4fd351c096588e37a60e20c77336aa59415444a012d15e6a17c86aa42f35",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hr585",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-585-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 585 (2026): Directing the Legislative Budget and Finance Committee to conduct a study and issue a report on the cost to the Commonwealth associated with the defrayal of hea",
+      "subjects": [
+        "direct a legislative committee to study what the state must pay because it requires health plans to cover certain benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

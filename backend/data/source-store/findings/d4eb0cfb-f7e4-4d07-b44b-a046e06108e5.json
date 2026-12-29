@@ -902,6 +902,53 @@
         "fetched_at": "2026-12-27T16:33:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cde37e935f4ca49938906fa937f2b082f281f28f0299aa2dc50806a007f47577",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB2114",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2114-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2114 (2019): Relating to health benefit plan coverage of preexisting conditions.",
+      "subjects": [
+        "bar health plans from refusing people, limiting their treatment or charging them more because of a health condition they already had"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "df12a546f6b5f58789a40685ea8b342c6e2ecaf73f52c2275443615ed9a5aad0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3923",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3923-2021",
+      "act": "nay",
+      "motion": "Read 3rd time RV#734",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#734, 2021-05-05: nay (tally 93–48).",
+      "subjects": [
+        "let employers in the same region and self-employed owners join shared employer health plans, and apply some insurance laws to those plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

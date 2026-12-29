@@ -845,6 +845,75 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f11cbb06fd615294bb2ac029dc777b0ed7b88833eb5f8361a6b42f66d62e6485",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/185749",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-672-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 672 (2019): Free Market Solutions to Insure all Georgians Act; enact",
+      "subjects": [
+        "require individual-market insurers to sell a standard plan to people the state assigns them, and create a high-risk pool for some with preex"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "125829deb5173764b55adffa9141b6de6f749b34a050da6d842d19e487a449cd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "yea",
+      "motion": "House Vote #288",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA House, House Vote #288, 2019-03-25: yea (tally 104–67).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54f1a818b15874ed0689109909d6ee4946f46acfd10679a51af9c2f682865d25",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/240920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1110-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1110 (2026): Georgia Small Business Healthcare Affordability Act; enact",
+      "subjects": [
+        "give employers with fewer than 50 workers a temporary state tax credit for money they give workers to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

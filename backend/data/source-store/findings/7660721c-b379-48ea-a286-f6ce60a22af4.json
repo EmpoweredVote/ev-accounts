@@ -1132,6 +1132,97 @@
           "sha256": "2a93882c4ba653bb894bd8f9595a1f31575528dfce50cf42b61336e64d086bb2"
         }
       }
+    },
+    {
+      "id": "a995942b619d9bcb259b329922872caaf4c067bbfd42dd74664f785da7718367",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab101",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-101-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 101 (2015): Premium and cost-sharing assistance for health plans through the Medical Assistance program. (FE)",
+      "subjects": [
+        "use the state Medicaid program to help some adults earning up to 133 percent of the poverty level buy private marketplace health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24fd87118e70b8899fdf94a5d76adf34cf5699bd9900c864681b6df74cb5bcf6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab363",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-363-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 363 (2017): Prohibiting preexisting condition exclusion and setting rates or cost sharing based on preexisting conditions. (FE)",
+      "subjects": [
+        "bar group health plans from excluding preexisting conditions, and bar health insurers from setting premiums or cost sharing based on those c"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f47e369f76d96928bd02ae97b7b78351d8115859f6f618c9d0f063fbc80a0655",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "nay",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2018-02-20: nay (tally 23–9).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9223bbf01f47464f60a496ac7ddab6e055321284d40b181336b8e285dc2b20d5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab746",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-746-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 746 (2023): BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

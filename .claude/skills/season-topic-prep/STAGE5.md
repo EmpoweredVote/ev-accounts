@@ -558,6 +558,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+  Run `python3 -I scripts/stage5/other_bill_votes.py --store data/source-store --topic <key>` too: it lists votes filed under a bill
+  whose motion names another one (Missouri's HB 10 of 2023 under HB 464). Such a vote counts for nobody until the state's own history shows it.
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
@@ -1657,7 +1659,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    cuts the pack to a third. Then print the bill's title too, and any place it names: "closes a named offshore area" hid that the
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
-   waiting and say so; do not add a person with votes only to pass it.
+   waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
+   signatures alone (`process.healthcare-signatures-only`): list the batch there after every signature was found on the official bill.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
    that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`
    starts; the text comes from the Legislature's bulk file. Fossil-fuels step 49 fetched one such page by mistake.

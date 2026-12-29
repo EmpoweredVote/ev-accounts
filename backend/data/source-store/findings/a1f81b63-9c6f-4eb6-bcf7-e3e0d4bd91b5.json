@@ -132,6 +132,28 @@
           "sha256": "0988894bf201c05716aa4191f38c9284b68b3332d9b83dd7bfaf7e43153cfd21"
         }
       }
+    },
+    {
+      "id": "d87777f66f468d8e6af5aeae43c65d2f623e87a09f5938b0cf1a2602165789b4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab514",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-514-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 514 (2013): Requiring legislation for agencies to take an action to, request federal moneys to, and use state moneys to assist the federal government to create or implement",
+      "subjects": [
+        "require the legislature to pass a law before state agencies may create, seek federal money for, or help set up a health insurance exchange"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

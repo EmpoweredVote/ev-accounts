@@ -1045,6 +1045,78 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8c5320c928e0b56ef6531ecb4b923d7c5671467ba07f665a68b5a14f0a9b5614",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-13: yea (tally 78–53).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241320b73cd71a6a5b04e8ce030fb800ca841aec0a120630b59f33614ea88422",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-30: yea (tally 74–57).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a5db5846b81563498df68bbce5a84384d1849eef24f657fefe4ce51fd9f22a0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0308&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-308-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 308 (2019): Individual health plans offered by health carriers to Minnesota residents guaranteed issue required.",
+      "subjects": [
+        "require insurers to accept Minnesota residents for individual health plans and to renew them without raising premiums for later health chang"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

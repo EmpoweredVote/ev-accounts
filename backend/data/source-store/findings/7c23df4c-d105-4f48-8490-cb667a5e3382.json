@@ -2083,6 +2083,81 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9c788447ff9124e8da2bab49a13970d2ef867e0fdef1268c62e5f4f7138c7b0e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2435",
+      "date": "2024-04-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2435-2023",
+      "act": "yea",
+      "motion": "AB 2435 Maienschein Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2435 Maienschein Assembly Third Reading, 2024-04-22: yea (tally 53–13).",
+      "subjects": [
+        "extend until 2030 the state health insurance marketplace board's power to adopt rules through the emergency process"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca8ce5363d7f83125a28240ac2714422ce582117b5d34b7cae6295fbf4481a1e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB4",
+      "date": "2023-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-4-2023",
+      "act": "yea",
+      "motion": "AB 4 Arambula Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 4 Arambula Assembly Third Reading, 2023-05-25: yea (tally 64–9).",
+      "subjects": [
+        "create a program, if lawmakers fund it, that lets people barred from the state marketplace by immigration status enroll in health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7bf10a26d143b1692d62006c7454313268b97ae53f53859fd7f66cd96b9d596",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1929",
+      "date": "2026-05-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1929-2025",
+      "act": "yea",
+      "motion": "AB 1929 Ortega Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 1929 Ortega Assembly Third Reading, 2026-05-27: yea (tally 56–20).",
+      "subjects": [
+        "require nonprofit health plans sold on the state marketplace to disclose their major investments each year, to be posted publicly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

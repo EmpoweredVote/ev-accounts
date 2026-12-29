@@ -1251,6 +1251,172 @@
           "sha256": "3cec82abe1e04150150ffff9f9996a7a94439395e4d7417e23f365b262caa392"
         }
       }
+    },
+    {
+      "id": "0fbdba04665b4acf88b4da3556147c7d6e91d56812fbae07293b8869592d3519",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB477",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-477-2017",
+      "act": "yea",
+      "motion": "Read 3rd time RV#815",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#815, 2017-05-04: yea (tally 81–63).",
+      "subjects": [
+        "require that people buying their own health plans first get state-approved information explaining copayments, deductibles, provider networks"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb73a279eeaaff9f5beefc3dac9e6a52c265eae540e2f98abeb1481aeb70e8b2",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB131",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-131-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 131 (2021): Relating to the creation of a Medicaid buy-in program for certain low-income individuals through the expansion of Medicaid under the federal Patient Protection ",
+      "subjects": [
+        "expand Medicaid as the federal health law allows, and let some families earning up to twice the poverty level buy Medicaid coverage for thei"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18328f54718bbc70055973fdb1bb507152138382f63b8524aa6d31c7591afb5c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB508",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-508-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 508 (2021): Relating to health benefit plan coverage of preexisting conditions.",
+      "subjects": [
+        "bar health plans from refusing people, limiting their treatment or charging them more because of a health condition they already had"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fde1c30d39c3e613c1e7529c31a889b6b2a402a42913d0fcad29fb08b756e23a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3923",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3923-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3923 (2021): Relating to multiple employer welfare arrangements.",
+      "subjects": [
+        "let employers in the same region and self-employed owners join shared employer health plans, and apply some insurance laws to those plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d36102fab602168bd1055ea01dc1c925f2ccc8c9adef8bf44db99dbdd8431ad",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3923",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3923-2021",
+      "act": "yea",
+      "motion": "Read 3rd time RV#734",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#734, 2021-05-05: yea (tally 93–48).",
+      "subjects": [
+        "let employers in the same region and self-employed owners join shared employer health plans, and apply some insurance laws to those plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70aa368619878074ff5126ff790f53b49ac671c9f17a56fbf1110f4d9d5fee49",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3752",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3752-2021",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, House passage, 2021-05-04: yea (tally 89–57).",
+      "subjects": [
+        "let the Texas Mutual workers' compensation insurer offer health coverage to individuals and some businesses, including coverage exempt from "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92a7ad3914b2405afd528abdb676eed2e5c718e3182f46fdd62c2b0ef23defab",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB3752",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3752-2021",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, House passage, 2021-05-05: yea (tally 100–46).",
+      "subjects": [
+        "let the Texas Mutual workers' compensation insurer offer health coverage to individuals and some businesses, including coverage exempt from "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

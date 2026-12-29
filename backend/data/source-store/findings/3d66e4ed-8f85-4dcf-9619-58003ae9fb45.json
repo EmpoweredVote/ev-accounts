@@ -875,6 +875,100 @@
           "sha256": "15e4ed836e5a090dd2b94fd03cd0591263df33b2af68c165a080d4412bfb7cbe"
         }
       }
+    },
+    {
+      "id": "4834ffe9281ea25985e05ba63263b71fad915cf9059a1b7024830f8144aa389d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/sb346",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-346-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 346 (2013): Authorizing the purchase of health insurance from out-of-State insurers.",
+      "subjects": [
+        "let residents buy health insurance from insurers licensed in other states, even if they do not follow Pennsylvania law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b419dee001140dae344bde293d1ab23799fbb3800d628eed80773252d63415c6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/sb347",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-347-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 347 (2013): In personal income taxation, providing for a credit against unreimbursed qualified health insurance premium payments.",
+      "subjects": [
+        "give residents a state income tax credit for health insurance premiums they pay that nobody reimburses"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0cd9371ecdbc9ef9854ea74717165af2191b9f817ee1078cbd60d3a6182e89dd",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-02-23",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 304, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 304, FINAL PASSAGE, 2015-02-23: yea (tally 30–19).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b701e62c6860cb9af00c839f78ec208594fbd6bea723d2fae115c8329fec564",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS, 2015-06-09: yea (tally 49–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -637,6 +637,144 @@
         "fetched_at": "2026-12-27T19:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a995942b619d9bcb259b329922872caaf4c067bbfd42dd74664f785da7718367",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab101",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-101-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 101 (2015): Premium and cost-sharing assistance for health plans through the Medical Assistance program. (FE)",
+      "subjects": [
+        "use the state Medicaid program to help some adults earning up to 133 percent of the poverty level buy private marketplace health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42b16bd7eea6a1ba2de713a3007c22716dd4b0632014726a039556f75aae0130",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab363",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-363-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 363 (2017): Prohibiting preexisting condition exclusion and setting rates or cost sharing based on preexisting conditions. (FE)",
+      "subjects": [
+        "bar group health plans from excluding preexisting conditions, and bar health insurers from setting premiums or cost sharing based on those c"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f6df3890484c5d37816ae4701f73c98221e2bd6e074142ab142f7273166c0d60",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2018-02-20: yea (tally 79–16).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46821cb0538b4c92395734647ae3b0ec4a7e9acca0e5efff01be6bba4024b58d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-01-22: yea (tally 76–19).",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "75830528d7da4cc79dceb2e5e6d75b65bc97e8097c42bbd4ddab88058ecd0ae4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab746",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-746-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 746 (2023): BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7525acac9ed6cfb7f9395b70edc122129453242a47514a19566a089cb0197419",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab1153",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1153-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1153 (2026): Relating to: BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

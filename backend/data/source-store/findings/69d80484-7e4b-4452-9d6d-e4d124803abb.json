@@ -323,6 +323,28 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3edb054e41ce8d2a5b2e5be41427350e696c0eadc0cd074e10749f3fe2bbbf25",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1439&year=2021&code=R",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1439-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1439 (2021): Establishes the Missouri Universal Health Assurance Program to provide a publicly financed, statewide insurance program for all residents of this state",
+      "subjects": [
+        "create a publicly financed, statewide health insurance program for all residents, funded in part by a new tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

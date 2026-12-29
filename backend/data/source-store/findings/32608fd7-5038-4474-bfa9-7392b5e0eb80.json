@@ -2118,6 +2118,100 @@
         "fetched_at": "2026-12-28T20:30:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ea5be30bf8c2df4e14156a344db414aaacd668218a63feb777f077472340b2a6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=HB817",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-817-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 817 (2015): Relating to the contingent establishment of a health benefit exchange tailored to the needs of the state.",
+      "subjects": [
+        "create a state health insurance marketplace, with federal approval, if it is found that federal tax credits do not apply in the federal mark"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0fbdba04665b4acf88b4da3556147c7d6e91d56812fbae07293b8869592d3519",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB477",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-477-2017",
+      "act": "yea",
+      "motion": "Read 3rd time RV#815",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#815, 2017-05-04: yea (tally 81–63).",
+      "subjects": [
+        "require that people buying their own health plans first get state-approved information explaining copayments, deductibles, provider networks"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e9627053c98b91ac2e011b5e36edb01092c5f54560add60edc5321fb47b59ec1",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1471",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1471-2021",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2021-05-14: nay (tally 20–10).",
+      "subjects": [
+        "let employers in the same region and self-employed owners form shared health plans, counting all workers together to decide whether it is a "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "edf24e2f92c45bbe674047b721e35b3246b9d854c8f2886632811deb9f165fdb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB436",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-436-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 436 (2021): Relating to health benefit plan coverage of preexisting conditions including COVID-19.",
+      "subjects": [
+        "bar health plans from refusing people, limiting their treatment or charging them more because of a health condition they already had"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

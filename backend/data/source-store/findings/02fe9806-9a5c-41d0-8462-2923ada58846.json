@@ -1750,6 +1750,128 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "612966f1103d2853221bea7573a579ef4fdfc8d1f85c512818131beb1a11e454",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "nay",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, REPASS, 2019-04-22: nay (tally 45–19).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "21706f298c605fa97bf22ffb6a400d149d3b6cfc7e757aa333298e04310e3a9a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-04-22: yea (tally 46–17).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9bff648cfc2e3999ec76e09bedc47c1ad928aa07d0963080d72d85d53795f8f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-05-03: yea (tally 47–15).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a0f8dda3645526146c1b70cfde890e91091e51557bd5bb6547f7bf813cdd156f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb24-1036",
+      "date": "2024-05-08",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1036-2024",
+      "act": "yea",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, REPASS, 2024-05-08: yea (tally 56–7).",
+      "subjects": [
+        "end some rarely used tax breaks, including a state income tax deduction for money spent on catastrophic health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71821a61b7ac33c4ad3356f6832ac957897863d3bad773e9109e87bafdc43cb7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB25B-005",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-5-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 5 (2025): Reallocate Department of Natural Resources Wolf Funding to Health Insurance Enterprise",
+      "subjects": [
+        "move about 264,000 dollars from gray wolf reintroduction funding to a state fund that helps make health insurance affordable"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

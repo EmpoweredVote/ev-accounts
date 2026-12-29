@@ -654,6 +654,31 @@
           "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
         }
       }
+    },
+    {
+      "id": "0fbdba04665b4acf88b4da3556147c7d6e91d56812fbae07293b8869592d3519",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB477",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-477-2017",
+      "act": "yea",
+      "motion": "Read 3rd time RV#815",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TX House, Read 3rd time RV#815, 2017-05-04: yea (tally 81–63).",
+      "subjects": [
+        "require that people buying their own health plans first get state-approved information explaining copayments, deductibles, provider networks"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

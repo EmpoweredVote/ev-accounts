@@ -642,6 +642,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "998e4554fdf13ff8d9b7169e2320668492a41592c7127d7ecd173991c42a4d7a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H46",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-46-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 46 (2025): Make Healthcare Affordable",
+      "subjects": [
+        "require any bill adding a health insurance coverage requirement to repeal as many existing ones and fund the state's cost"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

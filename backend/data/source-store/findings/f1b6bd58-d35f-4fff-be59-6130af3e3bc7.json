@@ -302,6 +302,50 @@
           "sha256": "0fd3874351ea8baaf07a381fbe3d8b0b87b738fc5719a7645e2a7703b91dd9e3"
         }
       }
+    },
+    {
+      "id": "54dcac65fcaf4d37401ed0e7df552a1a11cd706799547ac909289952fcf0b966",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3057?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3057-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3057 (2025): MinnesotaCare public option established, premium scale for public option enrollees established, commissioner of commerce required to seek a section 1332 waiver,",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into that public health program, up to an enrollment limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f88f0f9407c11fd57a8ce9ad2f60cb3fd798f9e941968904b29f2e278d29803",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1812?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1812-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1812 (2025): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -2248,6 +2248,203 @@
           "sha256": "52667ef91d5ad6392fc443a167889837da07f06a01832433610349078b3c5354"
         }
       }
+    },
+    {
+      "id": "21706f298c605fa97bf22ffb6a400d149d3b6cfc7e757aa333298e04310e3a9a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-04-22: yea (tally 46–17).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9bff648cfc2e3999ec76e09bedc47c1ad928aa07d0963080d72d85d53795f8f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-05-03: yea (tally 47–15).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d0f7df85b770a221f242cd7cbdf1ef445ced48d08e5c1e7dd27217f9163c6986",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb24-1036",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1036-2024",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CO House, BILL, 2024-04-29: yea (tally 59–4).",
+      "subjects": [
+        "end some rarely used tax breaks, including a state income tax deduction for money spent on catastrophic health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a0f8dda3645526146c1b70cfde890e91091e51557bd5bb6547f7bf813cdd156f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb24-1036",
+      "date": "2024-05-08",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1036-2024",
+      "act": "yea",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, REPASS, 2024-05-08: yea (tally 56–7).",
+      "subjects": [
+        "end some rarely used tax breaks, including a state income tax deduction for money spent on catastrophic health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce8bc7de845c22855d26bee985d836a90c5f1f2447533896c7449ecde90fb3f9",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB25B-1006",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1006-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1006 (2025): Improve Affordability Private Health Insurance",
+      "subjects": [
+        "borrow state money, if Congress does not extend extra federal premium help, to lower costs for people who buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "414038e83990336d6422ccba3e7cf7defe9202e83d5e129f35064927d9b7a8a0",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB25B-1006",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1006-2025",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, BILL, 2025-08-26: yea (tally 24–10).",
+      "subjects": [
+        "borrow state money, if Congress does not extend extra federal premium help, to lower costs for people who buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec582d97c54ee41faaa959033c1bb4be581535d606d97274c00ab4d40eefadd5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB25B-005",
+      "date": "2025-08-22",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-5-2025",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CO Senate, BILL, 2025-08-22: yea (tally 32–3).",
+      "subjects": [
+        "move about 264,000 dollars from gray wolf reintroduction funding to a state fund that helps make health insurance affordable"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f98a0ff4211c97771b7cfc0b44cf757da808cf54c7dca1d6f84703fcf2028840",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB25B-005",
+      "date": "2025-08-25",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-5-2025",
+      "act": "yea",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, REPASS, 2025-08-25: yea (tally 31–3).",
+      "subjects": [
+        "move about 264,000 dollars from gray wolf reintroduction funding to a state fund that helps make health insurance affordable"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

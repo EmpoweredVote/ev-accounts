@@ -943,6 +943,97 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "235571e4ad54aee0ba6a2c9e05355f27da8f2da1cd03cfdcd9b67a166c29402b",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "yea",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2018-02-20: yea (tally 23–9).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a010b9743529c48ceab4bdf358e2856a784ab3c0593aebc972d45703e6c4eeb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab953",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-953-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 953 (2020): Short-term health coverage.",
+      "subjects": [
+        "define short-term health insurance as federal rules do, but use the state's own time limits if federal ones become shorter and stop overridi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f44733aaee4ddbb42a9f4162a79c19aabdbcc6a9c2498bff9d621a4d2a257225",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 1 (2019): Coverage of individuals with preexisting conditions.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7dbc8d6fab101ab2148d0cfcc52f11eba6578a73a8efd1cb8518fae48ec31061",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb40",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-40-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 40 (2021): Coverage of individuals with preexisting conditions and benefit limits under health plans.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and ban yearly and lifetime benefit limits, if the federal health law's protec"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

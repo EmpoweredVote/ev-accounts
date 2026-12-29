@@ -37,6 +37,9 @@ batch-write
                       Only the two minimums are lifted, and only for a batch that the active ruling
                       process.library-books-uncompared-votes lists by name, whose desk-check.json names that ruling in
                       `uncompared_ruling`, says in `not_compared` what was not compared, and gives the true counts.
+                      process.healthcare-signatures-only does the same for the healthcare batches it lists, and asks
+                      more: the batch rests on signatures alone, and each one was found on the official bill
+                      (signatures_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -112,6 +115,8 @@ OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
                                 '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md')
 UNCOMPARED = 'process.library-books-uncompared-votes'
 UNCOMPARED_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{UNCOMPARED}.md')
+SIGNATURES = 'process.healthcare-signatures-only'
+SIGNATURES_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -256,21 +261,48 @@ def recipe_ok(b):
     return bad
 
 
+def signatures_problem(b, d):
+    """'' when the batch rests on signatures alone and every one was found on the official bill; else what is wrong.
+    Chris Andrews's yes of 2026-12-29 covers no other batch: one signature not found, or one cited vote or statement, fails."""
+    c = json.loads(read(b, 'recipe.json'))
+    if c.get('topic') != 'healthcare': return f'{SIGNATURES} covers healthcare only, not {c.get("topic")}'
+    if d.get('roll_calls_compared') != 0 or d.get('member_votes_compared') != 0: return f'{SIGNATURES} covers a batch without votes only: this one has votes, so compare two roll calls'
+    miss = d.get('cosponsor_names_not_found')
+    if not isinstance(miss, list): return 'desk-check.json: `cosponsor_names_not_found` must be a list (empty when every signature was found)'
+    if miss: return f'{len(miss)} signature(s) not found on the official bill, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
+    n = d.get('cosponsorships_compared')
+    if type(n) is not int or n < 1: return 'desk-check.json: cosponsorships_compared must be the true count, 1 or more'
+    # Every act the written people's results cite must be one of the signatures compared: a vote, a statement or a
+    # person the comparison left out makes the counts differ.
+    cited = 0
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
+        cited += len(ids)
+    if cited != n: return f'the results cite {cited} act(s), but {n} signature(s) were compared: the batch must rest on compared signatures alone'
+    return ''
+
+
 def uncompared_allowed(b, d):
     """(True, why) when a ruling lets this one batch be written with fewer than two roll calls compared. The ruling file
     lists the batches as `<topic>/<batch folder>`; no other batch passes, whatever its desk-check.json says."""
-    if d.get('uncompared_ruling') != UNCOMPARED: return False, f'desk-check.json: uncompared_ruling is {d.get("uncompared_ruling")!r}, not {UNCOMPARED!r}'
-    p = watch(UNCOMPARED_RULING)
-    if not os.path.exists(p): return False, f'{UNCOMPARED} is missing'
+    rid = d.get('uncompared_ruling')
+    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r} or {SIGNATURES!r}'
+    p = watch(path)
+    if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
-    if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{UNCOMPARED} is not active'
+    if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
     name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
-    if f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{UNCOMPARED} does not list the batch {name}'
+    if f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
-    return True, f'{UNCOMPARED} lists {name}'
+    if rid == SIGNATURES:
+        bad = signatures_problem(b, d)
+        if bad: return False, bad
+    return True, f'{rid} lists {name}'
 
 
 def desk_check_ok(b):
@@ -360,7 +392,7 @@ def c_desk(x):
     d = json.load(open(os.path.join(x.b, 'desk-check.json')))
     if 'uncompared_ruling' in d:
         return True, None, (f'{d["roll_calls_compared"]} roll call(s) and {d["member_votes_compared"]} member vote(s) compared, 0 differences, nothing odd; '
-                            f'the two-roll-call minimum is lifted for this batch by {UNCOMPARED}. Not compared: {d["not_compared"].strip()}')
+                            f'the two-roll-call minimum is lifted for this batch by {d["uncompared_ruling"]}. Not compared: {d["not_compared"].strip()}')
     return True, None, 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
 
 

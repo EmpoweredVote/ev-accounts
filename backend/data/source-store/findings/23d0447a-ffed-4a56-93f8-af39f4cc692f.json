@@ -747,6 +747,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "302ee891fa765e1badfd96e891b3ec8ad7597b8e7f44895ea25b4470d9eab9c0",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S789",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "NC-S-789-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 789 (2024): NC Health Benefits Exchange Implementation",
+      "subjects": [
+        "have the Insurance Commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

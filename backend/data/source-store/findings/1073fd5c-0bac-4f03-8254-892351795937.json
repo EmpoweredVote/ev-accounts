@@ -946,6 +946,28 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b5a0ff28369b45bb576f8a96eac66d05356f6f2572e7962c843bf7a48c71afed",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb40",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-40-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 40 (2021): Coverage of individuals with preexisting conditions and benefit limits under health plans.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and ban yearly and lifetime benefit limits, if the federal health law's protec"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

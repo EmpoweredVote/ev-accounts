@@ -2784,6 +2784,272 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ec401941fecf2084bbb78161a9e64477eea88662cd06105b4a9dd3f825febaca",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SJM 8004 (2025): Concerning Universal Health Care.",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c0f8c84e649877f125fbb8d2ed9dcee088d9ce2a44ca6fb96bae567e498c321",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2025-02-12: yea (tally 30–19).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "beb3df336ac7c610abb56cbd7429051fec7e08c60823d97846c0cc404c6980e6",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5984&Year=2017&Initiative=false",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5984-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5984 (2017): Concerning access to health care for all state residents with apple health on the health benefit exchange.",
+      "subjects": [
+        "seek federal permission to let people who do not qualify for Medicaid buy Apple Health coverage on the state marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e51f481b5136f901a06776d31d89be8786203be387c87b6f0cbdc5b2e3c27fb",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2408&Year=2017&Initiative=false",
+      "date": "2018-03-07",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2408-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the Senate (#9)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the Senate (#9), 2018-03-07: yea (tally 30–18).",
+      "subjects": [
+        "require some insurers that cover public or school employees to also sell plans on the state marketplace in certain counties"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "160173caa4b70a63270a5b85921ef4171811bf7be5430f339aa242b102eb65ef",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5526 (2019): Increasing the availability of quality, affordable health coverage in the individual market.",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a20f65018e5ff89f0bc01ff83ee97f5da05b3d051f0fb774f34e684c5fbcf93e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#22)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#22), 2019-03-13: yea (tally 36–13).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad4e3bb6ce35f09689653ec17a729424abda36059320643deb1bce562536db3c",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-27",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "yea",
+      "motion": "Senate Final Passage as Recommended by Conference Committee (#8)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Recommended by Conference Committee (#8), 2019-04-27: yea (tally 27–21).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5dd272ab5a4e99360eec11e28e2224560108ce4968badbd3d2f53da39b7115a7",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2338&Year=2019&Initiative=false",
+      "date": "2020-03-06",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2338-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#61)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#61), 2020-03-06: yea (tally 30–18).",
+      "subjects": [
+        "apply rules against discrimination and on mental health coverage to additional kinds of health plans, including short-term and student plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2b8df2e417aa27b1ca84808a7576a037ec37811b8d0ffe00af33ce7c5844f4a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate (#12)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate (#12), 2019-03-27: yea (tally 28–17).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67195d4c3d6ff654c5499e41d031aa8aace2f8690c9ea593733279831b84b570",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-03-02",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#16)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#16), 2021-03-02: yea (tally 30–18).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "649cd5d2c7f19e7df8258877f04cd635c70b96768a9cd135fcd1865babb2daf1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#11)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#11), 2021-04-19: yea (tally 28–21).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

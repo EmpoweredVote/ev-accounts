@@ -482,6 +482,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "476c7926dc0ddfaede38c17644cc796326888e84fd15fdaedf004bf4c3e30411",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sr332",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-332-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SR 332 (2026): Directing the Legislative Budget and Finance Committee to conduct a study and issue a report on the cost to the Commonwealth associated with the defrayal of hea",
+      "subjects": [
+        "direct a legislative committee to study what the state must pay because it requires health plans to cover certain benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

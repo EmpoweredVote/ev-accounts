@@ -156,6 +156,28 @@
           "sha256": "53030a469a2d13bcb1408032bc4af80c2b8f446913dbd3d9d93c10a2be92da96"
         }
       }
+    },
+    {
+      "id": "5158e55081522b9ef40bf99137868c4de2794ba5ea2dee8eecbe8f1ea4c590d6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/241157",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1152-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1152 (2026): Health Coverage Affordability and Fairness Act; enact",
+      "subjects": [
+        "let people with low and middle incomes deduct job, marketplace or continuation health insurance premiums from state taxable income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

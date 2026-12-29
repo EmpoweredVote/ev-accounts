@@ -1802,6 +1802,106 @@
           "sha256": "eb20b7296b62a042b914cb126b86b44c64382160156a9e5fa2472ce65e6596ea"
         }
       }
+    },
+    {
+      "id": "3f21fd0a4a098e48ad3123ac4b7273d9cf57ceb63f5e39e2070f294180b9df69",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4816",
+      "date": "2013-12-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4816-2013",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 507",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 507, 2013-12-12: nay (tally 67–42).",
+      "subjects": [
+        "require health insurers to tell customers how the federal Affordable Care Act affects their premiums and that state officials did not cause "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88fc430154ed7862b3aff7d89ec2d7d48908137a2c576f6ba1ba280fbd30e450",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-10-10",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Passed Roll Call # 508",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 508, 2023-10-10: yea (tally 25–13).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0f0beec7197acbebe1c2463469baeb5b1254ed4258f368d10305f7f9eae41e8f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0637",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-637-2023",
+      "act": "yea",
+      "motion": "Senate PASSED ROLL CALL # 308 YEAS 20 NAYS 18 EXCUSED 0 NOT VOTING 0",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate PASSED ROLL CALL # 308 YEAS 20 NAYS 18 EXCUSED 0 NOT VOTING 0, 2024-06-26: yea (tally 20–18).",
+      "subjects": [
+        "require the state to seek federal approval for a fund that helps insurers pay claims, and to run it if approved"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29a96200102a3609d9623f68a15ef5131b3b9996159014fc567762b3eca9beaa",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0977",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-977-2025",
+      "act": "yea",
+      "motion": "Senate PASSED ROLL CALL # 147 YEAS 20 NAYS 16 EXCUSED 2 NOT VOTING 0",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate PASSED ROLL CALL # 147 YEAS 20 NAYS 16 EXCUSED 2 NOT VOTING 0, 2026-06-18: yea (tally 20–16).",
+      "subjects": [
+        "require the state to seek federal approval for a fund that helps insurers pay claims, and to run it if approved"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -112,6 +112,28 @@
           "sha256": "79e90ebc48e656276b1cf2a56ef9e94e0cf0286d51d38dec17f5f451ff55443d"
         }
       }
+    },
+    {
+      "id": "54f1a818b15874ed0689109909d6ee4946f46acfd10679a51af9c2f682865d25",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/240920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1110-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1110 (2026): Georgia Small Business Healthcare Affordability Act; enact",
+      "subjects": [
+        "give employers with fewer than 50 workers a temporary state tax credit for money they give workers to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
