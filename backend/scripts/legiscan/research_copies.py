@@ -109,8 +109,8 @@ TOPICS = {'s3-prep-voting-rights': (
     's3-prep-homelessness-response': (
     r'stage5/save28/(?:ext|os)/|stage5/winners-333/ls/|stage5/aspects-1227/contested2?\.json$|stage5/bills/votes(?:-all)?\.json$|stage5/explain/bills-db\.json$|stage5/nothing/(?:step17/pull|votes0)\.json$'
     r'|stage5/save29/(?:base|bills)\.json$|stage5/save30/(?:bills|measures)\.json$|stage5/save36/acts-\d\.json$',
-    # save42: pages nobody wrote the address of, so the page store does not have them
-    only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/'))}
+    # 138 pages nobody wrote the address of, so the page store does not have them (33 of them went on 2026-12-29 and were put back)
+    only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/(?:save36/gov|save30/(?:dl|v)|save31/closed|save32/pages|opened-1228)/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/'))}
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
 
 
