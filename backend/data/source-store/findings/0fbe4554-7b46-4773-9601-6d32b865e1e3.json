@@ -1,6 +1,91 @@
 {
   "politician_id": "0fbe4554-7b46-4773-9601-6d32b865e1e3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2a5e958e93eccb176917eb38b855189c97b9f3b51589434dd77a476c4688cad1",
+      "kind": "record",
+      "url": "https://portal.laserfiche.com/Portal/DocView.aspx?id=123362&repo=r-2216dba0",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "passage": "AYES: Hobson, Fossan, Eich, Bowman, and Davitt; NOES: None",
+      "act": "yea",
+      "motion": "La Cañada Flintridge Ordinance 528: ban camping and storage of personal property on public property (first reading, with amendments)",
+      "local_record": true,
+      "note": "La Cañada Flintridge City Council, 2025-05-20, introduction: yea, by name (5-0). Mayor Pro Tem Bowman moved it with amendments that tie penalties to available shelter. By the clerk's summary, this person asked how stored belongings would be handled. The ordinance bans camping and storing belongings on public property, after a warning. A fine of up to $50 or community service may follow, but no such penalty for a homeless person who has no access to adequate indoor shelter; staff should ask service providers for outreach. It sets up no shelter, housing or service.",
+      "subjects": [
+        "homelessness",
+        "camping"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.098Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f2f8f0454422d92b8d4c2ef41c5e043d4e179923b96fe82fe16b38af28e2a5f4",
+          "sha256": "f2f8f0454422d92b8d4c2ef41c5e043d4e179923b96fe82fe16b38af28e2a5f4"
+        }
+      }
+    },
+    {
+      "id": "3f87efc7d4ed88cae92b8fa4f84c59bfd05704ce4594fdeb7cbd5df6581afb6d",
+      "kind": "record",
+      "url": "https://portal.laserfiche.com/Portal/DocView.aspx?id=110605&repo=r-2216dba0",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "passage": "Second Reading and Adoption of an Ordinance to add Chapter 4.80 of Title 4 to the La Cañada Flintridge Municipal Code to Prohibit Unlawful Camping and Storage of Personal Property on Public Property (Approved 5 – 0, as recommended)",
+      "act": "yea",
+      "motion": "La Cañada Flintridge Ordinance 528: ban camping and storage of personal property on public property (adoption)",
+      "local_record": true,
+      "note": "La Cañada Flintridge City Council, 2025-06-03, adoption: yea (5-0). Present by the roll call; the minutes print a tally, not names. The ordinance bans camping and storing belongings on public property, after a warning. A fine of up to $50 or community service may follow, but no such penalty for a homeless person who has no access to adequate indoor shelter; staff should ask service providers for outreach. It sets up no shelter, housing or service.",
+      "subjects": [
+        "homelessness",
+        "camping"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.098Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/6e6bd412227cfb76d790b90c922731bc2e7b039a6544a9c35ac390c9fd957b41",
+          "sha256": "6e6bd412227cfb76d790b90c922731bc2e7b039a6544a9c35ac390c9fd957b41"
+        }
+      }
+    },
+    {
+      "id": "21ca2d1cfcd5bbde94bd7958e15f9cb7ae2a96d4dbf38dfc9f3591911ad661c8",
+      "kind": "record",
+      "url": "https://portal.laserfiche.com/Portal/DocView.aspx?id=110605&repo=r-2216dba0",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "passage": "to Prohibit any Unsanctioned Government- Sponsored Relocation of Unhoused Persons to the City of La Cañada Flintridge (Approved 5 – 0, as recommended)",
+      "act": "yea",
+      "motion": "La Cañada Flintridge Chapter 4.90: ban unsanctioned government-sponsored relocation of unhoused persons to the city",
+      "local_record": true,
+      "note": "La Cañada Flintridge City Council, 2025-06-03, adoption: yea (5-0). Present by the roll call; the minutes print a tally, not names. Known by its title only; the text of the chapter was not read.",
+      "subjects": [
+        "homelessness",
+        "relocation of homeless people"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.098Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/6e6bd412227cfb76d790b90c922731bc2e7b039a6544a9c35ac390c9fd957b41",
+          "sha256": "6e6bd412227cfb76d790b90c922731bc2e7b039a6544a9c35ac390c9fd957b41"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -100,6 +185,23 @@
       "found": 0,
       "at": "2026-12-28T13:08:40.851Z",
       "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "opened by a person on 2026-12-29 because the site refuses our tools, and read whole: La Cañada Flintridge council minutes of 2025-05-20 and 2025-06-03 and municipal code chapter 4.80",
+        "gap: the other minutes of the council were not read"
+      ],
+      "found": 3,
+      "at": "2026-12-29T18:16:56.098Z",
+      "by": "late-additions-step20"
     }
   ]
 }

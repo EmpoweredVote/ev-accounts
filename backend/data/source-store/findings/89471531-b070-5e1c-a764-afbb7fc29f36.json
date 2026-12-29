@@ -1,6 +1,63 @@
 {
   "politician_id": "89471531-b070-5e1c-a764-afbb7fc29f36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c39b9ca901d04b2c6fba020b5cd49dea1f150ddb79c4f8eeaa027e453768e61e",
+      "kind": "record",
+      "url": "https://pub-covinaca.escribemeetings.com/filestream.ashx?DocumentId=3820",
+      "date": "2025-09-16",
+      "date_precision": "day",
+      "passage": "to Prohibit Unlawful Camping and Storage of Private Property in Public Areas",
+      "act": "yea",
+      "motion": "Covina Ordinance 25-12: ban camping and storage of private property in public areas (first reading)",
+      "local_record": true,
+      "note": "Covina City Council, 2025-09-16, introduction: yea (5-0). The minutes print a tally, not names; the attendance list shows this person present. The council also discussed, with no speaker named, which social services are tried before removal. The ordinance bans camping, sleeping and living in a vehicle in all public areas and storing belongings there, as a misdemeanor or infraction. Belongings are removed after 48 hours' notice and kept for 90 days; the notice may tell people about shelter and services. It sets up no shelter, housing or service.",
+      "subjects": [
+        "homelessness",
+        "camping"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.098Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/5553f0c436629e12b32be34fb933ebc359d4c8239089559ca080233c0f0eb8b4",
+          "sha256": "5553f0c436629e12b32be34fb933ebc359d4c8239089559ca080233c0f0eb8b4"
+        }
+      }
+    },
+    {
+      "id": "9f79b9dd8734d0e7cbfc5cdd0865df4fbd79e6b45f2004cfd9cb4fd396f086dd",
+      "kind": "record",
+      "url": "https://pub-covinaca.escribemeetings.com/filestream.ashx?DocumentId=3865",
+      "date": "2025-10-21",
+      "date_precision": "day",
+      "passage": "Adopt Ordinance 25-12 entitled, \"An Ordinance of the City Council of the City of Covina, California, Amending Chapters 9.54 and 9.48",
+      "act": "yea",
+      "motion": "Covina Ordinance 25-12: ban camping and storage of private property in public areas (adoption)",
+      "local_record": true,
+      "note": "Covina City Council, 2025-10-21, adoption on the consent calendar: yea and made the motion (5-0). The minutes print a tally, not names; the attendance list shows this person present. The ordinance bans camping, sleeping and living in a vehicle in all public areas and storing belongings there, as a misdemeanor or infraction. Belongings are removed after 48 hours' notice and kept for 90 days; the notice may tell people about shelter and services. It sets up no shelter, housing or service.",
+      "subjects": [
+        "homelessness",
+        "camping"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step20",
+        "fetched_at": "2026-12-29T18:16:56.098Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/0e5ab3e679cdad331223dc3af61252ae6f629989a4358cc8b23b7fc7d364d612",
+          "sha256": "0e5ab3e679cdad331223dc3af61252ae6f629989a4358cc8b23b7fc7d364d612"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "abortion",
@@ -268,6 +325,24 @@
       "found": 0,
       "at": "2026-12-29T16:24:19.763Z",
       "by": "late-additions-step16"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "opened by a person on 2026-12-29 because the site refuses our tools, and read whole: Covina council minutes of 2025-02-18, 2025-09-02, 2025-09-16 and 2025-10-21 and the text of Ordinance 25-12",
+        "the lease for a navigation centre was approved in June 2022 (city housing element), before this person joined the council in July 2022",
+        "gap: the other minutes of the council were not read"
+      ],
+      "found": 2,
+      "at": "2026-12-29T18:16:56.098Z",
+      "by": "late-additions-step20"
     }
   ]
 }
