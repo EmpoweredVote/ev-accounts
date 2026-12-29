@@ -112,6 +112,7 @@ def live_url(u):
     u = re.sub(r'^https?://(?:www\.)?malegislature\.gov/Document/Bill/(\d+)/(?:House|Senate)/([HS]\d+)\.pdf$', r'https://malegislature.gov/Bills/\1/\2.pdf', u, flags=re.I)   # the old address answers with the home page (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?legis\.state\.tx\.us/tlodocs/', 'https://capitol.texas.gov/tlodocs/', u)   # the old host only redirects (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?le\.utah\.gov/', 'https://le.utah.gov/', u)   # http does not answer any more (2026-12-24)
+    u = re.sub(r'^https?://(?:www\.)?legis\.la\.gov/', 'https://www.legis.la.gov/', u)   # http does not answer any more (2026-12-29)
     pa = re.match(r'https?://(?:www\.)?legis\.state\.pa\.us/cfdocs/legis/pn/public/btcheck\.cfm\?(.+)', u, re.I)   # so does Pennsylvania's
     if pa:
         q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}

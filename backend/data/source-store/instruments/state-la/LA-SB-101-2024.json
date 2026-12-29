@@ -1,0 +1,68 @@
+{
+  "id": "LA-SB-101-2024",
+  "scope": "state:la",
+  "title": "SB 101 (2024), Act 291: no ranked-choice voting",
+  "urls": [
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1376446",
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1376395",
+    "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1375136"
+  ],
+  "version": "enrolled",
+  "operative_text": "2024 Regular Session {+ENROLLED+}\nSENATE BILL NO. 101\nBY SENATOR MIGUEZ\n1 AN ACT\n2 To enact R.S. 18:2(16) and 405, relative to elections; to define ranked-choice voting and\n3 instant runoff voting; to prohibit for certain elections; to provide for an effective\n4 date; and to provide for related matters.\n5 Be it enacted by the Legislature of Louisiana:\n6 Section 1. R.S. 18:2(16) and 405 are hereby enacted to read as follows:\n7 §2. Definitions\n8 As used in this Code, the following words and terms shall have the meanings\n9 hereinafter ascribed to each, unless the context clearly indicates another meaning:\n10 * * *\n11 {+(16) \"Ranked-choice voting\" and \"instant runoff voting\" mean a method+}\n12 {+of nominating or electing one or more candidates to an office as follows:+}\n13 {+(a) Voters rank candidates on the ballot in order of preference.+}\n14 {+(b) Tabulation proceeds in rounds such that in each round, one or more+}\n15 {+candidates are nominated or elected, or a last-place candidate is defeated.+}\n16 {+(c) Votes are transferred from nominated, elected, or defeated candidates+}\n17 {+to the voter's next-ranked candidate or candidates in order of preference.+}\n18 {+(d) Tabulation ends when a candidate receives the majority of the votes+}\n19 {+cast or when the number of candidates nominated or elected equals the number+}\n20 {+of offices to be filled, as applicable.+}\n21 * * *\n22 {+§405. Ranked-choice voting and instant runoff voting prohibited; exception+}\n23 {+A. A ranked-choice voting or instant runoff voting method shall not be+}\n24 {+used in determining the election or nomination of any candidate to any local,+}\n25 {+state, or federal elective office in this state.+}\n26 {+B. Notwithstanding the provisions of Subsection A of this Section, all+}\n27 {+votes cast by military and overseas voters by special absentee by mail ballots in+}\nPage 1 of 2\nCoding: Words which are [-struck through-] are deletions from existing law;\nwords in {+boldface type and underscored+} are additions.\n\nSB NO. 101 {+ENROLLED+}\n1 {+accordance with the Uniformed and Overseas Citizens Absentee Voting Act and+}\n2 {+this Title shall be counted in accordance with the provisions of this Title.+}\n3 Section 2. This Act shall become effective upon signature by the governor or, if not\n4 signed by the governor, upon expiration of the time for bills to become law without signature\n5 by the governor, as provided by Article III, Section 18 of the Constitution of Louisiana. If\n6 vetoed by the governor and subsequently approved by the legislature, this Act shall become\n7 effective on the day following such approval.\nPRESIDENT OF THE SENATE\nSPEAKER OF THE HOUSE OF REPRESENTATIVES\nGOVERNOR OF THE STATE OF LOUISIANA\nAPPROVED:\nPage 2 of 2\nCoding: Words which are [-struck through-] are deletions from existing law;\nwords in {+boldface type and underscored+} are additions.",
+  "sponsors": [
+    {
+      "name": "Blake Miguez",
+      "politician_id": "1c9edb0f-f3b9-480b-b04b-fd20908fcaae",
+      "role": "prime",
+      "version": "enrolled"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2024-05-20",
+      "body": "LA Senate",
+      "motion": "Concur (#965)",
+      "kind": "roll-call",
+      "yes": 29,
+      "no": 8,
+      "note": "Read from the official roll call, https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1376395. Only the two members we needed are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Blake Miguez",
+          "politician_id": "1c9edb0f-f3b9-480b-b04b-fd20908fcaae",
+          "vote": "yea"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-15",
+      "body": "LA House",
+      "motion": "Final Passage (#1106)",
+      "kind": "roll-call",
+      "yes": 73,
+      "no": 23,
+      "note": "Read from the official roll call, https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1375136. Only the two members we needed are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Gabe Firment",
+          "politician_id": "7e7a807f-4c4a-40d6-bcdf-90ecf35dc6ff",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "the state's own site, through the shared bill text store; votes read from the state's own roll-call pages (late additions step 10)",
+    "fetched_at": "2026-12-29T14:30:00.000Z",
+    "method": "curl"
+  }
+}
