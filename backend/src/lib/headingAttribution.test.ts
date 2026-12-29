@@ -53,6 +53,38 @@ describe('headingAttribution: a one-person page', () => {
   });
 });
 
+describe('headingAttribution: a candidate profile with a questionnaire below the biography', () => {
+  // The layout of The Boulder Reporting Lab's voter guide: the name, a reported biography, then the answers.
+  const html = page('<h1>Jane Doe</h1><h3>Jane Doe</h3><p>Endorsements</p><p>Better Boulder, Open Boulder</p><h4>Social Media</h4>'
+    + '<h4>Contact Information</h4><p>Jane Doe is running for council. “I grew up here,” Doe said. Bob Rival said Doe is a friend.</p>'
+    + '<h3>Answers to questionnaire:</h3><p><strong>Affordable housing: What would you do?</strong></p><p>Build more.</p>'
+    + `<p><strong>Homelessness: What is one approach Boulder has not tried?</strong></p>${FAR}<p>${QUOTE}.</p>`);
+  it('accepts an answer below the questionnaire heading', () => {
+    expect(says(html)).toEqual({ ok: true, by: 'title' });
+  });
+  it('refuses another person, and a passage of the biography', () => {
+    expect(says(html, bob).ok).toBe(false);
+    expect(headingAttribution(html, 'Jane Doe is running for council', jane).ok).toBe(false);
+    expect(headingAttribution(html, 'Bob Rival said Doe is a friend', jane).ok).toBe(false);
+  });
+  it.each([
+    ['a title that is more than the name', '<h1>Jane Doe</h1>', '<h1>Jane Doe and the council race</h1>'],
+    ['another person\'s heading above the answers', '<h3>Answers', '<h2>Bob Rival</h2><h3>Answers'],
+    ['another person\'s bold name above the answers', '<h3>Answers', '<p><b>Bob Rival</b></p><h3>Answers'],
+    ['another speaker among the answers', '<p>Build more.</p>', '<p>Bob Rival: Build more.</p>'],
+    ['a one-word speaker label on a question', 'Homelessness: What', 'Rival: What'],
+    ['a later heading that is not the questionnaire', '<p>Build more.</p>', '<h3>What others think</h3>'],
+    ['no questionnaire heading', '<h3>Answers to questionnaire:</h3>', ''],
+    ['reported speech among the answers', '<p>Build more.</p>', '<p>“Build more,” Rival said.</p>'],
+  ])('refuses %s', (_why, from, to) => {
+    expect(html).toContain(from);
+    expect(says(html.replace(from, to)).ok).toBe(false);
+  });
+  it('refuses answers with no printed question', () => {
+    expect(says(html.replace(/<p><strong>.*?<\/strong><\/p>/g, '')).ok).toBe(false);
+  });
+});
+
 describe('headingAttribution: a page with several candidates', () => {
   const html = page(`<h1>Candidates answer our questions</h1><h2>Jane Doe</h2>${Q}${FAR}<p>${QUOTE}.</p>`
     + `<h2>Bob Rival (incumbent)</h2>${Q}${FAR}<p>Something else.</p>`);
