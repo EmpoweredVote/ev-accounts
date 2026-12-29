@@ -12,7 +12,7 @@ def look(text, names, near=4500):
     by = {}
     for i, n in enumerate(names):
         by.setdefault(ne.ends(n), []).append(str(i))
-    return ne.hits(ne.plain(text), W, by, ne.pattern(list(by)), near)
+    return ne.hits(ne.plain(text), W, by, near)
 
 
 class NamedElsewhere(unittest.TestCase):
@@ -37,6 +37,10 @@ class NamedElsewhere(unittest.TestCase):
     def test_accents_do_not_shift_the_passage(self):
         got = look('é' * 50 + ' José Núñez said ' + 'homeless help', ['Jose Nunez'])
         self.assertIn('homeless help', got['0'][0][1])
+
+    def test_a_name_split_by_a_tag_or_with_marks_is_still_found(self):
+        self.assertIn('0', look('x ' * 300 + "N'Kiyla Example-Lee on homeless veterans", ["N'Kiyla Example-Lee"]))
+        self.assertIn('1', look('x ' * 300 + 'Ann Lee and Bo Ray on homeless veterans', ['Cy Lee', 'Bo Ray']))
 
     def test_command_leaves_out_tied_pages_and_refuses_an_empty_folder(self):
         with tempfile.TemporaryDirectory() as d:
