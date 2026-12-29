@@ -12,7 +12,7 @@ import {
   explainNevadaVote, nvMemberName, nvVoteList, parseNevadaVoteUrl,
   explainCaliforniaVote, caQuestionIsOnTheBill, californiaVoteUrl, californiaBillId, isLocalStateRollCallUrl, parseCaliforniaVoteUrl,
   explainOregonVote, orQuestionIsOnTheBill, orTally, parseOregonVoteUrl, oregonVoteUrl, OR_DATA,
-  explainMaineVote, maineRecordVoteUrl, type MeVoteRecord, meMajorityReport, meQuestionIsOnTheBill, meQuestionIsRead, parseMaineVoteUrl, pdfItemsBody, PDF_ITEMS_MARK,
+  explainMaineVote, maineRecordVoteUrl, type MeVoteRecord, meMajorityByHistory, meMajorityReport, meQuestionIsOnTheBill, meQuestionIsRead, parseMaineVoteUrl, pdfItemsBody, PDF_ITEMS_MARK,
   explainMinnesotaVote, mnQuestionIsOnTheBill, mnMembers, mnMemberNames, MN_LABEL_ALIASES, parseMinnesotaVoteUrl, pdfBodyFor,
   explainHawaiiVote, hawaiiFloorLine, hawaiiLabelMember, hawaiiMembers, hawaiiSeated, hawaiiVoteUrl, parseHawaiiVoteUrl, statePostbackOf, type HiMember,
 } from './stateRollCallEvidence.js';
@@ -2572,6 +2572,9 @@ describe('state roll-call pages — Maine address', () => {
       expect([q, meMajorityReport(q)]).toEqual([q, null]);
     }
     expect(meQuestionIsRead('Enactment')).toBe(true);
+    // one roll call whose bill history names the report; the same words on any other roll call or bill stay a motion
+    expect(meMajorityByHistory(132, 738, 2208, 'acc otp-am by ca "a"')).toBe(true);
+    for (const [l, r, d, q] of [[132, 739, 2208, 'acc otp-am by ca "a"'], [131, 738, 2208, 'acc otp-am by ca "a"'], [132, 738, 2209, 'acc otp-am by ca "a"'], [132, 738, 2208, 'TABLE UNTIL LATER']] as const) expect(meMajorityByHistory(l, r, d, q)).toBe(false);
   });
 
   it('takes enactment, engrossing, final passage and a veto vote as votes on the bill, and every motion as not', () => {

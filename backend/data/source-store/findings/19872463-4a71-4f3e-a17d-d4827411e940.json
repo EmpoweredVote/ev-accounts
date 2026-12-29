@@ -465,6 +465,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5581351f73ddca316ca107b96c180dd216e5a19b1bcefabfabcadd4026f50899",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb2552",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2552-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2552 (2018): In health and accident insurance, prohibiting exclusions for preexisting conditions.",
+      "subjects": [
+        "bar health insurers from refusing children, or adults who recently had coverage, because of a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

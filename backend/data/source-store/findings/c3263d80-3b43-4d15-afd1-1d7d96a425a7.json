@@ -842,6 +842,53 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dc73a30ea6c935963c5e53a1eb1b09edb95af216fe7af7033609b4af7ea10c0d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/1329",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-H-1329-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 1329 (2023): Health Insurance Coverage by Out-of-state Insurers",
+      "subjects": [
+        "let insurers approved by a U.S. territory sell health insurance in Florida, free of state insurance taxes"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c78c0e7a457b671da5b1383a430d4c7856f16edf097593a65f6f455586e42970",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#287",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL House, Third Reading RCS#287, 2025-04-29: yea (tally 114–0).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1324,6 +1324,129 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4f9829b27e78af312d74bbd62e4899a6f19db02a87a350740a35f724263e2df3",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=893&snum=132",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-893-2025",
+      "act": "nay",
+      "motion": "ENACTMENT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ENACTMENT, 2025-06-25: nay (tally 16–16).",
+      "subjects": [
+        "let a statewide nonprofit farm organization offer health coverage to its members without following the laws and rules for insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce2c046b3712f846bf18dfb40a3510165e254af0a722faed0c6e294958efff84",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1487&item=1&snum=132",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-2208-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of LD 2208 (2026): An Act To Offset Federal Cuts To Health Insurance For Certain Maine Families And Seniors",
+      "subjects": [
+        "use state money to help people pay premiums after extra federal help ended, including people with higher incomes whose premiums are above 8."
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "526b504d1945855bb04401e97c3e7415f7212c1ed847a188b5c2b9e9053dd3ed",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2208&snum=132",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2208-2025",
+      "act": "yea",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2026-04-07: yea (tally 20–14).",
+      "subjects": [
+        "use state money to help people pay premiums after extra federal help ended, including people with higher incomes whose premiums are above 8."
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "067d51583ab20606ac1e830560215626510a20092127e386e5e38582ce716e99",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1045&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1045-2021",
+      "act": "yea",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2021-06-16: yea (tally 21–13).",
+      "subjects": [
+        "create a state health plan covering medically necessary care for every resident, once federal approval and money and a further state law are"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "655b0e694c9a4bf523e3c87eaffda51da96f88ceb28a967d53c2904fbd3931da",
+      "kind": "record",
+      "url": "https://democrats-waysandmeans.house.gov/sites/evo-subsites/democrats-waysandmeans.house.gov/files/documents/King%20Amicus%20Brief%20%28FINAL%29.pdf",
+      "date": "2015-01-28",
+      "date_precision": "day",
+      "passage": "the ACA’s interdependent statutory scheme, which critically depends on the availability of these tax credits for low and middle-income individuals who purchase insurance on the new American Health Benefit Exchanges",
+      "act": "signed",
+      "motion": "Supreme Court brief of members of Congress and state legislatures in King v. Burwell, No. 14-114",
+      "note": "Named as a legislator for whom this court brief was filed. It asks the Supreme Court to keep the Affordable Care Act's premium tax credits, which help people pay for health insurance, open to people in every state. \"ACA\" is that act.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bc7f022d401713ee5b68690cbc64e918d73233d8a2ab7e8f388067f6b69a691d",
+          "sha256": "bc7f022d401713ee5b68690cbc64e918d73233d8a2ab7e8f388067f6b69a691d"
+        }
+      }
     }
   ],
   "searches": [

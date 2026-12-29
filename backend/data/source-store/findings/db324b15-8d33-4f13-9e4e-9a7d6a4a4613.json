@@ -1228,6 +1228,125 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9efb7cb27c54d936eacd81959966290df1d09fe380cbeaeddd8f8612eb83fc3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2011",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2012-05-23: yea (tally 78–33).",
+      "subjects": [
+        "bar health plans sold on the Affordable Care Act marketplace from covering most abortions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96505a5dfeb79b937c0081933b0fbbeab394457701ac43bf22ac9991a58d8176",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3096&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3096-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3096 (2013): State Health Care Freedom Act",
+      "subjects": [
+        "bar the state from setting up its own health insurance marketplace under the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "941d8ecca940a9bf9df5dcb030469150449e0635a28ea202defa06ee30895670",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3096&session=120&summary=B",
+      "date": "2013-01-23",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3096-2013",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2013-01-23: yea (tally 73–40).",
+      "subjects": [
+        "bar the state from setting up its own health insurance marketplace under the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84c9d7ad7eda838e7a8fa9aaacaa51450b294c8c46e69f9ff06544dee33a6b7a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3096&session=120&summary=B",
+      "date": "2013-01-24",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3096-2013",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SC House, Passage Of Bill, 2013-01-24: yea (tally 65–44).",
+      "subjects": [
+        "bar the state from setting up its own health insurance marketplace under the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5de4764346e8de6413a3b050e5634530195789bcf27099f0e3e11c332cc86733",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3473&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3473-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3473 (2013): American Health Benefit Exchange",
+      "subjects": [
+        "bar the state from creating a health insurance marketplace, offset the federal penalty for being uninsured with a state tax credit, and allo"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

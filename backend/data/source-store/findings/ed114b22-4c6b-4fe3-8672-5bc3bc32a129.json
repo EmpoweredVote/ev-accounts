@@ -1568,6 +1568,72 @@
         "fetched_at": "2026-12-28T07:30:49.539Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cf1fa5b7e9e41b45527056045eb90b11463e37bf2136dd7ec094258b02c6d53b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb125",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-125-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 125 (2021): Regards health insurance premiums and benefits",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e9fded65da1b2dad1f57cdb2fd3cccd89e7b335ae9070960ec5607a8a8163829",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb446",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-446-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 446 (2021): Provide universal health care coverage to all Ohio residents",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fc42352883d3e4eb053de7b1466ff8821d24bf20597d61e744b1ffcdc9e5d9a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb78",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-78-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 78 (2025): Establish and operate the Ohio Health Care Plan",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

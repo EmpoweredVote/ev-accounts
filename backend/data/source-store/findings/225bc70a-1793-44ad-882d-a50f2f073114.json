@@ -1574,6 +1574,28 @@
           "sha256": "b1a33eee7590fc5b27c9fdbdb7afc533b0ef6ecb630fa869077a4ec88a8fe002"
         }
       }
+    },
+    {
+      "id": "e75fe60f0e14fd9106626dbae93478dd3c56f35dedde42f718e2516e88bb55dd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2199&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2199 (2018): RELATING TO INSURANCE.",
+      "subjects": [
+        "let the state seek and use federal approval to waive some Affordable Care Act rules, with the aim of a program that helps cover high-cost pa"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

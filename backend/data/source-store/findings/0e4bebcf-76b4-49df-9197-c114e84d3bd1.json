@@ -321,6 +321,28 @@
         "fetched_at": "2026-12-28T08:35:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b27d0acada7769e77d81b872e5c58c3b346078578b7dd484940e621679c69dbc",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76643",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2209-2022",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2209 (2022): Insurance; preexisting conditions; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

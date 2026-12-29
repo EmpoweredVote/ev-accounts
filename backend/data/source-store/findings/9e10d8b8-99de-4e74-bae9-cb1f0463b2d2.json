@@ -1966,6 +1966,72 @@
           "sha256": "e859896244eb03e9e121b882a39b6dc8f067cd4b29743aa78941c15a40ceb161"
         }
       }
+    },
+    {
+      "id": "065161c342a34247dbaa783a9f6c4daa400c213416ef66561ba7c6ce0e7fef7c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2728&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2728-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2728 (2024): RELATING TO HEALTHCARE.",
+      "subjects": [
+        "create a task force to plan how the state could offer everyone affordable health care and insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69475a926f1ce62cb1ac66c197652a21e188ae5475e0575bf119854709929775",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=29&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-29-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 29 (2026): ESTABLISHING THE HAWAII HEALTH PLAN WORKING GROUP TO DESIGN AND RECOMMEND A BASIC, AFFORDABLE HAWAII HEALTH PLAN AVAILABLE TO EVERY RESIDENT OF THE STATE.",
+      "subjects": [
+        "set up a working group to design and recommend a basic, affordable health plan open to every resident"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "603807ef407fae9dfc3aee22d34d2c6643fbd659ef3b92af1401297d4d6985d0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1545&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1545-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1545 (2026): RELATING TO HEALTH CARE PLANS FOR WORKERS.",
+      "subjects": [
+        "set up a five-year test of portable health plans for gig workers and others without coverage from an employer, and allow premium help for so"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

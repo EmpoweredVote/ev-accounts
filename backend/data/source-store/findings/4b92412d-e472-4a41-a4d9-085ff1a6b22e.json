@@ -1094,6 +1094,50 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e8d3a29b7fce258c7c35684710ba81e52949ca1eafe2dfa1c5d6ae3cddaf448",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0508&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-508-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 508 (2011): Federal Patient Protection and Affordable Health Care Act",
+      "subjects": [
+        "bar state officials from enforcing the Affordable Care Act unless the U.S. Supreme Court finds it constitutional"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b291f363237b60e073e74575c021f8d718412fc3345db9fad6987e37a2a0103",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-102-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 102 (2011): Accident and health insurance",
+      "subjects": [
+        "bar health plans sold on the Affordable Care Act marketplace from covering most abortions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

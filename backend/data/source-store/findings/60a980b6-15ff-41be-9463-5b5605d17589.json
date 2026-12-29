@@ -1523,6 +1523,50 @@
           "sha256": "0e3ac7c3b995d6a667fa953f3b82083d2f35da5d6a66ca4900ce1f11f121c730"
         }
       }
+    },
+    {
+      "id": "d77da228f6007ff170d1774a46a35b6d087a326db0134e124b215e92b5c489b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2126&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2126-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2126 (2018): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "bar insurers from excluding preexisting conditions or charging more based on gender, and let children stay on a parent's plan until age 26"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "603807ef407fae9dfc3aee22d34d2c6643fbd659ef3b92af1401297d4d6985d0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1545&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1545-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1545 (2026): RELATING TO HEALTH CARE PLANS FOR WORKERS.",
+      "subjects": [
+        "set up a five-year test of portable health plans for gig workers and others without coverage from an employer, and allow premium help for so"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

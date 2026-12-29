@@ -391,6 +391,56 @@
           "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
         }
       }
+    },
+    {
+      "id": "eae985c373ba2452b04bc1777aad7cd71d674a7771b52af2b8336860a8b7ce52",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, BILL, 2019-04-17: yea (tally 19–16).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30391b9c1adf945f16b5cd62563f143226fd4bbd82a73310a81f2d03d2052d07",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-05-02",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, BILL, 2019-05-02: yea (tally 24–11).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

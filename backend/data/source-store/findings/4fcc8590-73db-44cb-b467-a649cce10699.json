@@ -1569,6 +1569,72 @@
           "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
         }
       }
+    },
+    {
+      "id": "a09aef0fb45f50f3a8ab61ad0bc36201d4c3ccee78662135d53b39a5db4f2000",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1286&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1286-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1286 (2019): RELATING TO HEALTHCARE.",
+      "subjects": [
+        "create a state single-payer health insurance system that covers all residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b54c27d22a46e9d5dbaafda3c17d4ff065c11d3d19ce4f37487b4d0bf50813e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1415&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1415-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1415 (2019): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "create a state health plan, run through Medicaid, that people who do not qualify for Medicaid can buy on the federal marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "065161c342a34247dbaa783a9f6c4daa400c213416ef66561ba7c6ce0e7fef7c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2728&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2728-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2728 (2024): RELATING TO HEALTHCARE.",
+      "subjects": [
+        "create a task force to plan how the state could offer everyone affordable health care and insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

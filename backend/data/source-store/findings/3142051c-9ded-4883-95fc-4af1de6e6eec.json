@@ -1810,6 +1810,158 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7b0a0b5397e98c6946f989766068a3df40712be7b99a724d41ef55b07410f96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "nay",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: nay (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eae985c373ba2452b04bc1777aad7cd71d674a7771b52af2b8336860a8b7ce52",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, BILL, 2019-04-17: yea (tally 19–16).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30391b9c1adf945f16b5cd62563f143226fd4bbd82a73310a81f2d03d2052d07",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-05-02",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO Senate, BILL, 2019-05-02: yea (tally 24–11).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4c5e516a117c8c535a80ea8b00a529351ef9ee7201316a0886d74e3a65089c67",
+      "kind": "record",
+      "url": "https://davids.house.gov/sites/evo-subsites/davids.house.gov/files/evo-media-document/quill-letter-l30605-letter-to-speaker-johnson-demanding-house-aca-vote-version-2-11-19-2025-12-35-pm.pdf",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "passage": "We respectfully demand you hold this same vote here in the House as soon as possible.",
+      "act": "signed",
+      "motion": "Letter of members of the House to the Speaker for a vote on extending the enhanced premium tax credits",
+      "note": "Signed as a member of the House. \"This same vote\" is a vote to extend the larger tax credits that help people pay for health insurance under the Affordable Care Act.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6e0b33b44aaea5d3a4003f779e348fe6f4c9398468cad62ba18a6538371844c5",
+          "sha256": "6e0b33b44aaea5d3a4003f779e348fe6f4c9398468cad62ba18a6538371844c5"
+        }
+      }
+    },
+    {
+      "id": "24ce299713fe8bc906bff70a10943b631a2e2364902aa9a16397b227d651910b",
+      "kind": "record",
+      "url": "https://randall.house.gov/sites/evo-subsites/randall.house.gov/files/evo-media-document/rep-randall-and-house-dems-letter-to-speaker-johnson-on-aca-credits-compressed.pdf",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "permanently extending the Affordable Care Act’s Enhanced Premium Tax Credits will stave off the looming health care affordability crisis that all of our constituents are facing.",
+      "act": "signed",
+      "motion": "Letter of members of the House to the Speaker on the shutdown and the enhanced premium tax credits",
+      "note": "Signed as a member of the House. The letter asks the Speaker to call the House back and extend the larger tax credits that help people pay for health insurance.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba",
+          "sha256": "e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba"
+        }
+      }
     }
   ],
   "searches": [

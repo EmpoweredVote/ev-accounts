@@ -1071,6 +1071,125 @@
           "sha256": "c746b39ef4ad66e4a80a6c190c7817d3f36326b5925588ed864b4f13f19e5e92"
         }
       }
+    },
+    {
+      "id": "24cf5c9d67cc3a9c38deef6de8e643762b7c3c23ec59b06d8f4aa8cf5ba37f7f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-bill/676",
+      "date": "2007-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-676-2007",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 676 (2007): United States National Health Insurance Act (or the Expanded and Improved Medicare for All Act)",
+      "subjects": [
+        "cover everyone in the country through one public program, and bar private insurance that duplicates it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35359a90e5e5f514e4113155a46925bc941c2823712ac1a5a54dced2f79c8bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/676",
+      "date": "2011-11-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-676-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 676 (2011): Expanded & Improved Medicare For All Act",
+      "subjects": [
+        "cover everyone in the country through one public program, and bar private insurance that duplicates it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a155b34936d71bcce6bde0535a890028374e6d4969c2762bd5badb3a305d5ed6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2010-03-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "yea",
+      "motion": "On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act, 2010-03-21: yea (tally 219-212).",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d386d2b8ef4553026b1ed5ef542a4d64edc9a622eace9c18c03ca79a0210cba1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3962",
+      "date": "2009-11-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3962-2009",
+      "act": "yea",
+      "motion": "On Passage: Affordable Health Care for America Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Affordable Health Care for America Act, 2009-11-07: yea (tally 220-215).",
+      "subjects": [
+        "set up a public health insurance option beside private plans, with credits to help people pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55ad52d6ea9a5de9e436949e880e1b4ef849fae8672e1f9737577bfbea2cd38a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2",
+      "date": "2011-01-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2011",
+      "act": "nay",
+      "motion": "On Passage: Repealing the Job-Killing Health Care Law Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Repealing the Job-Killing Health Care Law Act, 2011-01-19: nay (tally 245-189).",
+      "subjects": [
+        "repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

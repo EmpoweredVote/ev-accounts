@@ -538,6 +538,30 @@ def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
 
 
 @check
+def a_site_that_bars_claude_by_name_is_never_asked_for_a_bill(t):
+    """2026-12-29, healthcare me-01: www.mainelegislature.org names ClaudeBot in robots.txt, and step 7 read nine bill texts there with a
+    browser name. The text is asked for only after the robots file; a barred one is reported, with no request for the page itself."""
+    import http.server, threading, importlib
+    asked = []
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            asked.append(self.path); b = self.server.rules if self.path == '/robots.txt' else b'%PDF-1.4 text'
+            self.send_response(200); self.send_header('Content-Type', 'text/plain'); self.send_header('Content-Length', str(len(b))); self.end_headers(); self.wfile.write(b)
+        def log_message(self, *a): pass
+    sys.path.insert(0, TOOLS); ba = importlib.import_module('_barred'); sys.path.remove(TOOLS)
+    for rules, want in ((b'User-agent: ClaudeBot\nDisallow: /\n', True), (b'User-agent: *\nDisallow: /private\n', False)):
+        s = http.server.HTTPServer(('127.0.0.1', 0), H); s.rules = rules; threading.Thread(target=s.serve_forever, daemon=True).start()
+        u = f'http://127.0.0.1:{s.server_port}/getPDF.asp?paper=HP1&item=1&snum=132'
+        sys.path.insert(0, TOOLS)
+        try: got = ba.bars_claude(u)
+        finally: sys.path.remove(TOOLS); s.shutdown()
+        assert got is want, (rules, got)
+    assert asked and set(asked) == {'/robots.txt'}, asked
+    src = open(os.path.join(TOOLS, 'state_legiscan.py')).read()
+    assert src.count("['curl'") == src.count('elif bars_claude('), 'a fetch in state_legiscan.py that does not ask the robots file first'
+
+
+@check
 def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     """The recipe and the write script set LEGISCAN_DATASETS themselves when the state has datasets on disk; the live
     API only on LEGISCAN_LIVE=1 / "legiscan_live". Step 7 says which was read and the newest roll call on disk, stops

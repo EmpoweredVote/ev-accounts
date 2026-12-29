@@ -1426,6 +1426,56 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5845aeb76892a832abac2a58ab49b4aeac6349a70b436adda33499078e7d3d7e",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=893&snum=132",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-893-2025",
+      "act": "nay",
+      "motion": "Passage to be Engrossed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME House, Passage to be Engrossed, 2025-06-18: nay (tally 76–71).",
+      "subjects": [
+        "let a statewide nonprofit farm organization offer health coverage to its members without following the laws and rules for insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e6e8435c6292bd82e52e3681c263c84e7faf165333d23cc7389c57a576464ebc",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2208&snum=132",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2208-2025",
+      "act": "yea",
+      "motion": "acc otp-am by ca \"a\"",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME House, acc otp-am by ca \"a\", 2026-04-07: yea (tally 77–70).",
+      "subjects": [
+        "use state money to help people pay premiums after extra federal help ended, including people with higher incomes whose premiums are above 8."
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -801,6 +801,50 @@
           "sha256": "550b824fdbf599a2b4f0ab8b2e03b74a5463a64b3bbd408b9fdadd88bea993c8"
         }
       }
+    },
+    {
+      "id": "0a3679afa52eefb43e517c3ba08c1bf32d4b1d7344dbd08df4faa4d0f1bf4c39",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1490&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1490-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1490 (2025): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "create Hawaii Care, a single-payer health system for all residents that would replace other coverage once federal approval is given"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23d6fa72770c1ac13b221590556caf068b433ed483b20a02bf47aae02f497c92",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1789&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1789-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1789 (2026): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "create a state board to design and recommend a plan for universal health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

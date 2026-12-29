@@ -676,6 +676,75 @@
         "fetched_at": "2026-12-28T05:04:18.278Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f879301a05ce22f719cc0391b4604990d7e5291f4b3b1eb9fc7e246204323f55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2",
+      "date": "2011-01-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2 (2011): Repealing the Job-Killing Health Care Law Act",
+      "subjects": [
+        "repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a763abeb0e2ed19142b7ab6bf13d2dfc00a8d43ea03c5b3468c0858a47eebc0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/371",
+      "date": "2011-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-371-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 371 (2011): Health Care Choice Act of 2011",
+      "subjects": [
+        "repeal the health insurance part of the Affordable Care Act and let insurers sell individual plans across state lines"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "892d2b3e0f70359b70a96393f2ad07b02d13878f2ee3b1676adf3256de16a021",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2",
+      "date": "2011-01-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2011",
+      "act": "yea",
+      "motion": "On Passage: Repealing the Job-Killing Health Care Law Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Repealing the Job-Killing Health Care Law Act, 2011-01-19: yea (tally 245-189).",
+      "subjects": [
+        "repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

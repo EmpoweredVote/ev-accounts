@@ -1520,6 +1520,94 @@
           "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
         }
       }
+    },
+    {
+      "id": "d77da228f6007ff170d1774a46a35b6d087a326db0134e124b215e92b5c489b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2126&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2126-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2126 (2018): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "bar insurers from excluding preexisting conditions or charging more based on gender, and let children stay on a parent's plan until age 26"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b54c27d22a46e9d5dbaafda3c17d4ff065c11d3d19ce4f37487b4d0bf50813e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1415&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1415-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1415 (2019): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "create a state health plan, run through Medicaid, that people who do not qualify for Medicaid can buy on the federal marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "790c3b657949cff125b52393eeecb33f6c4e9806acf1cbde273fc4d5fbbf3dcd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=10&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-10-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 10 (2025): URGING THE ADMINISTRATOR OF THE STATE HEALTH PLANNING AND DEVELOPMENT AGENCY TO ESTABLISH A WORKING GROUP ON HEALTH INSURANCE REFORM TO PROVIDE RECOMMENDATIONS ",
+      "subjects": [
+        "urge the state to set up a working group on delays caused by insurers' approval requirements"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bf4a17a5dafb1a81c27188df7226e4c1976e5ff67b5c71d8b2c999eb77235cc5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3243&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-3243-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 3243 (2026): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "set up a board to design a publicly funded, single-payer health care system open to every Hawaii resident"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

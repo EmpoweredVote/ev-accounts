@@ -219,6 +219,28 @@
           "sha256": "91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260"
         }
       }
+    },
+    {
+      "id": "11648a5a1130141b41d475e40e37c28a5dc1e831cf9ad1479550391c9a45deb4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74727",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2269-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2269 (2021): Insurance; preexisting conditions; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

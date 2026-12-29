@@ -362,6 +362,15 @@ export function checkNameProximity(args: {
     if (m && !NOT_A_MIDDLE_NAME.has(m[1])) return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
   }
 
+  // A legislature tells two members of one surname apart as "Smith (Jamie)": the first name in brackets right after the
+  // surname names the person as well as the full name does.
+  if (parts) {
+    const esc = (s: string) => normalizeText(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (new RegExp(`(?<![\\p{L}\\p{N}'’-])${esc(parts[3])},? ?\\(${esc(parts[1])}\\)`, 'u').test(window)) {
+      return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+    }
+  }
+
   // An alternate full name counts the same, and for the same reason: it identifies the person as
   // precisely as the record's own spelling. It is checked BEFORE the surname path so that a page
   // printing the ballot name never falls through to the common-surname rule.

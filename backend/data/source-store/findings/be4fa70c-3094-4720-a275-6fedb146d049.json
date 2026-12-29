@@ -346,6 +346,72 @@
           "sha256": "0d4d36e9cf6d7f5184df70a2d3c239bd3fe78fd47b917405a809005628074fcc"
         }
       }
+    },
+    {
+      "id": "f3d356082e25951016c6eb0eff1cb9827c784de3fc545ae8601b06ab1075b961",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0508&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-508-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 508 (2011): Federal Patient Protection and Affordable Health Care Act",
+      "subjects": [
+        "bar state officials from enforcing the Affordable Care Act unless the U.S. Supreme Court finds it constitutional"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "124204063fa62f247846d25cf55e036625eb975a60b7b7fa7e31797b2e9db0b1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-S-102-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 102 (2013): Freedom of Choice in Health Care Act",
+      "subjects": [
+        "declare the Affordable Care Act void in South Carolina and have lawmakers prevent its enforcement there"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4eab9ddf829f7e8e70d6a9d984f421b934c00d32551a9428ea42dca8ff12efe3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1164&session=120&summary=B",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1164-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 1164 (2014): ACA Anti-Commandeering Act; Navigator Background Check Act; Transparency in ACA Grants and Program Acts",
+      "subjects": [
+        "bar public officials from helping run a health insurance marketplace, bar expansion of Medicaid under the Affordable Care Act, and make mark"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

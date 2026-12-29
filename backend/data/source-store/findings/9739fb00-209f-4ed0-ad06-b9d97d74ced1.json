@@ -305,6 +305,50 @@
         "fetched_at": "2026-12-27T10:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7a1484a51c906c9dfc29b5a3f1e4bca133db91c531bcf5c03615bc7c2d4e76ac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/senate-bill/2772",
+      "date": "2006-05-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-2772-2006",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2772 (2006): Health Partnership Act",
+      "subjects": [
+        "give grants to state programs that expand health coverage and, with some exceptions, do not exclude preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ac644e4ca6c172cdfc4e79de329626b87ab5b667e3de9e2f7644a21b1381f3de",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/senate-bill/288",
+      "date": "2005-02-03",
+      "date_precision": "day",
+      "instrument_id": "US-S-288-2005",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 288 (2005): State High Risk Pool Funding Extension Act of 2005",
+      "subjects": [
+        "renew federal grants to states for special insurance pools for people with costly health conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

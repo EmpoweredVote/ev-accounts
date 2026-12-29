@@ -38,7 +38,7 @@ import { isPubinfoDoc, readPubinfoDoc } from '../../../src/lib/adapters/caPubinf
 import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 import { maItemsBody, maItemsOf, ordinal as maOrdinal, parseMaVoteUrl, readMaRollCall, readMaSenateRollCall } from '../../../src/lib/maRollCallEvidence.js';
 import { extractPdfItems, extractPdfText, looksLikePdfBytes } from '../../../src/lib/pdfText.js';
-import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMoreDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
+import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meMajorityByHistory, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMoreDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
 
 /** One floor roll call as a bill's vote list gives it. */
 /** tally: null when the vote list prints none (Mississippi): the reader's own checks of the printed totals stand alone. */
@@ -175,7 +175,9 @@ export function meHousePdfs(html: string, session: string): Map<number, string |
   const name = session === '128' ? '()(\\d{5})' : session === '129' ? '(\\d{3})\\.(\\d{3,4})V?' : `(\\d{3})\\.(\\d{3,4})\\.${session}(?:R[12]|S[1-9])`;
   const files = [...html.matchAll(new RegExp(`href="(/house/Repository/Documents/${session}/RollCalls/${name}\\.pdf)"`, 'g'))].map((m) => [m[1], m[1], m[3]]);
   const any = (html.match(/href="\/house\/Repository\/Documents\/[^"]*\/RollCalls\//g) ?? []).length;
-  if (!printed || Number(printed[1]) !== files.length || any !== files.length) throw new Error(`Maine House: the PDF list prints ${printed ? printed[1] : 'no'} files, links ${any} and ${files.length} read`);
+  // a file whose name says another Legislature is not a vote of this one (2026-12-29: 001.001.133R1.pdf in the 132nd's folder)
+  const other = [...html.matchAll(new RegExp(`href="/house/Repository/Documents/${session}/RollCalls/\\d{3}\\.\\d{3,4}\\.(\\d{3})(?:R[12]|S[1-9])\\.pdf"`, 'g'))].filter((m) => Number(session) >= 130 && m[1] !== session).length;
+  if (!printed || Number(printed[1]) !== files.length + other || any !== files.length + other) throw new Error(`Maine House: the PDF list prints ${printed ? printed[1] : 'no'} files, links ${any} and ${files.length} read`);
   for (const m of files) {
     const rc = Number(m[2]);
     if (rc === 0) continue;
@@ -290,7 +292,7 @@ export function meReadVotes(houseList: string, session: string, bill: string, mo
   const unread: string[] = [];
   if (!withSenate) unread.push(`Senate: the ${meOrdinal(Number(session))} Senate's roll-call list is not read`);
   for (const row of meHouseRows(houseList, session).filter((x) => x.paper === `LD ${ld}`)) {
-    if (row.motion && !meListMotionIsOnTheBill(row.motion)) { motions.push(`House ${row.rc} ${row.motion}`); continue; }
+    if (row.motion && !meListMotionIsOnTheBill(row.motion) && !meMajorityByHistory(Number(session), row.rc, ld, row.motion)) { motions.push(`House ${row.rc} ${row.motion}`); continue; }
     const f = pdfs.get(row.rc);
     if (f) { floor.push({ url: `${f}#LD${ld}`, motion: row.motion, tally: null }); continue; }
     const why = f === undefined ? 'no PDF on the House\'s list' : 'the House\'s list holds two PDFs for it';

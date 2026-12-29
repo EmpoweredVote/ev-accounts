@@ -225,6 +225,28 @@
         "fetched_at": "2026-12-28T16:02:10.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f56d768f09f2834ff568a2fe0b7bd61a093ccc9686a498e5de1a8bf19dd4e74b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69379",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCM-1013-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SCM 1013 (2017): Urging Congress; affordable care act.",
+      "subjects": [
+        "urge Congress to repeal the Affordable Care Act only if a replacement keeps its help with premiums and its protections for people with preex"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

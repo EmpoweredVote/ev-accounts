@@ -1197,6 +1197,103 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "175ecf52294bc669c26af5fb54c38117fd85c0b3152245d1d67e684ef57b6acb",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0381&item=1&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-893-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of LD 893 (2025): An Act To Exempt Nonprofit Agricultural Membership Organizations From Insurance Requirements",
+      "subjects": [
+        "let a statewide nonprofit farm organization offer health coverage to its members without following the laws and rules for insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abc69fd001e4ac113e3e34b93fa5857808b6252cda11cf965ec040f1e4726608",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=893&snum=132",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-893-2025",
+      "act": "yea",
+      "motion": "ENACTMENT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ENACTMENT, 2025-06-25: yea (tally 16–16).",
+      "subjects": [
+        "let a statewide nonprofit farm organization offer health coverage to its members without following the laws and rules for insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f2fdebc6b08becc6ecd59e65b1364f4cce072da6210a452c5c7eefd9b08d78c",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2208&snum=132",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2208-2025",
+      "act": "nay",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2026-04-07: nay (tally 20–14).",
+      "subjects": [
+        "use state money to help people pay premiums after extra federal help ended, including people with higher incomes whose premiums are above 8."
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed03267a65fc7dbe123ee730a3101b51630aad4f748d84c1152a9641ab6bea56",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1045&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1045-2021",
+      "act": "nay",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2021-06-16: nay (tally 21–13).",
+      "subjects": [
+        "create a state health plan covering medically necessary care for every resident, once federal approval and money and a further state law are"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

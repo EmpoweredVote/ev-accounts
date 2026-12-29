@@ -837,6 +837,28 @@
           "sha256": "5272518b5977116d0b432150a5efb0726ecb9fed87e582955e7e24ccde2250ab"
         }
       }
+    },
+    {
+      "id": "e23696ede351ead344b3ab48fdf06bd04a5ee182e7a67d2c79c74dc23d9d05de",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0573.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-573-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 573 (2026): Health Care Reform Amendments",
+      "subjects": [
+        "create a task force on health care reform"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

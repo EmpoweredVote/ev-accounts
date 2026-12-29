@@ -189,7 +189,15 @@ a voter guide questionnaire asks about ten topics at once.
 - **`save` looks in the store before it opens a page.** `ON FILE` = we had it: nothing was opened, your people and topic were added to
   our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
   campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
+- **Members' own sites on one server are one site** (`*.house.gov`, `*.senate.gov`, California's caucus sites): one page at a time across
+  all of them, and after 5 refusals in a row the site is asked nothing more (`NOT OPENED ... not asked`). On healthcare (2026-12-29) six
+  commands side by side opened about 5,000 house.gov pages, the server shut us out, and 2,000 more requests followed. Give all pages of
+  such a server to ONE command. A page not asked is unread, never "nothing found".
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
+- **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
+  `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
+  older than 24 hours. Run both when a topic closes. A missing original is normal and never means that the page was not saved. To look at
+  the page itself (a circled answer, a highlight): `npm run page -- original --url "<address>" --out <file>`.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
   finding's `url` does not change. It also sets the method to `hand-saved` when a finding on a site that bars us stands on a page a person

@@ -208,6 +208,31 @@
           "sha256": "36e1e730be62bde85a56042af115e98d469dfd845bf3bdb60736398d18f1c19f"
         }
       }
+    },
+    {
+      "id": "179e099d0afdf1d61bde5f643e87bbd0470861dc44de63c70408dc384a7268da",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1045&snum=130",
+      "date": "2021-06-15",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1045-2021",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2021-06-15: nay (tally 81–58).",
+      "subjects": [
+        "create a state health plan covering medically necessary care for every resident, once federal approval and money and a further state law are"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

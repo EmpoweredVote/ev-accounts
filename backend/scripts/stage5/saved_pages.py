@@ -9,6 +9,8 @@
   check  --topic <key>         exit 1 while a saved page of this topic is not in the store (part of closing a topic)
   verify                       read every file back from the store that was not read back yet, and compare its sha256
   link   [--people <file of ids>] [--write] [--out <tsv>]     point findings at our copy of their page, where their words stand on it
+  tidy   [--go] [--hours 24]   delete the originals (.html .htm .raw .pdf) in saved-pages/ that the store gave back whole; every .txt stays
+  original --url <address> [--quote "<words>"] --out <file>   bring back the page as it came, to look at it
   copy-of --url <address> [--quote "<words>"]     the sha256 of our copy, for a finding's provenance.saved_copy
 
 `save` keeps the page on this computer first (.html as it came, .txt to read), then sends it to the private store. If the store
@@ -30,8 +32,12 @@ match them by the name in the address or on the page.
 A questionnaire may print YES / NO and mark the answer with a highlight, a circle or a cross. The text copy drops that mark.
 `save` says so, and `find --out` lists such pages in <out>.marks.tsv: render the original page (pdftoppm) and look.
 A citation always links the original address. Our copy is private: never cite it, never show it to voters.
+
+Originals fill the Mac (10 GB of 11 GB on 2026-12-29), and every search reads the .txt. `tidy` says what it would delete; with --go it
+deletes an original only when its text stands beside it, both are in the store byte for byte, `verify` read both back, nothing of it
+waits to be sent, and it is older than --hours. An original that is not on this Mac is not lost: `original` brings it back.
 """
-import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys
+import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 
@@ -83,7 +89,7 @@ def mixed_sites(want):
     """The same pages, one of each site in turn. A list sorted by address put all 8 workers on one site, where 7 of them only
     waited for its two-second pause (2026-12-28: 642 pages at one a second). The pause itself is the Fetcher's and stays."""
     by = {}
-    for x in want: by.setdefault(urlsplit(x[0]).netloc.lower(), []).append(x)
+    for x in want: by.setdefault(ps.Fetcher.site(x[0]), []).append(x)
     return [L[n] for n in range(max(map(len, by.values()), default=0)) for L in by.values() if n < len(L)]
 
 
@@ -347,6 +353,55 @@ def copy_of(a):
     print('no copy' if not hits else 'the words are on none of our copies', file=sys.stderr); return 1
 
 
+def tidy(root, research, a):
+    """Delete originals that the store holds and gave back whole. Anything else stays, and is counted by its reason."""
+    top = os.path.join(os.path.realpath(research), 'saved-pages'); store = ps.open_store(); todo, stay = [], {}
+    def stays(p, why): n = stay.setdefault(why, [0, 0, p]); n[0] += 1; n[1] += os.lstat(p).st_size
+    wait = {os.path.splitext(r['local_file'])[0] for r in waiting(root)}; young = time.time() - a.hours * 3600
+    for d, ds, fs in os.walk(top):
+        names = set(fs)
+        for f in fs:
+            p = os.path.join(d, f); s, e = os.path.splitext(p)
+            if e.lower() not in ORIGINAL: continue
+            if os.path.islink(p): stays(p, 'a link')
+            elif os.path.basename(s) + '.txt' not in names: stays(p, 'no text beside it')
+            elif os.path.relpath(s, os.path.realpath(research)) in wait: stays(p, 'waits for the store')
+            elif os.lstat(p).st_mtime > young: stays(p, f'saved in the last {a.hours:g} hours')
+            else: todo.append(p)
+    def shas(p):
+        out = []
+        for x in (p, os.path.splitext(p)[0] + '.txt'):
+            with open(x, 'rb') as f: out.append(hashlib.file_digest(f, 'sha256').hexdigest())
+        return out
+    unread = {s for s, _ in store.unverified()}; n = size = 0
+    with ThreadPoolExecutor(6) as ex:
+        for i in range(0, len(todo), 1000):
+            part = todo[i:i + 1000]; got = list(ex.map(shas, part)); known = store.known_files(sorted({s for g in got for s in g}))
+            for p, g in zip(part, got):
+                if not os.path.getsize(p) or not set(g) <= known: stays(p, 'not in the store')
+                elif set(g) & unread: stays(p, 'not read back yet: run `verify`')
+                else:
+                    n += 1; size += os.path.getsize(p)
+                    if a.go: os.remove(p)
+    print(f"{'deleted' if a.go else 'would delete'} {n} originals ({size / 1e9:.2f} GB); every .txt stays" + ('' if a.go else '; --go deletes them'))
+    for why, (k, b, p) in sorted(stay.items()): print(f'STAYS\t{k} ({b / 1e9:.2f} GB)\t{why}\t{os.path.relpath(p, top)}')
+    return 0
+
+
+def original(a):
+    """Bring back the page as it came: the newest copy that has an original, on whose text --quote stands."""
+    store = ps.open_store(); flat = lambda t: re.sub(r'\W+', ' ', t.lower()).strip()
+    for h in sorted((h for h in store.copies(ps.address_key(a.url[0])) if h[3]), key=lambda h: h[6], reverse=True):
+        if a.quote and flat(a.quote) not in flat(store.texts([h[2]])[h[2]] or ''): continue
+        for kind in ps.EXT:
+            try: b = store.read(h[3], kind)
+            except (ps.Refused, OSError): continue
+            if ps.sha(b) != h[3]: print(f'the store gave other bytes than were saved: {h[3]}', file=sys.stderr); return 1
+            with open(a.out, 'xb') as f: f.write(b)
+            print(f'{a.out}\t{kind}\tsaved {h[6]}\tsha256 {h[3]}'); return 0
+    print('the store has no original for this address' + (' with these words' if a.quote else ''), file=sys.stderr); return 1
+
+
 # ---------------------------------------------------------------- finding
 
 def scan(job):
@@ -455,7 +510,7 @@ def check(root, research, a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of', 'link'])
+    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of', 'link', 'tidy', 'original'])
     ap.add_argument('--research', default=os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
     ap.add_argument('--root', help='default: <research>/person-pages')
     for o in ('--manifest', '--words', '--people', '--person', '--out', '--urls', '--topic', '--dir', '--quote'):
@@ -466,6 +521,8 @@ def main():
     ap.add_argument('--again', action='store_true', help='save: open the page even when we have a copy (it may have changed)')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--findings', default=os.path.join(HERE, '..', '..', 'data', 'source-store', 'findings'))
+    ap.add_argument('--go', action='store_true', help='tidy: delete, not only say')
+    ap.add_argument('--hours', type=float, default=24, help='tidy: leave originals younger than this')
     ap.add_argument('--limit', type=int)
     ap.add_argument('--context', type=int, default=1)
     a = ap.parse_args()
@@ -481,6 +538,10 @@ def main():
             return save(root, a.research, a)
         if a.cmd == 'sync': return sync(root, a.research, a)
         if a.cmd == 'verify': return verify(a)
+        if a.cmd == 'tidy': return tidy(root, a.research, a)
+        if a.cmd == 'original':
+            if not a.url or not a.out: ap.error('original needs --url and --out')
+            return original(a)
         if a.cmd == 'check':
             if not a.topic: ap.error('check needs --topic')
             return check(root, a.research, a)

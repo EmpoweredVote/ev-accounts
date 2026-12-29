@@ -1,6 +1,29 @@
 {
   "politician_id": "bef00532-3286-456f-9668-ef5efe285270",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8db47a73dce124b63c63b5e21cded5ff7de08417c9789736c6618a5bc5bf3737",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H1035",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1035-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1035 (2013): To provide improved Medicare for all",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

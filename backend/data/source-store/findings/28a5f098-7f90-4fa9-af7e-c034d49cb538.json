@@ -2288,6 +2288,32 @@
       }
     },
     {
+      "id": "24ce299713fe8bc906bff70a10943b631a2e2364902aa9a16397b227d651910b",
+      "kind": "record",
+      "url": "https://randall.house.gov/sites/evo-subsites/randall.house.gov/files/evo-media-document/rep-randall-and-house-dems-letter-to-speaker-johnson-on-aca-credits-compressed.pdf",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "permanently extending the Affordable Care Act’s Enhanced Premium Tax Credits will stave off the looming health care affordability crisis that all of our constituents are facing.",
+      "act": "signed",
+      "motion": "Letter of members of the House to the Speaker on the shutdown and the enhanced premium tax credits",
+      "note": "Signed as a member of the House. The letter asks the Speaker to call the House back and extend the larger tax credits that help people pay for health insurance.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba",
+          "sha256": "e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba"
+        }
+      }
+    },
+    {
       "id": "ad13ee356c343a6f864c7b48b7907d0cf8bedb1a9d2ad58d53ced5a8b1dc622f",
       "kind": "record",
       "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=5400109&GUID=CCA9E713-A15D-46F2-8627-4C38355AE5C5&FullText=1",
@@ -2381,6 +2407,29 @@
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
     },
     {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Garcia\" Congress \"voter ID\" OR \"photo ID\"",
+        "search: \"Robert Garcia\" Congress \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Robert Garcia\" Congress voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.aol.com/articles/dem-rep-says-gop-push-230235574.html",
+        "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-on-president-trumps-unconstitutional-attack-on-voting-rights-and-mail-in-voting",
+        "https://robertgarcia.house.gov/issues/defending-democracy",
+        "https://redstate.com/wardclark/2026/06/27/robert-garcias-trump-election-fraud-claims-exposed-as-pure-baloney-n2203773",
+        "https://lcv.org/moc/robert-garcia-2",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
       "topic_key": "border-security",
       "season": 3,
       "subjects": [
@@ -2432,29 +2481,6 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.213Z",
       "by": "claude-sonnet-search"
-    },
-    {
-      "topic_key": "voting-rights",
-      "season": 3,
-      "subjects": [
-        "voter ID",
-        "proof of citizenship",
-        "search by person"
-      ],
-      "places": [
-        "search: \"Robert Garcia\" Congress \"voter ID\" OR \"photo ID\"",
-        "search: \"Robert Garcia\" Congress \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
-        "search: \"Robert Garcia\" Congress voter ID would support sworn statement utility bill interview questionnaire",
-        "https://www.aol.com/articles/dem-rep-says-gop-push-230235574.html",
-        "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-on-president-trumps-unconstitutional-attack-on-voting-rights-and-mail-in-voting",
-        "https://robertgarcia.house.gov/issues/defending-democracy",
-        "https://redstate.com/wardclark/2026/06/27/robert-garcias-trump-election-fraud-claims-exposed-as-pure-baloney-n2203773",
-        "https://lcv.org/moc/robert-garcia-2",
-        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
-      ],
-      "found": 0,
-      "at": "2026-12-22T23:00:00Z",
-      "by": "voting-rights Stage 5 web search of 2026-12-22"
     },
     {
       "topic_key": "fossil-fuels",
