@@ -267,28 +267,6 @@
       }
     },
     {
-      "id": "a5f8ea7578039edad884ea23178a10e5d8bd99e34de578ee30f7680fd4ecb137",
-      "kind": "record",
-      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1199&year=2018",
-      "date": "2018",
-      "date_precision": "year",
-      "instrument_id": "HI-SB-1199-2018",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of SB 1199 (2018): RELATING TO HEALTH CARE INSURANCE.",
-      "subjects": [
-        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
-      ],
-      "topic_keys": [
-        "healthcare"
-      ],
-      "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T20:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "e75fe60f0e14fd9106626dbae93478dd3c56f35dedde42f718e2516e88bb55dd",
       "kind": "record",
       "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2199&year=2018",
@@ -300,6 +278,28 @@
       "note": "Sponsor of SB 2199 (2018): RELATING TO INSURANCE.",
       "subjects": [
         "let the state seek and use federal approval to waive some Affordable Care Act rules, with the aim of a program that helps cover high-cost pa"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d99f91006932259c5118e3486192ece85c40de1e542435faf3daee6ef3bc5b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1199&year=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1199 (2017): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
       ],
       "topic_keys": [
         "healthcare"
