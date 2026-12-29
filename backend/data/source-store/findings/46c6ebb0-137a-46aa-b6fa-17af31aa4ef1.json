@@ -1144,6 +1144,50 @@
           "sha256": "d2a88557e07f08e0dd8293e98161b2fdf613b8599f5ad48ef02f69ad11643f26"
         }
       }
+    },
+    {
+      "id": "2a8997ff49e9282b603184c0fb596bcb32a5cc16807b0b1db41e2c23e40eb50c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bac09593328380adf23e3862973d4529e7dd166ba3b473ee640e60c957f7fda5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1227",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1227-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1227 (2021): Medicare-X Choice Act of 2021",
+      "subjects": [
+        "offer a public health plan, Medicare-X, on the insurance marketplaces"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -967,6 +967,56 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c96313abc5805955aa8a8c9c65b22c6b00bec0f4435cedca39caad3306de59c1",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB327",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-327-2026",
+      "act": "yea",
+      "motion": "Passed Senate (40-Y 0-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, Passed Senate (40-Y 0-N 0-A), 2026-02-26: yea (tally 40–0).",
+      "subjects": [
+        "extend a state program that lowers premiums by covering part of insurers' highest costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "445f51daa111b44f2b172b47e02c5ab273452e345ba2b1069e317e173566d4aa",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (24-Y 16-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute (24-Y 16-N 0-A), 2026-03-11: yea (tally 24–16).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

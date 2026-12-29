@@ -1141,6 +1141,8 @@ describe('state roll-call pages — Maryland, a member not yet seated on the day
     expect(edit('2025 Regular Session', '2026 Regular Session')).toBe('the member page jackson04 is not that member\'s page for this session');
     expect(edit('Member of the Maryland Senate since February 5, 2025.', 'Senator.'))
       .toBe('the member page jackson04 says nothing the reader knows of when the member was seated in the Senate');
+    // the site's own slips, 2019 session: a doubled comma ("January 9,, 2019") and "Memberof the House" read as the clean words do
+    for (const [a, b] of [['since February 5, 2025', 'since February 5,, 2025'], ['Member of the Maryland Senate', 'Memberof the Maryland Senate']]) expect(edit(a, b)).toEqual(edit(a, a + ' '));
     // a year alone, the vote's own year, cannot place a day in it
     expect(edit('since February 5, 2025', 'since 2025')).toBe('the member page jackson04 gives only a year, the vote\'s own, for when the member was in the Senate');
     // not seated, though the session's committee pages list him, and no date that year says why: a sentence not understood

@@ -302,6 +302,72 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9efa2c29be96eb277aea69718881bf4199349d0235c9b51e2c75c4194c8c9c6a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/S554.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-S-554-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 554 (2013): To protect health care reform funding",
+      "subjects": [
+        "put extra federal Medicaid money into a state trust fund for health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7974a7992ff7ceee7124c354a9e2ec826aeaa2123ce4e78f9f1cc5b805ac8364",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/H1023.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1023-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1023 (2013): To protect health care reform funding",
+      "subjects": [
+        "put extra federal Medicaid money into a state trust fund for health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8979f2f63a95d937ee7e0e8e92ad45c036000a7a052684c70784cc85a80d1ef",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H1405.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1405-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1405 (2025): An Act establishing Medicare for All in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

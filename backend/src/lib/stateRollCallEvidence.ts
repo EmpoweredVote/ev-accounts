@@ -1148,8 +1148,9 @@ function mdCompare(vote: string, day: MdDay): number | null {
   if (day.m === undefined) return null;
   return Math.sign((m - day.m!) * 40 + (d - day.d!));
 }
-/** Misspellings a member page prints, each read on a page (2026-12-07): "Januaey 11, 2023" (taveras01, 2026RS). */
-const MD_TENURE_TYPOS: [RegExp, string][] = [[/\bJanuaey\b/g, 'January']];
+/** Misspellings a member page prints, each read on a page: "Januaey 11, 2023" (taveras01, 2026RS, 2026-12-07);
+ *  "since January 9,, 2019" (feldmark01) and "Memberof the House" (johnson01), 2019RS, 2026-12-28. */
+const MD_TENURE_TYPOS: [RegExp, string][] = [[/\bJanuaey\b/g, 'January'], [/,{2,}/g, ','], [/\bMemberof\b/g, 'Member of']];
 
 /**
  * When a member was in a chamber, from the Tenure entry of their page as of the session. The pages say it in many

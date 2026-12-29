@@ -3130,6 +3130,153 @@
           "sha256": "00b5e331c8ad4881565b4af532943ca8f59b906c948b50ef8aa5cd44ce8e93fa"
         }
       }
+    },
+    {
+      "id": "38879229ddbd1b3c08659db0d133c7f0746e9baaf6313cbe6c136204bd18ddb3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0258?ys=2019RS",
+      "date": "2019-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-258-2019",
+      "act": "nay",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2019-03-16: nay (tally 97–37).",
+      "subjects": [
+        "charge insurers a state fee to help steady the market for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3bcf48a5a7ce1dedef631d628e304137a3c3b69071a6d3f3c0808ee71535ee8",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0806?ys=2019RS",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-806-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 806 (2019): Maryland Health Benefit Exchange - Individual Exchange - Copper Plans to Lower Rates",
+      "subjects": [
+        "let the state's insurance marketplace sell copper plans, which may leave out benefits that state law requires"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c82a3311a64d4c5c1a4ee2b4eaf916830e6f5310a17fe05e7cf04dd1f7a6828",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0780?ys=2021RS&search=True",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-780-2021",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2021-03-16: yea (tally 93–37).",
+      "subjects": [
+        "create a state program that helps young adults pay for insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "137d98d88e724b8710f4f0d7295f48ee8600c99a27725c6763dff95ef3e78649",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0023?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-23-2024",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2024-03-27: yea (tally 36–10).",
+      "subjects": [
+        "change how plans sold on the state's insurance marketplace cover dental care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc2998b77a3b0cd4d6f5ebc74451caa3d1c637612022d936aad881792e7e6130",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0953?ys=2024RS&search=True",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-953-2024",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MD Senate, Third Reading Passed, 2024-04-03: yea (tally 47–0).",
+      "subjects": [
+        "let a state program that helps young adults pay for insurance also spend money left over from earlier years"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79294f1270f827bf7cce5da898c67d98db1bf9cfa52c2859a673801975c2e640",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1082?ys=2025RS&search=True",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1082-2025",
+      "act": "nay",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2025-04-07: nay (tally 34–12).",
+      "subjects": [
+        "create a state program that helps people pay for insurance if federal help with premiums is cut"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
