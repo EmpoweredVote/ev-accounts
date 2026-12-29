@@ -1,0 +1,910 @@
+{
+  "politician_id": "b7f0a3d2-6c41-4e58-9a27-5d13c8e4f102",
+  "findings": [
+    {
+      "id": "8a23d3949da9f28d61c48388dd1c904ae90be6e50fef0768f917204e8e2366b0",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/ppd-cree-que-nuevo-codigo-civil-no-atiende-adecuadamente-algunos-derechos/",
+      "date": "2020-05-12",
+      "date_precision": "day",
+      "passage": "“el derecho de la mujer a decidir sobre el aborto es un derecho que se ha atendido en el tribunal. Y el Código no va a tono con el estado de derecho”",
+      "note": "Own quoted words in Primera Hora, as a member of the Puerto Rico Senate, on why the new Civil Code got a no vote. In English: a woman's right to decide on abortion is a right the court has dealt with, and the Code is not in line with the law as it stands. No week of pregnancy is named.",
+      "subjects": [
+        "abortion",
+        "Civil Code"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4ac12eb897a2e1806536d8deb4e5208749f6bec8a4d38076c82a4648ba2da678",
+          "sha256": "4ac12eb897a2e1806536d8deb4e5208749f6bec8a4d38076c82a4648ba2da678"
+        }
+      }
+    },
+    {
+      "id": "0ffa040bfbcc942f8f28b3813462a59766de5d346a27508e7a5b694cd20b74d8",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/030719.pdf",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "passage": "ningún médico autorizado a ejercer la práctica de la medicina en Puerto Rico podrá realizar un aborto a menos que certifique por escrito que la mujer le dio su consentimiento informado [...] Ninguna persona natural o jurídica podrá operar un centro de terminación de embarazos, sin contar con la licencia expedida por el Departamento de Salud [...] Ningún médico con licencia para practicar medicina en Puerto Rico, podrá realizar un aborto de una menor no emancipada, a menos que el médico o agente del mismo, obtenga el consentimiento por escrito de la menor y de: (1) Padre o madre que ostente la patria potestad; o (2) El tutor o custodio legal de la menor [...] La menor embarazada puede solicitar, ante un tribunal de justicia, que un Juez emita una Resolución permitiéndole abortar",
+      "instrument_id": "PR-PS-950-2018",
+      "act": "nay",
+      "motion": "Votación Final, PS 950",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 950, 2019-03-07: nay (tally 20–9; names printed in the Senate journal of that day). What it does: As passed on 2019-03-07 it requires written, informed consent for an abortion and a license for abortion clinics, and it requires the consent of a parent or guardian, or a judge, for some minors. It sets no point in pregnancy when abortion becomes illegal.",
+      "subjects": [
+        "rules for abortion clinics and consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/9e9b3a709616b1715ec220f05bb2ca79650e6bb9adacf7f958b0479c6075600c",
+          "sha256": "9e9b3a709616b1715ec220f05bb2ca79650e6bb9adacf7f958b0479c6075600c"
+        }
+      },
+      "gate_by_topic": {
+        "abortion": "none"
+      }
+    },
+    {
+      "id": "affa73e97fdad25c9da7f34ad37cd29cff37aa2dbeb8ba2edb59520d07f7ed76",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/127929",
+      "date": "2018-11-08",
+      "date_precision": "day",
+      "passage": "La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario que cumpla con los siguientes requisitos [...] reducir los costos asociados a poseer y portar un arma",
+      "instrument_id": "PR-PS-1050-2018",
+      "act": "nay",
+      "motion": "Votación Final, PS 1050",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1050, 2018-11-08: nay (tally 21–5; Senate roll call at votaciones.senado.evotepr.com). What it does: A new gun law in place of Law 404-2000. Its title says it lowers the costs of having and carrying a gun. It says that the police office will issue a license to everyone who meets the listed conditions, and one license covers having and carrying. A license is still required.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "0e31adad436ceefb37ea4663dee09a1a248c286a30e03356603735cd27d24355",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/127929",
+      "date": "2019-06-30",
+      "date_precision": "day",
+      "passage": "La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario que cumpla con los siguientes requisitos [...] reducir los costos asociados a poseer y portar un arma",
+      "instrument_id": "PR-PS-1050-2018",
+      "act": "yea",
+      "motion": "Votación Final, PS 1050",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1050, 2019-06-30: yea (tally 22–4; Senate roll call at votaciones.senado.evotepr.com). What it does: A new gun law in place of Law 404-2000. Its title says it lowers the costs of having and carrying a gun. It says that the police office will issue a license to everyone who meets the listed conditions, and one license covers having and carrying. A license is still required. This was the first vote on the conference text; on 2019-09-30, when the Senate voted on it again, this senator voted no.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "300343c34c221116c97dcf14dc9103574533db9642a47a3a229f6a380c572c40",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/093019.pdf",
+      "date": "2019-09-30",
+      "date_precision": "day",
+      "passage": "La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario que cumpla con los siguientes requisitos [...] reducir los costos asociados a poseer y portar un arma",
+      "instrument_id": "PR-PS-1050-2018",
+      "act": "nay",
+      "motion": "Votación Final, PS 1050",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1050, 2019-09-30: nay (tally 15–6; Senate roll call at votaciones.senado.evotepr.com). What it does: A new gun law in place of Law 404-2000. Its title says it lowers the costs of having and carrying a gun. It says that the police office will issue a license to everyone who meets the listed conditions, and one license covers having and carrying. A license is still required. The last of three Senate votes on this bill: no on 2018-11-08, yes on 2019-06-30, no on 2019-09-30. The page cited is the Senate journal that prints this vote; the quoted text is from the bill.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "e43277163dcd630fa27e075306ff121649f284541f51ccc7230f61e2e2383a10",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/135655",
+      "date": "2020-06-24",
+      "date_precision": "day",
+      "passage": "incurrirá en delito grave y convicta que fuere, será sancionada con pena de reclusión por un término fijo de diez (10) años",
+      "instrument_id": "PR-PS-1556-2020",
+      "act": "nay",
+      "motion": "Votación Final, PS 1556",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1556, 2020-06-24: nay (tally 21–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It rewrites the sentences for several weapons crimes.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "13962c0e24071c09d63d27404339d6aea3c2da477a4f2e35b01a7205fe3daab0",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/135283",
+      "date": "2020-10-05",
+      "date_precision": "day",
+      "passage": "Para enmendar los Artículos 1.02, 2.02, 3.02, 3.03, 4.01, 4.02, 5.02, 5.04, 6.05 y 6.08 de la Ley 168-2019, conocida como “Ley de Armas de Puerto Rico de 2020”; a los fines de realizar enmiendas técnicas a la Ley; y para otros fines relacionados.",
+      "act": "nay",
+      "motion": "Votación Final, PC 2392",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PC 2392, 2020-10-05: nay (tally 17–5; Senate roll call at votaciones.senado.evotepr.com). What it does: Changes, called technical in the title, to ten parts of the 2020 gun law, among them definitions and license rules.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "7699d2fedddecddfbbc07fd077a4a513a9488871ae67f25a85f4375b7ef26325",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/134278",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "passage": "Para extender hasta el 15 de abril de 2020 el término de vigencia de las licencias otorgadas bajo la Ley 404-2000, según enmendada, conocida como “Ley de Armas de Puerto Rico”, que se hayan vencido desde la fecha en que entró en vigor la Ley 168-2019, conocida como “Ley de Armas de Puerto Rico 2020”, hasta el 31 de marzo de 2020.",
+      "act": "yea",
+      "motion": "Votación Final, RCS 470",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, RCS 470, 2020-02-04: yea (tally 20–4; Senate roll call at votaciones.senado.evotepr.com). What it does: It keeps gun licenses that had run out under the old law valid until April 15, 2020, while the new law starts.",
+      "subjects": [
+        "gun licenses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "gun-policy": "none"
+      }
+    },
+    {
+      "id": "8b6535d83b45ecfa08c6d319d687e51117ca2c78a568620f218dfc77dab1d1aa",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/127044",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "El Senado de Puerto Rico expresa su más enérgico repudio a la política de separación de familias inmigrantes ejecutada en la frontera entre los Estados Unidos y México bajo la denominada política migratoria de ‘cero tolerancia’; como también la denegación de asilo a víctimas de violencia doméstica",
+      "instrument_id": "PR-RS-800-2018",
+      "act": "yea",
+      "motion": "Votación Final, RS 800",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, RS 800, 2018-06-19: yea (tally 30–0; Senate roll call at votaciones.senado.evotepr.com). What it does: It rejects separating immigrant families at the border with Mexico and denying asylum to victims of domestic violence.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "border-security": "near-unanimous"
+      }
+    },
+    {
+      "id": "eccd28e2e353a91be19b5d033c6f95c7119bd205f62b2ba69f149c828bd29b9e",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/126316",
+      "date": "2017-01-30",
+      "date_precision": "day",
+      "passage": "Para expresar el rechazo del Senado de Puerto Rico a la Orden Ejecutiva del Presidente de los Estados Unidos, Donald J. Trump titulada Protecting the Nation from Foreign Terrorist Entry Into the United States firmada el pasado viernes 27 de enero, por ser un acto abierto de discrimen contra los musulmanes, refugiados y nacionales de los países sujetos a la Orden Ejecutiva, y una violación a los derechos que tienen los residentes legales de los Estados Unidos y de Puerto Rico al debido proceso de ley y la igual protección de las leyes garantizados por la Constitución de los Estados Unidos.",
+      "act": "sponsor",
+      "motion": "R. del S. 72, author list",
+      "note": "As a member of the Puerto Rico Senate. One of five authors of Senate Resolution 72 (RS 72), in the author list of the Legislature's bill site. What it does: It rejects the president's order of January 27, 2017 on entry into the United States and calls it open discrimination against Muslims, refugees and people of the countries it names. Only the title was read; it did not come to a vote.",
+      "subjects": [
+        "asylum at the border",
+        "refugees"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11420f86c359b18e5a3121d1a615b05a585320df8fa4074608d6e163afd68c70",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/052620.pdf",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "Al momento de presentar su solicitud de voto ausente vendrá acompañada de una copia de la tarjeta electoral del elector y de evidencia documental que confirme que estará físicamente fuera de Puerto Rico para la fecha en la cual se efectuará la votación para la cual presenta su solicitud",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. Text of an amendment this senator read out for the new election code (PS 1314): a request for an absentee ballot must come with a copy of the voter card and documents that prove the voter will be away. The majority voted the amendments down.",
+      "subjects": [
+        "absentee ballots",
+        "documents for voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522",
+          "sha256": "8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522"
+        }
+      }
+    },
+    {
+      "id": "32fca2bcddf352ae8e8579774e212572a96fc2db168308117dc66b88327df9c7",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/052620.pdf",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "Al momento de presentar su solicitud de voto adelantado vendrá acompañada de una copia de la tarjeta electoral del elector y evidencia documental que confirme que no estará físicamente para ejercer su derecho al voto en la fecha en la cual se efectuará la votación para la cual presenta solicitud",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. Text of a second amendment for the new election code (PS 1314): the same proof for a request to vote early. The majority voted the amendments down.",
+      "subjects": [
+        "early voting",
+        "documents for voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522",
+          "sha256": "8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522"
+        }
+      }
+    },
+    {
+      "id": "48d8b7a71aeb2784cce3879694b20044154f4e708e4dd7716d4a4219c7652e15",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/052620.pdf",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "el voto adelantado, al igual que el voto ausente, son excepciones que se crean bajo la Ley Electoral de Puerto Rico para permitir que algunas personas puedan tener acceso por algunas razones. Es la excepción, no es la regla.",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. From the speech against the new election code (PS 1314). In English: early and absentee voting are exceptions for some people and some reasons, not the rule. This says why the no vote on that code, which also has a photo ID rule, was cast; the speech does not object to showing ID at the polls.",
+      "subjects": [
+        "absentee ballots",
+        "early voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522",
+          "sha256": "8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522"
+        }
+      }
+    },
+    {
+      "id": "988adb4e3c542105358229c6ebe5975d123ff85e04120cf277090d2be5342bc5",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/052620.pdf",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "¿por qué no le exigen a ese elector viajero que si es verdad que va a estar de viaje presente una copia de su pasaje, le dé la información que pueda validar?",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. From the same speech. In English: why is a voter who says they will be travelling not asked for a copy of the ticket?",
+      "subjects": [
+        "early voting",
+        "documents for voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522",
+          "sha256": "8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522"
+        }
+      }
+    },
+    {
+      "id": "23348fcdbadf60b4c7dd1f53d9c9c26155101de9bc60a29c9557774513eb6455",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/052620.pdf",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "no existe seguridad alguna en procesos eleccionarios utilizando el voto electrónico, voto por Internet",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. From the same speech, against voting over the internet.",
+      "subjects": [
+        "internet voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522",
+          "sha256": "8d5963e82b11308b58a5c62b8467ba5bca67a88e50b4d8567f2cb125b0f7c522"
+        }
+      }
+    },
+    {
+      "id": "e91903eab65c9ede15a20ce669fb3d82f71989aaba42611880e0eff98cffcd60",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/111319.pdf",
+      "date": "2019-11-13",
+      "date_precision": "day",
+      "passage": "Hacen ilimitadas las categorías de voto ausente. ¿Por qué? Se hace a manera de excepción y aquí ahora cualquier persona puede pedir voto ausente",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. From the first speech against the new election code (PS 1314). In English: they put no limit on who may vote absentee; it is meant as an exception.",
+      "subjects": [
+        "absentee ballots"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c9925f3ef3d4abce47bf5f1afc729f408d3648cbff4cc9d6ecde755c7d44f868",
+          "sha256": "c9925f3ef3d4abce47bf5f1afc729f408d3648cbff4cc9d6ecde755c7d44f868"
+        }
+      }
+    },
+    {
+      "id": "f62604be4f59ab41f4c201fabd962fa124b1fd78977e401d2f598bb0aad8e82e",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/111319.pdf",
+      "date": "2019-11-13",
+      "date_precision": "day",
+      "passage": "nadie, nadie, nadie puede decir que en Puerto Rico hay un sistema electoral corrupto",
+      "note": "Own spoken words on the Senate floor, printed in the Senate journal, as a member of the Puerto Rico Senate. End of the same speech: no one can say that Puerto Rico has a corrupt election system.",
+      "subjects": [
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c9925f3ef3d4abce47bf5f1afc729f408d3648cbff4cc9d6ecde755c7d44f868",
+          "sha256": "c9925f3ef3d4abce47bf5f1afc729f408d3648cbff4cc9d6ecde755c7d44f868"
+        }
+      }
+    },
+    {
+      "id": "8ee413981917a6c61116f7bc7fa6dc2b1b27e500eadbdfbc99b77bec2ffad330",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/129908",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley votará en el colegio de “Añadidos a Mano”",
+      "instrument_id": "PR-PS-1314-2019",
+      "act": "nay",
+      "motion": "Votación Final, PS 1314",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1314, 2020-05-26: nay (tally 18–8; Senate roll call at votaciones.senado.evotepr.com). What it does: A whole new election code. Voters show a current photo ID at the polls; a voter without one votes at a separate station for people added by hand. This senator voted no in every Senate vote on this bill on file: 2019-11-13, 2019-11-19, 2020-03-09 and 2020-05-26.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "voting-rights": "none"
+      }
+    },
+    {
+      "id": "4e533210141c2f1821d883b2f3f74455f667acbb899e53c6db59e634720503e4",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/osl/SUTRA/anejos/130462/ps1342.doc",
+      "date": "2019-08-26",
+      "date_precision": "day",
+      "passage": "El derecho a recibir albergue adecuado y apto para la habitación humana, con las facilidades higiénicas y sanitarias apropiadas, dentro de un ambiente de seguridad, dignidad y respeto.",
+      "act": "yea",
+      "motion": "Votación Final, PS 1342",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, PS 1342, 2019-08-26: yea (tally 28–0; Senate roll call at votaciones.senado.evotepr.com). What it does: A plan on homelessness: a government office for homeless people, a contact person in each town, and a list of rights that starts with adequate shelter and three meals a day. This senator is also printed as a co-author, with nearly the whole Senate. The vote was unanimous.",
+      "subjects": [
+        "homelessness services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "homelessness-response": "near-unanimous"
+      }
+    },
+    {
+      "id": "bb78be02a3c02389bed4ba2d9e61a83e7d64b4450f0d8412e6de552619bedaab",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/051120.pdf",
+      "date": "2020-05-11",
+      "date_precision": "day",
+      "passage": "realizar una investigación detallada sobre la viabilidad de utilizar la infraestructura de las escuelas públicas en desuso, con el propósito de crear programas de servicios y alojamiento temporero para personas sin hogar, administrados por los municipios",
+      "act": "yea",
+      "motion": "Votación Final, RS 1354",
+      "note": "As a member of the Puerto Rico Senate. Votación Final, RS 1354, 2020-05-11: yea (tally 25–0; Senate roll call at votaciones.senado.evotepr.com). What it does: It orders a study on using closed public schools for services and temporary shelter for homeless people, run by the towns. The vote was unanimous.",
+      "subjects": [
+        "homelessness services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 9",
+        "fetched_at": "2026-12-29T13:42:25.981Z",
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/0dc09082262400b4923e6742b67da641257e5d566c912c04ca3ba9a48dc49197",
+          "sha256": "0dc09082262400b4923e6742b67da641257e5d566c912c04ca3ba9a48dc49197"
+        }
+      },
+      "gate_by_topic": {
+        "homelessness-response": "near-unanimous"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator abortion pro-life pro-choice; Aníbal José Torres alcalde Dorado senador aborto",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 2,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator gun control Second Amendment; Aníbal José Torres alcalde Dorado senador armas de fuego ley de armas",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 6,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator immigration border asylum; Aníbal José Torres alcalde Dorado senador inmigración frontera asilo inmigrantes",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 2,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator voter ID election integrity; Aníbal José Torres alcalde Dorado senador código electoral identificación votar voto por correo",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "votes on RCS 466 and RCS 556 (election deadlines), not about ID or proof of citizenship",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 8,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator 2020 presidential election Trump Biden stolen; Aníbal José Torres alcalde Dorado senador elecciones 2020 Trump Biden fraude",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator ranked choice voting; Aníbal José Torres alcalde Dorado senador voto preferencial segunda vuelta",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator oil gas drilling fossil fuels; Aníbal José Torres alcalde Dorado senador gas natural petróleo carbón energía renovable",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator homelessness shelter housing; Aníbal José Torres alcalde Dorado senador personas sin hogar albergue vivienda",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "other unanimous or near-unanimous Senate votes on homelessness, not filed: PS 1549, RS 153, RS 710, RS 814, RS 77 (co-author), RS 1153, PS 1429, PS 1219",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 2,
+      "at": "2026-12-29T13:42:25.981Z",
+      "by": "late additions step 9"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Aníbal José Torres mayor Dorado Puerto Rico senator school library book bans; Aníbal José Torres alcalde Dorado senador libros bibliotecas escolares prohibir",
+        "searches for a campaign site and questionnaires, answered: Aníbal José Torres Dorado mayor interview priorities; Aníbal José Torres alcalde de Dorado entrevista propuestas prioridades",
+        "1 more follow-up searches, answered",
+        "saved pages of all topics searched by id and by name before the web",
+        "local-record documents: this place is not covered",
+        "earlier office: Puerto Rico Senate; every roll call of 2017 to 2020 that the Puerto Rico check of 2026-12-28 collected was read by name",
+        "every turn this senator took in twelve Senate journals of 2018 to 2020 on the days of the votes below was read for the words of the topic",
+        "gap: votes and bills of 2013 to 2016 are in no file we hold",
+        "news in Spanish and English (Primera Hora, El Nuevo Día, The San Juan Daily Star, Teleonce) read for the words of the topic",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/013017.pdf (page is gone)",
+        "blocked: https://senado.pr.gov/document_vault/diario_sesiones/050720.pdf (page is gone)",
+        "blocked: https://www.metro.pr/noticias/2025/10/30/anibal-jose-torres-no-descarta-aspirar-a-mantenerse-al-frente-de-dorado-mas-alla-del-cuatrienio/ (bars or refuses our tools)",
+        "blocked: https://wikiwand.com/en/Aníbal_José_Torres (bars or refuses our tools)",
+        "blocked: https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/An%C3%ADbal_Jos%C3%A9_Torres.html (page is gone)",
+        "blocked: https://ballotpedia.org/Mayoral_election_in_Dorado,_Puerto_Rico_(2024) (bars or refuses our tools)",
+        "blocked: https://senado.pr.gov/document_vault/legislative_measures/3433/document/rs0739-23.pdf (page is gone)",
+        "blocked: https://noticel.com/en/ultima-hora/20260420/alcalde-de-dorado-contesta-requerimiento-de-la-junta-de-supervision-fiscal/ (bars or refuses our tools)",
+        "blocked: https://www.elvocero.com/noticia_rotary/article_fde3184e-dd08-4a4c-a9e8-6251dd9ae063.html (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://ballotpedia.org/An%C3%ADbal_Torres_Torres (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/27/anibal-jose-torres-radica-candidatura-para-la-alcadia-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/10/21/carlos-lopez-rivera-instruyo-a-anibal-jose-torres-a-terminar-su-mandato-como-alcalde-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2019/12/29/anibal-jose-torres-denuncia-intento-del-pnp-violar-la-ley-electoral (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2020/12/31/finalmente-entra-anibal-jose-torres-senador (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2018/02/09/anibal-jose-torres-citado-justicia (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/01/detienen-conteo-de-voto-adelantado-en-primaria-de-dorado/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2024/06/02/votos-adelantados-de-dorado-se-contaran-y-seran-divulgados-hoy/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2025/12/22/nuevo-alcalde-de-dorado-se-integra-a-la-asociacion-de-alcaldes-de-puerto-rico/ (bars or refuses our tools)",
+        "blocked: https://www.metro.pr/noticias/2026/01/26/de-luto-el-alcalde-de-dorado/ (bars or refuses our tools)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T13:42:25.982Z",
+      "by": "late additions step 9"
+    }
+  ]
+}
