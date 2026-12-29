@@ -153,3 +153,10 @@ Still open:
   council at-large (Uebelhor), Gibson auditor (Watkins), Clark council at-large (Snelling), Madison commissioner D2
   (Gardner), Miami council at-large (Sailors), Tipton council at-large (Retherford). CC_0550 deliberately did not use
   `vacate_office`, which would flag them vacant today.
+  ▶ **2026-12-29, CC_0631 + CC_0632 settle this list (check the data for whether they are applied).** Seven were real:
+  Klem, Hargrove and McGee are the caucus picks for Dubois, Posey and Ripley; Gibson, Madison, Miami and Tipton have no
+  published successor and are flagged vacant on 2027-01-01 by the pg_cron job `dated-act-cc-0632`. Check those four
+  county pages in January. 🔴 **Clark and Crawford were never vacancies: the matcher had put two people on one row.**
+  The auditor-elect is R. Monty Snelling, not council member Richard Snelling Jr.; the sheriff-elect is Will Breeding,
+  not his father, council president Bill Breeding. `sameName` in `gen-migration.mjs` accepts a first name that is a
+  PREFIX of the other, so "R." matches "Richard" and "Will" matches "William". Not fixed; all counties are generated.
