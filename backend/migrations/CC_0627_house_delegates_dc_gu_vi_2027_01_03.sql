@@ -70,6 +70,8 @@ BEGIN
   END IF;
 
   -- P2 — each seat is the named delegate district, unflagged, with one open term held today by the pinned person.
+  -- Earlier, closed terms are allowed (CA_0828 added one each for Moylan and Plaskett). A second running or scheduled term
+  -- cannot exist beside the open one: the exclusion constraint office_terms_no_overlap refuses it.
   SELECT string_agg(s.geo_id || ' / ' || s.holder, '; ') INTO bad
     FROM cc0627_seat s
    WHERE NOT EXISTS (
@@ -78,8 +80,7 @@ BEGIN
        JOIN essentials.office_terms t ON t.id = s.holder_term_id AND t.office_id = o.id AND t.politician_id = s.holder_id AND t.term_end IS NULL
        JOIN essentials.politicians p ON p.id = t.politician_id AND p.full_name = s.holder
        JOIN essentials.office_current_holder h ON h.office_id = o.id AND h.politician_id = s.holder_id
-      WHERE o.id = s.office_id AND NOT o.is_vacant
-        AND (SELECT count(*) FROM essentials.office_terms t2 WHERE t2.office_id = o.id) = 1);
+      WHERE o.id = s.office_id AND NOT o.is_vacant);
   IF bad IS NOT NULL THEN RAISE EXCEPTION 'CC_0627 P2: not in the state the header records: %', bad; END IF;
 
   -- P3 — the two new people are new: no id, external_id or same name, active or archived.
