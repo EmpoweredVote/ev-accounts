@@ -2195,6 +2195,75 @@
           "sha256": "5f5b57829bb35ce0f0faf71a39bbf2b8a8ae570c4db88be8f85680b5a3717faa"
         }
       }
+    },
+    {
+      "id": "a3bc958ec3e2ed98c4cf6888b529903703126947a00e50e50b66db39557eadf7",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1163 (2023): Health Care - As enacted, enacts the \"Healthcare Sharing Ministries Freedom to Share Act.\" - Amends TCA Title 48 and Title 56.",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "97ccc6fe18f3f839a64fd3b5262ed0856949b59c26ac6beb25146b6547a67254",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2503 (2026): Insurance, Health, Accident - As enacted, authorizes a health insurance entity to offer a short-term limited-duration plan and hospital indemnity coverage on th",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "9daa6054abd3c42cf7f41af20208f856af5897eccba663c32c84caf138cc12c4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#house-2026-04-15",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed, 2026-04-15: yea (tally 74–20).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

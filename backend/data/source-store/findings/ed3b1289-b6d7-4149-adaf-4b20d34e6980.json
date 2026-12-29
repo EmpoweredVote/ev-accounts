@@ -294,7 +294,11 @@
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
         "fetched_at": "2026-12-27T10:14:17.722Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a569adbf31074e9180635ece4d05fba52c62bc0d0d7c85899e5e9540cd1b3fe6",
+          "sha256": "a569adbf31074e9180635ece4d05fba52c62bc0d0d7c85899e5e9540cd1b3fe6"
+        }
       }
     },
     {
@@ -393,6 +397,31 @@
           "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27b/ak22-ruffridge.txt",
           "sha256": "2c3d628c05409323ebcb5bba6772195957d8279dd1437666a611f4ab7bec412e"
         }
+      }
+    },
+    {
+      "id": "e318ecb1294528d285d45acca1cb6792daf402cd0f3112612ac18aa31d963f6b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HJR9&Page=00927#0927",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED ON RECONSIDERATION Y26 N14 #927",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED ON RECONSIDERATION Y26 N14 #927, 2025-04-28: yea (tally 26–14).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],

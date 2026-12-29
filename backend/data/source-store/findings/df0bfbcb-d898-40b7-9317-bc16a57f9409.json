@@ -416,7 +416,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 10)",
         "fetched_at": "2026-12-24T10:35:28Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f8c8db1b7395bac69283074df27e990b019e71bfbe062ff7c642609153a53871",
+          "sha256": "f8c8db1b7395bac69283074df27e990b019e71bfbe062ff7c642609153a53871"
+        }
       }
     },
     {
@@ -561,6 +565,31 @@
           "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27b/ak22-bjorkman.txt",
           "sha256": "225808feac29c9e7409922c5673b494f7f2b539106f0aa8ecce27df1f551128b"
         }
+      }
+    },
+    {
+      "id": "1aa09ccd6f304f1b455b11c7d76b25773992ab5bf702fad1cfd8246de6c440a3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HJR9&Page=01258#1258",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y15 N5 #1258",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y15 N5 #1258, 2025-05-13: yea (tally 15–5).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],

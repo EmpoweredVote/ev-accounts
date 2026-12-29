@@ -2740,6 +2740,56 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "39df7e2921c56996a952c2647a46e6b60d0dc015d113f31e56b7034122840368",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#senate-2024-02-15",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1), 2024-02-15: yea (tally 27–6).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "6ebd7a5fba5a471eb2fc22fe7e10afe28ef53306e9d00fca689b2b2aec5b05ef",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#senate-2026-04-21",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed, 2026-04-21: yea (tally 24–9).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

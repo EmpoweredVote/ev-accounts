@@ -2549,6 +2549,78 @@
           "sha256": "63be6962e74a620d9370e4df00340ec804090a1ba37365d8da140d2803acc613"
         }
       }
+    },
+    {
+      "id": "39df7e2921c56996a952c2647a46e6b60d0dc015d113f31e56b7034122840368",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#senate-2024-02-15",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1), 2024-02-15: yea (tally 27–6).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "6ebd7a5fba5a471eb2fc22fe7e10afe28ef53306e9d00fca689b2b2aec5b05ef",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#senate-2026-04-21",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed, 2026-04-21: yea (tally 24–9).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "dd9500f75a08e3495051080fc90d5e20b8fa7ec0c9538e044679472403614fbd",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2709&GA=111",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-2435-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2435 (2020): Insurance, Health, Accident - As introduced, removes the preexisting condition exclusion from the mandated insurance coverage requirement for pregnancy. - Amend",
+      "subjects": [
+        "remove the preexisting condition exclusion from the pregnancy coverage that health plans must offer"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

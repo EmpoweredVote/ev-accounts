@@ -467,7 +467,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:17:42.947Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f",
+          "sha256": "b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f"
+        }
       }
     },
     {
@@ -489,7 +493,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:17:42.947Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f",
+          "sha256": "b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f"
+        }
       }
     },
     {
@@ -510,7 +518,36 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:17:42.947Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f",
+          "sha256": "b6a0ab3e4d4a87410230e95ec91803f97eeb3a9e90de88450c1c17e155eef59f"
+        }
+      }
+    },
+    {
+      "id": "1aa09ccd6f304f1b455b11c7d76b25773992ab5bf702fad1cfd8246de6c440a3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HJR9&Page=01258#1258",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y15 N5 #1258",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y15 N5 #1258, 2025-05-13: yea (tally 15–5).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
