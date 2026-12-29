@@ -1,6 +1,32 @@
 {
   "politician_id": "24866433-c285-4f4b-8cce-60bf4cce13d3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "44f74885d773ed25122d2450eedb0e1cdc351c2ce097bda6978c570324523104",
+      "kind": "own-words",
+      "url": "https://www.cityofvernonca.gov/home/showpublisheddocument/4635",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "The California Values Act is directly aligned with City Council sentiment and Police Department policy and reflects Vernon’s core values.",
+      "note": "Open letter to Vernon residents, signed \"Your City Council\" with the names of all five members, this person as a council member. The letter prints no date; the file was made on 2025-06-10. It says that this law restricts how far state and local agencies take part in federal immigration enforcement, and that the city does not take part in it. It is about enforcement inside the country; asylum is not mentioned.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions-step22",
+        "fetched_at": "2026-12-29T19:12:55.574Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/b5bd6fb16086251b7c48e2ef0872ce3a4f7559604dbbe77891e8d064d913465f",
+          "sha256": "b5bd6fb16086251b7c48e2ef0872ce3a4f7559604dbbe77891e8d064d913465f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -103,6 +129,21 @@
       "found": 0,
       "at": "2026-12-28T13:08:40.851Z",
       "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "opened by a person on 2026-12-29 because the site refuses our tools, and read whole: the council's open letter on the California Values Act"
+      ],
+      "found": 1,
+      "at": "2026-12-29T19:12:55.574Z",
+      "by": "late-additions-step22"
     }
   ]
 }
