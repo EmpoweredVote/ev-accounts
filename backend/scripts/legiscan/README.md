@@ -55,6 +55,9 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   `mac-copies/openstates/`: `cache_copies.py save | check | get`, list in `cache-copies.tsv`. Run `save` again after either file changes.
   So is each converted Open States session (`session-<ST>-<id>`), as it was on the Mac: a rebuild may differ. After a new conversion:
   `cache_copies.py save --only session-<ST>`; `restore session-<ST>-<id>` puts one back where the tools read it.
+- 🟢 **Python reads sessions packed, in memory** (2026-12-29, `packed.py`): the paths are the same, no folder is put on the disk, and each pack is compared with the
+  list when it is opened. `BILL_SESSIONS_PACKED=0` turns it off; `BILL_SESSIONS_MEMORY_MB` (300) is the room for unpacked sessions. Another program (`grep`, `ls`) cannot
+  see them; Python stops if it hands one over. The command line below and TypeScript still get a real folder; `tidy --go` takes unused ones away again. Tests: `test_packed.py`.
 - 🟢 **To open a session, ask the door, never the folder** (2026-12-27): `npm run session --silent --prefix backend -- session <ST>-<id>`
   prints its path and brings our stored copy back if it is gone; `sessions <ST>` lists all we hold; `all <ST> --in <topic ds folder>` brings
   back what that folder names. Exit 3 = STOP: never read it as "no votes", never download instead. Code: `sessions.py`, TypeScript
@@ -102,6 +105,6 @@ dataset over 45 MiB), and it refuses repeat downloads. Every API call is counted
 ## Where the copies are since 2026-12-28
 
 The session folders in `sessions.tsv` left the Mac (all but the 13 small partial ones in `winners21/ds21`), each after its stored copy was read back and was equal to the folder. The door
-(`sessions.py`) brings one back when a tool asks for it. Our bucket holds the packed copies. A second copy of the 280 packed LegiScan files
-(0.35 GB) is on Chris Andrews's Mac in `.planning/research/legiscan-cache/packed-copies`, with a `MANIFEST.tsv` of their sha256.
-Open States sessions are only in the bucket: that data is public. A LegiScan session is never downloaded again.
+(`sessions.py`) reads the packed copy (since 2026-12-29), or brings the folder back for the command line and TypeScript. Our bucket holds the packed copies. A second copy of the 280 packed LegiScan files
+(0.35 GB), and since 2026-12-29 of the 430 Open States ones (0.29 GB, folder `openstates`), is on Chris Andrews's Mac in `.planning/research/legiscan-cache/packed-copies`, with a `MANIFEST.tsv` of their sha256.
+A LegiScan session is never downloaded again.

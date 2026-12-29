@@ -5,10 +5,13 @@
   sessions.py sessions <ST> [--in <folder>]            list every session we hold for the state (restores nothing)
   sessions.py all <ST> [--in <folder>]                 the same sessions, each one on this computer, one path a line
   sessions.py rollcall <id>                            print the name of the session that holds this roll call
+  sessions.py tidy [--go] [--hours 24]                 delete folders equal to their packed copy that no tool asked for lately
   sessions.py relist                                   add new sessions of this computer to sessions.tsv and rollcalls.gz
 
 WHY: the session folders take 20 GB on one Mac, and each has a stored copy in our private bucket. A tool that opens the
 folders itself and finds one gone sees "no votes", or goes on to ask LegiScan, and one more repeat download ends our access.
+PACKED (2026-12-29): in Python a session without a folder is read from its packed copy, in memory, at the same path (packed.py), and nothing
+is put on the disk. BILL_SESSIONS_PACKED=0 turns that off. This command line and TypeScript still get a real folder; `tidy` takes it away again.
 So: a session on this computer = its path. Not here = our stored copy, put back at its OLD path (hundreds of links in the
 topic folders point there), compared with the list first. No stored copy, or no network = Missing, never an empty answer.
 
@@ -28,7 +31,7 @@ Python: `sys.path` to this folder (stage5: `import _door`), then sessions.sessio
 sessions.on_hand(state, folder), and sessions.files(folder, state, 'XX', '*', 'bill', '*.json') in the place of
 glob(<folder>/<ST>-*/...).
 TypeScript: src/lib/legiscan/sessionDoor.ts, which runs this file."""
-import argparse, csv, functools, glob, gzip, io, json, os, re, shutil, sys, tarfile, tempfile, zipfile
+import argparse, csv, functools, glob, gzip, io, json, os, re, shutil, sys, tarfile, tempfile, time, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -242,10 +245,38 @@ def relist():
     os.replace(tmp, LIST); write_calls(sorted(have), have); print(len(have), 'sessions in the list'); return 1 if bad else 0
 
 
+def tidy(go, hours):
+    """Take the session folders off the disk again. Only one that no tool asked for in `hours`, and whose every file equals the packed
+    copy on this computer, read at that moment. Links stay, `partial` ones stay, a session that is not in the list stays."""
+    import packed; packed.S = sys.modules[__name__]
+    n = size = kept = bad = 0; marks = root() / 'research/legiscan-cache/last-used'
+    for name, r in sorted(listed().items()):
+        home = root() / r['home']
+        if r['kind'] == 'partial' or home.is_symlink() or not whole(home): continue
+        try: age = (time.time() - (marks / name).stat().st_mtime) / 3600
+        except OSError: age = float('inf')
+        if age < hours: kept += 1; continue
+        try:
+            files, dirs = {}, set()
+            for d, subs, names in os.walk(home):
+                at = Path(d)
+                if any((at / x).is_symlink() for x in subs + names): raise Missing('there is a link inside')
+                files |= {str((at / x).relative_to(home)): (at / x).read_bytes() for x in names if x != '.DS_Store'}
+                dirs |= {str((at / x).relative_to(home)) for x in subs}
+            p = packed.load(r, note=False); packed._open.clear()
+            if files != p.files or dirs != set(p.tree) - {''}: raise Missing('the folder is not equal to its packed copy')
+        except (Missing, OSError) as e: bad += 1; print(f'STAYS {name}: {e}', flush=True); continue
+        n += 1; size += int(r['bytes'])
+        if go: gone = Path(tempfile.mkdtemp(prefix='.leaving-', dir=home.parent)); os.rename(home, gone / 'x'); shutil.rmtree(gone)   # out of sight in one step, so no reader meets half a session
+    print(f"{'deleted' if go else 'would delete'} {n} session folders ({size / 1e9:.1f} GB of content); {kept} asked for in the last {hours:g} hours stay; {bad} stay for another reason" + ('' if go else '. Add --go to delete'))
+    return 1 if bad else 0
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); a = p.parse_args()
+    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist', 'tidy']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); p.add_argument('--go', action='store_true'); p.add_argument('--hours', type=float, default=24); a = p.parse_args()
     if a.cmd == 'relist': return relist()
+    if a.cmd == 'tidy': return tidy(a.go, a.hours)
     if not a.what or a.cmd != 'session' and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ({'session': 'a session name', 'rollcall': 'one roll call number'}.get(a.cmd, 'one state')))
     try:
         if a.cmd == 'rollcall':
@@ -262,5 +293,10 @@ def main():
     except Missing as e: print(f'STOP. {e}', file=sys.stderr); return 3
     return 0
 
+
+if __name__ != '__main__' and (_how := os.environ.get('BILL_SESSIONS_PACKED', '1')) != '0':   # read packed copies in memory (packed.py); the command line still puts folders back
+    if _how not in ('1', 'force'): raise SystemExit(f'BILL_SESSIONS_PACKED={_how}: 0, 1 or force')
+    import packed
+    packed.install(sys.modules[__name__], _how == 'force')
 
 if __name__ == '__main__': sys.exit(main())

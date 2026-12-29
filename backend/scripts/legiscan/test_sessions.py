@@ -3,6 +3,7 @@ import contextlib, glob, gzip, io, json, os, shutil, sys, tempfile, unittest, zi
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ['BILL_SESSIONS_PACKED'] = '0'   # these tests are about folders; packed.py has its own
 import cache_copies as cc, fetch, mac_copies as mc, sessions as s
 
 DS, OS_ = 'research/s3-prep-gun-policy/stage5/legiscan/ds', 'research/legiscan-cache/datasets-openstates'
