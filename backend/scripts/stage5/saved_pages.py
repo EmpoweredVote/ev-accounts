@@ -83,7 +83,7 @@ def mixed_sites(want):
     """The same pages, one of each site in turn. A list sorted by address put all 8 workers on one site, where 7 of them only
     waited for its two-second pause (2026-12-28: 642 pages at one a second). The pause itself is the Fetcher's and stays."""
     by = {}
-    for x in want: by.setdefault(urlsplit(x[0]).netloc.lower(), []).append(x)
+    for x in want: by.setdefault(ps.Fetcher.site(x[0]), []).append(x)
     return [L[n] for n in range(max(map(len, by.values()), default=0)) for L in by.values() if n < len(L)]
 
 
