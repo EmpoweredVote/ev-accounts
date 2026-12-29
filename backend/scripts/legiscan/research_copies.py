@@ -38,6 +38,8 @@ LEFT_OUT = r'(?:^|/)[^/]*(?:legiscan|open-?states)[^/]*/'
 # and what lies in a folder of raw downloads. Never: a text (named_elsewhere.py reads the page texts of every topic on this computer),
 # a script, a coded result, a blind check, a paper opened by hand.
 ORIGINALS = r'(?:[^/]+/)*(?:[^/]+\.(?:html?|raw|pdf|xml|png|wav|jpe?g)|(?:html|robots|linkcache|raw|src|opened)/(?:[^/]+/)*(?![^/]*\.txt$)[^/]+)$'
+# the rows of the draft before and after a finished write, kept for undoing it
+SNAPSHOT = r'(?:[^/]+/)+(?:before|after)(?:[-.0-9][^/]*)?\.json$'
 ALWAYS = (r'|(?:[^/]+/)*[^/]+\.(?:txt|py|m?ts|mjs|sh|md)$|(?:[^/]+/)*(?:(?:[a-z]+-)?codes|blind)[^/]*/|(?:[^/]+/)*pages-opened[^/]*/')
 
 
@@ -95,7 +97,20 @@ TOPICS = {'s3-prep-voting-rights': (
     's3-prep-ranked-choice-voting': (
     r'stage0/raw/(?:ds-rollcalls[^/]*|xcheck[^/]*|official|sponsors)\.json$|stage5/gate-blanks/db-votes\.json$|stage5/companion-people\.json$|stage5/winners-333/(?:names|near)\.json$|stage1/draw\.json$',
     # ten folders hold the same official pages: write-last keeps them, and write-package its own
-    only(r'(?!)', r'stage1/|stage0/raw/local-governments\.json$|stage5/write-(?:last|package)/official/|stage5/one-reason-s124/|stage5/winners-333/|stage5/early/official/|stage5/words-blanks/leads/'))}
+    only(r'(?!)', r'stage1/|stage0/raw/local-governments\.json$|stage5/write-(?:last|package)/official/|stage5/one-reason-s124/|stage5/winners-333/|stage5/early/official/|stage5/words-blanks/leads/')),
+    's3-prep-education-library-books': (
+    # Open States tables, member votes made from them and from LegiScan, bulk rows of votes
+    r'stage0/votes-key-laws\.json$|stage5/step(?:23b|25|27)/os2?/|stage5/people/votes-[A-Z]+\.json$|stage5/states/store-(?:build|staging)/|stage5/step17w/t/fits17\.bak/|stage5/step12/full\.json$|stage5/step13/[a-c]\.json$'
+    r'|stage5/step19/omnibus\.json$|stage5/step20/full\.json$|stage5/step27/convert\.log$|stage5/wave5/need\.json$|stage5/search-all/(?:a16/acts|acts-no-rung)\.json$',
+    # crec19 holds every page of the three older folders. The snapshots before and after a finished write go, not those of the last three steps
+    only(rf'stage5/search-all/crec1?[67]?/|(?!stage5/step(?:28|29|30)/)stage5/{SNAPSHOT}',
+    r'stage4/|stage5/(?:bills|sponsor|states|us|ma|vsponsor)/|stage5/search-all/crec19/|school-evidence/out/pages/(?:gaps1|guides-or|pm)/'
+    r'|school-evidence/out/pages/wave2-G/(?:kpbs\-2024\.html|smdp\-mignano\-2022\.html)$')),
+    's3-prep-homelessness-response': (
+    r'stage5/save28/(?:ext|os)/|stage5/winners-333/ls/|stage5/aspects-1227/contested2?\.json$|stage5/bills/votes(?:-all)?\.json$|stage5/explain/bills-db\.json$|stage5/nothing/(?:step17/pull|votes0)\.json$'
+    r'|stage5/save29/(?:base|bills)\.json$|stage5/save30/(?:bills|measures)\.json$|stage5/save36/acts-\d\.json$',
+    # 138 pages nobody wrote the address of, so the page store does not have them (33 of them went on 2026-12-29 and were put back)
+    only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/(?:save36/gov|save30/(?:dl|v)|save31/closed|save32/pages|opened-1228)/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/'))}
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
 
 

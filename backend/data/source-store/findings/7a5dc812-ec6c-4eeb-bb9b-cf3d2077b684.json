@@ -313,6 +313,46 @@
         "fetched_at": "2026-12-28T22:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a201e9ad5ed43ab2b85899ef31f9f32375f16e11a699375035dd6d9700693350",
+      "kind": "own-words",
+      "url": "https://www.timesrepublican.com/news/todays-news/2026/12/sen-elect-josh-turek-calls-for-removing-barriers-to-work-for-people-with-disabilities/",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "I do believe that healthcare is a human right. I have always said that I think that the best place to arrive at is a public option -- that if people want to keep their private doctor, their private insurance, they should absolutely have the right to do so",
+      "note": "Quoted as Senator-elect in a news report, about a public option.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 17",
+        "fetched_at": "2026-12-29T22:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f5e1f4fa5f65babb2c0d4c5c1bf2ff942a5d74e05b86d7ec9e818bf779da4b8",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/platform/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Introduce a public option so every Iowan has access to health care.",
+      "note": "Platform page of his campaign site, health care goals in the Senate.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 17",
+        "fetched_at": "2026-12-29T22:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

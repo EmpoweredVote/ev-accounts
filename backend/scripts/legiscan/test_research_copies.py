@@ -115,7 +115,14 @@ class T(unittest.TestCase):
               ('stage5/e58/gran/CREC-1.htm', 'stage5/e58/tool/pages/m.xml', 'stage5/g3/press-kelo.com.json', 'stage5/papers/raw/x.pdf', 'stage5/trackers/raw/abc')),
              's3-prep-ranked-choice-voting': (('stage0/raw/ds-rollcalls-worker1.json', 'stage5/gate-blanks/db-votes.json'),
               ('stage5/write-last/official/pages/x.html', 'stage5/write-gov/official/pages/x.txt', 'stage1/raw/docs/x.pdf', 'stage5/early/official/x.html', 'stage0/raw/local-governments.json', 'stage5/nostance/work/a.json'),
-              ('stage5/write-gov/official/pages/x.html', 'stage5/write-package/linkcache/030483f9', 'stage5/write-words/raw/a.raw'))}
+              ('stage5/write-gov/official/pages/x.html', 'stage5/write-package/linkcache/030483f9', 'stage5/write-words/raw/a.raw')),
+             's3-prep-education-library-books': (('stage5/step25/os/votesource.json', 'stage5/people/votes-TN.json', 'stage5/states/store-build/instruments.json', 'stage5/step17w/t/fits17.bak/x.json', 'stage5/step13/c.json'),
+              ('stage5/search-all/crec19/pages/CREC-1.htm', 'stage5/us/res/x.pdf', 'stage5/bills/ver/x.html', 'stage5/sponsor/raw/x', 'school-evidence/out/pages/pm/x.html', 'school-evidence/out/pages/mixed/x.txt', 'stage5/step29/before-write.json',
+               'stage5/step17/pcodes/a.json', 'stage5/step26/undo-all.mts', 'stage5/pages-opened-2026-12-29/a.pdf', 'stage5/search-all/people-15.json'),
+              ('stage5/search-all/crec/out/pages/CREC-1.xml', 'stage5/search-all/crec16/out/pages/CREC-1.htm', 'stage5/search-all/crec17/out/pages/CREC-1.htm', 'stage5/step26/before-write.json', 'school-evidence/out/pages/mixed/x.pdf')),
+             's3-prep-homelessness-response': (('stage5/save28/ext/texts.tsv', 'stage5/save28/os/pr.zip', 'stage5/winners-333/ls/rc1.json', 'stage5/save36/acts-1.json', 'stage5/nothing/votes0.json'),
+              ('stage5/save42/pages/bc-portal.html', 'stage5/save36/gov/x.pdf', 'stage5/save30/dl/x.pdf', 'stage5/save31/closed/x.html', 'stage5/save32/pages/x.html', 'stage5/opened-1228/x.html', 'stage5/save41/before.json', 'stage5/save24/bk25/n260/stage5/summaries/x/people.json', 'stage5/save24/off/pages/x.html', 'stage5/winners-333/pages/a.txt', 'stage5/save24/LEFT.json', 'stage5/save24/undo.mjs'),
+              ('stage5/save24/bk7/new1/stage5/summaries/hr24-new1/after.json', 'stage5/save24/s1e/dumps/before-xx-blank0.json', 'stage5/save36/before-apply.json'))}
         for t, (left, stay, go) in T.items():
             out, keep = c.rules(t)
             for n in left: self.assertTrue(out.search(n), n)
