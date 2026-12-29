@@ -28,6 +28,13 @@ export const FOOTER = new RegExp(
 /** A numbered agenda heading: "8.2. Resolution 2025-02", "7.4 Resolution 2026-18", or a lone "8.". */
 const AGENDA_HEADING = /^\s*[1-9]\d?(?:\.\d+)*(?:\.?\s+[A-Z]|\.\s*$)/;
 
+/**
+ * An agenda number printed straight against its heading: "7.3.Ordinance 2026-40" (2026-12-16 Memorandum; the file holds
+ * a zero-width space there, which the PDF text does not keep). A space is put back so it reads as a heading. Two or more
+ * number levels and a whole word only: "20.03.B" is a code section, not a heading.
+ */
+const GLUED_HEADING = /^(\s*[1-9]\d?(?:\.\d{1,2})+\.)(?=[A-Z][a-z]{2})/;
+
 const ATTENDANCE_LABEL = /^\s*Council ?members (?:present|absent)[^:]*:$/i;
 
 export type Row = { blank: true } | { blank: false; body: string; margin: string };
@@ -38,7 +45,8 @@ export type Row = { blank: true } | { blank: false; body: string; margin: string
  */
 export function layoutRows(text: string): Row[] {
   const rows: Row[] = [];
-  for (const raw of text.replace(/\u200b/g, '').replace(/\r\n?/g, '\n').split('\n')) {
+  for (const printed of text.replace(/\u200b/g, '').replace(/\r\n?/g, '\n').split('\n')) {
+    const raw = printed.replace(GLUED_HEADING, '$1 ');
     if (!raw.trim()) {
       rows.push({ blank: true });
       continue;
