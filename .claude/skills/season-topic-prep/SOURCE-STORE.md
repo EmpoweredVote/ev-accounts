@@ -190,6 +190,10 @@ a voter guide questionnaire asks about ten topics at once.
   our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
   campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
+- **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
+  `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
+  older than 24 hours. Run both when a topic closes. A missing original is normal and never means that the page was not saved. To look at
+  the page itself (a circled answer, a highlight): `npm run page -- original --url "<address>" --out <file>`.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
   finding's `url` does not change. It also sets the method to `hand-saved` when a finding on a site that bars us stands on a page a person
