@@ -809,6 +809,53 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "235571e4ad54aee0ba6a2c9e05355f27da8f2da1cd03cfdcd9b67a166c29402b",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "yea",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2018-02-20: yea (tally 23–9).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc37e902b9b383abdccef570254152f1a16fd3da2fcd5129d1ea70cc2a67ddce",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-860-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 860 (2023): Nonprofit agricultural organization health benefit coverage.",
+      "subjects": [
+        "let certain nonprofit farm organizations offer health coverage to members and their families that is exempt from state insurance law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

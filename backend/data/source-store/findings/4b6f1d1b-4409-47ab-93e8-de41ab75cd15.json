@@ -738,6 +738,128 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fa9634c76f28f9638c92cc1a9f0813cd8bf28064d588657082f5f590f336fe05",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/sb252/",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KS-SB-252-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 252 (2020): Expanding medical assistance eligibility and implementing a health insurance plan reinsurance program.",
+      "subjects": [
+        "create a program that helps insurers pay costly claims for individual marketplace plans, with federal approval"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b87860eed877039177e4df5bb4b8904135b7f967288cf61a7721782539f3e6dc",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb199/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-199-2021",
+      "act": "nay",
+      "motion": "Concurred with amendments;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Concurred with amendments;, 2022-03-29: nay (tally 28–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8dca953ff64e9a71488774fd5b9391be940fa4676e03db9cc873404630843ebd",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "yea",
+      "motion": "Emergency Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed as amended;, 2021-02-01: yea (tally 39–0).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8ed68a6506a98b410d96f1c96699fb8567abaf3f5a71a10c12d4c94e99e223c",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-05-07",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "nay",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Conference Committee Report was adopted;, 2021-05-07: nay (tally 29–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5513e447167cc146848ba4f506652414d258e2145abbbd3736e1a76538c39a40",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2021-05-26: nay (tally 28–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

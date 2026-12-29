@@ -459,6 +459,28 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4d3afb936e4f31067d1789d67c38a9d8cbf4b87e2f349f08162bd16dfb8b7edd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB3062",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3062-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3062 (2021): Relating to health care.",
+      "subjects": [
+        "require the state health agency to study ways to widen access to health care and recommend new laws to the legislature"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

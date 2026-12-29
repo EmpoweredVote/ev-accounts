@@ -2094,6 +2094,78 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "851b0732201822518811368e12c5a9c88078743cdf6efa7995bb9f1e5ee16054",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/722?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-722-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 722 (2025): Subtraction provision for health insurance premiums",
+      "subjects": [
+        "let people subtract health insurance premiums from their income for state income tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62fb9f57abc36a54f390145782a7261fb9b03650053468c285457b68717615c0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-13: nay (tally 78–53).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8920fc6aa5bdabdd76120b34448599e3bf51fdecd24fd9240e355868172eefcd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-30: nay (tally 74–57).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

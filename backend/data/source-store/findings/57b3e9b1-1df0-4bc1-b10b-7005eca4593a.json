@@ -596,6 +596,50 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e1d756545f644b74758b3f77f60581668ca5b0bd9fe6216f40b832d8c66bf338",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-resolution/1031",
+      "date": "2018-08-07",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1031-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Res. 1031 (2018): Authorizing certain Committees of the House of Representatives to intervene in the case of Texas v. United States, No. 4:18-cv-00167-O (N.D. Tex.) and authorizi",
+      "subjects": [
+        "have the House defend the Affordable Care Act in court"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88f0f87dfdcc4d8187064919383868c32edfe09f72410bc5c1a3f1f514578db4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1346",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1346-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1346 (2019): Medicare Buy-In and Health Care Stabilization Act of 2019",
+      "subjects": [
+        "let people aged 50 to 64 choose to buy into Medicare"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

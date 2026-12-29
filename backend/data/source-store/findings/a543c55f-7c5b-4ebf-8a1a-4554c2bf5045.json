@@ -524,6 +524,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4ef5b1c49a83d63686e592b36f2e21e19b7552e5484994938a23e8837752ee9c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S399",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-399-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 399 (2021): Essential Health Benefits/Assoc. Health Plans",
+      "subjects": [
+        "require health plans offered by employer associations to cover the basic benefits listed in federal law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

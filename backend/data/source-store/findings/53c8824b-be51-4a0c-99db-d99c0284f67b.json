@@ -1224,6 +1224,31 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "48415bf0b8fb74a11a55d3cabab28b82e33827a272369a2a13631739e8b19f2d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-02",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "House Floor: SB 293 PN 988, FP",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA House, House Floor: SB 293 PN 988, FP, 2015-06-02: yea (tally 195–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

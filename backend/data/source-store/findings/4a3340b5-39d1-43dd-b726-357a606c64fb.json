@@ -914,6 +914,75 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cf13c53942029c7f7b421f5d7e1cb9b13915d52cbb192f7fae87401492c53d7a",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb396.html",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-396-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS# 318",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KY House, Third Reading RCS# 318, 2019-03-13: yea (tally 81–14).",
+      "subjects": [
+        "let more kinds of employer groups offer health plans to their members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "da399f3231d71fa2efa85fae0fd3812817a8af5433f7d5d3a99e75c335098998",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/hb21.html",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-21-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 21 (2020): AN ACT relating to mandatory benefits for health benefit plans.",
+      "subjects": [
+        "bar health plans from excluding existing health conditions or using health to decide who can enroll or what they pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "918e63ecf5ed634834099a049baff2d6264f348cd0a11d7aa422f082290feee2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb11.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-11-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 11 (2021): AN ACT relating to consumer protections in health insurance.",
+      "subjects": [
+        "add state protections for people with health conditions that take effect if federal ones are repealed, weakened or struck down"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

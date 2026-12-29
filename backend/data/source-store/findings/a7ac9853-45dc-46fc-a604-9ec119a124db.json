@@ -818,6 +818,97 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "ab6d8bf2ac73b02ec3a6e52bf6a45e47704543da19d6cd1f52af2a40bc606641",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "nay",
+      "motion": "Senate Vote #65",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate Vote #65, 2019-02-26: nay (tally 32–20).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a755045b4ff2e8b71e371ce9a3d5a353c757bedafb217ff17de831bf21355093",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/196627",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-83-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 83 (2021): Public Assistance; Medicaid public option program to provide healthcare coverage to individuals not eligible for Medicare, Medicaid, or the PeachCare for Kids P",
+      "subjects": [
+        "create a Medicaid public option, if lawmakers fund it, for people who cannot get Medicare, Medicaid or PeachCare and who pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e19ba4ca67f0373327b3cb81cc457049a732e05e4744be7c8915e3add913136d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/232669",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-192-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 192 (2025): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, if Congress l"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "807a0f886da9a3522cf754f0232488806d9c3fc704d5ee129efacc23f2bb42e4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-379-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 379 (2026): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, unless Congre"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

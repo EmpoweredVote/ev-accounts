@@ -75,6 +75,128 @@
           "sha256": "705296c188e8061fe434338c8c9c69fe1fd1a66be00092009c143351cbe3df12"
         }
       }
+    },
+    {
+      "id": "458bec691569cb4231723110d682f252747cc81a10c31b9580152601e1161973",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB562",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-562-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 562 (2017): The Healthy California Act.",
+      "subjects": [
+        "create Healthy California, a state program giving all residents health coverage paid through a single public system, once money is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a85f1a8aca6737a113888734c055b25d8a8bef6795e01ae9bb561d6e13b488f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB562",
+      "date": "2017-06-02",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-562-2017",
+      "act": "yea",
+      "motion": "3rd Reading SB562 Lara et al.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading SB562 Lara et al., 2017-06-02: yea (tally 23–14).",
+      "subjects": [
+        "create Healthy California, a state program giving all residents health coverage paid through a single public system, once money is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0820eaeb650b8ce5afc8929729fcfc63292dbaf17734f7b74ccd9c0597078e17",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "3rd Reading SB910 Hernandez et al.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading SB910 Hernandez et al., 2018-05-21: yea (tally 27–10).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "98264b54f9325d7e7c3c0cb1875039a0fbabad2101498bf159a4f98b05183138",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-08-20",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "Unfinished Business SB910 Hernandez et al. Concurrence",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB910 Hernandez et al. Concurrence, 2018-08-20: yea (tally 27–9).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "debfc9e3c5b2ec383ee35fb53bdee408ae63d9b0ba32a875fc6fa1daea70efe1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320141AB2",
+      "date": "2013-04-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2-2013",
+      "act": "yea",
+      "motion": "3rd Reading AB2 Pan By Hernandez",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB2 Pan By Hernandez, 2013-04-25: yea (tally 27–9).",
+      "subjects": [
+        "require insurers to sell all their individual market health plans to every applicant and their dependents during set enrollment periods"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

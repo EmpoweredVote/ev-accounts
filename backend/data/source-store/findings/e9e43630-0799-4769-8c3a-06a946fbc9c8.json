@@ -829,6 +829,28 @@
           "sha256": "e1ae6a9595f7ccb9786c4c67832595fe405fc8f6892d259813a511f617ac087b"
         }
       }
+    },
+    {
+      "id": "9bb96866bde4c5013b148ee41f5e54f212d2819acd2f93bbd5c6706e9438036d",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/sb292.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-292-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 292 (2022): AN ACT relating to consumer protections in health insurance.",
+      "subjects": [
+        "limit how health insurers set premiums, bar health-based enrollment rules, require free preventive care and cover children to age 26"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

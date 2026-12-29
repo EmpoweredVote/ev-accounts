@@ -723,6 +723,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7ef68ad3f0666306ca4d615c19532575eff65a0a336752282feae5f7d2bf1d6c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 236 (2013): Insurance; require insurers; indicate amount of the premium increase; Patient Protection and Affordable Care Act",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

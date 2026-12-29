@@ -1122,6 +1122,50 @@
         "fetched_at": "2026-12-28T10:23:01.980Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1433f5ed3d661d51d91abe0bd2fb9cd9e4dbcc421c6787d793bd8ed24245ab23",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb905",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-905-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 905 (2017): Authorizing the purchase of health insurance from out-of-State insurers.",
+      "subjects": [
+        "let residents buy health insurance from insurers licensed in other states, even if they do not follow Pennsylvania law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5663b46d8336ff71b4fb539ceaed4849d93e67f124917f76d34a2b0d28ef7e8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb907",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-907-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 907 (2017): Establishing the Pennsylvania High-Risk Health Insurance Pool, the Pennsylvania High-Risk Health Insurance Pool Fund and the State Comprehensive Health Insuranc",
+      "subjects": [
+        "create a state insurance pool for residents who cannot get private coverage for health reasons or meet other conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

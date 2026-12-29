@@ -633,6 +633,78 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "655b43f3cc31351765b691e7a00eef3485646fe8047ced9fa7a14dfbfb51a267",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Third Reading, 2019-03-14: nay (tally 38–8).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4792e092ffdab822a5d92ab5b35a1777a46bfb86e1b77d1117c4e4496ce99c03",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-13",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2019-08-13: nay (tally 32–9).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2d9ad26a9d624ddab33fe23eff1cca57a11fc6e22874e10c1d9d245cfe6d301",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S399",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-399-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 399 (2021): Essential Health Benefits/Assoc. Health Plans",
+      "subjects": [
+        "require health plans offered by employer associations to cover the basic benefits listed in federal law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

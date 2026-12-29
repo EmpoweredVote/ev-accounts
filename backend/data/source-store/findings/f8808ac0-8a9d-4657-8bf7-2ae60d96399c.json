@@ -121,6 +121,78 @@
           "sha256": "c493426a93bebfc6fe11d01b4cd73697f1e4ff4e1c9d05b2410f082ff320ac2b"
         }
       }
+    },
+    {
+      "id": "3b5c399d3d5856cbb8bc73ec492516b9d6ecef542c46badfce33e8c4cd7cbdc9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB562",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-562-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 562 (2017): The Healthy California Act.",
+      "subjects": [
+        "create Healthy California, a state program giving all residents health coverage paid through a single public system, once money is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1b0d927422ca51bf7749b4feab541cd62539d80be2260541dadfd2c38e97bdde",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
+      "date": "2018-05-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2565-2017",
+      "act": "yea",
+      "motion": "AB 2565 CHIU Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-31: yea (tally 59–15).",
+      "subjects": [
+        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46571b55358ce8416911c5e1c22a3500de91c7cbef921f41d87b72d3cbb350f9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-08-16",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "SB 910 Hernandez Senate Third Reading By WOOD",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 910 Hernandez Senate Third Reading By WOOD, 2018-08-16: yea (tally 51–21).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

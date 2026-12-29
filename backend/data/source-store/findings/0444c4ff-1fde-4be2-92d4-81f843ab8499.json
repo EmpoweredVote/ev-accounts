@@ -1224,6 +1224,56 @@
           "sha256": "bd0056668c0018763ca900f903fdc7dbd25bf1161f9b05ee2034ee7abb82863a"
         }
       }
+    },
+    {
+      "id": "ccf4ef7dcba337bb8c5543a32b5cdaf0d20845f122ed9288412fb892839c9665",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-06-28",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 254",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 254, 2023-06-28: yea (tally 84–24).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "302c64907906e115037632741d1d8b42395799bc614bda263d173b5f8f5131cf",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-10-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 348",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 348, 2023-10-12: yea (tally 84–26).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

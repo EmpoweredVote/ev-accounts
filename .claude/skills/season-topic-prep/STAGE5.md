@@ -555,6 +555,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+  Run `python3 -I scripts/stage5/other_bill_votes.py --store data/source-store --topic <key>` too: it lists votes filed under a bill
+  whose motion names another one (Missouri's HB 10 of 2023 under HB 464). Such a vote counts for nobody until the state's own history shows it.
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then

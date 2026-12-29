@@ -548,6 +548,50 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d967635a2dfc0a3d220c0e480e7b36a792da0519c9f8ac3c2c55226ca04461c2",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1688",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1688-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1688 (2017): Providing for a Statewide comprehensive health care system; establishing the Pennsylvania Health Care Plan and providing for eligibility, services, coverages, s",
+      "subjects": [
+        "create a state health plan for residents, paid by payroll and income taxes, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24505cb250357b3e646cf301f499f6b9f784f7cdf4586018d39a036734db7b47",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/hb471",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-471-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 471 (2019): In health and accident insurance, prohibiting exclusions for preexisting conditions and providing for coverage for General Assembly.",
+      "subjects": [
+        "bar health insurers from discriminating against people or groups because of a preexisting medical condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

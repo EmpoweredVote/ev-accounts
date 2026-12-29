@@ -316,6 +316,28 @@
           "sha256": "ab83205909e79ae942120ce5392a75961b4e2e427dd86bd3fc58c4e42d989ed2"
         }
       }
+    },
+    {
+      "id": "9f02e2694008c78ad709e7d7cac433d98117c28c9a2bf93aad5cb4e23c711d58",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6274",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-6274-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 6274 (2026): Human services: medical services; basic health program for certain low-income residents; establish. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding secs. 11",
+      "subjects": [
+        "require a plan for a basic health program for some low-income residents without Medicaid, and allow the state to run it if federally certifi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

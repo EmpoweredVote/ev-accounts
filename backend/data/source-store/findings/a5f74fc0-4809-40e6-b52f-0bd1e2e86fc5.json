@@ -181,6 +181,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0360e30b36a8cca2713617e4792d5c6249d889eda22105c1fa34c223b66f0aa8",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab184",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-184-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 184 (2025): Coverage of individuals with preexisting conditions and benefit limits under health plans.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and ban yearly and lifetime benefit limits, if the federal health law's protec"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

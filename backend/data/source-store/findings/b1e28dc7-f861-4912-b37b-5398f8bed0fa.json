@@ -520,6 +520,28 @@
           "sha256": "03494a204116ba3b64ab034ec0e7c833a92b2731580291adc2f478d57fd8bdae"
         }
       }
+    },
+    {
+      "id": "1eaba23645a8a7245ca5d2ba869323b12685780d8a6191e7d289b3628f5a7cec",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/213905",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-284-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 284 (2023): Insurance; health care sharing ministry; change definition; provisions",
+      "subjects": [
+        "widen which medical bill sharing groups are exempt from insurance laws, and let their members deduct payments from state taxable income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

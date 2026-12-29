@@ -1091,6 +1091,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2a8cbee86be4b473e80fc5dc47dd2e9bbd5143e293ad06e0ee7270c0d6c05ef6",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2025-02-12: nay (tally 30–19).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

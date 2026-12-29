@@ -1114,6 +1114,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bdd44a343068c04fd8a3626d5e1ec1f3d28a88b1c7a42275668ce1fa4e08363a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S375",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-S-375-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 375 (2023): Health Care Freedom Act",
+      "subjects": [
+        "bar health care providers from refusing to treat people because of their vaccination status"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

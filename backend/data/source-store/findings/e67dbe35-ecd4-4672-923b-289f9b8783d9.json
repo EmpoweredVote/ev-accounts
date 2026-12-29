@@ -144,6 +144,31 @@
           "sha256": "64d1738b4c52cdee395eba2155d0f67eda9e3dbcf301b92e97fff904fb920cd4"
         }
       }
+    },
+    {
+      "id": "29a96200102a3609d9623f68a15ef5131b3b9996159014fc567762b3eca9beaa",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0977",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-977-2025",
+      "act": "yea",
+      "motion": "Senate PASSED ROLL CALL # 147 YEAS 20 NAYS 16 EXCUSED 2 NOT VOTING 0",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI Senate, Senate PASSED ROLL CALL # 147 YEAS 20 NAYS 16 EXCUSED 2 NOT VOTING 0, 2026-06-18: yea (tally 20–16).",
+      "subjects": [
+        "require the state to seek federal approval for a fund that helps insurers pay claims, and to run it if approved"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

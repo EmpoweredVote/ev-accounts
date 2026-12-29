@@ -872,6 +872,94 @@
           "sha256": "4f7ecfa261b5b768b3b57ebc58b685f91f2bd5b7caee4d8126d83b63460b5927"
         }
       }
+    },
+    {
+      "id": "a755045b4ff2e8b71e371ce9a3d5a353c757bedafb217ff17de831bf21355093",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/196627",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-83-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 83 (2021): Public Assistance; Medicaid public option program to provide healthcare coverage to individuals not eligible for Medicare, Medicaid, or the PeachCare for Kids P",
+      "subjects": [
+        "create a Medicaid public option, if lawmakers fund it, for people who cannot get Medicare, Medicaid or PeachCare and who pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a5136a9b6d30ef212a61990b366a6102a45cf59caa3a89d5ad41a3e6d7d4589a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/237188",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-360-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 360 (2025): Public Assistance; public option buy-in program to provide healthcare coverage to individuals not eligible for Medicaid coverage; provide",
+      "subjects": [
+        "create a public option health program for people who cannot get Medicaid or marketplace coverage, or lack Medicaid if federal premium help g"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e19ba4ca67f0373327b3cb81cc457049a732e05e4744be7c8915e3add913136d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/232669",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-192-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 192 (2025): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, if Congress l"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "807a0f886da9a3522cf754f0232488806d9c3fc704d5ee129efacc23f2bb42e4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-379-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 379 (2026): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, unless Congre"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -733,6 +733,28 @@
         "fetched_at": "2026-12-28T17:20:16.120Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "42b16bd7eea6a1ba2de713a3007c22716dd4b0632014726a039556f75aae0130",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab363",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-363-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 363 (2017): Prohibiting preexisting condition exclusion and setting rates or cost sharing based on preexisting conditions. (FE)",
+      "subjects": [
+        "bar group health plans from excluding preexisting conditions, and bar health insurers from setting premiums or cost sharing based on those c"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

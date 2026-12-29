@@ -844,6 +844,100 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b5893b051782a3596586d05744b3f5464d5f280ddc608e7b5b47d4fffa7dc7e5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Third Reading, 2019-03-14: yea (tally 38–8).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4235a37e77f17c9fc9744ac9fefda8076ae5a557c29943b6ab3c4da117372be",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-13",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2019-08-13: yea (tally 32–9).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2d9ad26a9d624ddab33fe23eff1cca57a11fc6e22874e10c1d9d245cfe6d301",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S399",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-399-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 399 (2021): Essential Health Benefits/Assoc. Health Plans",
+      "subjects": [
+        "require health plans offered by employer associations to cover the basic benefits listed in federal law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c2bd2e192f28acbee99d8864690008c0e062b6e9e49f972cebc94777a819a45",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/S781",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "NC-S-781-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 781 (2026): Health Insurance Premium Tax Credit",
+      "subjects": [
+        "give businesses a tax credit of up to $400 per full-time worker for wages paid toward health insurance premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

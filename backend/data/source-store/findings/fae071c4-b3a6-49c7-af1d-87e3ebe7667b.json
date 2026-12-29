@@ -1331,6 +1331,50 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "947f4e686a83d7b57e05ddaf156ed2869dd73a23ed6e5d05c98ffca7e116ee55",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H464",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-464-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 464 (2019): Small Business Health Care Act",
+      "subjects": [
+        "set standards for health plans that employer associations offer members, including a ban on limits for preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d6cd8bbb4acea2ad1cd9bafe5cc0392b8eef67a658750f88569181c8d8e0db9",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H567",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-567-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 567 (2023): Health Care Freedom Act",
+      "subjects": [
+        "bar health care providers from refusing emergency treatment to people because of their vaccination status"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

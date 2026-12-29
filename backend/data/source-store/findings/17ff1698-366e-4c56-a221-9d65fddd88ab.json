@@ -68,6 +68,28 @@
           "sha256": "b6e920fa95469a13a337a628e6df1b80fbc57dfe703ef80aac237edc5b0906ba"
         }
       }
+    },
+    {
+      "id": "7d29a4de0117f08ad44b24f2d8c749b47eaf3ede20e3e6ede3f4a73933f23e7b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=83R&Bill=SB874",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-874-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 874 (2013): Relating to the operation of health care sharing ministries.",
+      "subjects": [
+        "say that religious groups whose members share medical bills are not in the insurance business, if they meet certain conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

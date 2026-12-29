@@ -500,6 +500,78 @@
           "sha256": "29350ac4518ead101d0cfbd7ca88158cace0184b6236f348a6a386c042e6c418"
         }
       }
+    },
+    {
+      "id": "83cc055c3b968fd739fd04af2214ae096a70e3067c4d9be0a982cd8d2f1e3d47",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB780&year=2017&code=R",
+      "date": "2017-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-780-2017",
+      "act": "nay",
+      "motion": "HB 780 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MO House, HB 780 HBs FOR THIRD READING, 2017-04-03: nay (tally 111–43).",
+      "subjects": [
+        "create a task force to draft a request for federal permission to waive some Affordable Care Act rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f60c60b4f0837490394db9ad7d366cb3ea70a9a0dd089c4f06da27304fb1038",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB780&year=2017&code=R",
+      "date": "2017-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-780-2017",
+      "act": "yea",
+      "motion": "HB 780 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MO House, HB 780 HBs FOR THIRD READING, 2017-04-03: yea (tally 147–7).",
+      "subjects": [
+        "create a task force to draft a request for federal permission to waive some Affordable Care Act rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d05b7fad83dce83d24d17a96a991f17e0329c11a83ebdcdf0b4fbe066cbf030",
+      "kind": "record",
+      "url": "http://www.house.mo.gov/BillContent.aspx?bill=HB1833&year=2018&code=R&style=new",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1833-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1833 (2018): Establishes the Missouri Universal Health Assurance Program to provide a publicly financed, statewide insurance program for all residents of the state",
+      "subjects": [
+        "create a publicly financed, statewide health insurance program for all residents, funded in part by a new tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
