@@ -1,6 +1,27 @@
 {
   "politician_id": "4ad41ce9-6e66-4073-8309-742e5a4a740c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6395dd707f12f1a7c3a0b496926f31f109b2c7df2481117118dc5e1d0ce9396f",
+      "kind": "own-words",
+      "url": "https://www.adn.com/alaska-news/anchorage/2023/06/21/anchorage-assembly-rejects-3-bronson-nominees-to-library-advisory-board/",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "passage": "“Why can’t we deepen the bench?” he said. “Why are we recycling folks who have been rejected?”",
+      "note": "George Martinez, Anchorage Daily News, on three people named to the Library Advisory Board of the city's public library. About the people named, not books. Source type: news.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

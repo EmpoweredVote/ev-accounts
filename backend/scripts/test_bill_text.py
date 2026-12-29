@@ -203,6 +203,15 @@ class T(unittest.TestCase):
         eng = 'https://content.leg.colorado.gov/sites/default/files/documents/2023A/bills/2023a_159_h_awn_01.pdf'   # a committee's version of the whole bill stays
         self.assertEqual(bt.wanted([{'type': 'Draft', 'state_link': u} for u in (co[0], eng)], None)['state_link'], eng)
 
+    def test_colorado_file_names_say_which_version_it_is(self):   # HB 1007 (2019): the signed act came back as the introduced text, and "enrolled" found nothing
+        new = 'https://content.leg.colorado.gov/sites/default/files/documents/2019A/bills/2019a_1007'
+        L = [{'type': k, 'date': '', 'state_link': u} for k, u in (('Introduced', 'https://content.leg.colorado.gov/sites/default/files/2019a_1007_signed.pdf'), ('Introduced', f'{new}_enr.pdf'), ('Introduced', f'{new}_rer.pdf'),
+             ('Introduced', f'{new}_rev.pdf'), ('Introduced', f'{new}_01.pdf'), ('Introduced', f'{new}app.pdf'), ('Introduced', f'{new}_s_sa_01.pdf'), ('Engrossed', f'{new}_ren.pdf'), ('Engrossed', f'{new}_eng.pdf'))]
+        end = lambda texts, v: bt.wanted(texts, v)['state_link'].rsplit('1007', 1)[1]
+        self.assertEqual([end(L, v) for v in ('introduced', 'enrolled', 'engrossed', None)], ['_01.pdf', '_signed.pdf', '_ren.pdf', '_signed.pdf'])
+        self.assertEqual(end(L[4:], None), '_ren.pdf')   # not passed: the last text of the first chamber, not the older one listed after it
+        self.assertIsNone(bt.wanted(L[:4], 'introduced'))   # the text as filed is not listed: never another one in its place
+
     def test_introduced_is_the_first_text_when_a_state_calls_every_version_introduced(self):   # Ohio SB 219 (2025): the House version was given for the introduced one
         L = [{'type': 'Introduced', 'date': '', 'state_link': f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb219/{c}/pdf/'} for c in ('00_IN', '01_RS', '02_PS', '04_PH')]
         self.assertIn('00_IN', bt.wanted(L, 'introduced')['state_link'])
@@ -492,6 +501,22 @@ class T(unittest.TestCase):
         self.plant(cand(None))
         with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/2023/x', 'Enrolled')
         self.assertEqual(bt.put(self.s, self.ID, PAGES['/lib'][1].encode(), BASE + '/2023/x', 'Enrolled')[1], 'saved')
+
+    def test_a_bill_filed_early_is_not_taken_for_its_namesake(self):
+        """2026-12-29: 50 bills filed in November or December, asked for under the filing year, gave another bill of that number with no error."""
+        import contextlib, io
+        self.plant(cand('/lib')); os.environ['BILL_TEXT_STORE'] = self.dir; tsv = os.path.join(self.dir, 't.tsv'); outd = os.path.join(self.dir, 'out')
+        def run(*x):
+            b = io.StringIO()
+            with contextlib.redirect_stdout(b): code = bt.main(['get', self.ID, '--out', outd, *x])
+            return code, b.getvalue()
+        try:
+            code, out = run(); self.assertEqual(code, 0); self.assertIn('title: ' + LIBRARY, out)   # a person can see which bill came
+            open(tsv, 'w').write(f'{self.ID}\t{LEAVE}\n'); code, out = run('--titles', tsv); self.assertEqual(code, 1); self.assertIn("not this bill's", out)
+            open(tsv, 'w').write(f'{self.ID}\t{LIBRARY}\n'); self.assertEqual(run('--titles', tsv)[0], 0)
+            open(tsv, 'w').write('TX-SB-14-2023\tx\n')
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()): run('--titles', tsv)
+        finally: del os.environ['BILL_TEXT_STORE']
 
     def test_ids_and_sessions(self):
         self.assertEqual([bt.special_code(0, n) for n in ('2023-2024 Texas Regular Session', '884 Texas Special Session', '2025-2025_2nd_Special_Session', '2020 First Special Session', '2020 Special Session I', '2021_Special_Session')], ['', '4', '2', '1', '1', '1'])
