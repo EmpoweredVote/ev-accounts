@@ -953,31 +953,6 @@
       }
     },
     {
-      "id": "f8bcb3919e9539f3537056bda391c7e665bfc09e5ea78a3fa618a61d2fae01a3",
-      "kind": "record",
-      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
-      "date": "2023-06-21",
-      "date_precision": "day",
-      "instrument_id": "OR-SB-1089-2023",
-      "act": "yea",
-      "motion": "Third reading.  Carried by Manning Jr.  Passed.",
-      "gate_by_topic": {
-        "healthcare": "none"
-      },
-      "note": "OR Senate, Third reading.  Carried by Manning Jr.  Passed., 2023-06-21: yea (tally 17–8).",
-      "subjects": [
-        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
-      ],
-      "topic_keys": [
-        "healthcare"
-      ],
-      "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "8cbdc51f9a1d5ece8b9c23ef6732b6f945fcf9fe21b8c95ae419065b1c9e59ed",
       "kind": "record",
       "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
@@ -992,6 +967,31 @@
       "note": "OR Senate, Third reading.  Carried by Meek.  Passed., 2025-03-17: yea (tally 22–5).",
       "subjects": [
         "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84b39f56d409271a4bfedc9fb0fce4f0084fe066572757132fc5907660cf6c6f",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "yea",
+      "motion": "Third reading.  Carried by Manning Jr.  Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR Senate, Third reading.  Carried by Manning Jr.  Passed., 2023-06-20: yea (tally 17–8).",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
       ],
       "topic_keys": [
         "healthcare"

@@ -882,28 +882,6 @@
       }
     },
     {
-      "id": "dd440c8199a0ebc2623eb237b01eedaeaf74f7596ea0878377045471f53fc0a9",
-      "kind": "record",
-      "url": "https://www.kslegislature.gov/li_2020s/b2020s/measures/hb2006/",
-      "date": "2020",
-      "date_precision": "year",
-      "instrument_id": "KS-HB-2006-2020",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HB 2006 (2020): Expanding medical assistance eligibility and implementing a health insurance plan reinsurance program.",
-      "subjects": [
-        "create a program that helps insurers pay costly claims for individual marketplace plans, with federal approval"
-      ],
-      "topic_keys": [
-        "healthcare"
-      ],
-      "provenance": {
-        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "dffe11741c15b223de28ef3d9eaade742486b39a9c6156ef3583b1ce97e51167",
       "kind": "record",
       "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb199/",
@@ -1018,6 +996,28 @@
       "note": "KS House, Final Action - Passed, 2026-02-19: nay (tally 87–35).",
       "subjects": [
         "require the insurance department, when a legislator asks, to report how a health insurance bill would affect costs for covered people"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e6b9942af6b5d9a750cf8b14f68473d0ac202ffa7a8387e150864ea805efeb0",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020s/b2020s/measures/hb2006/",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2006-S1-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2006 (2020): Expanding medical assistance eligibility and implementing a health insurance plan reinsurance program.",
+      "subjects": [
+        "create a program that helps insurers pay costly claims for individual marketplace plans, with federal approval"
       ],
       "topic_keys": [
         "healthcare"
