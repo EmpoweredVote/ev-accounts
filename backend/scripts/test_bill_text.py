@@ -493,6 +493,22 @@ class T(unittest.TestCase):
         with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/2023/x', 'Enrolled')
         self.assertEqual(bt.put(self.s, self.ID, PAGES['/lib'][1].encode(), BASE + '/2023/x', 'Enrolled')[1], 'saved')
 
+    def test_a_bill_filed_early_is_not_taken_for_its_namesake(self):
+        """2026-12-29: 50 bills filed in November or December, asked for under the filing year, gave another bill of that number with no error."""
+        import contextlib, io
+        self.plant(cand('/lib')); os.environ['BILL_TEXT_STORE'] = self.dir; tsv = os.path.join(self.dir, 't.tsv'); outd = os.path.join(self.dir, 'out')
+        def run(*x):
+            b = io.StringIO()
+            with contextlib.redirect_stdout(b): code = bt.main(['get', self.ID, '--out', outd, *x])
+            return code, b.getvalue()
+        try:
+            code, out = run(); self.assertEqual(code, 0); self.assertIn('title: ' + LIBRARY, out)   # a person can see which bill came
+            open(tsv, 'w').write(f'{self.ID}\t{LEAVE}\n'); code, out = run('--titles', tsv); self.assertEqual(code, 1); self.assertIn("not this bill's", out)
+            open(tsv, 'w').write(f'{self.ID}\t{LIBRARY}\n'); self.assertEqual(run('--titles', tsv)[0], 0)
+            open(tsv, 'w').write('TX-SB-14-2023\tx\n')
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()): run('--titles', tsv)
+        finally: del os.environ['BILL_TEXT_STORE']
+
     def test_ids_and_sessions(self):
         self.assertEqual([bt.special_code(0, n) for n in ('2023-2024 Texas Regular Session', '884 Texas Special Session', '2025-2025_2nd_Special_Session', '2020 First Special Session', '2020 Special Session I', '2021_Special_Session')], ['', '4', '2', '1', '1', '1'])
         self.assertEqual([(b['kind'], b['number'], b['special']) for b in map(bt.parse_id, ('WA-ESSB-5044-2021', 'MN-HF-29-S1-2021', 'FL-HB-31-2026', 'MA-H5090-2021', 'TN-HB-0843-2023'))], [('SB', '5044', None), ('HF', '29', '1'), ('H', '31', None), ('H', '5090', None), ('HB', '843', None)])

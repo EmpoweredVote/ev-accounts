@@ -17,6 +17,10 @@ A text is saved before it is returned. A refused address is saved too, and not t
 `get` writes <out>/<bill>.<version>.txt: a '#' line (id, version, date, address, sha256, marks) and then the text, with
 struck words as [-...-] and added words as {+...+}. MARKS HAVE THREE ANSWERS: marks; no-changes (a person checked the
 document); unknown. 🔴 "unknown" never means "no changes": open the original (--original writes it) before saying so.
+🔴 The year is the SESSION's year. A bill filed in November or December belongs to the next session: under its filing year
+Texas, Florida, Virginia, South Carolina and Missouri often hold ANOTHER bill of that number, and it comes back with no error
+(50 bills, 2026-12-29). So each line ends with the bill's title: read it. For several bills, --titles <tsv: bill, title you
+expect> refuses a bill whose title is another one; --title does it for one bill.
 Prints one line per bill. Exit 0 all found; 1 some not found or refused; 2 usage.
 
 Tables: essentials.bill_text_documents / _claims / _refusals (CA_0776). Files: private bucket bill-texts (CA_0777).
@@ -765,14 +769,21 @@ def main(argv):
     import argparse
     ap = argparse.ArgumentParser(prog='bill-text', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('cmd', choices=['get', 'has', 'put', 'no-changes', 'remake']); ap.add_argument('bills', nargs='+')
-    for o in ('out', 'version', 'session', 'special', 'title', 'retry-refused', 'file', 'url', 'date', 'note'): ap.add_argument('--' + o)
+    for o in ('out', 'version', 'session', 'special', 'title', 'titles', 'retry-refused', 'file', 'url', 'date', 'note'): ap.add_argument('--' + o)
     for o in ('original', 'offline', 'allow-legiscan'): ap.add_argument('--' + o, action='store_true')
     a = ap.parse_args(argv)
     need = {'get': ['out'], 'put': ['file', 'url', 'version'], 'no-changes': ['version', 'note'], 'has': [], 'remake': []}[a.cmd]
     if any(not getattr(a, n) for n in need): ap.error(f"{a.cmd} needs " + ', '.join('--' + n for n in need))
-    for o in ('out', 'file'):   # npm --prefix runs from backend/, so a relative path lands in the wrong folder
+    for o in ('out', 'file', 'titles'):   # npm --prefix runs from backend/, so a relative path lands in the wrong folder
         if getattr(a, o) and not os.path.isabs(getattr(a, o)): ap.error(f'--{o} must be an absolute path')
     if len(a.bills) > 1 and (a.session or a.special or a.title or a.cmd in ('put', 'no-changes')): ap.error('one bill at a time with these options')
+    if a.title and a.titles: ap.error('--title or --titles, not both')
+    titles = {}
+    if a.titles:
+        for l in open(a.titles, encoding='utf-8'):
+            if l.strip(): i, _, t = l.rstrip('\n').partition('\t'); titles[i.strip().upper()] = t.strip()
+        gone = [x for x in a.bills if not titles.get(x.strip().upper())]
+        if gone: ap.error('--titles has no title for ' + ', '.join(gone))
     root = os.environ.get('BILL_TEXT_STORE'); store = FolderStore(root) if root else LiveStore()
     by, bad = f"bill-text {os.uname().nodename.split('.')[0]} {os.getpid()}", 0
     for bid in a.bills:
@@ -786,9 +797,9 @@ def main(argv):
                 d, _ = get(store, bid, a.version, a.session, a.special, a.title, offline=True)
                 if d.get('_note') or d['marks_status'] != 'unknown': raise Stop(f"{bid}: {d.get('_note') or 'marks are already ' + d['marks_status']}")
                 store.no_changes(d['id'], a.note); print(f'{bid}: recorded as checked, no changes'); continue
-            d, how = get(store, bid, a.version, a.session, a.special, a.title, a.offline, a.retry_refused, a.allow_legiscan, by)
+            d, how = get(store, bid, a.version, a.session, a.special, a.title or titles.get(bid.strip().upper()), a.offline, a.retry_refused, a.allow_legiscan, by)
             p, marks = write_out(store, bid, d, a.out, a.original)
-            print(f"{how} {bid} {d['version_name']} {d['version_date'] or ''} | {marks} | {p}" + (f" | ⚠ {d['_note']}" if d.get('_note') else ''), flush=True)
+            print(f"{how} {bid} {d['version_name']} {d['version_date'] or ''} | {marks} | {p} | title: {(d.get('title') or 'none on file')[:120]}" + (f" | ⚠ {d['_note']}" if d.get('_note') else ''), flush=True)
         except (Stop, RuntimeError) as e: bad += 1; print(f'NOT FOUND {e}', flush=True)
     print(f'{len(a.bills)} bill(s), {bad} without a text, {len(REQUESTS)} outside request(s)')
     return 1 if bad else 0
