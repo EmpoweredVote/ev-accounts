@@ -1754,6 +1754,9 @@ cannot confirm (`below-threshold`), in this order:
    - **Before you list a council's old roll call, check who sat then.** A 2017 county resolution was on the list for ten commissioners; none of them was in office in 2017.
    - **Look also at the unread pages of people who fit no answer.** Their pages come after those of people without any result, but on fossil fuels
      a senator's and a governor's own words on drilling stood among them.
+   - 🔴 **When a closed bill, vote or sponsor list opens, check EVERYONE it names, not only the people who waited for it.** On homelessness (2026-12-28)
+     two Colorado bills were opened for 21 people. The same votes moved 16 people who were already placed to another rung, and two people filed as
+     "nothing found" had voted. A council's sponsor list did the same for three more. Match the whole list to the roster by script, and give placed people the new act too.
    - 🔴 **`--words` must catch a paper's own phrases for the question.** The first list for 2020-election missed titles such as
      "questioned 2020 election", "claimed fraud in 2020 election" and "election integrity". Six useful pages sat at priority 3,
      and ten people were filed as "nothing found" beside them (2026-12-26). Read 100 titles of priority 3 before you trust it.
