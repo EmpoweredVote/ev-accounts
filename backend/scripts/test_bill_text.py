@@ -322,6 +322,17 @@ class T(unittest.TestCase):
         self.assertEqual([bt.wanted(t('HB9_HD1_', 'HB9_'), v)['type'] for v in ('introduced', None)], ['Introduced', 'HD1'])   # a later draft is not saved as "Introduced"
         with self.assertRaisesRegex(bt.Stop, 'as filed is not listed'): bt.wanted(t('HB648_HD1_'), 'introduced')
 
+    def test_ohio_orders_its_versions_by_the_code_in_the_address(self):
+        """Ohio's list has the newest version first, undated, all called "Introduced": SB 215's Senate-passed text was given for the text as filed (2026-12-29)."""
+        t = lambda *n: [{'type': 'Introduced', 'date': '', 'state_link': f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sb215/{x}/pdf/'} for x in n]
+        w = lambda v, *n: bt.wanted(t(*n), v)
+        for n in (('02_PS', '01_RS', '00_IN'), ('00_IN', '01_RS', '02_PS')):
+            self.assertIn('/00_IN/', w('introduced', *n)['state_link']); self.assertIn('/02_PS/', w(None, *n)['state_link'])
+            self.assertEqual(w(None, *n)['type'], '02_PS'); self.assertIn('/01_RS/', w('01_RS', *n)['state_link'])
+        self.assertIsNone(w('introduced', '02_PS', '01_RS'))   # the text as filed is not listed: never a later one in its place
+        old = [dict(x, state_link=f'https://search-prod.lis.state.oh.us/solarapi/v1/general_assembly_135/bills/hb1/{c}/hb1_{c[3:]}_{c[:2]}?format=pdf') for x, c in zip(t('a', 'b'), ('PH/02', 'IN/00'))]
+        self.assertIn('/IN/00/', bt.wanted(old, 'introduced')['state_link'])
+
     def test_a_hawaii_stamp_that_does_not_scan_needs_its_listed_address(self):
         """Hawaii stamps the number by hand and the page text loses it ("H B N _ _"): 28 good bills were refused (2026-12-24)."""
         c = {'state': 'HI', 'kind': 'HB', 'number': '1489', 'start': 2025, 'end': 2025, 'special': '', 'title': 'RELATING TO HOMELESSNESS.', 'title2': None}
