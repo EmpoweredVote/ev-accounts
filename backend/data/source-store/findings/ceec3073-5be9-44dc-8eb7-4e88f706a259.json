@@ -550,6 +550,78 @@
           "sha256": "86dc50ec91219c209f21625cf604e846627918902ebcaac79f4ab640d093d14f"
         }
       }
+    },
+    {
+      "id": "7de3572fa05d96e91c1903fdc42bb04ef93811e2b7aeff02f1020d96b49c993d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-S-322-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 322 (2019): Health Plans",
+      "subjects": [
+        "require insurers to offer at least one full health plan that covers preexisting conditions if the Affordable Care Act is repealed or struck "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "13833e659adda890d5c57e4c895cfcd420a7fe37984b957be3686234c6949dc0",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#9",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#9, 2019-04-25: yea (tally 23–14).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34954aef44c73664e48b0a6573173c77a3b68b2179663564e19f15cd009e271a",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#22",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#22, 2019-05-03: yea (tally 23–13).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

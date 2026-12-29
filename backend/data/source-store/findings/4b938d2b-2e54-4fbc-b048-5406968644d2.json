@@ -738,6 +738,28 @@
           "sha256": "d2626f632ca1fee7f02af1bd33cf864d2f11f05cbc33baaae36018c0ca535cf2"
         }
       }
+    },
+    {
+      "id": "c92f53deacf626de939a77692951edc18460085061a60fa0ab897543b4b813d4",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/183/details",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-183-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 183 (2026): Income tax deduction for health insurance premiums.",
+      "subjects": [
+        "let people deduct the health insurance premiums they pay from their income for state tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

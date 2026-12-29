@@ -2727,6 +2727,116 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d77da228f6007ff170d1774a46a35b6d087a326db0134e124b215e92b5c489b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2126&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2126-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2126 (2018): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "bar insurers from excluding preexisting conditions or charging more based on gender, and let children stay on a parent's plan until age 26"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b54c27d22a46e9d5dbaafda3c17d4ff065c11d3d19ce4f37487b4d0bf50813e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1415&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1415-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1415 (2019): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "create a state health plan, run through Medicaid, that people who do not qualify for Medicaid can buy on the federal marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69475a926f1ce62cb1ac66c197652a21e188ae5475e0575bf119854709929775",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=29&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-29-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 29 (2026): ESTABLISHING THE HAWAII HEALTH PLAN WORKING GROUP TO DESIGN AND RECOMMEND A BASIC, AFFORDABLE HAWAII HEALTH PLAN AVAILABLE TO EVERY RESIDENT OF THE STATE.",
+      "subjects": [
+        "set up a working group to design and recommend a basic, affordable health plan open to every resident"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "603807ef407fae9dfc3aee22d34d2c6643fbd659ef3b92af1401297d4d6985d0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1545&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1545-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1545 (2026): RELATING TO HEALTH CARE PLANS FOR WORKERS.",
+      "subjects": [
+        "set up a five-year test of portable health plans for gig workers and others without coverage from an employer, and allow premium help for so"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d5e45afa7576c5fc654e1a7fe2ea470d527d956cafdd74bb41e9a72bba5e75f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2143&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2143-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2143 (2026): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "create Hawaii Care, a single-payer health system for all residents that would replace other coverage once federal approval is given"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

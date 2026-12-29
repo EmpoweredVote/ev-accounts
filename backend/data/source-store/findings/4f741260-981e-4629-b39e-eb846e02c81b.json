@@ -2260,6 +2260,50 @@
           "sha256": "0f47e542615631cc863019da6309cf2240d35698a5d4765f309973f108ab8ac0"
         }
       }
+    },
+    {
+      "id": "a5f8ea7578039edad884ea23178a10e5d8bd99e34de578ee30f7680fd4ecb137",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1199&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1199 (2018): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49f9921debd862675130ce7174d77ac3fe53381b325a51d1404ad86b6c9498fe",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=10&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-10-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SCR 10 (2025): URGING THE ADMINISTRATOR OF THE STATE HEALTH PLANNING AND DEVELOPMENT AGENCY TO ESTABLISH A WORKING GROUP ON HEALTH INSURANCE REFORM TO PROVIDE RECOMMENDATIONS ",
+      "subjects": [
+        "urge the state to set up a working group on delays caused by insurers' approval requirements"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

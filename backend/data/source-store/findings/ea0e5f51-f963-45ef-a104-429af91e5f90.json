@@ -1048,6 +1048,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "56f3dbb6867b20f556f1990315d0ab096343f7e8887f99ec342c48f36552f82c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83261",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2795-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2795 (2025): Single payor; health care",
+      "subjects": [
+        "create a state health program without premiums that any resident may join while private insurance stays allowed, once lawmakers approve taxe"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

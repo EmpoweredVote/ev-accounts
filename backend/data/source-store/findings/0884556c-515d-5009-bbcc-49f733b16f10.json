@@ -395,6 +395,56 @@
           "sha256": "e435fd3f6ee491d4720919bd6017fdd71a0146f93849e0a4697ea3bd5a47de6d"
         }
       }
+    },
+    {
+      "id": "130128d9947aeb16938076ebf2aef8fefee331fd7ef4c2a8fc679e9d2eafd679",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "nay",
+      "motion": "Third Reading RCS#9",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#9, 2019-04-25: nay (tally 23–14).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fd4c5193b28afca7b3fd8360770022e9c4102d444798583d69546d9d4fa49a5b",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "nay",
+      "motion": "Third Reading RCS#22",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#22, 2019-05-03: nay (tally 23–13).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

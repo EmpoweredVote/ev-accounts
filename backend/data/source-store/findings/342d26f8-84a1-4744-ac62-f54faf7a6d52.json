@@ -637,6 +637,28 @@
           "sha256": "278b3ac2495e38fdecf1d41961b33c1307d0c6fbc155736dbc8d05a5c0823b26"
         }
       }
+    },
+    {
+      "id": "2b6702ebaa8004b4586dfd12700b6b611c31e40c527cf7b48f1925e4f67b1206",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5070&session=123&summary=B",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "SC-H-5070-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 5070 (2020): Health benefit plan; prohibit preexisting condition exclusions in plans",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

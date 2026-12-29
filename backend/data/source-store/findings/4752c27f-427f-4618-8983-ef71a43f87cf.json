@@ -537,6 +537,53 @@
           "sha256": "00c720153c022a5046b523dffc9d4fd08081745f8a5def311afb66c2a3fbacca"
         }
       }
+    },
+    {
+      "id": "130b13ba9c4878549be6367bcdcb2cf03eafe94ba65eef37a0e0db5523cde665",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/497",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-H-497-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 497 (2025): Nonprofit Agricultural Organization Medical Benefit Plans",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c78c0e7a457b671da5b1383a430d4c7856f16edf097593a65f6f455586e42970",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#287",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL House, Third Reading RCS#287, 2025-04-29: yea (tally 114–0).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

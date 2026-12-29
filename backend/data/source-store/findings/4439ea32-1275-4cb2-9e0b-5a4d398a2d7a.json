@@ -1802,6 +1802,28 @@
           "sha256": "595cb03df566ca5842e9b279ae25f629733f1c4d8dcc4e25c61f52d0048e96d3"
         }
       }
+    },
+    {
+      "id": "405538ff3ffc19ef51f1fadd524a7db5e5733f5b814ca4fec56d5ab8c1ec17bb",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3305&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-3305-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 3305 (2026): RELATING TO HEALTH CARE.",
+      "subjects": [
+        "create Hawaii Care, a single-payer health system for all residents that would replace other coverage once federal approval is given"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

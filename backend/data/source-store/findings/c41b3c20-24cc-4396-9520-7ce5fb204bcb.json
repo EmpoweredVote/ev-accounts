@@ -609,6 +609,31 @@
           "sha256": "588bfb3079010746f9e820c9c8717f26e62e67467b080a385221108fe91f9657"
         }
       }
+    },
+    {
+      "id": "26bf5b8bcf9e114b7b7d9310e3d7c16247e0f334e76afbab2a44a4595ab0d067",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#6",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#6, 2025-04-03: yea (tally 32–4).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

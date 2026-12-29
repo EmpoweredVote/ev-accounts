@@ -1140,6 +1140,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4938f05bc46d33872056431f06823d66818fb95ff4aa314a415b107ff4f21dae",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/263567.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1207-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1207 (2024): create requirements for the disclosure of certain information relating to health care sharing arrangements.",
+      "subjects": [
+        "set rules on what groups whose members share medical bills must disclose"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

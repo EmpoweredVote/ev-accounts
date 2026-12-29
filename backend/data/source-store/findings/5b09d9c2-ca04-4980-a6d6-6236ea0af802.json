@@ -1112,6 +1112,103 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d1f96f8ce1f4347e8f1b186d5adf65b2c252e192e6d36ed6d39427b6aa1c0daf",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1631 (2019): Short term insurance plans. Specifies certain coverage and disclosures that must be provided with respect to a short term insurance plan, including renewal, wit",
+      "subjects": [
+        "let short-term health plans last up to a year and be renewed twice, and have insurers selling them offer one that does not limit coverage fo"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a17b737785101973972ffb8f016ed6732442bf9b6f3ff8f5401f721ffc986718",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-16",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-16: yea (tally 48–1).",
+      "subjects": [
+        "let short-term health plans last up to a year without being renewed, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "157a8b751614b10959f8eff4ac6b435e34f0e7896e7c1a4823dfde5f35758437",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Senate - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Rules Suspended. Conference Committee Report 1, 2019-04-24: yea (tally 26–23).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for three years or longer, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8cddfc23d3c26fb213b341f54b01f1cca11ac1677b5810efa37679610479141",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/bills/senate/337/details",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-337-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 43–6).",
+      "subjects": [
+        "change many insurance and health care laws, and have the state study changes to its Medicaid program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1985,6 +1985,50 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "f89ea523a17d1339de5c1aae293dbd567288ac73d202732a9cf210b0ba0eb044",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/sr303",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-303-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 303 (2019): Reaffirms support of Patient Protection and Affordable Care Act",
+      "subjects": [
+        "restate the Ohio Senate's support for the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fc42352883d3e4eb053de7b1466ff8821d24bf20597d61e744b1ffcdc9e5d9a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb78",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-78-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 78 (2025): Establish and operate the Ohio Health Care Plan",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

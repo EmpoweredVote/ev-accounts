@@ -1106,6 +1106,28 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8a8fc73a400c93c86c8f82c8e137ed67e36b50128a5b2b3412903628fe961cf3",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0100-0199/HB0108IN.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-108-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 108 (2023): Medicaid; expand eligibility under federal Affordable Care Act.",
+      "subjects": [
+        "expand Medicaid to people under 65 who earn up to 133 percent of the poverty level"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

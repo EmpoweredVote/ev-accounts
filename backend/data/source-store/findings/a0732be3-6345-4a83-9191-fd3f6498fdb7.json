@@ -1107,6 +1107,97 @@
           "sha256": "5c9dfb5c1236fbbea7b709b00e61b326c78fffbc129d2bb88fbf053f1b885ca0"
         }
       }
+    },
+    {
+      "id": "cf1fa5b7e9e41b45527056045eb90b11463e37bf2136dd7ec094258b02c6d53b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb125",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-125-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 125 (2021): Regards health insurance premiums and benefits",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e9fded65da1b2dad1f57cdb2fd3cccd89e7b335ae9070960ec5607a8a8163829",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb446",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-446-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 446 (2021): Provide universal health care coverage to all Ohio residents",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0acc7f33e139a02e3e6df212031ba20619ca672caa866079a7feb07cdc57554",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb438",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-438-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 438 (2025): Enact the FAMILY Act",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3e1ec7ff80cc7995574d3188eaf5899af25e8288e8cf04e8e90cfa383b2caaf",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: yea (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

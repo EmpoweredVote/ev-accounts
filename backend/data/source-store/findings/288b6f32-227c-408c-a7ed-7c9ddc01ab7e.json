@@ -1568,6 +1568,72 @@
           "sha256": "e859896244eb03e9e121b882a39b6dc8f067cd4b29743aa78941c15a40ceb161"
         }
       }
+    },
+    {
+      "id": "5616865f0a628f06e7e08f7da3f82e1fdfd18d23f12793293ce9ebab8e28ddad",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2207&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2207-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2207 (2018): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e75fe60f0e14fd9106626dbae93478dd3c56f35dedde42f718e2516e88bb55dd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2199&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2199 (2018): RELATING TO INSURANCE.",
+      "subjects": [
+        "let the state seek and use federal approval to waive some Affordable Care Act rules, with the aim of a program that helps cover high-cost pa"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "790c3b657949cff125b52393eeecb33f6c4e9806acf1cbde273fc4d5fbbf3dcd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=10&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-10-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 10 (2025): URGING THE ADMINISTRATOR OF THE STATE HEALTH PLANNING AND DEVELOPMENT AGENCY TO ESTABLISH A WORKING GROUP ON HEALTH INSURANCE REFORM TO PROVIDE RECOMMENDATIONS ",
+      "subjects": [
+        "urge the state to set up a working group on delays caused by insurers' approval requirements"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

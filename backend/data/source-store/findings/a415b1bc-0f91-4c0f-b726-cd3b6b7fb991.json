@@ -1701,6 +1701,28 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bdad73fd4d759ef8f74c0bfac37071b7306b20078edd484629bddc6d118d5695",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=437&year=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-437-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 437 (2022): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "let a state agency keep planning for universal, publicly run health insurance and report on it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
