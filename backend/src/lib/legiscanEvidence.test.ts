@@ -305,6 +305,11 @@ describe('verifyLegiscanLine', () => {
     expect(fits(rec, 'Scott Conklin', 'Henry Conklin', 'Conklin')).toBe('name_not_present');
     const two = bill(sp(2, 'H. Scott', 'Conklin', { name: 'Scott Conklin' }), sp(4, 'Scott', 'Conklin', { name: 'Scott A. Conklin' }));
     expect(fits(two, 'Scott Conklin', 'Scott Conklin', 'Conklin')).toBe('name_not_present');
+    // Our name spells the printed initial out (Virginia, 2026-12-28); another first letter is another person.
+    const va = bill(sp(5, 'H. Otto', 'Wachsmann', { name: 'H. Otto Wachsmann', suffix: 'Jr.' }), sp(3, 'Ann', 'Lee'));
+    expect(fits(va, 'H. Otto Wachsmann', 'Howard Otto Wachsmann, Jr.', 'Wachsmann')).toBe('verified');
+    expect(fits(va, 'H. Otto Wachsmann', 'James Otto Wachsmann', 'Wachsmann')).toBe('name_not_present');
+    expect(fits(va, 'H. Otto Wachsmann', 'Howard Lee Wachsmann', 'Wachsmann')).toBe('name_not_present');
   });
 
   it('fits a person who goes by a middle name, only when no one else of that surname in the record fits (SC 2026-11-14)', () => {

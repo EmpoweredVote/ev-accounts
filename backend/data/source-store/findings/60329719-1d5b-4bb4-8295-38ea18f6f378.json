@@ -1148,6 +1148,72 @@
           "sha256": "c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6"
         }
       }
+    },
+    {
+      "id": "d91b1ec638e4a0bcca64eed59450a0fd116da25710fa569a614afa89a4d22bba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-05-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e07d97d5e479f23b989af8acdd47252ff931f5778299aacb6e14cd771c3f93f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1277",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1277-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1277 (2019): State Public Option Act",
+      "subjects": [
+        "let states offer residents the choice to buy into Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf402c257355853a5abeefd023a95dd6f48b8dd36ea5cb5196e8f668947120c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1976",
+      "date": "2021-03-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1976-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1976 (2021): Medicare for All Act of 2021",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

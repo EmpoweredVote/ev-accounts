@@ -1768,6 +1768,78 @@
           "sha256": "82710467b237c573d7282f3bc08d56dfc56eef4afb99d1d83e7a80d3a0aafe50"
         }
       }
+    },
+    {
+      "id": "27e7b334a4f14f620cee0ba6253b5a9f325607433d033b7a88bc7688798b607a",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1167?ys=2018RS",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1167-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1167 (2018): Protect Maryland Health Care Act of 2018",
+      "subjects": [
+        "set up state help with premiums on top of the federal tax credits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ed8a6c93830eb2cdbaae94cb441920b1251b99db2807549ce46e11f709b3306",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0258?ys=2019RS",
+      "date": "2019-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-258-2019",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2019-03-16: yea (tally 97–37).",
+      "subjects": [
+        "charge insurers a state fee to help steady the market for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c82a3311a64d4c5c1a4ee2b4eaf916830e6f5310a17fe05e7cf04dd1f7a6828",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0780?ys=2021RS&search=True",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-780-2021",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2021-03-16: yea (tally 93–37).",
+      "subjects": [
+        "create a state program that helps young adults pay for insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

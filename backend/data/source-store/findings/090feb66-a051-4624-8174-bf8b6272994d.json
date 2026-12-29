@@ -2055,6 +2055,331 @@
         "fetched_at": "2026-12-25T02:17:56.725Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "af15248694121de83f88aa9da07a74c4a304ff27dd9cfcd1a2c82de95a3e85e9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1689",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1689-2019",
+      "act": "nay",
+      "motion": "Passed Senate (28-Y 12-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate (28-Y 12-N), 2019-02-05: nay (tally 28–12).",
+      "subjects": [
+        "let associations offer their own health plans, exempt from state rules on premiums and cancellation"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f07aeca2b300f4cbe4e6441e67e3acd22b2d4ddd1563ef836da455a01fd4354c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1689",
+      "date": "2019-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1689-2019",
+      "act": "nay",
+      "motion": "House amendments agreed to by Senate (28-Y 12-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, House amendments agreed to by Senate (28-Y 12-N), 2019-02-20: nay (tally 28–12).",
+      "subjects": [
+        "let associations offer their own health plans, exempt from state rules on premiums and cancellation"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a1d956d861f3b035bb93c46d456375503d3270d83039fe7d6a98faf49aee7dbb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB1661",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1661-2019",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (35-Y 4-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute (35-Y 4-N), 2019-02-15: yea (tally 35–4).",
+      "subjects": [
+        "let associations such as farm groups offer health plans outside many of the state's insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "277e27be5ecb4e57fb0ed066d3a7df2b5d0efd389387f9fb86bfe87563a1ff00",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1141",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1141-2020",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (21-Y 19-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute (21-Y 19-N), 2020-03-05: yea (tally 21–19).",
+      "subjects": [
+        "stop insurers from selling new plans that do not meet the Affordable Care Act's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3dfc523c4f777d0f37b85b8248e16699e56c8b735e513a435017c809208635f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (21-Y 19-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute (21-Y 19-N), 2020-02-24: yea (tally 21–19).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c568df5ff1caed165454e033cce6d383b0552ba8eb2d4918fbe031e3bcba9209",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "yea",
+      "motion": "Conference report agreed to by Senate (21-Y 19-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Conference report agreed to by Senate (21-Y 19-N), 2020-03-07: yea (tally 21–19).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8f748175abeac548f6ad6adc8918d7de7db908018a7ade38878ac1e99038b12",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB195",
+      "date": "2022-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-195-2022",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (40-Y 0-N)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, Read third time and passed Senate (40-Y 0-N), 2022-02-07: yea (tally 40–0).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2988b018f9284abb62fbd9f2f716bfb33e00085f8fe691c8dd50c666cc439846",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB195",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-195-2022",
+      "act": "yea",
+      "motion": "House substitute agreed to by Senate (40-Y 0-N)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, House substitute agreed to by Senate (40-Y 0-N), 2022-03-01: yea (tally 40–0).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f08a0dcc52d64bdfbb8622dac28a513cb5b4701ef3cef6e7e352c5979a4fc89d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (40-Y 0-N)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, Passed Senate with substitute (40-Y 0-N), 2022-02-24: yea (tally 40–0).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c96313abc5805955aa8a8c9c65b22c6b00bec0f4435cedca39caad3306de59c1",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB327",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-327-2026",
+      "act": "yea",
+      "motion": "Passed Senate (40-Y 0-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, Passed Senate (40-Y 0-N 0-A), 2026-02-26: yea (tally 40–0).",
+      "subjects": [
+        "extend a state program that lowers premiums by covering part of insurers' highest costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "445f51daa111b44f2b172b47e02c5ab273452e345ba2b1069e317e173566d4aa",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "yea",
+      "motion": "Passed Senate with substitute (24-Y 16-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute (24-Y 16-N 0-A), 2026-03-11: yea (tally 24–16).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "212cf12f50d3ac1841a06885d7e4c2b26341a96c789b037347c83748e181799e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB780",
+      "date": "2013-01-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-780-2013",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (39-Y 0-N)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA Senate, Read third time and passed Senate (39-Y 0-N), 2013-01-28: yea (tally 39–0).",
+      "subjects": [
+        "end the state's open enrollment program, which took people without regard to their health"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca96f085edbc4905e4ed1e3f4b9b57df567c4fba3764df566d598a290ef79e52",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB921",
+      "date": "2013-01-18",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-921-2013",
+      "act": "yea",
+      "motion": "Passed Senate (32-Y 5-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA Senate, Passed Senate (32-Y 5-N), 2013-01-18: yea (tally 32–5).",
+      "subjects": [
+        "bar insurers from refusing to cover conditions people already have, and set other rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

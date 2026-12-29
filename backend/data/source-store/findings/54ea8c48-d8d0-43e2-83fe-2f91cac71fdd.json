@@ -2705,6 +2705,131 @@
           "sha256": "811c3bdf8ba0ef461d3688349f0259832c89e78cabab1db9326dc4e8e903995d"
         }
       }
+    },
+    {
+      "id": "d82a461ce36864602dfaf7aebf5d5358cbd46adc8e95eb75958266f1778702a7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0258?ys=2019RS",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-258-2019",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2019-03-28: yea (tally 40–7).",
+      "subjects": [
+        "charge insurers a state fee to help steady the market for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c2d4a6c169cffa919aa43dcad03b3145310397c90c9bf05020f3204fa78855c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0780?ys=2021RS&search=True",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-780-2021",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MD Senate, Third Reading Passed, 2021-03-29: yea (tally 47–0).",
+      "subjects": [
+        "create a state program that helps young adults pay for insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "137d98d88e724b8710f4f0d7295f48ee8600c99a27725c6763dff95ef3e78649",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0023?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-23-2024",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2024-03-27: yea (tally 36–10).",
+      "subjects": [
+        "change how plans sold on the state's insurance marketplace cover dental care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc2998b77a3b0cd4d6f5ebc74451caa3d1c637612022d936aad881792e7e6130",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0953?ys=2024RS&search=True",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-953-2024",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MD Senate, Third Reading Passed, 2024-04-03: yea (tally 47–0).",
+      "subjects": [
+        "let a state program that helps young adults pay for insurance also spend money left over from earlier years"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fc5dd5e555550f3ceb6aac883016c25182c20c839cb19674ddd08ddc90f5cb5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1082?ys=2025RS&search=True",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1082-2025",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2025-04-07: yea (tally 34–12).",
+      "subjects": [
+        "create a state program that helps people pay for insurance if federal help with premiums is cut"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

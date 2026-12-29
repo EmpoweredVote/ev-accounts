@@ -536,6 +536,81 @@
           "sha256": "145269a406002c062697389fee17a5839c883cd95b14f9128ed6cd68cbce0517"
         }
       }
+    },
+    {
+      "id": "d83c5268d52989ac83f3bebb6b08949f9a9d9cde8b9610ace24a8a9a9a7476e6",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "yea",
+      "motion": "VOTE: Passage (57-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (57-Y 43-N), 2020-02-07: yea (tally 57–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ff76913e4d0b8f6f8cd6a5b7a085d712ab4a830e1d974d58f5114776d5369b2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Adoption (1-Y 94-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (1-Y 94-N), 2020-02-26: nay (tally 1–94).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d39113cab1045d84813fbe1d927b54800cd67440ac91059aece4fef188f52fed",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "yea",
+      "motion": "VOTE: Adoption (51-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (51-Y 43-N), 2020-03-05: yea (tally 51–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

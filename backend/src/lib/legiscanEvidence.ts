@@ -322,6 +322,8 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
   // Pennsylvania, 2026-12-26: the record prints an initial before the name the person goes by ("H. Scott" Conklin / Scott).
   const after = /^[A-Za-z]\.?\s+(\S+)$/.exec((p.first_name ?? '').trim());
   if (after && whole(fold(after[1])) && given[0] === fold(after[1])) return 1;
+  // Virginia, 2026-12-28: the same, where our name spells the initial out ("H. Otto" Wachsmann / Howard Otto).
+  if (after && whole(fold(after[1])) && given[1] === fold(after[1]) && given[0][0] === fold((p.first_name ?? '').trim())[0]) return 1;
   const middle = fold(joinInitials(p.middle_name ?? '')).split(' ')[0] ?? '';
   if (!whole(middle)) return 0;
   // ... or splits one given name in two ("Mary" "Louise" Isaacson / MaryLouise).
