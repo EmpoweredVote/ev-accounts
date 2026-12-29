@@ -1187,6 +1187,74 @@
           "sha256": "7ab41040a8e7a97b1794c32c8e687b250dbd2298a023702e61cf583c068ec720"
         }
       }
+    },
+    {
+      "id": "58bbb17d5fbde801f1464d90d66c8278bbc3bf9aa16e067455f4ded5566d1e6e",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/legislation-proposed-regulate-book-bans-100900108.html",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "\"Book bans are an attempt to censor educators and restrict the information and educational materials that students can have access to in school,\" Rabb said. \"In addition, these effectively unilateral decisions made by school boards are extremely harmful to LGBTQ+ youth and students of color given that the subjects discussed in these so-called 'inappropriate' and 'explicit' books often discuss many serious and real issues impacting these communities.\"",
+      "note": "Quoted in a Tribune-Review report of October 12, 2022 on the bill Rabb planned (filed as HB 2929 in November 2022). Source type: news.",
+      "subjects": [
+        "book bans in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "756c106f6c36a003fccdb9e1707fcf149ac59a180d7324d53573306866443e1e",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=2929",
+      "date": "2022-11-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2929-2022",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "First name on the \"Introduced by\" line of the bill.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "sponsor line of the bill text on file (education-library-books step 26)",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1b630590c5d4de63b318959cfa8f2f9068464a3cc0a6e982a3a3411058af80f",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1374",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1374-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "First name on the \"Introduced by\" line of the bill.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "sponsor line of the bill text on file (education-library-books step 26)",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

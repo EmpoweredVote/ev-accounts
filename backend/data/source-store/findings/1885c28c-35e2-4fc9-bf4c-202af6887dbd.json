@@ -1,6 +1,47 @@
 {
   "politician_id": "1885c28c-35e2-4fc9-bf4c-202af6887dbd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "55985bd4d29ae4ee49e4cd7428b403bf7f01fcf6f46c10594632984c6ba0fa66",
+      "kind": "own-words",
+      "url": "https://ed.sc.gov/state-board/state-board-of-education/uniform-procedure-for-selection-or-reconsideration-of-instructional-materials/letter-to-parents/",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "passage": "This regulation lays out consistent definitions outlined in long-standing South Carolina law and establishes a two-prong threshold test for local educators and boards to determine if materials available to students in public schools are (1) age and developmentally appropriate and (2) educationally suitable and aligned with the purpose of South Carolina’s instructional program. It also creates a uniform process for parents to contest materials before their local school board and, if necessary, to appeal to the State Board of Education to ensure that their concerns are fully addressed.",
+      "note": "Signed letter to parents from Ellen E. Weaver, State Superintendent of Education, about Regulation 43-170 of the State Board of Education. Signed paper, on the department's own site.",
+      "subjects": [
+        "complaints about school materials, including library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page saved in the shared store",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "425352b1a0f1f5aa033cc4ef0b28cee316ea9fcb153338465726c68b4c9e4123",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/sc-superintendent-wants-state-not-160935744.html",
+      "date": "2023-10-10",
+      "date_precision": "day",
+      "passage": "\"It is well within the purview and the responsibilities under state law of this board to advise on the age-appropriateness and alignment with the South Carolina instructional standards ... that is what we will be bringing before this board.\"",
+      "note": "Quoted in a news report on a planned state rule for school library materials; said by Weaver at a meeting of the state board of education on October 10, 2023. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -35,6 +35,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { officeWords } from '../lib/stage5RecordRule.js';
 import { storePaths } from '../lib/sourceStore.js';
+import { wordsNotStored } from '../../src/lib/wordsNotStored.js';
 
 export interface ExplainedRow {
   politician_id: string; outcome: string; has_answer: boolean; has_explanation: boolean; sources: number; passages: number; quotes?: number; reasoning?: string | null;
@@ -58,17 +59,7 @@ export function missing(r: ExplainedRow): string | null {
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
 }
 
-const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-/** Placed on own words, and no stretch the explanation quotes (3 words or more) is in a stored quote: the row shows page furniture. */
-export function wordsNotStored(r: { outcome: string; statement: boolean; reasoning?: string | null; snippets: string[] }): boolean {
-  if (r.outcome !== 'seated' || !r.statement || !r.snippets.length) return false;
-  // "That matches “…”" quotes our own answer, never the person.
-  const quoted = [...(r.reasoning ?? '').replace(/\bmatch(?:es|ing)?\s+[“"][^”"]+[”"]/g, ' ').matchAll(/[“"]([^”"]+)[”"]/g)].map((m) => plain(m[1])).filter((q) => q.split(' ').length >= 3);
-  const stored = r.snippets.map(plain);
-  // 40 characters from the start: a stored passage may end before a long quotation does. Or 40 from 20 on: it may start a word later.
-  const parts = (q: string) => [q.slice(0, 40).trim(), ...(q.length >= 60 ? [q.slice(20, 60).trim()] : [])];
-  return quoted.length > 0 && !quoted.some((q) => parts(q).some((w) => stored.some((s) => s.includes(w))));
-}
+export { wordsNotStored };
 
 /** What the page check's answer means here: null when nothing holds the topic open. `code` null: it could not run. */
 export function pagesProblem(code: number | null): string | null {
