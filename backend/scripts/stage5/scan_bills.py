@@ -119,6 +119,17 @@ TOPICS["healthcare"] = (re.compile(r"\b(single.payer|medicare.for.all|medicare.x
     re.compile(r"(flood|property|homeowners?|windstorm|hurricane|catastrophe|crop|wildfire|motor vehicle|automobile|title|life|workers.? compensation|unemployment|earthquake|medical malpractice) (re)?insurance|"
                  r"credit for reinsurance|animal|livestock|pet insurance|long.term care insurance|medicare supplement|medigap", re.I),
     r"affordable care|obamacare|single.payer|public option|medicare for all|pre.?existing|buy.?in|association health|health (insurance|benefit|coverage|care)")
+# same-sex-marriage (2026-12-29): legal recognition of same-sex couples. Many titles never say "same-sex": they say "marriage; make gender neutral",
+# "religious freedom", "conscience" or only "Equality Act", so those words are kept. Domestic-violence, tax and marriage-licence-fee bills come in through
+# "spouse" and "marriage": a longer list, not a seat. Checked against the 883 bills read by hand for this topic; the counts are in the pull request.
+TOPICS["same-sex-marriage"] = (re.compile(r"\b(marriages?|marital|marry|married|matrimon\w*|same.?(sex|gender)|opposite.?sex|civil unions?|civil ceremon\w+|domestic partner\w*|permanent partner\w*|spous(e|es|al)|"
+                 r"solemni[sz]\w*|obergefell|windsor|husbands?|wife|wives|domestic relations|(make |revis\w+ |remove )?gender.?(neutral|specific)\w*|"
+                 r"equality act|refund equality|(pride|globe) act|equality in|sexual orientation|(first amendment|religious freedom|marriage) (defense|protection|restoration)?.?act|"
+                 r"religious (freedom|liberty|exercise|belief|organi[sz]ation)s?|(freedom|rights?) of conscience|conscience (clause|protection)|sincerely held|live and let live|pastor protection|clergy|"
+                 r"wedding|uniting american families|american families united|government (nondiscrimination|discrimination)|discriminat\w+ (against|on the basis of) (a )?(religio\w+|belief\w*|marr\w+))\b", re.I),
+    re.compile(r"(property tax|homestead|disabled veteran|surviving spouse|military spouse|spouses? of (military|service|first responders?|veterans?))|(child|underage|minimum age)[^.;]{0,40}marriage|marriage (and family )?(therap\w+|counsel\w+)|"
+                 r"(abuse|assault|violence|battery|stalking)[^.;]{0,60}spous\w+|spous\w+[^.;]{0,60}(abuse|assault|violence|battery)|alimony|spousal (support|maintenance)|horse|livestock", re.I),
+    r"same.?(sex|gender)|opposite.?sex|civil union|domestic partner|obergefell|gender.?neutral|solemni|definition of marriage|sexual orientation|marriage equality|equal treatment|lawfully married|freedom of marriage")
 # campaign-finance (2026-12-29): who may give to campaigns, how much, and what outside groups may spend. Titles are often only "elections; campaign
 # finance" or name an act by number, so reporting, public money and use-of-funds words are kept too: the title sort cuts those, not this list.
 # Lobbyist, contractor and utility bans often say "political contribution" only. Checked against the bills read for the forecast; counts are in the pull request.
