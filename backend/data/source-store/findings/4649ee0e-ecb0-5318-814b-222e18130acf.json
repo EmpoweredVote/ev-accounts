@@ -1,6 +1,52 @@
 {
   "politician_id": "4649ee0e-ecb0-5318-814b-222e18130acf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d18281da41ce4771328b3a851c1dc4f6aea72d9530fb80233b877ac8af101260",
+      "kind": "record",
+      "url": "https://elkhartcounty.com/documents/4703/minutes_1-17-2023.docx.pdf",
+      "date": "2023-01-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Elkhart County commissioners: resolution asking the state legislature to pass a law \"Closing Indiana’s Obscenity Loophole\" (passed 2 to 1)",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Elkhart County Board of Commissioners, official minutes. The \"loophole\" is a legal defense for schools, museums, and libraries in the state law on giving obscene material to minors (WNDU, 2023-01-17). The text of the resolution is not on file. Roll call in the minutes: \"Bob Barnes, YAY; Brad Rogers, YAY; Suzie Weirick, NAY\". Weirick offered an own resolution \"to protect the Constitution and our youth\"; no second.",
+      "subjects": [
+        "obscenity law and libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "d589d4788430685771283067be39439e93935118e498244b350205b1508814cc",
+      "kind": "own-words",
+      "url": "https://www.wndu.com/2023/01/17/elkhart-county-commissioners-vote-close-obscenity-loophole/",
+      "date": "2023-01-17",
+      "date_precision": "day",
+      "passage": "“It’s a slippery slope and just because somebody deems something appropriate, and someone deemed it inappropriate, does not mean it should be a threat, a criminal threat to a librarian because someone else says its pornographic,” Commissioner Suzie Wierick told 16 News Now after voting against the resolution.",
+      "note": "Quoted by WNDU after the vote on the county resolution for Senate Bill 12 (2023), as county commissioner. The page spells the name Wierick. Source type: news.",
+      "subjects": [
+        "criminal charges for librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 29, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T18:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
