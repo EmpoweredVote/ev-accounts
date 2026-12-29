@@ -72,6 +72,28 @@
         "fetched_at": "2026-10-22T21:28:47.312Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e312ec5d6d885e48ffa1260d5f26c7e4c1c070063681cd6ed0e78cc9cf3f961",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1331760",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-7-2023",
+      "act": "yea",
+      "motion": "Adopt conference report (#1201)",
+      "note": "Louisiana House, Adopt conference report (#1201), 2023-06-08: yea (tally 68–26), as a state representative; the last House vote on the bill, on the text that became Act 436. The member also voted yea on final passage on 2023-06-05 (tally 74–27). The act covers parish and municipal public libraries only. It does not name school libraries.",
+      "subjects": [
+        "what minors may check out of public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books step 27",
+        "fetched_at": "2026-12-29T01:01:00.591Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -99,6 +121,33 @@
       "found": 3,
       "at": "2026-10-22T21:28:47.312Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans",
+        "public library books and minors"
+      ],
+      "places": [
+        "web search: What has Blake Miguez, Louisiana legislator, said about books in school libraries? (answered)",
+        "web search: Blake Miguez Louisiana library books sexually explicit school libraries bill vote (answered)",
+        "web search: Blake Miguez Louisiana book ban libraries parents children (answered)",
+        "web search: Blake Miguez for Congress Louisiana campaign website issues education parental rights (answered)",
+        "web search: Blake Miguez candidate questionnaire 2026 Louisiana Congress voter guide forum debate answers (answered)",
+        "web search: Blake Miguez Louisiana state legislature candidate questionnaire education parents schools (answered)",
+        "follow-up search: Blake Miguez Louisiana Family Forum questionnaire obscene materials libraries schools minors answer (answered)",
+        "follow-up search: Louisiana House debate SB 7 library June 5 2023 Firment OR Miguez said \"library\" Magee amendment (answered)",
+        "campaign site https://blakemiguez.com (front, about, record, issues, news): read by script for library and book words: none; it says parents should be in charge of their children's education, nothing on books",
+        "Louisiana bills 2018 to 2026 in the Open States copy on disk (every title, and the texts it holds), and a LegiScan word search over all years for library, school or minors, and books or materials: SB 7 of 2023 is the only bill on limiting library books with a House or Senate floor vote. HB 25 and HB 102 (2023), HB 414, HB 545 and HB 777 (2024) had no floor vote, and this person is not a sponsor",
+        "read and left out as another subject: HB 77 (2023, age checks on websites), HB 134 (2026, online services), HB 974 and HB 848 (2024, library directors and budgets), SB 81 (2025) and HB 356 (2022) (parents' access to teaching materials), HB 466 (2023) and HB 122 (2024) (classroom talk), SB 262 (2024)",
+        "our saved pages of this person, and findings of all topics: nothing on library books",
+        "blocked, not opened: https://ivoterguide.com/candidate/46366/race/8127/election/1038 (a lead, not evidence: a search engine's snippet says this person's 2023 answers speak of children, public schools and public libraries)",
+        "blocked, not opened: https://ivoterguide.com/candidate/46366/race/35039/election/1503"
+      ],
+      "found": 1,
+      "at": "2026-12-29T01:01:00.591Z",
+      "by": "education-library-books step 27"
     }
   ]
 }
