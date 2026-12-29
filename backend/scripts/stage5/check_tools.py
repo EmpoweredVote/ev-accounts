@@ -11315,6 +11315,45 @@ def auto_yes_lifts_the_two_roll_calls_only_for_the_batches_the_ruling_names(t):
     assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
 
 
+@check
+def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
+    """Chris Andrews, 2026-12-29: a healthcare batch that rests on signatures alone may be written when every signature
+    was found on the official bill. A batch not listed, a signature not found, or any cited vote is still refused."""
+    n = 0
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'healthcare', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'healthcare', 'batch': 'ma-01', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': 'process.healthcare-signatures-only', 'not_compared': 'no vote exists on these bills', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, 'lifted for this batch by process.healthcare-signatures-only')
+    for end in ('rulings/process.healthcare-signatures-only.md', 'codes/a.json', 'pids-write.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(1, 'does not list the batch healthcare/zz-01', batch='zz-01')
+    go(1, 'does not list the batch gun-policy/ma-01', topic='gun-policy')
+    go(1, 'does not list the batch healthcare/ma-01', uncompared_ruling='process.library-books-uncompared-votes')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, '1 signature(s) not found on the official bill', cosponsor_names_not_found=['Ann A MA-H-1-2025'])
+    go(1, '`cosponsor_names_not_found` must be a list', cosponsor_names_not_found=None)
+    go(1, 'cosponsorships_compared must be the true count', cosponsorships_compared=0)
+    go(1, 'this one has votes', roll_calls_compared=1, member_votes_compared=40)
+    go(1, 'the results cite 4 act(s), but 3 signature(s)', codes={'b': ['f3', 'a-vote']})
+    go(1, 'has a position that cites no act', codes={'b': [], 'a': ['f1', 'f2', 'f3']})
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/ma-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.SIGNATURES_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SIGNATURES_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',
           lambda t, B: (ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=2 medium=0 · evidence rows=9\n'), os.utime(f'{B}/gate-output-final.txt', (1.9e9, 1.9e9))),
           lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=2'))

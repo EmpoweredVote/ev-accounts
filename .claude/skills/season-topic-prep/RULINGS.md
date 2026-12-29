@@ -419,6 +419,20 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-23, Chris Andrews: "yes to all, you have blanket permission on almost anything except
   changes to rung wording which needs my input".
 - **Scope:** the nineteen batches above.
+### Healthcare batches that rest on signatures alone may be written when every signature is on the official bill
+- **Ruling:** a healthcare batch whose results rest only on signatures (sponsors and cosponsors of bills) may be written
+  to the hidden draft without two compared roll calls, when every signature was found on the official bill. Batches
+  whose signatures were all found: `healthcare/ma-01`.
+- **Adding a batch:** list it here only after `desk-check.json` shows every signature found. If one is not found, hold
+  that person and run the comparison again without them. A batch with votes compares two roll calls as before.
+- **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
+  `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
+  `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a signature is missing, or when the results cite
+  anything but the signatures compared.
+- **Date and source:** 2026-12-29, Chris Andrews, asked "May we save the Massachusetts results to the hidden draft, and
+  do the same for other healthcare states where every signature matches the official bill?": "yes, save Massachusetts
+  and do the same for other states".
+- **Scope:** healthcare, Season 3 draft, the batches listed above.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote
