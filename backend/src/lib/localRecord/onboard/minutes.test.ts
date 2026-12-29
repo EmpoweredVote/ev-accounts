@@ -1113,3 +1113,31 @@ describe('review fixes', () => {
     }
   });
 });
+
+describe('an agenda number printed straight against its heading (2026-12-16 Memorandum)', () => {
+  // The PDF text gives "7.3.Ordinance 2026-40" with no space, which was read as no heading, so each vote ran into the
+  // next item and six Final passages were lost (run of 2026-12-27).
+  const p = parseMinutes(load('2026-12-16-memorandum'), '2026-12-16');
+  const finals = p.rollCalls.filter((r) => r.question === 'Final passage');
+
+  it('reads the Final passage of every item voted on', () => {
+    expect(finals.map((r) => r.itemNumber)).toEqual([
+      'Ord 2026-38', 'Ord 2026-40', 'App Ord 2026-05', 'Ord 2026-42', 'Ord 2026-32', 'Ord 2026-33', 'Res 2026-26',
+    ]);
+    expect(finals.every((r) => r.tally.yes === 7 && r.tally.no === 0 && r.tally.abstain === 0)).toBe(true);
+  });
+
+  it('runs no vote sentence into the next heading', () => {
+    expect(p.unparsed.filter((s) => /\d\.\d+\.\s*[A-Z]/.test(s))).toEqual([]);
+  });
+
+  it('still refuses the motions that name no item', () => {
+    expect(p.unparsed.some((s) => /^The motion to amend received/.test(s))).toBe(true);
+    expect(p.unparsed.some((s) => /refer Ordinance 2026-41/.test(s) || /^The motion received/.test(s))).toBe(true);
+  });
+
+  it('does not take a code section at the start of a line for a heading', () => {
+    expect(stripMargin('The motion passed.\n16.03.B applies.\n7.3.Ordinance 2026-40')).toBe(
+      'The motion passed.\n16.03.B applies.\n\n7.3. Ordinance 2026-40');
+  });
+});
