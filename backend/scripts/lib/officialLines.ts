@@ -29,6 +29,14 @@ export function withOwnPages(needs: Record<string, Need[]>, own: [string, string
   return out;
 }
 
+/** The bill as a saved record prints it: MI-HJR-6-2005 -> HJR6. Michigan names a joint resolution by letter: MI-HJRU-2004 -> HJRU. */
+const billOf = (instrument: string): string | null => {
+  const n = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(instrument);
+  if (n) return `${n[1]}${n[2]}`;
+  const l = /^[A-Z]{2}-([HS]JR)-?([A-Z]{1,2})-\d{4}$/.exec(instrument);
+  return l && `${l[1]}${l[2]}`;
+};
+
 const VOTES = ['yea', 'nay', 'abstain'];
 
 /**
@@ -53,11 +61,11 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
       const mine = linesOf.get(name) ?? [];
       const one = v.call ? map[v.call] : undefined;
       const call = v.call ? one && { chamber: v.call.split('|')[1], ...one } : calls.get(v.url);
-      const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(v.instrument ?? '');
-      const hits = !m ? [] : !VOTES.includes(v.act)
+      const bill = billOf(v.instrument ?? '');
+      const hits = !bill ? [] : !VOTES.includes(v.act)
         ? mine.filter(({ url, parsed: p }) => p.act === 'sponsor' && sponsored.get(`${url}|${p.bill}|${p.chamber}`) === v.instrument)
         : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
-          && p.bill === `${m[1]}${m[2]}` && p.date === call.date
+          && p.bill === bill && p.date === call.date
           && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
           && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`);
       if (hits.length !== 1) { left += 1; return v; }
@@ -83,8 +91,8 @@ export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[]
   const added: { name: string; url: string; line: string }[] = [];
   const left = unmapped.filter(([name, official, instrument, why]) => {
     const w = /^(yea|nay|abstain): 0 LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why);
-    const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(instrument);
-    const hits = !w || !m ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === `${m[1]}${m[2]}`
+    const bill = billOf(instrument);
+    const hits = !w || !bill ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === bill
       && p.date === w[2] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[3]);
     if (hits.length !== 1) return true;
     const mine = out[name] ??= [];

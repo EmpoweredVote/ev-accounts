@@ -410,10 +410,17 @@ def special_no(sp, url):
 VOTE = ('yea', 'nay', 'abstain'); AUTH =('author', 'coauthor', 'sponsor', 'cosponsor', 'co-sponsor', 'chief patron', 'patron', 'copatron')
 
 
+def lettered(i):
+    """(kind, letter, year) of a joint resolution Michigan names by letter, MI-HJRU-2004 or MI-HJR-U-2004; else None."""
+    m = re.match(ST + r'-([HS]JR)-?([A-Z]{1,2})-(\d{4})$', i or '')
+    return (m.group(1), m.group(2), int(m.group(3))) if m else None
+
+
 def key(f):
     """bill, year, chamber, tally and date of a vote finding; None when any is missing."""
+    lt = lettered(f.get('instrument_id'))
     m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(f.get('instrument_id')))  # MO-HB-16-SP1-2020: a special session (mo-01); CO-SB25-003-2025: year in the number (co-01)
-    if not m: return None
+    if not m and not lt: return None
     txt = (f.get('note') or '') + ' ' + (f.get('motion') or '')
     # A note that opens with the voting body ("CA Assembly, SB 2 ... Senate Third Reading") names the chamber; the
     # motion text names the bill's house of origin, so it must not decide (ca-01: 10 Assembly votes on Senate bills).
@@ -426,6 +433,7 @@ def key(f):
     # a motion that ends '(RSN# 3461), 26-11' names its tally after the roll-call number (ky-02: Bledsoe's four votes)
     t = t or re.search(r'\((?:RSN|RCS)\s*#\s*\d+\),\s*(\d+)\s*[–-]\s*(\d+)', txt)
     if not ch or not t or not f.get('date'): return None
+    if lt: return {'bill': lt[0] + lt[1], 'year': lt[2] + YS, 'sp': None, 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
     return {'bill': bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))[0], 'year': int(m.group(4)) + YS, 'sp': special_no(m.group(3), f.get('url')), 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
 
 
@@ -515,13 +523,13 @@ else:
                 bill = re.search(r'/bill/([^/]+)/', hs[0]['bill_url']).group(1)  # .../bill/HB16/2020 or .../bill/HB16/2020/X1
                 ls = f"https://legiscan.com/{ST}/rollcall/{bill}/id/{hs[0]['roll_call_id']}"
             rmap[kid(k)] = {**hs[0], 'legiscan': ls}
-        elif act in AUTH:
+        elif act in AUTH or act == 'signed':   # a governor's signature: LegiScan's bill page prints it, and the verifier checks the office on that day
             if ST == 'MA' and (got := ma_petitioner_line(u, n))[0]:
                 e = {'url': got[0], 'official': u, 'act': act, 'instrument': ins}
                 if e not in needs.setdefault(n, []): needs[n].append(e)
                 text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': got[0], 'snippet': got[1], 'snippet_index': ''}); continue
             m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(ins))
-            if m and (bf := openstates_bill(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))):
+            if m and act != 'signed' and (bf := openstates_bill(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))):
                 # A sponsorship on a bill converted from Open States data has no LegiScan page to line. It keeps the
                 # official page it is cited on, and the verifier reads that page's own words as for any source,
                 # unless the converted bill's page is its introduced text (South Dakota): then that text is cited.
@@ -536,6 +544,7 @@ else:
                     else: text_why.append([n, tl, ins, why])
                     continue
                 own_page.append([n, u, ins, act]); continue
+            if lettered(ins) and act != 'signed': own_page.append([n, u, ins, act]); continue   # no numbered LegiScan page: the official page's own words
             # LegiScan's bill page names the session's start year (oh-01, 2026-11-06) and its own spelling of the number
             bn, yr = bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3)) if m else (None, 0)
             ls = f"https://legiscan.com/{ST}/bill/{bn}/{yr}" + (f"/X{special_no(m.group(3), u)}" if special_no(m.group(3), u) else '') if m else None

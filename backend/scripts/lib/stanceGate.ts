@@ -188,6 +188,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bLB\s?\d{1,4}\b/,
   // An Assembly joint resolution: "AJR 10" (reasoning), "AJR10" (LegiScan) (Wisconsin, abortion, 2026-12-27).
   /\bAJR\s?\d{1,4}\b/,
+  // A California constitutional amendment: "ACA 5" (reasoning), "ACA5" (LegiScan) (same-sex-marriage, 2026-12-30).
+  /\b[AS]CA\s?\d{1,3}\b/,
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,

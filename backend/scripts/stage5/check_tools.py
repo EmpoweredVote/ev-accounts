@@ -232,6 +232,35 @@ def state_legiscan_reads_two_copies_of_one_maine_roll_call(t):
 
 
 @check
+def state_legiscan_lines_a_governors_signature(t):
+    """Same-sex marriage, Virginia (2026-12-30): a governor's signed bills stopped the recipe as unmapped votes, though the
+    line writer and the verifier read a signature on LegiScan's bill page. An act of any other kind still stops."""
+    U = lambda n: f'https://lis.virginia.gov/bill-details/20261/HB{n}'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [U(1), U(2)]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    f = lambda n, a: {'kind': 'record', 'url': U(n), 'act': a, 'instrument_id': f'VA-HB-{n}-2026', 'date': '2026-02-06', 'note': ''}
+    json.dump({'findings': [f(1, 'signed'), f(2, 'vetoed')]}, open(f'{t}/f/a.json', 'w')); json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'VA', '--host', 'lis.virginia.gov', '--topic', 'tp')
+    assert [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')] == ['https://legiscan.com/VA/bill/HB1/2026']
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['VA-HB-2-2026']
+
+
+@check
+def state_legiscan_reads_a_resolution_named_by_letter(t):
+    """Michigan, same-sex marriage (2026-12-30): HJR U of 2004 has no number, so its votes stopped as "lacks a bill id" and
+    its sponsorships as "no bill id", and no saved journal page could answer them. A numbered bill still reads as before."""
+    U = 'https://www.legislature.mi.gov/documents/2003-2004/Journal/House/htm/2004-HJ-03-09-019.htm'; X = 'https://www.legislature.mi.gov/x.htm'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [U, X]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = {'kind': 'record', 'url': U, 'act': 'yea', 'instrument_id': 'MI-HJRU-2004', 'date': '2004-03-09', 'note': 'MI House, Third reading, 2004-03-09: yea (tally 65–38).', 'motion': 'Third reading'}
+    json.dump({'findings': [v, {**v, 'act': 'sponsor', 'url': X}, {**v, 'instrument_id': 'MI-HJR-2004'}]}, open(f'{t}/f/a.json', 'w')); json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'MI', '--host', 'www.legislature.mi.gov', '--topic', 'tp')
+    un = {u[2]: u[3] for u in json.load(open(f'{B}/legiscan/unmapped.json'))}
+    assert un == {'MI-HJRU-2004': 'yea: 0 LegiScan roll calls on 2004-03-09 with 65-38', 'MI-HJR-2004': 'yea: the finding lacks a bill id, chamber, tally or date'}, un
+    assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [['Ann Able', X, 'MI-HJRU-2004', 'sponsor']]
+
+
+@check
 def state_legiscan_reads_an_indiana_special_session(t):
     """Indiana, abortion in-01 (2026-12-24): SB 1 of the 2022 special session is stored as IN-SB-1-2022, and only its page,
     /legislative/2022ss1/, says which session it is. All 52 of its votes stayed unmapped, and a sponsorship would have

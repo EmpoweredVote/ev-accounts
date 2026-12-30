@@ -100,6 +100,15 @@ describe('takeUnmapped', () => {
   it('refuses two votes of one person on one page', () => { expect(() => takeUnmapped({}, [vote(), vote()], lines, tallies)).toThrow(/two votes/); });
 });
 
+describe('a joint resolution Michigan names by letter (HJR U of 2004, 2026-12-30)', () => {
+  const P = 'https://www.legislature.mi.gov/documents/2003-2004/Journal/House/htm/2004-HJ-03-09-019.htm';
+  const L = 'Official record MI 2003-2004 Regular Session HJRU (House, 2004-03-09): "Able" (Ann Able, District not listed) voted Yea.';
+  const go = (instrument: string) => takeUnmapped({}, [['Ann Able', P, instrument, 'yea: 0 LegiScan roll calls on 2004-03-09 with 65-38'] as Unmapped],
+    new Map<string, PersonLine[]>([['Ann Able', [{ url: P, line: L, parsed: parseOfficialLine(L)! }]]]), new Map([[`${P}|HJRU|House|2004-03-09`, '65-38']]));
+  it('takes the line for its own letter', () => { expect(go('MI-HJRU-2004').added).toEqual([{ name: 'Ann Able', url: P, line: L }]); expect(go('MI-HJR-U-2004').left).toEqual([]); });
+  it('refuses another letter', () => { expect(go('MI-HJRV-2004').added).toEqual([]); expect(go('MI-HJRV-2004').left).toHaveLength(1); });
+});
+
 describe('officialPerson', () => {
   it('takes the surname from the full name, as the verifier does', () => {
     expect(officialPerson('p', 'Gay Lynn Bennion')).toEqual({ fullName: 'Gay Lynn Bennion', lastName: 'Bennion', politicianId: 'p' });

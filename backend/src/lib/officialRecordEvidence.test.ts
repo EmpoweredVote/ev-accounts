@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import fixture from './__fixtures__/officialRecords.json' with { type: 'json' };
-import { formatOfficialLine, formatSignedLine, isOfficialHost, printsSignature, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
+import { formatOfficialLine, formatSignedLine, isOfficialHost, printsDate, printsSignature, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
   type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
 import { verifyEvidence } from './researchVerifier.js';
 
@@ -270,4 +270,12 @@ describe('a state printed beside a name (House Clerk roll calls)', () => {
     expect(membersFor('Davis (IL)', [m('Danny', 'Davis', '7')])).toEqual([]);
   });
   it('leaves a bare surname meaning every member of that name', () => expect(membersFor('Davis', house)).toHaveLength(3));
+});
+
+describe('printsDate', () => {
+  it('reads the date the House Clerk prints on an old roll call, 12-Jul-1996', () => {
+    expect(printsDate('<action-date>12-Jul-1996</action-date>', '1996-07-12')).toBe(true);
+    expect(printsDate('<action-date>12-Jul-1996</action-date>', '1996-07-02')).toBe(false);
+    expect(printsDate('<action-date>12-Jun-1996</action-date>', '1996-07-12')).toBe(false);
+  });
 });

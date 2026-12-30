@@ -70,7 +70,8 @@ export interface OfficialLine {
 }
 
 const CH = OFFICIAL_CHAMBERS.slice().sort((a, b) => b.length - a.length).join('|');
-const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
+// Michigan names a joint resolution by letter, HJR U of 2004 (same-sex marriage, 2026-12-30): `HJRU` has no number.
+const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?|[HS]JR[A-Z]{1,2}) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
   + String.raw`"([^"]+)" \((.+), District ([^()]+)\) (?:voted (${OFFICIAL_SIDES.join('|')})|(is listed as a sponsor))\.$`);
 
 const SIGNED = /^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?): Signed by the Governor on (\d{4}-\d{2}-\d{2})\.$/;
@@ -192,7 +193,7 @@ export function printsDate(text: string, iso: string): boolean {
   const has = (re: string) => new RegExp(`(?<!\\d)(?:${re})(?!\\d)`, 'i').test(text);
   const md = `0?${M}([/-])0?${D}`;
   return has(`${y}-${m}-${d}|${y}${m}${d}`) || has(`${md}\\1(?:${y}|${y.slice(2)})`)
-    || has(`(?:${name}|${name.slice(0, 3)}\\.?|${name.slice(0, 4)}\\.)\\s+0?${D},?\\s+${y}`) || has(`0?${D}\\s+(?:${name}|${name.slice(0, 3)})\\.?,?\\s+${y}`)
+    || has(`(?:${name}|${name.slice(0, 3)}\\.?|${name.slice(0, 4)}\\.)\\s+0?${D},?\\s+${y}`) || has(`0?${D}[\\s-]+(?:${name}|${name.slice(0, 3)})\\.?,?[\\s-]+${y}`)
     || (has(`${m}/${d}(?!/)`) && has(y));
 }
 
