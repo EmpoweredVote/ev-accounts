@@ -1623,6 +1623,103 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "abbefdf77cee5e8a891fdfd41441790c66995cd6e2976e795d34b68384040c32",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB2238",
+      "date": "2015-02-25",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2238-2015",
+      "act": "yea",
+      "motion": "Defeated by Senate (18-Y 18-N 1-A)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, Defeated by Senate (18-Y 18-N 1-A), 2015-02-25: yea (tally 18–18).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad93b943cb0f36d27ade8bb1b7f11e899e38e0410406a650d9cb73a5dd4951eb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB667",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-667-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 667 (2024): Virginia Education Success Account Program; established, report.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "05624b1f21e1831a2453be6e06fb163fa001c63746e61a803b6ec9dce12e463a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-01-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "yea",
+      "motion": "Passed Senate (21-Y 19-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, Passed Senate (21-Y 19-N), 2013-01-28: yea (tally 21–19).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "083ffd33cba3ffcbd17f84993c1c9b02ae7ae24a9ff5b3c1b6dc68f81145354b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "yea",
+      "motion": "Conference report agreed to by Senate (23-Y 17-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, Conference report agreed to by Senate (23-Y 17-N), 2013-02-20: yea (tally 23–17).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

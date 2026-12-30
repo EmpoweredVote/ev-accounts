@@ -262,6 +262,31 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "719c5990e8d30d5a7f11c7d70c7ab7acce36c8fe8278384aff7b08a38d9df9e9",
+      "kind": "record",
+      "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=9899",
+      "date": "2013-01-24",
+      "date_precision": "day",
+      "instrument_id": "RI-H-5015-2013",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "RI House, Passage, 2013-01-24: yea (tally 51–19).",
+      "subjects": [
+        "a bill to open marriage in Rhode Island to same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 29 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T20:30:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

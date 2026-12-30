@@ -294,6 +294,22 @@ def state_legiscan_reads_an_indiana_special_session(t):
 
 
 @check
+def state_legiscan_reads_a_utah_special_session(t):
+    """Utah, school-vouchers ut-01 (2026-12-30): HB 4003 of the 2020 Fourth Special Session is stored as UT-HB-4003-2020,
+    and only its page, /~2020S4/, says which session it is. Its five votes stayed unmapped."""
+    X, R = 'https://le.utah.gov/~2020S4/bills/static/HB4003.html', 'https://le.utah.gov/~2020/bills/static/HB0332.html'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [X, R]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda u, i, d, n: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': i, 'chamber': 'H', 'date': d, 'note': f'tally {n}', 'motion': 'House passed 3rd reading'}
+    json.dump({'findings': [v(X, 'UT-HB-4003-2020', '2020-04-23', '40-34'), v(R, 'UT-HB-332-2020', '2020-03-05', '46-24')]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, d, no, sp: {'roll_call_id': rc, 'date': d, 'desc': 'House passed 3rd reading', 'bill_url': f'https://open.pluralpolicy.com/ut/bills/2020{"S4" if sp else ""}/{no}/', 'openstates': True, 'bill_number': no, 'special': sp, 'state_link': f'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020{"S4" if sp else "GS"}&voteid={rc}&house=H'}
+    json.dump([{'url': 'UT-HB-4003-2020|H|2020-04-23|40-34', 'hits': [h(7, '2020-04-23', 'HB4003', 1)]},
+               {'url': 'UT-HB-332-2020|H|2020-03-05|46-24', 'hits': [h(8, '2020-03-05', 'HB332', 0), h(9, '2020-03-05', 'HB332', 1)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'UT', '--host', 'le.utah.gov', '--topic', 'tp')
+    assert json.load(open(f'{B}/legiscan/unmapped.json')) == [], json.load(open(f'{B}/legiscan/unmapped.json'))
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
@@ -882,6 +898,20 @@ def evidence_of_a_batch_with_several_states(t):
         four = [c for c in rr.steps({'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': state, 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}, B)[4][1] if 'build_evidence.py' in c]
         assert len(four) == 1, four
         w = shlex.split(four[0]); assert (w[w.index('--state') + 1] if '--state' in w else None) == want, (state, four)
+
+
+@check
+def recipe_asks_no_page_for_a_batch_of_hand_opened_pages(t):
+    """Step 5's rehearsal asked an archive again for a bill a person had opened by hand (school vouchers in-02,
+    2026-12-30). With "no_page_requests" in recipe.json both rehearsals pass --no-page-requests, and step 4 fetches nothing."""
+    import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    c = {'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': 'IN', 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}
+    for closed in (False, True):
+        s = rr.steps({**c, 'no_page_requests': closed}, f'{t}/b')
+        runs = [x for n in (5, 12) for x in s[n][1] if 'verify-stance-research.ts' in x]
+        assert len(runs) == 2 and all(('--no-page-requests' in x) == closed for x in runs), (closed, runs)
+        build = [x for x in s[4][1] if 'build_evidence.py' in x]
+        assert len(build) == 1 and (' --fetch' in build[0]) == (not closed), (closed, build)
 
 
 @check
@@ -11541,6 +11571,45 @@ def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
 
 
 @check
+def auto_yes_lets_a_signatures_only_school_vouchers_batch_through_without_a_list(t):
+    """Chris Andrews, 2026-12-30: every school-vouchers batch that rests on bill signatures alone may be written when each
+    signature was found on the official bill, later states too. A vote, a missing name or another topic is refused."""
+    n = 0; RULE = 'process.school-vouchers-signatures-only'
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'school-vouchers', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 4, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'school-vouchers', 'batch': 'mn-01', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'pids-write.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(0, f'lifted for this batch by {RULE}', batch='zz-01')   # later states need no listing
+    go(1, 'covers school-vouchers only', topic='healthcare')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, '1 signature(s) not found on the official bill', cosponsor_names_not_found=['Ann A MN-HF-1-2025'])
+    go(1, 'found_in_both_collections is for', cosponsor_names_not_found=['Ann A MN-HF-1-2025'], found_in_both_collections=[{}])
+    go(1, '`cosponsor_names_not_found` must be a list', cosponsor_names_not_found=None)
+    go(1, 'cosponsorships_compared must be the true count', cosponsorships_compared=0)
+    go(1, 'this one has votes', roll_calls_compared=1, member_votes_compared=40)
+    go(1, 'the results cite 4 act(s), but 3 signature(s)', codes={'b': ['f3', 'a-vote']})
+    go(1, 'has a position that cites no act', codes={'b': [], 'a': ['f1', 'f2', 'f3']})
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/mn-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.SIGNATURES_SV_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SIGNATURES_SV_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
+@check
 def auto_yes_lets_a_same_sex_marriage_batch_through_when_every_sponsorship_is_on_the_official_list(t):
     """Chris Andrews, 2026-12-30: a same-sex-marriage batch may be written with fewer than two roll calls compared when
     every cited sponsorship is on the official sponsor list. Unlike healthcare's ruling it may cite votes too, but each
@@ -11632,22 +11701,31 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
 
 
 @check
-def auto_yes_lets_three_same_sex_marriage_batches_through_on_one_roll_call(t):
-    """Chris Andrews, 2026-12-30: three small same-sex-marriage batches rest on one vote each. Their one roll call is
-    compared; the exception reaches no other batch, and no act that was not compared."""
+def auto_yes_lets_a_same_sex_marriage_batch_through_on_one_roll_call(t):
+    """Chris Andrews, 2026-12-30: a small same-sex-marriage batch may rest on one vote, when its one roll call is compared.
+    The exception reaches every batch of the topic in that position, no other topic, and no act that was not compared. A
+    person without a position may also cite their own words (they took the vote back): those words place nobody."""
     n = 0; RULE = 'process.same-sex-marriage-one-roll-call'
-    def go(want, word, b=('v2',), **k):
+    def go(want, word, b=('v2',), c=(), c_kind='own-words', **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
-        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': []}.items():
+        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': list(c)}.items():
             json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        os.makedirs(f'{d}/findings')
+        json.dump({'findings': [{'id': 'w1', 'kind': c_kind}, {'id': 'v3', 'kind': 'record', 'act': 'yea'}]}, open(f'{d}/findings/c.json', 'w'))
+        json.dump({'findings': [{'id': 'v2', 'kind': 'record', 'act': 'yea'}, {'id': 'w2', 'kind': 'own-words'}]}, open(f'{d}/findings/b.json', 'w'))
         k = {'topic': 'same-sex-marriage', 'batch': 'ut-01', 'roll_calls_compared': 1, 'member_votes_compared': 2, 'cosponsorships_compared': 0,
              'uncompared_ruling': RULE, 'not_compared': 'no vote was left out: the batch cites one roll call', **k}
-        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env={**env, 'STAGE5_FINDINGS_DIR': f'{d}/findings'})
         assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
         if want: assert [c['name'] for c in ay_log(B, 'batch-write')['conditions'] if not c['held']] == ['desk-check']
     go(0, f'lifted for this batch by {RULE}')
-    go(1, 'does not list the batch same-sex-marriage/ut-02', batch='ut-02')
-    go(1, 'does not list the batch healthcare/ut-01', topic='healthcare')
+    go(0, f'lifted for this batch by {RULE}', batch='zz-09')   # it covers every later batch of the topic in the same position
+    go(1, 'covers same-sex-marriage only', topic='healthcare')
+    go(0, f'lifted for this batch by {RULE}', c=('v3', 'w1'), member_votes_compared=3)   # the vote is compared, the words place nobody
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', c=('v3', 'w1'))                     # the vote of a person without a position counts too
+    go(1, 'the results cite 4 act(s), but 3 vote(s)', c=('v3', 'w1'), c_kind='record', member_votes_compared=3)
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'w2'))                     # a placed person's words are never waved through
+    go(1, 'is not in the source store', c=('v3', 'w9'), member_votes_compared=3)
     go(1, 'one roll call', roll_calls_compared=0, member_votes_compared=0)
     go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'f1'))
     go(1, 'rests on votes alone', cosponsorships_compared=1)

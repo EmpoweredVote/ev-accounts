@@ -1,6 +1,47 @@
 {
   "politician_id": "e7dac0ac-f294-43b8-9eb0-f5be4022b4b2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ab022eba0007fff1411b4623c74991e4842ba3cae59187692a586b4af5df953",
+      "kind": "own-words",
+      "url": "https://eugeneweekly.com/2026/03/26/prioritizing-people/",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "will present its plan for a state-funded health care plan that covers all Oregonians, regardless of income",
+      "note": "The plan the interview is about",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "00efd0f37c6bf9822d1f5a57f2934c567d67020a39d7bae50cfbb533da3c96f7",
+      "kind": "own-words",
+      "url": "https://eugeneweekly.com/2026/03/26/prioritizing-people/",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "Rodley says of the universal health plan proposal. “I think that’s an opportunity to expand the conversation.",
+      "note": "Said in a newspaper interview as a candidate",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

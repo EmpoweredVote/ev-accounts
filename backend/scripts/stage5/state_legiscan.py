@@ -30,7 +30,7 @@ from _args import opt, positional
 from _onfile import newest_roll_call
 from _barred import bars_claude  # a site whose robots.txt shuts Claude out: never requested
 import _door
-import csv, datetime, glob, json, re
+import csv, datetime, functools, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
 mode, B, F = positional(3, USAGE)
 if mode not in ('plan', 'pairs'): raise SystemExit('usage: ' + USAGE)
@@ -424,7 +424,10 @@ NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that sta
 def special_no(sp, url):
     """The number of a special session. Texas prints it in its bill address (LegSess=892: the 89th, second special), and a
     store id there can carry S1 for any of them (TX-HB-144-S1-2025 is of the second; abortion tx-01, 2026-12-24). Indiana
-    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01)."""
+    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01).
+    Utah prints it as ~2020S4 (the 2020 Fourth Special Session, UT-HB-4003-2020; school-vouchers ut-01)."""
+    ut = re.search(r'le\.utah\.gov/~\d{4}S(\d)/', url or '')
+    if ut: return ut.group(1)
     ind = re.search(r'iga\.in\.gov/legislative/\d{4}ss(\d)/', url or '')
     if ind: return ind.group(1)
     m = re.search(r'LegSess=\d\d([1-9])\b', url or '') if sp else None
@@ -494,6 +497,7 @@ else:
     hits = {h['url']: h for h in json.load(open(f'{B}/legiscan/rollcall-hits.json'))}
     rmap, needs, unmapped, pairs, own_page, text_lines, text_why = {}, {}, [], [], [], [], []
     late = set()
+    newest = functools.cache(newest_roll_call)   # one read of the datasets, not one per vote without a roll call (tn-01: 7 minutes)
     for r, f, u in acts():
         n, act, ins = r['full_name'], (f.get('act') or '').lower(), f.get('instrument_id') or ''
         if act in VOTE:
@@ -546,7 +550,7 @@ else:
             if len(hs) != 1:
                 why = f'{act}: {len(hs)} LegiScan roll calls on {k["date"]} with {k["yea"]}-{k["nay"]}'
                 # a dataset is a snapshot: say so when the vote is later than its last roll call
-                last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
+                last_day = newest(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
                 # Texas SB 1 (2023): the final vote stood under "Amendment withdrawn", and "Read 3rd time" held another vote's names.
                 # The label cannot be trusted there, so the saved journal answers (official-lines.ts), never a guess between the two.

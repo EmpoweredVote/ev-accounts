@@ -2568,6 +2568,177 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "887c0cde72a57903bf311d9db445cbda0a766857fcda2e045f922c35cbbb56a7",
+      "kind": "own-words",
+      "url": "https://www.clarksvilleonline.com/2015/06/26/statements-from-tennessee-senators-harris-yarbro-kyle-on-marriage-equality/",
+      "date": "2015-06-26",
+      "date_precision": "day",
+      "passage": "What a historic day for Tennessee, where we now say once and for all that love is love – not just in our hearts, but in the eyes of the law.",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a20339e568513c14d3b3fd2c88fd778e8a76fc0df3221d0f69cbdc2f52d32898",
+          "sha256": "a20339e568513c14d3b3fd2c88fd778e8a76fc0df3221d0f69cbdc2f52d32898"
+        }
+      }
+    },
+    {
+      "id": "cfcf42527b48d93879af42771ba052ca4c011d1c83dcf2981ad4a8f5be046c60",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB1787&GA=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1787-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1787 (2019): School Vouchers - As introduced, deletes the Tennessee Education Savings Account Pilot Program. - Amends TCA Title 49, Chapter 6.",
+      "subjects": [
+        "end Tennessee's program of state-funded accounts for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "1113c92cac3cca6fc12acb9ca8051329ea36e614ddfc64f8d4a6eb20c2d16946",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0751&GA=112#senate-2022-04-13",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-751-2021",
+      "act": "nay",
+      "motion": "FLOOR VOTE: as Amended Third Consideration  4/13/2022  Passed (1)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration  4/13/2022  Passed (1), 2022-04-13: nay (tally 24–7).",
+      "subjects": [
+        "open Tennessee's state-funded accounts for students with disabilities, which can pay for private school, to children with a specific learnin"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "a31077f37a255a38978e73d2d66e4f8144a8a8c539d7321a7b74a0adfac95b4e",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0638&GA=113#senate-2023-02-27",
+      "date": "2023-02-27",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-638-2023",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration  2/27/2023  Passed (1)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration  2/27/2023  Passed (1), 2023-02-27: nay (tally 27–5).",
+      "subjects": [
+        "open Tennessee's private school accounts for students in districts with low-rated schools, which have an income limit, to more students who "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "0e0b23e9174b327d60911a72e23393c4cbeec718ba9a31047f5b4dac43d16894",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2532&GA=114#senate-2026-04-16",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2532-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration  4/16/2026  Passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration  4/16/2026  Passed, 2026-04-16: nay (tally 18–14).",
+      "subjects": [
+        "raise the number of state scholarships for private school, in a program that students at any family income may apply for"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "b38d0020e5f736a991c785b9c7caacd6c0f8c1bea03659f9e7e4f29ea88945d8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB6004&GA=114#senate-2025-01-30",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-6004-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration  1/30/2025  Passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration  1/30/2025  Passed, 2025-01-30: nay (tally 20–13).",
+      "subjects": [
+        "create state scholarships for private school, with half of the first year's scholarships open to students at any family income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8ac95514aedd11d6309ae77fcb53a1e4e85c6d2d65d148cd43b073e57d04b431",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2206&GA=114#senate-2026-03-19",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2206-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration  3/19/2026  Passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration  3/19/2026  Passed, 2026-03-19: nay (tally 27–5).",
+      "subjects": [
+        "have Tennessee join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

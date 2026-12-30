@@ -445,7 +445,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   `same-sex-marriage/fl-loc`, `same-sex-marriage/hi-loc`, `same-sex-marriage/mi-loc`,
   `same-sex-marriage/mn-loc`, `same-sex-marriage/mo-loc`, `same-sex-marriage/oh-loc`,
   `same-sex-marriage/pa-loc`, `same-sex-marriage/tx-loc`, `same-sex-marriage/wi-loc`,
-  `same-sex-marriage/ga-01`, `same-sex-marriage/mo-01`, `same-sex-marriage/az-loc`.
+  `same-sex-marriage/ga-01`, `same-sex-marriage/mo-01`, `same-sex-marriage/az-loc`,
+  `same-sex-marriage/nd-02`, `same-sex-marriage/sc-02`,
+  `same-sex-marriage/us-07`, `same-sex-marriage/us-08`, `same-sex-marriage/md-02`.
 - **A sponsorship missing from the printed list** (Georgia prints five names "and others", Missouri the lead sponsor
   only) counts only when LegiScan and Open States both list the person on that bill. `desk-check.json` gives each one
   under `found_in_both_collections`, with the reason it is not printed. A name in one collection only is held.
@@ -474,14 +476,28 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   `approve-skip.txt`, at the write and at the approval.
 - **Date and source:** 2026-12-30, Chris Andrews.
 - **Scope:** same-sex-marriage, Season 3 draft, every batch that rests only on own words or signed papers.
-### Three same-sex-marriage batches that rest on one vote may be written with that one roll call compared
-- **Ruling:** three same-sex-marriage batches whose people each rest on one vote and no sponsorship may be written to the
-  hidden draft with their one official roll call compared: `same-sex-marriage/ut-01`, `same-sex-marriage/co-loc`,
-  `same-sex-marriage/wa-loc`. No other batch is covered; a later one needs its own yes.
+### A same-sex-marriage batch that rests on one vote may be written with that one roll call compared
+- **Ruling:** a same-sex-marriage batch whose people rest on votes in one roll call, and on no sponsorship, may be written
+  to the hidden draft with that one official roll call compared. This covers `same-sex-marriage/ut-01`,
+  `same-sex-marriage/co-loc`, `same-sex-marriage/wa-loc`, `same-sex-marriage/ri-01`, `same-sex-marriage/nd-03`,
+  `same-sex-marriage/nd-04` and later batches of this topic in the same position. No listing is needed.
+- **A person without a position** may also cite their own words, for example when they publicly took the vote back. The
+  vote must still be compared. A placed person may cite nothing but compared votes.
 - **What it does not lift:** every other condition of the check set. Every vote the results cite was compared with no
   difference, and `auto_yes.py` refuses the batch when they cite anything else.
+- **Date and source:** 2026-12-30, Chris Andrews. First ruled for three named batches, extended the same day.
+- **Scope:** same-sex-marriage, Season 3 draft.
+### School-vouchers batches may be written when every signature is on the official bill
+- **Ruling:** a school-vouchers batch whose people rest only on bills they sponsored or co-sponsored may be written to
+  the hidden draft without compared roll calls, when every signature it cites was found on the official bill. This
+  covers every batch of this topic that meets the conditions below, later states too; no batch needs to be listed.
+- **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
+  `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
+  `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a name is missing, when it has votes, or when the
+  results cite an act that was not compared. If a signature is not found, hold that person and compare again.
+- **Near-unanimous bills stay gated:** `stage5.sponsorship-near-unanimous` still applies.
 - **Date and source:** 2026-12-30, Chris Andrews.
-- **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
+- **Scope:** school-vouchers, Season 3 draft, every batch that rests only on bill signatures.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote

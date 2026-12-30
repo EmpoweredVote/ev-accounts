@@ -636,6 +636,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8578f6ac041eb2cd482cc330eb66742f5c4b8718773f214472c3dcc96e243a66",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb33",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-33-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 33 (2023): Establishes operating appropriations for fiscal years 2024-2025",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

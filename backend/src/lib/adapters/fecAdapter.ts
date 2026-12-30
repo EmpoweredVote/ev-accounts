@@ -1091,6 +1091,7 @@ export async function upsertContributions(
 
   let inserted = 0;
   let updated = 0;
+  let removed = 0;
   let errors = 0;
 
   // Process in batches of 100
@@ -1134,7 +1135,7 @@ export async function upsertContributions(
   // than leaving a gap with neither row present.
   if (supersededSubIds.length > 0) {
     try {
-      await retireSupersededRows(supersededSubIds);
+      removed += await retireSupersededRows(supersededSubIds);
     } catch (err) {
       console.error(`[fecAdapter] supersession retirement failed for ${supersededSubIds.length} original_sub_id(s):`, err);
       errors += supersededSubIds.length;
@@ -1150,6 +1151,7 @@ export async function upsertContributions(
   if (filings.length > 0) {
     try {
       const retired = await retireSupersededFilings(filings);
+      removed += retired;
       if (retired > 0) {
         console.log(`[fecAdapter] retired ${retired} row(s) from superseded filings across ${filings.length} report(s)`);
       }
@@ -1159,7 +1161,7 @@ export async function upsertContributions(
     }
   }
 
-  return { inserted, updated, skipped: 0, unresolved: 0, errors };
+  return { inserted, updated, skipped: 0, unresolved: 0, errors, removed };
 }
 
 /**
@@ -1319,15 +1321,16 @@ async function retireSupersededFilings(filings: SupersededFiling[]): Promise<num
  * migrations grep) — hard DELETE matches the table's existing convention. If a soft-delete
  * column is added to this table in the future, switch this to `SET deleted_at = NOW()`.
  */
-async function retireSupersededRows(originalSubIds: string[]): Promise<void> {
+async function retireSupersededRows(originalSubIds: string[]): Promise<number> {
   // Only ever deletes rows where BOTH conditions hold: data_source='fec' AND
   // source_transaction_id = ANY($1) — $1 is exactly the set of OLD sub_ids the incoming
   // batch's amended rows carry as original_sub_id. Parameterized; never interpolated.
-  await pool.query(
+  const res = await pool.query(
     `DELETE FROM transparent_motivations.contributions
      WHERE data_source = 'fec' AND source_transaction_id = ANY($1::text[])`,
     [originalSubIds]
   );
+  return res.rowCount ?? 0;
 }
 
 /**

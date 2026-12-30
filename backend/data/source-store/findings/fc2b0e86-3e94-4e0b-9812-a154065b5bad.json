@@ -122,6 +122,31 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de2242ee7e06341780b17f7e8bcabef0ea507399cc7037288508638561350e0c",
+      "kind": "record",
+      "url": "https://legislature.vermont.gov/Documents/2010/Docs/JOURNAL/hj090407.pdf",
+      "date": "2009-04-07",
+      "date_precision": "day",
+      "instrument_id": "VT-S-115-2009",
+      "act": "yea",
+      "motion": "Passage over the veto",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VT House, Passage over the veto, 2009-04-07: yea (tally 100–49).",
+      "subjects": [
+        "a bill to open marriage in Vermont to same-sex couples, while no clergy have to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 29 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T20:30:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

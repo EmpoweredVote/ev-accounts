@@ -151,6 +151,56 @@
           "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
         }
       }
+    },
+    {
+      "id": "96abcba13c504d7f3d09c536200cb472faf6f4141b9e0a8cfcc775c3e38bfdc3",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-727-2024",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading, 2024-03-14: yea (tally 19–10).",
+      "subjects": [
+        "raise teacher pay, change many other school laws, and let more families get private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ef727d1b6d8c139b6f97268d335ed5a538c108df21b3027d51b2dcc2378648a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "Third Reading (HCS for HB 349)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading (HCS for HB 349), 2021-05-06: yea (tally 20–13).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

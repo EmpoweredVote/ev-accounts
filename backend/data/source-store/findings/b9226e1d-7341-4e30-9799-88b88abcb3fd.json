@@ -523,6 +523,98 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "259dde7dfcf2ec1dc757dea96e2d96345f03da1971757e1b04663d59dff64125",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=667",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1384-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1384 (2026): Creates and modifies provisions relating to elementary and secondary education",
+      "subjects": [
+        "set testing, reporting and teacher rules for private schools that take state-supported scholarships, along with other school laws"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a452b3b8f6b8ac94fb0ad95119fc6ef9fb7c56896205f75a0a364e74b4d63907",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-727-2024",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading, 2024-03-14: nay (tally 19–10).",
+      "subjects": [
+        "raise teacher pay, change many other school laws, and let more families get private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34df4e87973dada6c7b2a72a0007868f92ee202d4d6187a2e1dc6d34dbaa8437",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "nay",
+      "motion": "Third Reading (HCS for HB 349)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading (HCS for HB 349), 2021-05-06: nay (tally 20–13).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "574e224cae8f509543069a644ee8afa21adc308b2e799a2dea4c24627baa17bf",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Senators/member?id=31",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "advocates passionately for increased funding for educational opportunities and universal health care for all",
+      "note": "Own page on the state senate's website",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

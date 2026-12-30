@@ -535,7 +535,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.824Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e3fb110f8f38a14f3d451af75042c40df49cb8677e0a2e32add8857338ce0dd1",
+          "sha256": "e3fb110f8f38a14f3d451af75042c40df49cb8677e0a2e32add8857338ce0dd1"
+        }
       }
     },
     {
@@ -784,6 +788,53 @@
         "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "81ef2f37c1fd64a311b741ee61a9e9f3146c2fb9538c93a20fd2e23654fe90bf",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "HB 349 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, HB 349 HBs FOR THIRD READING, 2021-02-25: yea (tally 82–71).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79f1bd035d2c95f602ed368788eeafcc8dae36ffa4e88d8d8cdbcb08a10f130a",
+      "kind": "record",
+      "url": "https://archive.house.mo.gov/CoSponsors.aspx?bill=HB1911&year=2024&code=R",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1911-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1911 (2024): Establishes the \"Missouri Parental Choice Tax Credit Act\" relating to a tax credit for certain educational expenses",
+      "subjects": [
+        "give parents a tax credit for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T20:32:00Z",
+        "method": "hand-saved"
       }
     }
   ],

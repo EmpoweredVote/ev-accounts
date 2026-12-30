@@ -1442,7 +1442,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/59176016fb1d3286701637f47abb5850efde51e7c052169b4d2f68abc7a1a65c",
+          "sha256": "59176016fb1d3286701637f47abb5850efde51e7c052169b4d2f68abc7a1a65c"
+        }
       }
     },
     {
@@ -1762,7 +1766,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d27183bdee972bf8ad391394fff40b3de8366f50cec050a86516f82fb864bacc",
+          "sha256": "d27183bdee972bf8ad391394fff40b3de8366f50cec050a86516f82fb864bacc"
+        }
+      }
+    },
+    {
+      "id": "d1db2d9b4ba155dae6689318502a7247b17cb816f7b9107f940dc3bff935a551",
+      "kind": "own-words",
+      "url": "https://www.idsnews.com/article/2026/03/democratic-candidates-bloomington-state-house-election-public-forum",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "very deliberate incremental system to divert money away from our public schools",
+      "note": "The state representative's words on Indiana's school choice scholarships at a candidate forum on March 5, 2026, quoted by the Indiana Daily Student on March 6. Only the quoted words are theirs; the rest of that paragraph is the reporter's. Not yet read for an answer.",
+      "subjects": [
+        "school vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 24, from a page opened and saved in a visible browser with a person present",
+        "fetched_at": "2026-12-30T21:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/2c060a04e119f6310c466d939c2370903149afe9ffcb3cc5dc943c251b28fe8a",
+          "sha256": "2c060a04e119f6310c466d939c2370903149afe9ffcb3cc5dc943c251b28fe8a"
+        }
       }
     }
   ],

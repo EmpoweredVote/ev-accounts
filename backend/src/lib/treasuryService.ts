@@ -741,6 +741,11 @@ const COLUMNS_INDEX = `m.id, m.name, m.state, m.entity_type, m.county_id,
  */
 export { KNOWN_ENTITY_TYPES, parseEntityTypes } from './entityTypes.js';
 
+const CITIES_INDEX_TTL_MS = 15 * 60 * 1000;
+let citiesIndexCache: { at: number; value: TreasuryCityIndex[] } | null = null;
+/** For tests: forget the kept list. */
+export function resetCitiesIndexCache(): void { citiesIndexCache = null; }
+
 /**
  * The full entity list, or — with `slug` — the single entity addressed by it.
  * `filters` (entityTypes/state/countyId/fields) narrow it further; see
@@ -785,6 +790,13 @@ export async function getCities(
   if (filters.countyId) { vals.push(filters.countyId); conds.push(`m.county_id = $${vals.length}`); }
 
   const index = filters.fields === 'index';
+
+  // The whole index list is the same answer for everyone and read ~22 MB from disk per call (about 110
+  // calls a day, 2026-12-30), so one copy is kept for 15 minutes. A new entity can appear that much later.
+  const wholeIndex = index && conds.length === 0;
+  if (wholeIndex && citiesIndexCache && Date.now() - citiesIndexCache.at < CITIES_INDEX_TTL_MS) {
+    return citiesIndexCache.value;
+  }
 
   // ⚠⚠ TWO SHAPES, AND THE SPLIT IS LOAD-BEARING. Index and summary mode read
   // only columns `idx_budget_municipality_year_type` already carries, so they
@@ -836,15 +848,18 @@ export async function getCities(
      ORDER BY m.name`,
     vals
   );
-  return index
-    ? (rows as CityIndexRow[]).map((r) => ({
-        id: r.id, name: r.name, state: r.state, entity_type: r.entity_type,
-        county_id: r.county_id ?? null, has_data: Boolean(r.has_data),
-        // ⚠ node-postgres returns bigint (fiscal_year) as a JS string; a raw
-        // passthrough would put "2024" where the frontend expects a number.
-        latest_year: r.latest_year !== null && r.latest_year !== undefined ? Number(r.latest_year) : null,
-      }))
-    : (rows as CityRow[]).map((r) => mapCity(r, mode));
+  if (!index) return (rows as CityRow[]).map((r) => mapCity(r, mode));
+
+  const list: TreasuryCityIndex[] = (rows as CityIndexRow[]).map((r) => ({
+    id: r.id, name: r.name, state: r.state, entity_type: r.entity_type,
+    county_id: r.county_id ?? null, has_data: Boolean(r.has_data),
+    // ⚠ node-postgres returns bigint (fiscal_year) as a JS string; a raw
+    // passthrough would put "2024" where the frontend expects a number.
+    latest_year: r.latest_year !== null && r.latest_year !== undefined ? Number(r.latest_year) : null,
+  }));
+  // An empty list is never the real answer, so it is not kept.
+  if (wholeIndex && list.length > 0) citiesIndexCache = { at: Date.now(), value: list };
+  return list;
 }
 
 /**

@@ -40,6 +40,16 @@ def topic_files(research, topic):
                 if is_page(rel): yield rel
 
 
+def mapped_keys(research, rels):
+    """The address keys that mapped_copies could match for `rels`: those in the pagemap.json files beside their folders."""
+    out = set()
+    for top in {os.path.dirname(os.path.dirname(r)) for r in rels}:
+        try:
+            with open(os.path.join(research, top, 'pagemap.json'), encoding='utf-8') as f: out |= {ps.address_key(u) for u in json.load(f)}
+        except (OSError, ValueError): pass
+    return out
+
+
 def mapped_copies(research, rels, keys):
     """The files of `rels` that are working copies: a search script writes pages/<first 24 of sha256(address)>.txt from a saved page and
     lists the addresses in pagemap.json beside that folder. Known only when the store has that very address. A Congressional Record page
@@ -61,7 +71,7 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
     held = store.held(topic)   # this topic's rows only: the whole index is 115,000 rows, and nine checks at once lost their connections (2026-12-27)
     of_topic = lambda h: [(k, r) for k, r in missing_lines(root, h) if topic in words(r['topic'])]
     lines = of_topic(held)
-    if lines: held = store.held(); lines = of_topic(held)   # a page may be stored under another topic's name only
+    if lines: held = held + store.held_at([ps.address_key(r['address']) for _, r in lines]); lines = of_topic(held)   # a page may be stored under another topic's name only
     waits = [r for r in wait if topic in r['topics']]
     start = datetime.datetime.fromisoformat(since).timestamp()
     known = {h[4] for h in held if h[4]} | {r['local_file'] for r in wait}; stems = {os.path.splitext(k)[0] for k in known}
@@ -80,7 +90,8 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
         except FileNotFoundError: continue   # the cleanup deletes originals that the store has, also while this check runs
     have = store.known_files(sorted(set(shas.values()))) if shas else set()
     new = [r for r in new if r in shas and shas[r] not in have]
-    copies = mapped_copies(research, new, {h[0] for h in held}); new = [r for r in new if r not in copies]
+    keys = {h[0] for h in held} | {h[0] for h in store.held_at(sorted(mapped_keys(research, new)))}   # a copy of a page stored under another topic counts too
+    copies = mapped_copies(research, new, keys); new = [r for r in new if r not in copies]
     print(f'{topic}: {n} page files in its folders; {len(waits)} wait for the store, {len(lines)} list lines are not in the store, '
           f'{len(new)} files saved since {since} have no saved page; {old} older files are in no list (kept on this computer only)' + (f'; {len(copies)} are working copies of pages in the store' if copies else ''))
     for r in waits[:10]: print('  WAITS    ', r['address'])

@@ -1,6 +1,27 @@
 {
   "politician_id": "3b4cf7e6-780c-4a4f-b7c0-afa5b6446ad0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a6f8f45f9a619b062cd2b09546eaf0ae444c03ab1b82331da4512376a3b58c58",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Mike_Cortese#Campaign_themes",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Mike will fight to negotiate drug prices, lower the Medicare eligibility age",
+      "note": "Own answer to Ballotpedia's Candidate Connection survey",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

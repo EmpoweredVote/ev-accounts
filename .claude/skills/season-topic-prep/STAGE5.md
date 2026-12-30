@@ -313,6 +313,9 @@ Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so
 three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
 address pattern (Arizona: `azvoterguide.com/candidate/<office>/<last>-<first>/`) and in the web archive for earlier years: a
 person who declined this year may have answered before.
+Look up the topic's own question in every saved questionnaire first, before any reader or web search: in same-sex-marriage step 28 this
+gave 201 of 266 placements, about half of them people whom earlier steps had already searched. Match each page by the candidate's name and state printed ON it: the page index files some
+pages under another person. A page a person saved starts with our own header lines; they are not the page's words (`_anchor.py` drops them).
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`
@@ -1253,6 +1256,7 @@ write leaves `rung-carriers.json` in the batch folder for this). After you read 
 then stops and names the person: run the verifier's `--apply` again with the flag, and the read-back again.
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
 opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
+Step 5 of the recipe runs the same rehearsal: put `"no_page_requests": true` in `recipe.json` **before the first run** of such a batch.
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
@@ -1690,8 +1694,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
-   signatures alone (`process.healthcare-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
-   (`process.same-sex-marriage-sponsor-lists`): list the batch there after every signature was found on the official bill.
+   signatures alone (`process.healthcare-signatures-only`), school-vouchers for every such batch, unlisted
+   (`process.school-vouchers-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
+   (`process.same-sex-marriage-sponsor-lists`). Healthcare and same-sex-marriage list each batch there, after every signature
+   was found on the official bill.
    Same-sex-marriage batches of own words or signed papers have `process.same-sex-marriage-own-words`; they stay in review.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
    that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`

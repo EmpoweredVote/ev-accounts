@@ -158,6 +158,14 @@ export function ocpfWindows(firstYear: number, lastYear: number): OcpfWindow[] {
 // Two defences: space requests at least OCPF_MIN_INTERVAL_MS apart (default 1,100 ms, under 60 a
 // minute), and on a 429 wait Retry-After and try again. Pacing makes a source ~2.5 min of fetching,
 // inside the 10-minute per-source budget in campaignFinanceScheduler.ts.
+//
+// Re-measured 2026-12-16 with this pacing, live, fetch only (no database): all 11 filers seeded by
+// scripts/seed-ocpf-cambridge.ts read their whole history with no 429, each in 142–144 s (cpf 15710:
+// 104,560 records). Control: with OCPF_MIN_INTERVAL_MS=0 the same fetch got its first 429 at
+// cpf 12008 window 10/01/2009–12/31/2009, the window the 2026-11-21 failures stopped at; the
+// Retry-After wait then carried it through. So the 20 failed rows of 2026-11-21 were this 429,
+// from before the pacing and retry landed — their reason was in `notes`, and `errors` is a count
+// that the failure path never set (see recordOcpfSourceFailure).
 const OCPF_MAX_429_RETRIES = 5;
 let lastOcpfRequestAt = 0;
 
@@ -191,6 +199,39 @@ async function paceOcpf(signal?: AbortSignal): Promise<void> {
   lastOcpfRequestAt = Date.now();
 }
 
+/** `MM/DD/YYYY–MM/DD/YYYY`, with `…` for an open bound. */
+export function ocpfWindowLabel(window: OcpfWindow): string {
+  return `${window.start ?? '…'}–${window.end ?? '…'}`;
+}
+
+/**
+ * OcpfSourceError is the one shape every OCPF source failure takes, so the message that
+ * runIngestion writes to ingestion_runs.notes always says which filer, which window and what
+ * the server answered:
+ *
+ *   [ocpfAdapter] HTTP 429 for cpfId=15710 window=04/01/2009–06/30/2009: {"title":"Too many…"}
+ *   [ocpfAdapter] no HTTP status for cpfId=15710 window=01/01/2026–03/31/2026: [ocpf] per-source timeout…
+ *
+ * httpStatus is null when no response arrived (network error, timeout, abort) or the failure
+ * came after the response (an error while the window's rows were being written).
+ */
+export class OcpfSourceError extends Error {
+  constructor(
+    readonly cpfId: string,
+    readonly window: OcpfWindow,
+    readonly httpStatus: number | null,
+    readonly reason: string,
+    cause?: unknown,
+  ) {
+    super(
+      `[ocpfAdapter] ${httpStatus === null ? 'no HTTP status' : `HTTP ${httpStatus}`} ` +
+      `for cpfId=${cpfId} window=${ocpfWindowLabel(window)}: ${reason}`,
+      cause === undefined ? undefined : { cause },
+    );
+    this.name = 'OcpfSourceError';
+  }
+}
+
 async function fetchOcpfWindow(
   cpfId: string,
   window: OcpfWindow,
@@ -201,7 +242,7 @@ async function fetchOcpfWindow(
   // `items.length < PAGE_SIZE` — could never terminate for a window holding >= 250 records.
   // It re-appended the SAME 250 rows until the scheduler's 180s per-cycle AbortSignal killed
   // it at ~page 300, which is why every failure in prod carried `page=296..300`.
-  const label = `${window.start ?? '…'}–${window.end ?? '…'}`;
+  const label = ocpfWindowLabel(window);
   const url =
     `${OCPF_BASE}/search/items` +
     `?SearchTypeId=1&SearchTypeCategory=receipts` +
@@ -219,9 +260,10 @@ async function fetchOcpfWindow(
         : AbortSignal.timeout(30_000);
       response = await fetch(url, { signal: requestSignal });
     } catch (err) {
-      throw new Error(
-        `[ocpfAdapter] fetch error cpfId=${cpfId} window=${label}: ${err instanceof Error ? err.message : String(err)}`,
-        { cause: err }
+      throw new OcpfSourceError(
+        cpfId, window, null,
+        `fetch error: ${err instanceof Error ? err.message : String(err)}`,
+        err
       );
     }
     if (response.status !== 429 || attempt >= OCPF_MAX_429_RETRIES) break;
@@ -234,9 +276,7 @@ async function fetchOcpfWindow(
     // Carry OCPF's own reason: on 2026-11-01 every request failed with "HTTP 400 ... window=…–12/31/1994",
     // which read as a bad date window. The body said "pageSize can be at most 50000."
     const detail = (await response.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 200);
-    throw new Error(
-      `[ocpfAdapter] HTTP ${response.status} for cpfId=${cpfId} window=${label}${detail ? `: ${detail}` : ''}`
-    );
+    throw new OcpfSourceError(cpfId, window, response.status, detail || '(empty response body)');
   }
 
   const body = await response.json() as OcpfSearchResponse;
@@ -247,10 +287,10 @@ async function fetchOcpfWindow(
   // loudly beats silently undercounting a filer's receipts, which is the defect the old
   // loop was originally written to avoid.
   if (items.length >= OCPF_MAX_WINDOW) {
-    throw new Error(
-      `[ocpfAdapter] possible truncation for cpfId=${cpfId} window=${label}: ` +
-      `received ${items.length} records, which fills the requested window of ${OCPF_MAX_WINDOW}. ` +
-      `Raise OCPF_MAX_WINDOW.`
+    throw new OcpfSourceError(
+      cpfId, window, response.status,
+      `possible truncation: received ${items.length} records, which fills the requested window ` +
+      `of ${OCPF_MAX_WINDOW}. Raise OCPF_MAX_WINDOW.`
     );
   }
 
@@ -270,10 +310,18 @@ async function streamOcpfReceipts(
   const lastYear = new Date().getUTCFullYear();
   let total = 0;
   for (const window of ocpfWindows(OCPF_FIRST_YEAR, lastYear)) {
-    externalSignal?.throwIfAborted();
-    const records = await fetchOcpfWindow(cpfId, window, externalSignal);
-    total += records.length;
-    if (records.length > 0) await onWindow(records);
+    try {
+      externalSignal?.throwIfAborted();
+      const records = await fetchOcpfWindow(cpfId, window, externalSignal);
+      total += records.length;
+      if (records.length > 0) await onWindow(records);
+    } catch (err) {
+      // Every failure leaves here naming the filer and the window it was on, including the
+      // ones fetchOcpfWindow never sees: the per-source timeout firing between windows or
+      // during a pacing wait, and an error thrown while a window was being written.
+      if (err instanceof OcpfSourceError) throw err;
+      throw new OcpfSourceError(cpfId, window, null, err instanceof Error ? err.message : String(err), err);
+    }
   }
   return total;
 }
@@ -610,13 +658,54 @@ export function createOcpfAdapter(signal?: AbortSignal): SourceAdapter {
 }
 
 /**
- * assertOcpfRunHealthy throws when every source in a run failed, so the job exits non-zero and
- * Render emails the same day. Each source has already had its turn; a partial failure stays a
- * per-source 'failed' row. Until 2026-11-21 a run where all 20 sources got HTTP 400 exited 0,
- * and the monthly job-health staleness rule would have needed 40 days to notice.
+ * assertOcpfRunHealthy throws when MORE THAN HALF the sources in a run failed, so the job exits
+ * non-zero (src/jobs/run.ts) and Render emails the same day. Each source has already had its
+ * turn; a smaller failure stays a per-source 'failed' row for job health to read.
+ *
+ * Until 2026-11-21 a run where all 20 sources got HTTP 400 exited 0. From then until 2026-12 it
+ * threw only when EVERY source failed, so the 2026-11-21 run that failed 20 of 40 attempts, or a
+ * run failing 19 of 20, still exited 0 — and the monthly job-health staleness rule needs 40 days
+ * to notice a monthly job.
  */
 export function assertOcpfRunHealthy(run: { sources: number; failed: number }): void {
-  if (run.sources > 0 && run.failed >= run.sources) {
-    throw new Error(`ocpf: all ${run.sources} source(s) failed — see ingestion_runs`);
+  if (run.sources > 0 && run.failed * 2 > run.sources) {
+    throw new Error(
+      `ocpf: ${run.failed} of ${run.sources} source(s) failed, more than half — ` +
+      'see ingestion_runs.notes for each failed source'
+    );
   }
+}
+
+/**
+ * recordOcpfSourceFailure finishes the ingestion_runs row of a source attempt that threw.
+ *
+ * 🔴 `errors` is a COUNT column, not text. runIngestion's failure path writes the reason to
+ * `notes` and never touches `errors`, so every failed ocpf row had errors = NULL and read as
+ * "cause not recorded" (measured 2026-11-23: all 20 failed rows of the 2026-11-21 hand run).
+ * The reason was in `notes`. This sets errors to at least 1 so a failed row is never NULL, and
+ * fills `notes` when the row was left 'running' (a throw before runIngestion could write it).
+ *
+ * The row is found by source, cycle and attempt start rather than status = 'running': the old
+ * zombie cleanup matched only 'running', so it never touched the row runIngestion had already
+ * marked failed. started_at is written from the same process clock as attemptStartedAt.
+ */
+export async function recordOcpfSourceFailure(
+  sourceId: string,
+  cycle: string,
+  attemptStartedAt: Date,
+  message: string,
+): Promise<void> {
+  await pool.query(
+    `UPDATE transparent_motivations.ingestion_runs
+        SET status       = 'failed',
+            completed_at = COALESCE(completed_at, NOW()),
+            notes        = CASE WHEN COALESCE(notes, '') = '' THEN $1 ELSE notes END,
+            errors       = GREATEST(COALESCE(errors, 0), 1)
+      WHERE adapter_name = 'ocpf'
+        AND politician_source_id = $2
+        AND election_cycle = $3
+        AND started_at >= $4
+        AND status IN ('running', 'failed')`,
+    [message, sourceId, cycle, attemptStartedAt.toISOString()]
+  );
 }

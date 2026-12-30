@@ -1099,6 +1099,90 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "42e61e9da4e746f51a1b3f5dc46d1d0bdf089a8a2a3e19118f20556f3b06a6c6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4530&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4530-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 4530 (2024): Education Savings Accounts for Minnesota Students Act",
+      "subjects": [
+        "create state-funded accounts for private school costs for families earning up to four times the income limit for reduced-price school meals"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc361ec52232583e98ca95a5d3e0f76f5474fd1de2ffc63aca8c0b8debd4a045",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4692&ssn=0&y=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4692-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 4692 (2022): K-12 scholarship funding donation tax credit provided.",
+      "subjects": [
+        "give a tax credit to donors who pay for private school scholarships, for families earning up to twice the income limit for reduced-price sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d81a4ac804c3442005a854d64992ce44927768da97affc6f101ece421bdacb9b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15395/6657",
+      "date": "2013-05",
+      "date_precision": "month",
+      "passage": "I’ve been open and honest in my support for keeping the definition of marriage as a union between one man and one woman.",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d94aabe953118f982c0109e22cf26fe5ec502a1af761189ccdde4d9dee2f34fc",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15395/6657",
+      "date": "2013-05",
+      "date_precision": "month",
+      "passage": "I voted against changing the definition of marriage in our state laws.",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

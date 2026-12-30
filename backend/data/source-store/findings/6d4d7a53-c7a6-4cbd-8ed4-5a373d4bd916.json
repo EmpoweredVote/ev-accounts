@@ -661,6 +661,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "313aabd1e79377737ff4a6a3c5fb752ed99bd02cea4c17de768386482f582653",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb440",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-440-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 440 (2024): Regards special needs scholarship services and service providers",
+      "subjects": [
+        "let students with autism or another disability use their state scholarships, which can pay for private school, for remote services"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
