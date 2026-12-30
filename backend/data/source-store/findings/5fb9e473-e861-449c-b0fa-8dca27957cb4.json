@@ -1,6 +1,27 @@
 {
   "politician_id": "5fb9e473-e861-449c-b0fa-8dca27957cb4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e3a33f311785116943d589f01a868ec16a51bf6c12d38ce35e1c348bb2ba61b0",
+      "kind": "own-words",
+      "url": "https://web.stanford.edu/~mrosenfe/Bishop_vs_Oklahoma_US_2014.pdf",
+      "date": "2004-02",
+      "date_precision": "month",
+      "passage": "recognize something other than what God has ordained as traditional marriage obviously detracts or deteriorates the importance of the traditional marriage",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

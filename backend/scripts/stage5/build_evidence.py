@@ -100,7 +100,7 @@ def text_of(url):
             a = archive_text(url, f'{B}/pages')
             if a or not status.startswith(b'2') or not t: return a
         open(f, 'w').write(t)
-    return open(f).read()
+    return drop_saved_head(open(f).read())
 
 INSTR_DIR = os.path.join(os.path.dirname(FIND.rstrip('/')), 'instruments')
 _inst_cache = {}
@@ -156,6 +156,7 @@ def roll_lines(pid, fs):
 norm = lambda s: re.sub(r'\s+', ' ', s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace('–', '-').replace('—', '-')).strip().lower()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _party.py sits beside this file
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
+from _anchor import anchor_window, drop_saved_head, passage_anchor  # a short passage goes in to its end; our own header lines never do
 from _window import menu_like, verifiable_window  # a passage the verifier itself accepts; the website-menu test (window-check.ts)
 from _barred import bars_claude, is_barred  # a site that bars our tools: never requested
 from _iga import is_iga, iga_text  # iga.in.gov through the official API, never the browser UA
@@ -299,13 +300,13 @@ for r in rows:
         if not t: miss.append((r['full_name'], u, 'no page')); continue
         nt = norm(t); anchors = []
         for f in fs:
-            if f.get('url') == u and f.get('passage'): anchors.append(norm(f['passage'])[:120])
+            if f.get('url') == u and f.get('passage'): anchors.append(passage_anchor(norm(f['passage'])))
         _qs = [q for q in re.findall(r'["\u201c]([^"\u201d]+)["\u201d]', r['reasoning']) if len(q) >= 12] + re.findall(r"(?<![A-Za-z])'([^']{12,}?)'(?![A-Za-z])", r['reasoning'])
         anchors += [norm(q) for q in _qs if len(q.split()) >= 4]
         got = []
         for q in anchors:
             i = nt.find(q[:100])
-            if i >= 0: got.append(window(t, i, i + len(q)))
+            if i >= 0: got.append(anchor_window(window, t, i, q))
         nw, is_menu = name_window(t, nt, sur)
         if nw: got.append(nw)
         if is_menu: menus.append((r['full_name'], u))
