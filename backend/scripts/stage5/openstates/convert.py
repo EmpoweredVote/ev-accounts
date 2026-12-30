@@ -63,6 +63,7 @@ if not os.path.exists(os.path.join(WORK, "id_registry.json")) and not os.environ
 a.out = a.out or os.path.join(WORK, "..", "datasets-openstates")
 a.legiscan_root = a.legiscan_root or os.path.join(WORK, "..", "datasets")
 meta = json.load(open(os.path.join(X, "extract.json")))
+WROTE = []   # the session folders of this run
 ST = meta["state"].upper()
 NULL = "\\N"
 
@@ -2584,6 +2585,7 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                            "Vote mark 'other' is shown as NV; check absent/excused against the state's journal if it matters.",
                            "Committee votes may be missing."]}
     json.dump(marker, open(os.path.join(root, ".openstates.json"), "w"), indent=1, ensure_ascii=False)
+    WROTE.append(root)
     print(f"{ST}-{lsid} {ident}: " + ", ".join(f"{k} {v}" for k, v in stats.items())
           + (f"; unmatched name-only voters {sum(name_only.values())}" if name_only else ""), flush=True)
 
@@ -2608,3 +2610,17 @@ if MS_BY_NAME:
     print("Full names linked by the name alone, no membership seating the person in this chamber that session (check each by hand):")
     for (sess, ch, printed, os_name), n in sorted(MS_BY_NAME.items()):
         print(f"  {sess} {ch} {printed!r} -> {os_name!r} ({n} votes)")
+
+# Store what was made, at once: a rebuild may differ, and until 2026-12-29 somebody had to remember it.
+if WROTE:
+    TOOLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "legiscan")
+    sys.path.insert(0, TOOLS)
+    import sessions as _sessions
+    ours = os.path.realpath(_sessions.root() / "research/legiscan-cache")
+    if os.path.realpath(a.out) == os.path.join(ours, "datasets-openstates") and os.path.realpath(WORK) == os.path.join(ours, "openstates"):
+        import subprocess
+        sys.stdout.flush()
+        if subprocess.run([sys.executable, "-W", "ignore", os.path.join(TOOLS, "sessions.py"), "keep", *WROTE]).returncode:
+            sys.exit("🔴 converted, but not everything is stored (named above). The folders stay on this computer.")
+    else:
+        print(f"{a.out} is not our shared folder of sessions: nothing was stored")

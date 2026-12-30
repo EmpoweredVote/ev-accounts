@@ -183,11 +183,11 @@ def call_line(name, home):
     return name + '\t' + ' '.join(str(b - a) for a, b in zip([0] + ids, ids))
 
 
-def write_calls(names, L):
+def write_calls(names, L, again=()):
     """Add the sessions the file does not have yet. Every session of the list gets a line, an empty one too."""
     have = {}
     if CALLS.exists():
-        with gzip.open(CALLS, 'rt', encoding='utf-8') as f: have = {x.split('\t')[0]: x.rstrip('\n') for x in f}
+        with gzip.open(CALLS, 'rt', encoding='utf-8') as f: have = {x.split('\t')[0]: x.rstrip('\n') for x in f if x.split('\t')[0] not in again}
     new = [n for n in names if n not in have]
     if not new: return
     for n in new:
@@ -224,6 +224,50 @@ def describe(name, kind, home):
     return r
 
 
+def write_list(have):
+    tmp = LIST.with_suffix('.tmp')
+    with open(tmp, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, COLS, delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(have[n] for n in sorted(have))
+    os.replace(tmp, LIST)
+
+
+def keep(folders):
+    """Store new or changed sessions of this computer, read each back, and put them in the list. fetch.py and convert.py call it, so
+    a download never waits for somebody to remember it. A session that could not be stored is named, stays where it is, and gets no line."""
+    import cache_copies as cc
+    cache = root() / 'research/legiscan-cache'; cache.mkdir(parents=True, exist_ok=True); bad, done = 0, []
+    with open(cache / '.keep-lock', 'w') as lock:
+        try: import fcntl; fcntl.flock(lock, fcntl.LOCK_EX)   # two runs side by side would write over each other's lines
+        except ImportError: pass
+        for folder in folders:
+            d = Path(folder).resolve(); name = d.name
+            try:
+                if name.isdigit(): name = f'{d_state(d)}-{name}'   # Kentucky's folders
+                if not NAME.fullmatch(name) or not whole(d): raise Missing(f'{d} is not a session folder')
+                if not d.is_relative_to(root().resolve()): raise Missing(f'{d} is not under {root()}')
+                home, have = str(d.relative_to(root().resolve())), listed()
+                if name in have and (root() / have[name]['home']).resolve() != d: raise Missing(f"the list has it at {have[name]['home']}")
+                if int(name.split('-')[1]) >= MADE_UP:
+                    kind, C = 'openstates', cc.index(); more = {f'supplements-{name[:2]}', 'supplements-top', 'id_registry.json', 'name_overrides.json'}
+                    todo = {f'session-{name}': functools.partial(cc.session_files, d)} | {n: f for n, f in cc.pieces(cache).items() if n in more}
+                    for n, f in todo.items():   # its numbers and our corrections go with it: nothing can rebuild them
+                        said, r = cc.save_one(n, f, cc.base_of(cache, n), C.get(n, {}).get('contents_sha256'))
+                        if said and said.startswith('FAILED'): raise Missing(said)
+                        if r: C[n] = r
+                    cc.write_index(C)
+                else:
+                    said, _, row = mc.save_one(str(d), False)
+                    if said.startswith('FAILED'): raise Missing(said)
+                    kind = 'original' if row is None else 'partial' if row['version'].startswith('partial-') else 'mac'
+                    I = mc.read_index(); mine = [r for r in I if f"{r['state']}-{r['session_id']}" == name]
+                    if row and [r['files_sha256'] for r in mine] != [row['files_sha256']]: mc.write_index([r for r in I if r not in mine] + [row])   # one line a session: the readers take the first
+                have[name] = describe(name, kind, home); write_list(have); write_calls(sorted(have), have, again=(name,)); done.append(name)
+                print('stored, read back and listed', name, kind, flush=True)
+            except (Missing, SystemExit, OSError, RuntimeError, ValueError, ImportError) as e: bad += 1; print(f'🔴 NOT STORED {name}: {e}. The folder stays; run keep again', flush=True)
+    if done: print(f'{len(done)} session(s) in the list. Commit sessions.tsv, rollcalls.gz, cache-copies.tsv and mac-copies.tsv in {HERE}, or other copies of the repo do not know them')
+    return 1 if bad else 0
+
+
 def relist():
     import cache_copies as cc
     have, ds = listed(), root() / 'research/legiscan-cache/datasets'
@@ -239,10 +283,7 @@ def relist():
             have[n] = describe(n, kind, home)
         except Missing as e: bad += 1; print('FAILED', e); continue
         print('added', n, kind, flush=True)
-    tmp = LIST.with_suffix('.tmp')
-    with open(tmp, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, COLS, delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(have[n] for n in sorted(have))
-    os.replace(tmp, LIST); write_calls(sorted(have), have); print(len(have), 'sessions in the list'); return 1 if bad else 0
+    write_list(have); write_calls(sorted(have), have); print(len(have), 'sessions in the list'); return 1 if bad else 0
 
 
 def where(what, folder, or_none):
@@ -291,8 +332,9 @@ def tidy(go, hours):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist', 'tidy', 'where']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); p.add_argument('--go', action='store_true'); p.add_argument('--hours', type=float, default=24); a = p.parse_args()
+    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist', 'keep', 'tidy', 'where']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); p.add_argument('--go', action='store_true'); p.add_argument('--hours', type=float, default=24); a = p.parse_args()
     if a.cmd == 'relist': return relist()
+    if a.cmd == 'keep': return keep(a.what) if a.what else p.error('keep needs session folders')
     if a.cmd == 'tidy': return tidy(a.go, a.hours)
     if not a.what or a.cmd not in ('session', 'where') and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ({'session': 'a session name', 'rollcall': 'one roll call number'}.get(a.cmd, 'one state')))
     try:
