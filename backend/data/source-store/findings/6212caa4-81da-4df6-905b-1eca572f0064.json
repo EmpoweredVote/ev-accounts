@@ -672,6 +672,78 @@
       }
     },
     {
+      "id": "d32838b23312e8436b1f16a3ff310eb28e35be193874bc8528804410c4a95581",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB1184",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1184-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1184 (2017): Relating to an insurance premium tax credit for contributions made to certain educational assistance organizations.",
+      "subjects": [
+        "give companies a tax credit for donations that pay for school costs, including private school, for families earning up to twice the limit fo"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "610a27061825394fd75fe0b8ca9c4cd454aefc31e44d7204a9ceb464848b1c29",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/85R/HTML/85RDAY46FINAL.HTM",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-AMDT-8-2017",
+      "act": "nay",
+      "motion": "Amendment No. 8 to CSSB 1, Record 165 - adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Amendment No. 8 to CSSB 1, Record 165 - adopted, 2017-04-06: nay (tally 103–44).",
+      "subjects": [
+        "bar the use of budget money for private school vouchers, education savings accounts or tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "09a0ff4922ad359c0ee4299deba34968361440a87aeb590930f723b43f851d2d",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/87R/HTML/87RDAY31FINAL.HTM",
+      "date": "2021-04-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-AMDT-84-2021",
+      "act": "nay",
+      "motion": "Amendment No. 84 to CSSB 1, Record 410 - adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Amendment No. 84 to CSSB 1, Record 410 - adopted, 2021-04-22: nay (tally 115–29).",
+      "subjects": [
+        "bar the use of budget money for private school vouchers, education savings accounts or tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "f26cc593e73a98487e818efdc3a176d1e1564515275808266b1203fce486336d",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=HB1745",

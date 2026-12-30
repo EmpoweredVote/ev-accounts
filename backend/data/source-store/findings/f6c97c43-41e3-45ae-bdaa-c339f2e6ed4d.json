@@ -805,6 +805,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2873ca459b1e14a467316811a9338b8a2bcb76542b4c52e6d759d323e8bfc828",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/292",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "instrument_id": "US-S-292-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 292 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

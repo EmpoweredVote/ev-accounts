@@ -368,6 +368,56 @@
         "fetched_at": "2026-12-29T18:00:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "43455cee4f57d15a8c99009c2b71feacd22ebb1262b328e5a6b0772ae352f67c",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/sjrnl/851/pdf/85S107-25-F.PDF",
+      "date": "2017-07-25",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-S1-2017",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2017-07-25: nay (tally 19–12).",
+      "subjects": [
+        "change school funding and create scholarships that students with disabilities could use for private school, paid by donations that earn a ta"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9361646dc8ea8c031d7a1d1d55124b7fef1e71d0b9b7d4017b539f49a7cae3bc",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/sjrnl/85r/pdf/85RSJ03-30-F.PDF",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-3-2017",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2017-03-30: nay (tally 18–13).",
+      "subjects": [
+        "create state-funded accounts and tax-credit scholarships for private school, for families earning up to 1.75 times the limit for reduced-pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
