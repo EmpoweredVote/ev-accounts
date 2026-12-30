@@ -599,7 +599,7 @@ def remake(store, bid):
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?|house\.mo\.gov/.*/(?:amendpdf|rollcalls)/|senate\.mo\.gov/.*/ShowAmendment\.aspx|leg\.state\.nv\.us/.*/Amendments/|ls\.state\.ms\.us/.*/[hs]am/|oregonlegislature\.gov/.*(?:/ProposedAmendment/|(?: |%20)Amendments(?: |%20)to(?: |%20))|le\.utah\.gov/.*(?:/[hs]billamd/|\.[HS]c?amd\.)|legis\.wisconsin\.gov/document/amends/|azleg\.gov/legtext/.*/adopted/')   # one amendment, never the bill
 
 
 HI_NAME = re.compile(r'(?i)capitol\.hawaii\.gov/.*/([HS])[A-Z]*\d+_?(?:([HSC])D(\d+)_?)?\.(?:pdf|htm)$')
@@ -644,10 +644,21 @@ def colorado_names(texts):
     return [dict(t, type=name) for (name, _), t in sorted(L, key=lambda x: x[0][1])]
 
 
+OH_CODE = re.compile(r'(?i)lis\.state\.oh\.us/.*/(?:(\d\d)_([A-Z]+)|([A-Z]+)/(\d\d))(?:/|$)')
+
+
+def ohio_order(texts):
+    """Ohio's address says which version a text is (00_IN as filed, 02_PS passed by the Senate); the list has them in any order, undated, and calls nearly all Introduced."""
+    n = [OH_CODE.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = sorted(((m[1] or m[4], (m[2] or m[3]).upper(), t) for m, t in zip(n, texts)), key=lambda x: int(x[0]))
+    return [dict(t, type=f'{no}_{code}') if code != 'IN' and t.get('type') == 'Introduced' else t for no, code, t in L]
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = colorado_names(maine_items(by_print(texts)))
+    texts = ohio_order(colorado_names(maine_items(by_print(texts))))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':
@@ -659,7 +670,7 @@ def wanted(texts, version):
     v = version.lower()
     L = [t for t in texts if v in (t.get('type') or '').lower() or f'/{v}/' in t['state_link'].lower()]   # Ohio's own code for a version is a part of its address: 02_PS
     if v == 'introduced' and all(t.get('date') for t in L): L = sorted(L, key=lambda t: t['date'])
-    # Ohio, Kentucky and North Dakota list later versions as "Introduced" too: the introduced text is the first of them, never the last.
+    # Kentucky and North Dakota list later versions as "Introduced" too: the introduced text is the first of them, never the last.
     return (L[0] if v == 'introduced' else L[-1]) if L else None
 
 

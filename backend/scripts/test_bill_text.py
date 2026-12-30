@@ -322,6 +322,17 @@ class T(unittest.TestCase):
         self.assertEqual([bt.wanted(t('HB9_HD1_', 'HB9_'), v)['type'] for v in ('introduced', None)], ['Introduced', 'HD1'])   # a later draft is not saved as "Introduced"
         with self.assertRaisesRegex(bt.Stop, 'as filed is not listed'): bt.wanted(t('HB648_HD1_'), 'introduced')
 
+    def test_ohio_orders_its_versions_by_the_code_in_the_address(self):
+        """Ohio's list has the newest version first, undated, all called "Introduced": SB 215's Senate-passed text was given for the text as filed (2026-12-29)."""
+        t = lambda *n: [{'type': 'Introduced', 'date': '', 'state_link': f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sb215/{x}/pdf/'} for x in n]
+        w = lambda v, *n: bt.wanted(t(*n), v)
+        for n in (('02_PS', '01_RS', '00_IN'), ('00_IN', '01_RS', '02_PS')):
+            self.assertIn('/00_IN/', w('introduced', *n)['state_link']); self.assertIn('/02_PS/', w(None, *n)['state_link'])
+            self.assertEqual(w(None, *n)['type'], '02_PS'); self.assertIn('/01_RS/', w('01_RS', *n)['state_link'])
+        self.assertIsNone(w('introduced', '02_PS', '01_RS'))   # the text as filed is not listed: never a later one in its place
+        old = [dict(x, state_link=f'https://search-prod.lis.state.oh.us/solarapi/v1/general_assembly_135/bills/hb1/{c}/hb1_{c[3:]}_{c[:2]}?format=pdf') for x, c in zip(t('a', 'b'), ('PH/02', 'IN/00'))]
+        self.assertIn('/IN/00/', bt.wanted(old, 'introduced')['state_link'])
+
     def test_a_hawaii_stamp_that_does_not_scan_needs_its_listed_address(self):
         """Hawaii stamps the number by hand and the page text loses it ("H B N _ _"): 28 good bills were refused (2026-12-24)."""
         c = {'state': 'HI', 'kind': 'HB', 'number': '1489', 'start': 2025, 'end': 2025, 'special': '', 'title': 'RELATING TO HOMELESSNESS.', 'title2': None}
@@ -344,6 +355,23 @@ class T(unittest.TestCase):
     def test_a_tennessee_amendment_is_not_taken_for_the_bill(self):
         L = [{'type': 'Introduced', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Bill/SB1240.pdf'}, {'type': 'Amended', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Amend/HA0400.pdf'}]
         self.assertEqual(bt.wanted(L, None), L[0])
+
+    def test_an_amendment_or_a_vote_sheet_is_not_taken_for_the_bill(self):
+        """They stand last in the lists, so `get` asked for them in the place of the bill (campaign-finance, 2026-12-29)."""
+        for bill, papers in {
+            'https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/0304H.02P.pdf': ['https://documents.house.mo.gov/billtracking/bills251/amendpdf/0304H02.05H.pdf',
+                'http://www.house.mo.gov/billtracking/bills201/rollcalls/028.003.pdf', 'http://www.senate.mo.gov/22info/BTS_Web/ShowAmendment.aspx?Id=4805'],
+            'https://www.leg.state.nv.us/Session/82nd2023/Bills/AB/AB190.pdf': ['https://www.leg.state.nv.us/Session/82nd2023/Bills/Amendments/A_AB190_384.pdf'],
+            'http://billstatus.ls.state.ms.us/documents/2023/pdf/HB/1300-1399/HB1310SG.pdf': ['http://billstatus.ls.state.ms.us/documents/2023/pdf/sam/HB1310_S_Cmte_Amend_01.pdf', 'http://billstatus.ls.state.ms.us/documents/2023/pdf/ham/HB1310_H_Amend_02.htm'],
+            'https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3390/Introduced': ['https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/29710',
+                'https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3390/House%20Amendments%20to%20Introduced', 'https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB3390/Senate Amendments to A-Engrossed'],
+            'https://le.utah.gov/Session/2025/bills/introduced/HB0300S04.pdf': ['https://le.utah.gov/Session/2025/bills/amended/HB0300S04.Samd.1.pdf', 'https://le.utah.gov/~2024/bills/hbillamd/HB0214.pdf'],
+            'https://docs.legis.wisconsin.gov/document/proposaltext/2021/REG/SB213.pdf': ['https://docs.legis.wisconsin.gov/document/amends/2021/REG/SB213-SA2.pdf'],
+            'https://www.azleg.gov/legtext/55leg/2r/bills/sb1460s.pdf': ['https://www.azleg.gov/legtext/55leg/2r/adopted/s.1460floorshope.pdf'],
+        }.items():
+            for x in papers:
+                L = [{'type': 'Introduced', 'date': '', 'state_link': bill}, {'type': 'Amended', 'date': '', 'state_link': x}]
+                self.assertEqual(bt.wanted(L, None), L[0], x)
 
     def test_one_session_listed_by_two_sources_is_one_bill(self):
         """Wisconsin's and Georgia's two-year sessions are one year long in Open States' lists: 17 bills stopped as "2 sessions" (2026-12-24)."""
