@@ -1275,6 +1275,10 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+🔴 Before the write, read the `RE-RESEARCH` count of `verify-dry-run.txt`: it must be 0, or each row on it must have a reason. The write
+check passes with such rows, and once the others are approved the check set cannot approve them (Kansas, 2026-12-30: 6 of 29). When the
+cause is a sponsor list whose saved words do not match the page as the checker reads it (`span_too_short`), save the list as a `sponsor` record in
+`official-records.json` and run again from step 7.
 A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
 After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
 closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
