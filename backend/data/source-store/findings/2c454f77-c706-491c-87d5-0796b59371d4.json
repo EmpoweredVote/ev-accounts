@@ -773,6 +773,84 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1fd3b2acbb8249cc6e962be8e308fc3d11957c8e7d6b15b9296e487f99a20304",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280064223&chamber=H&serialnumber=193",
+      "date": "2017-05-31",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1132-2017",
+      "act": "yea",
+      "motion": "Acc Maj Ought Not to Pass Rep",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, Acc Maj Ought Not to Pass Rep, 2017-05-31: yea (tally 80–63). The motion was to accept a committee report that the bill ought not to pass: a Yea is a vote against the bill.",
+      "subjects": [
+        "create accounts of public education money that parents of children with disabilities can use for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8bda2312aafbdbe1b6f086fa15af2d6bfa44c0cc550c452ae73a09738ddde94c",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280098955&chamber=H&serialnumber=529",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1853-2025",
+      "act": "nay",
+      "motion": "ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, ACC MAJ OUGHT NOT TO PASS REP, 2025-06-16: nay (tally 77–71). The motion was to accept a committee report that the bill ought not to pass: a Nay is a vote for the bill.",
+      "subjects": [
+        "give parents a state tax credit for private school tuition and fees, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "d72d2d0bd210777351e5f0a75c035aa09fdd1b92c10850467934d58712d5af77",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280095877&chamber=H&serialnumber=145",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-220-2025",
+      "act": "nay",
+      "motion": "ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, ACC MAJ OUGHT NOT TO PASS REP, 2025-05-20: nay (tally 81–67). The motion was to accept a committee report that the bill ought not to pass: a Nay is a vote for the bill.",
+      "subjects": [
+        "create accounts of public education money that parents can use for private school or homeschooling costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

@@ -827,6 +827,58 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "2b39603b5ea089e6d975bea7eebe472eb96a27123659ebf83df5456bc33749ab",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280098955&chamber=H&serialnumber=529",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1853-2025",
+      "act": "yea",
+      "motion": "ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, ACC MAJ OUGHT NOT TO PASS REP, 2025-06-16: yea (tally 77–71). The motion was to accept a committee report that the bill ought not to pass: a Yea is a vote against the bill.",
+      "subjects": [
+        "give parents a state tax credit for private school tuition and fees, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "1f7f31a72fca4a9a6c4b7e33f8acb99aebd5a65e1e672cb0a6efcf00fa0481f9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280095877&chamber=H&serialnumber=145",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-220-2025",
+      "act": "yea",
+      "motion": "ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, ACC MAJ OUGHT NOT TO PASS REP, 2025-05-20: yea (tally 81–67). The motion was to accept a committee report that the bill ought not to pass: a Yea is a vote against the bill.",
+      "subjects": [
+        "create accounts of public education money that parents can use for private school or homeschooling costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

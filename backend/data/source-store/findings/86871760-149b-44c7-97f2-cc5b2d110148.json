@@ -24,6 +24,32 @@
           "sha256": "7fb56a885ce18cdb6b37b789077b541ffc4368b9356c494cd68b7333d1077963"
         }
       }
+    },
+    {
+      "id": "a711f9e1bc8d228ba1934b2e2e550d672155d670855b6552e44bef94c5031374",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280064223&chamber=H&serialnumber=193",
+      "date": "2017-05-31",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1132-2017",
+      "act": "nay",
+      "motion": "Acc Maj Ought Not to Pass Rep",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, Acc Maj Ought Not to Pass Rep, 2017-05-31: nay (tally 80–63). The motion was to accept a committee report that the bill ought not to pass: a Nay is a vote for the bill.",
+      "subjects": [
+        "create accounts of public education money that parents of children with disabilities can use for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

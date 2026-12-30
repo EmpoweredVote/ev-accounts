@@ -1257,6 +1257,10 @@ then stops and names the person: run the verifier's `--apply` again with the fla
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
 opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
 Step 5 of the recipe runs the same rehearsal: put `"no_page_requests": true` in `recipe.json` **before the first run** of such a batch.
+With that switch the check on old sources cannot tell a dead page from a page it did not ask for, so a blank must name every page of the old
+answer. When such a page is the opened page under another address, copy the opened page into `fallback/pages` under the old address and give the person
+to `add_fallback.py --seen`; the blank then waits for `approve-batch.ts --unverifiable-blank` by name (school-vouchers step 25, Maine: 24 blanks).
+Maine prints "SURNAME of Town": set `place` on the roster entries of members who share a surname (`officialRecordEvidence.ts`).
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
