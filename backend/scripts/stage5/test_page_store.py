@@ -193,6 +193,18 @@ class T(unittest.TestCase):
         import page_scan, saved_pages; n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
         self.assertEqual(n, 1); self.assertEqual(self.run_('check', '--topic', 'lampz').returncode, 2)
 
+    def test_check_goes_on_when_the_cleanup_deletes_a_file_under_it(self):
+        """2026-12-30: the runner's cleanup deleted an original between the listing and the reading, and the closing check broke off."""
+        self.file('s3-prep-lamps/stage5/pages/a.html', '<p>a</p>'); self.file('s3-prep-lamps/stage5/pages/b.html', '<p>b</p>')
+        import page_scan, saved_pages
+        def gone(path, *a, **k):
+            if str(path).endswith('a.html'): raise FileNotFoundError(path)
+            return open(path, *a, **k)
+        with m.patch.object(page_scan, 'open', gone, create=True), m.patch('builtins.print') as said:
+            n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
+        text = ' '.join(str(c.args[0]) + ' ' + str(c.args[1:]) for c in said.call_args_list)
+        self.assertEqual(n, 1); self.assertIn('b.html', text); self.assertNotIn('a.html', text)
+
     def test_html_is_stored_compressed_and_comes_back_whole(self):
         """HTML goes to the store as gzip under the same name; the sha256 stays that of the page. What was stored before is read as it is."""
         import gzip, unittest.mock as m

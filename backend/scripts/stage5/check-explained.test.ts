@@ -18,6 +18,12 @@ describe('check-explained', () => {
     expect(missing(row({ outcome: 'doesnt-fit', has_answer: false, quotes: 0 }))).toBeNull();
     expect(missing(row({ outcome: 'no-stance', has_answer: false, quotes: 0 }))).toBeNull();
   });
+  it('someone who fits no rung, or for whom nothing was found, has no rung left in the draft (Healthcare, 2026-12-30)', () => {
+    // The new blank waited for approval, the outcome and the explanation were already new, and the old rung stayed.
+    expect(missing(row({ outcome: 'doesnt-fit', has_answer: true }))).toMatch(/still holds a rung/);
+    expect(missing(row({ outcome: 'no-stance', has_answer: true }))).toMatch(/still holds a rung/);
+    expect(missing(row({ outcome: 'doesnt-fit', has_answer: false }))).toBeNull();
+  });
   it('a placement explained in our working words is not finished; the same words in a quotation are fine', () => {
     expect(missing(row({ reasoning: 'Ann Lee voted Yes on HB 2 (2025). That matches "Keep them".' }))).toBeNull();
     expect(missing(row({ reasoning: 'The bar decides it, so rung 1 holds.' }))).toMatch(/working words/);
