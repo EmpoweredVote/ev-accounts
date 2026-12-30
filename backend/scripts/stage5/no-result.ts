@@ -12,6 +12,9 @@
  *              read" names the page. An office the topic is not asked of (courts, education boards) is a reason too
  *   searched   the store records a search of their own words for this topic and season, and no reason is on file
  *   unsearched no search, no reason
+ *   inactive   won a general election in the last 120 days, but the winner row names a record that is switched off, so no roster
+ *              holds the person. Look for their second, active record: give THAT a result, then a reason line under the id printed
+ *              here. (J.D. Ford, U.S. House, had none on six topics: the roster's gaps file named the row, nobody read it. 2026-12-30)
  * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
  * It keeps the people the file already names who still have no result: older searches are not all in the store.
  * Reads the database and the store. Exit 0: everybody is leaving or has a reason. Exit 1: the others are named. Exit 2: nothing checked.
@@ -40,6 +43,17 @@ export function groupOf(p: { lost: boolean; reason: string | undefined; searched
   if (p.reason) return 'reason';
   if (p.lost) return 'leaving';
   return p.searched ? 'searched' : 'unsearched';
+}
+
+/** Winners whose record is switched off, without a result or a reason under that id: the roster cannot hold them. */
+export function inactiveWinners<W extends { politician_id: string | null; is_active?: boolean | null }>(winners: W[], have: Set<string>, reasons: Map<string, string>): W[] {
+  const seen = new Set<string>();
+  return winners.filter((w) => {
+    const id = w.politician_id;
+    if (!id || w.is_active !== false || have.has(id) || reasons.has(id) || seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  });
 }
 
 /** Who the tracker page may call searched: today's searched people, and those its file already names who still have no result. */
@@ -75,8 +89,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const season = Number(/\d+/.exec((await pool.query('select name from inform.seasons where id = $1', [seasonId])).rows[0]?.name ?? '')?.[0]);
   const roster = await loadRoster((s: string, p?: unknown[]) => pool.query(s, p as never), topic, () => {});
   const have = new Set((await pool.query('select politician_id::text p from inform.topic_research_outcomes where topic_id = $1 and season_id = $2', [tid, seasonId])).rows.map((r) => r.p as string));
-  const winners = (await pool.query(`select r.office_id::text office_id, rc.politician_id::text politician_id, coalesce(r.seats, 1)::int seats
+  const winners = (await pool.query(`select r.office_id::text office_id, rc.politician_id::text politician_id, coalesce(r.seats, 1)::int seats,
+           p.is_active, p.full_name, r.position_name
       from essentials.race_candidates rc join essentials.races r on r.id = rc.race_id join essentials.elections e on e.id = r.election_id
+      left join essentials.politicians p on p.id = rc.politician_id
      where rc.result = 'won' and e.election_type <> 'primary' and e.election_date <= current_date and e.election_date >= current_date - 120`)).rows;
   await pool.end();
   if (!roster.length || !have.size || !season) { console.error(`${topic}: roster ${roster.length}, results ${have.size}, season ${season}: nothing was checked`); process.exit(2); }
@@ -100,6 +116,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const open = left.filter((r) => r.group === 'searched' || r.group === 'unsearched');
   for (const r of open.slice(0, 40)) console.log(`  NO REASON  ${r.politician_id}  ${r.full_name} (${r.state ?? 'US'}, ${r.office ?? ''}) ${r.group}`);
   if (open.length > 40) console.log(`  and ${open.length - 40} more: --out <tsv> writes them all`);
-  console.log(open.length ? 'NOT DONE: give each of them a result or a reason' : 'OK: everybody without a result is leaving or has a reason');
-  process.exit(open.length ? 1 : 0);
+  const off = inactiveWinners(winners, have, reasons);
+  for (const w of off) console.log(`  WINNER ON AN INACTIVE RECORD  ${w.politician_id}  ${w.full_name} (${w.position_name}): look for the active record of the same person`);
+  console.log(open.length || off.length ? 'NOT DONE: give each of them a result or a reason' : 'OK: everybody without a result is leaving or has a reason');
+  process.exit(open.length || off.length ? 1 : 0);
 }
