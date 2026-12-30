@@ -87,8 +87,8 @@ ${rows.map((r) => `--   ${r.name} (${r.state}): ${r.page}`).join('\n')}
 ${a1 === 'a' ? '-- NOT INCLUDED: Eric Barlow and Robert Short (WY): the state sites answered 503, so nothing could be read.' : '-- NOT INCLUDED: T. W. Shannon (OK Lieutenant Governor): no contact page found. Katherine Juhan-Arnold and Nikki Porcher\n-- (GA): not read to this standard.'}
 --
 -- OVERWRITES: nothing. P2 refuses if any of these people already has a contact or address row.
--- STATUS: WRITTEN, NOT APPLIED.
--- Apply with: node scripts/apply-migration-file.mjs migrations/${file}
+-- STATUS: SCHEDULED by CC_0640 (pg_cron). Do not apply by hand unless that job is unscheduled first.
+-- By hand, only if the job failed: node scripts/apply-migration-file.mjs migrations/${file}
 -- ROLLBACK: delete the contacts whose source ends '(${slot})' and the addresses of the same people.
 BEGIN;
 

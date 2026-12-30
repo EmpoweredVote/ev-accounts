@@ -26,8 +26,8 @@
 -- (GA): not read to this standard.
 --
 -- OVERWRITES: nothing. P2 refuses if any of these people already has a contact or address row.
--- STATUS: WRITTEN, NOT APPLIED.
--- Apply with: node scripts/apply-migration-file.mjs migrations/CC_0639_state_officials_contacts_jan11_13.sql
+-- STATUS: SCHEDULED by CC_0640 (pg_cron). Do not apply by hand unless that job is unscheduled first.
+-- By hand, only if the job failed: node scripts/apply-migration-file.mjs migrations/CC_0639_state_officials_contacts_jan11_13.sql
 -- ROLLBACK: delete the contacts whose source ends '(CC_0639)' and the addresses of the same people.
 BEGIN;
 
