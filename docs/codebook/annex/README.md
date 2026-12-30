@@ -164,6 +164,8 @@ is a new revision.
 |---|---|---|
 | [`2020-election`](season3/2020-election.md) | `bab34b04-f7e7-46e2-a462-bcaa361d2eb2` (v2 r2, CA_0781, applied 2026-12-22) | draft 2026-12-22; four rungs, question and evidence rules ruled; other readings proposed |
 | [`healthcare`](season3/healthcare.md) | `b5c4b68f-9438-49b6-bfa8-a9057391250a` (v2 r4, CA_0814, applied 2026-12-28) | question, rungs and how bills are read ruled 2026-12-28; other readings by the head; wording review owed after the first research |
+| [`school-vouchers`](season3/school-vouchers.md) | `ab6e7e95-3ad9-43be-bd00-d9580564143a` (v3 r4, CA_0855, applied 2026-12-29) | question, note and rungs ruled 2026-12-29; other readings by the head; second look at rungs 3 and 4 owed after the first states |
+| [`same-sex-marriage`](season3/same-sex-marriage.md) | `42f11142-a5fb-4ee7-aeea-fa0d3dfb294e` (v3 r3, CA_0854, applied 2026-12-29) | question, rungs and main reading rules ruled 2026-12-29; other readings by the head; rungs 2 and 3 a known close pair |
 | [`campaign-finance`](season3/campaign-finance.md) | `e3dfddcf-15d3-4220-9f8a-41fdc4f91dcd` (v3 r4, CA_0843, applied 2026-12-29) | question, note and rungs ruled 2026-12-29; other readings by the head; second wording review owed after all states' bills and a second own-words sample |
 | [`homelessness-response`](season3/homelessness-response.md) | `058f9ba8-9ca4-45af-8ed9-57533601e321` (v3 r4, CA_0802, applied 2026-12-27) | question, rungs and rung map ruled 2026-12-27; other readings by the head |
 | [`border-security`](season3/border-security.md) | `1324919a-9ce8-4bec-b45f-f5f227826a52` (v2 r2, CA_0778, applied 2026-12-22) | shown as "Asylum at the Border"; question, rungs, name and coder readings ruled 2026-12-22 |
