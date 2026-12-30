@@ -61,7 +61,7 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
     held = store.held(topic)   # this topic's rows only: the whole index is 115,000 rows, and nine checks at once lost their connections (2026-12-27)
     of_topic = lambda h: [(k, r) for k, r in missing_lines(root, h) if topic in words(r['topic'])]
     lines = of_topic(held)
-    if lines: held = store.held(); lines = of_topic(held)   # a page may be stored under another topic's name only
+    if lines: held = held + store.held_at([ps.address_key(r['address']) for _, r in lines]); lines = of_topic(held)   # a page may be stored under another topic's name only
     waits = [r for r in wait if topic in r['topics']]
     start = datetime.datetime.fromisoformat(since).timestamp()
     known = {h[4] for h in held if h[4]} | {r['local_file'] for r in wait}; stems = {os.path.splitext(k)[0] for k in known}

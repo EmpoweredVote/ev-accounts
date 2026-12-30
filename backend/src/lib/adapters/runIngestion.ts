@@ -12,7 +12,7 @@
 import { pool } from '../db.js';
 import type { SourceAdapter, ETagProvider, StreamingAdapter, NormalizeResult } from './adapterInterface.js';
 import type { PoliticianSource } from '../campaignFinanceService.js';
-import { refreshSummaryAggForSource } from '../campaignFinanceService.js';
+import { refreshSummaryAggForSource, summaryAggIsFresh } from '../campaignFinanceService.js';
 
 // ---------------------------------------------------------------------------
 // runIngestion — main orchestrator
@@ -51,6 +51,19 @@ export async function runIngestion(
   // CRITICAL: pg returns numeric ID as string — Number() it
   const runId = Number(insertResult.rows[0].id);
 
+  // Rows inserted, refreshed or removed so far. Outside the try, because a run that fails after saving
+  // some rows has changed the totals too.
+  let changedRows = 0;
+  const refreshSummary = async () => {
+    try {
+      await refreshSummaryAggForSource(ps.id);
+    } catch (aggErr) {
+      console.warn(
+        `[runIngestion] summary agg refresh skipped for source=${ps.id}: ${aggErr instanceof Error ? aggErr.message : String(aggErr)}`
+      );
+    }
+  };
+
   try {
     // Counters shared by both execution paths and fed into the completeness check.
     let totalFetched = 0;
@@ -84,6 +97,7 @@ export async function runIngestion(
         upsertSkipped += up.skipped;
         upsertUnresolved += up.unresolved;
         upsertErrors += up.errors;
+        changedRows += up.inserted + up.updated + (up.removed ?? 0);
       }, signal);
       totalFetched = fetchResult.totalFetched;
       totalExpected = fetchResult.totalExpected;
@@ -118,6 +132,7 @@ export async function runIngestion(
       upsertSkipped = upsertResult.skipped;
       upsertUnresolved = upsertResult.unresolved;
       upsertErrors = upsertResult.errors;
+      changedRows = upsertResult.inserted + upsertResult.updated + (upsertResult.removed ?? 0);
     }
 
     // Compute duration
@@ -218,12 +233,13 @@ export async function runIngestion(
     // Refresh the pre-aggregated summary for this source so the public read path stays
     // fast as the contributions table grows (quick-030 Task 4). Non-fatal: an agg refresh
     // failure must never fail an otherwise-successful ingest.
-    try {
-      await refreshSummaryAggForSource(ps.id);
-    } catch (aggErr) {
-      console.warn(
-        `[runIngestion] summary agg refresh skipped for source=${ps.id}: ${aggErr instanceof Error ? aggErr.message : String(aggErr)}`
-      );
+    //
+    // Only when something changed. 7,439 of 8,210 runs in the three days to 2026-12-30 changed no row,
+    // and recomputing the same totals for them read about 14 GiB a day (ev-cto decision 0038). Errors
+    // count as a change: a failed batch may have written part of its work. An old summary is refreshed
+    // anyway (summaryAggIsFresh), so a refresh that failed once cannot stay wrong.
+    if (changedRows > 0 || upsertErrors > 0 || !(await summaryAggIsFresh(ps.id))) {
+      await refreshSummary();
     }
   } catch (err) {
     // On any error: mark run as failed, write error to notes, re-throw
@@ -240,6 +256,9 @@ export async function runIngestion(
        WHERE id = $4`,
       [completedAt.toISOString(), durationMs, errMessage, runId]
     );
+
+    // The next run sees the rows saved here as already present, so it would find nothing changed.
+    if (changedRows > 0) await refreshSummary();
 
     throw err;
   }

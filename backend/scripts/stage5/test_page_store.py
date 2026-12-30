@@ -391,6 +391,19 @@ class T(unittest.TestCase):
         self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists'); go = lambda t: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, t, [], saved_pages.missing_lines, S(self.store), '2026-12-28')
         self.assertEqual(go('lamps'), 0); self.assertEqual(asked, ['lamps'])
 
+    def test_check_never_reads_the_whole_index(self):
+        """A page stored under another topic's name is found by its address: the whole index was 160 MB a look (2026-12-30)."""
+        import page_scan, saved_pages; asked = []
+        class S(ps.FolderStore):
+            def held(self, topic=None): asked.append(topic); return super().held(topic)
+            def held_at(self, keys): asked.append(sorted(keys)); return [h for h in super().held() if h[0] in keys]
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        P = json.load(open(os.path.join(self.store, 'pages.json')))
+        for r in P.values(): r['topics'] = ['chairs']
+        json.dump(P, open(os.path.join(self.store, 'pages.json'), 'w'))
+        page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, S(self.store), '2026-12-28')
+        self.assertEqual(asked, ['lamps', ['a.org/1']])
+
     def test_a_lost_connection_is_asked_again_once_and_a_refusal_is_not(self):
         import unittest.mock as m; s = ps.LiveStore()
         for said, n in (('SSL connection has been closed unexpectedly', 2), ('violates check constraint', 1)):

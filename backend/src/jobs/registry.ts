@@ -41,11 +41,11 @@ export const JOBS: Record<string, JobFn> = {
   'calibration-lapse': async () => (await import('../lib/cronService.js')).runCalibrationLapseJob(),
   // The FEC ingest, then the whole-table totals (CA_0379) that the briefing reads instead of scanning
   // contributions itself (ev-cto decision 0038). fec-burst is the LAST step of ev-jobs-fec-burst, so the
-  // totals see the day's rows. The ingest stops starting sources after FEC_BURST_BUDGET_MINUTES (default 9 h)
+  // totals see the day's rows. The totals run on Mondays and Thursdays, before each briefing. The ingest stops starting sources after FEC_BURST_BUDGET_MINUTES (default 9 h)
   // so the totals still run inside Render's 12-hour ceiling. A refresh failure is logged and does not fail the job.
   'fec-burst': async () => {
     await (await import('../lib/campaignFinanceScheduler.js')).runFecScheduledJob();
-    await (await import('../lib/contributionTotals.js')).refreshContributionTotals();
+    await (await import('../lib/contributionTotals.js')).refreshContributionTotalsIfDue();
   },
   // Finds FEC ids for the federal research queue: new officeholders and candidates, plus a
   // re-check of needs_research rows older than 7 days. Until 2026-09-24 it ran only by hand

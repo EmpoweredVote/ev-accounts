@@ -341,7 +341,11 @@ class LiveStore:
         """What the store has, without the texts: for comparing with this computer's lists."""
         return self.sql(self.HELD + (" where topics && (select array_agg(d #>> '{}') from j)" if topic else ''), [topic] if topic else None, timeout=300)
 
-    def copies(self, key): return self.sql(self.HELD + " where address_key in (select d #>> '{}' from j)", [key])
+    def held_at(self, keys):
+        """held(), for these address keys only: each is one index lookup, where the whole index is 160 MB."""
+        return self.sql(self.HELD + " where address_key in (select d #>> '{}' from j)", sorted(set(keys)), timeout=300) if keys else []
+
+    def copies(self, key): return self.held_at([key])
 
     def on_file(self, keys):
         """{address_key: [address, saved_on, file_sha256, local_file]}: the newest copy we may read, asked before any page is opened."""
@@ -416,7 +420,8 @@ class FolderStore:
     def held(self, topic=None):
         return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable'], r['list']]
                 for r in self._t('pages').values() if not topic or topic in r['topics']]
-    def copies(self, key): return [h for h in self.held() if h[0] == key]
+    def held_at(self, keys): return [h for h in self.held() if h[0] in set(keys)]
+    def copies(self, key): return self.held_at([key])
     def on_file(self, keys):
         P = sorted((r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and r['address_key'] in keys), key=lambda r: r['saved_on'])
         return {r['address_key']: [r['address'], r['saved_on'], r['file_sha256'], r['local_file']] for r in P}

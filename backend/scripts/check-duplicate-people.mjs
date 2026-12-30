@@ -41,7 +41,7 @@
  * not proposed. It reads active rows only: two inactive
  * rows cannot hide anyone.
  *
- * Needs a live DB, so like check:stance-sources it runs on master pushes and on a schedule, and skips
+ * Needs a live DB, so like check:stance-sources it runs on the daily schedule (and after a people migration), and skips
  * itself when DATABASE_URL is absent.
  *
  * Usage (from backend/):
