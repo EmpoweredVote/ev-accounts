@@ -100,11 +100,30 @@ def openstates_bills():
     return idx
 
 
+def legiscan_bills():
+    """(letters, number, special?) -> [(session first year, last year)] for the bills on disk in LegiScan's own datasets."""
+    idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
+    for top in _door.files(root, ST) if root else []:
+        if os.path.exists(os.path.join(top, '.openstates.json')): continue
+        for d in glob.glob(os.path.join(top, '*', '*', 'bill')):
+            names = sorted(os.listdir(d))
+            if not names: continue
+            ss = json.load(open(os.path.join(d, names[0])))['bill']['session']
+            for n in names:
+                m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
+                if m: idx.setdefault((m.group(1), int(m.group(2)), bool(int(ss.get('special') or 0))), []).append((int(ss['year_start']), int(ss.get('year_end') or ss['year_start'])))
+    return idx
+
+
 OSB = openstates_bills()
+REAL = legiscan_bills() if OSB else {}
 
 
 def openstates_bill(letters, num, year, sp):
-    """The bill file when the datasets hold this bill once, converted from Open States; else None."""
+    """The bill file when the datasets hold this bill once, converted from Open States, and hold no LegiScan copy of it;
+    else None. With both on disk (Texas, 2026-12-30) the LegiScan bill page is cited: a legislature's own bill page can
+    print the number far from the sponsors, so no one passage of it names both."""
+    if (letters, int(num), bool(sp)) in REAL and any(a <= year <= z for a, z in REAL[(letters, int(num), bool(sp))]): return None
     hit = [e for e in OSB.get((letters, int(num)), []) if e[0] <= year <= e[1] and bool(e[2]) == bool(sp)]
     return hit[0][3] if len(hit) == 1 else None
 
@@ -516,6 +535,10 @@ else:
                 # a dataset is a snapshot: say so when the vote is later than its last roll call
                 last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
+                # Texas SB 1 (2023): the final vote stood under "Amendment withdrawn", and "Read 3rd time" held another vote's names.
+                # The label cannot be trusted there, so the saved journal answers (official-lines.ts), never a guess between the two.
+                third = r'\b(?:third|3rd) reading\b|\bread (?:a )?(?:3rd|third) time\b'
+                if len(hs) > 1 and re.search(third, (f.get('motion') or '').lower()) and not any(re.search(third, (h.get('desc') or '').lower()) for h in hs): why += ', none on third reading'
                 unmapped.append([n, u, ins, why]); continue
             if hs[0].get('openstates') or hs[0].get('record'):
                 # No legiscan.com page exists for a roll call converted from Open States data, or for a Maine vote before

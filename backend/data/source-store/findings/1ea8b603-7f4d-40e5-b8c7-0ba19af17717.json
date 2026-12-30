@@ -1043,34 +1043,9 @@
       "gate_by_topic": {
         "school-vouchers": "none"
       },
-      "note": "TX Senate, Read 3rd time, 2017-03-30: nay (tally 19–12).",
+      "note": "TX Senate, Read 3rd time, 2017-03-30: nay (tally 18–13).",
       "subjects": [
         "create state-funded accounts and tax-credit scholarships for private school, for families earning up to 1.75 times the limit for reduced-pri"
-      ],
-      "topic_keys": [
-        "school-vouchers"
-      ],
-      "provenance": {
-        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-30T12:00:00Z",
-        "method": "api"
-      }
-    },
-    {
-      "id": "a940af9ec86a200383728eb69d1b3c85b2692b6014cae6df20e61361e2755b76",
-      "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB1",
-      "date": "2023-10-12",
-      "date_precision": "day",
-      "instrument_id": "TX-SB-1-S3-2023",
-      "act": "yea",
-      "motion": "Read 3rd time",
-      "gate_by_topic": {
-        "school-vouchers": "none"
-      },
-      "note": "TX Senate, Read 3rd time, 2023-10-12: yea (tally 19–12).",
-      "subjects": [
-        "create state-funded accounts for private school, with places set aside by income and for children with disabilities, and the remaining place"
       ],
       "topic_keys": [
         "school-vouchers"
@@ -1146,6 +1121,31 @@
       "note": "TX Senate, concurs in House amendment(s), 2025-04-24: nay (tally 19–12).",
       "subjects": [
         "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d18f9b536ffaf15d73dded7581c5716210565c498e8d53002fad2c9ece8098be",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB1",
+      "date": "2023-10-12",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-S3-2023",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-10-12: nay (tally 18–13).",
+      "subjects": [
+        "create state-funded accounts for private school, with places set aside by income and for children with disabilities, and the remaining place"
       ],
       "topic_keys": [
         "school-vouchers"

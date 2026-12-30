@@ -77,13 +77,16 @@ export type Unmapped = [name: string, page: string, instrument: string, why: str
  * "yea: 0 LegiScan roll calls on 2019-03-27 with 28-7" (Idaho, 2026-12-24: 102 votes of 2019 to 2024). When the person's own
  * line on a saved page has that bill, day and tally, the vote joins the needs with that line. The side is not checked here:
  * legiscan_merge.py compares it with the finding and stops on a difference. A vote on a floor amendment waits there too, as
- * "nay: an amendment's roll call on 2013-04-04 with 103-43" (Texas House budget amendments, 2026-12-30). Run it after takeOfficialLines, with its `needs`.
+ * "nay: an amendment's roll call on 2013-04-04 with 103-43" (Texas House budget amendments, 2026-12-30). So does a final vote
+ * when LegiScan's roll calls of that day and tally are all labelled as something else ("yea: 2 LegiScan roll calls on 2023-10-12
+ * with 18-13, none on third reading", Texas SB 1); any other tie stays unmapped. Run it after takeOfficialLines, with its `needs`.
  */
 export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[], linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>) {
   const out = Object.fromEntries(Object.entries(needs).map(([n, vs]) => [n, [...vs]]));
   const added: { name: string; url: string; line: string }[] = [];
   const left = unmapped.filter(([name, official, instrument, why]) => {
-    const w = /^(yea|nay|abstain): (?:0 LegiScan roll calls|an amendment's roll call) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why);
+    const w = /^(yea|nay|abstain): (?:0 LegiScan roll calls|an amendment's roll call) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
+      ?? /^(yea|nay|abstain): \d+ LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+), none on third reading$/.exec(why);
     const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(instrument);
     const hits = !w || !m ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === `${m[1]}${m[2]}`
       && p.date === w[2] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[3]);

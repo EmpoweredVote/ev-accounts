@@ -10153,6 +10153,46 @@ def state_legiscan_leaves_an_amendment_vote_for_the_saved_journal(t):
 
 
 @check
+def state_legiscan_marks_a_final_vote_no_roll_call_is_labelled_as(t):
+    """Texas SB 1 (2023): the journal's final vote, 18-13, stands in LegiScan's copy under two other labels. The reason says that
+    none is on third reading, so the saved journal may answer; with a third-reading label among them it is an ordinary match."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://leg.off.gov/sb1']}])
+    os.makedirs(f'{t}/f')
+    json.dump({'findings': [{'kind': 'record', 'url': 'https://leg.off.gov/sb1', 'act': 'nay', 'instrument_id': 'XX-SB-1-2023', 'date': '2023-10-12', 'chamber': 'S', 'note': 'tally 18-13', 'motion': 'Read 3rd time'}]}, open(f'{t}/f/a.json', 'w'))
+    def why(*descs):
+        run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
+        u = json.load(open(f'{B}/legiscan/vote-pages.json'))[0]['url']
+        json.dump([{'url': u, 'hits': [{'roll_call_id': 5 + i, 'date': '2023-10-12', 'desc': d, 'bill_url': 'https://legiscan.com/XX/bill/SB1/2023'} for i, d in enumerate(descs)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+        run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+        return [x[3] for x in json.load(open(f'{B}/legiscan/unmapped.json'))]
+    assert why('Rules suspended', 'Amendment withdrawn') == ['nay: 2 LegiScan roll calls on 2023-10-12 with 18-13, none on third reading'], why('Rules suspended', 'Amendment withdrawn')
+    assert not any('none on third' in w for w in why('Read 3rd time', 'Amendment withdrawn'))
+
+
+@check
+def state_legiscan_cites_legiscan_when_both_copies_hold_the_bill(t):
+    """A sponsorship on a bill held both as LegiScan's own copy and as one converted from Open States cites the LegiScan bill
+    page (Texas, 2026-12-30: nine rows failed the gate on the legislature's page). Only the converted copy: the page stays."""
+    def ds(name, ident, own):
+        d = f'{t}/ds/XX-{ident}/XX/{name}/bill'; os.makedirs(d)
+        if own: open(f'{t}/ds/XX-{ident}/.openstates.json', 'w').write('{}')
+        return d
+    b = {'bill': {'bill_number': 'HB1', 'session': {'session_id': 1, 'year_start': 2021, 'year_end': 2022, 'special': 0}, 'url': 'https://leg.off.gov/hb1', 'votes': [], 'sponsors': [], 'texts': []}}
+    os_, ls = ds('S1', 900001, True), None
+    json.dump(b, open(f'{os_}/HB1.json', 'w'))
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://leg.off.gov/hb1']}])
+    os.makedirs(f'{t}/f'); json.dump({'findings': [{'kind': 'record', 'url': 'https://leg.off.gov/hb1', 'act': 'sponsor', 'instrument_id': 'XX-HB-1-2021', 'date': '2021', 'note': ''}]}, open(f'{t}/f/a.json', 'w'))
+    def pairs():
+        run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', env={'LEGISCAN_DATASETS': f'{t}/ds'})
+        json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+        run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp', env={'LEGISCAN_DATASETS': f'{t}/ds'})
+        return [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert pairs() == [], 'only the converted copy: the page stays'
+    ls = ds('S1', 2, False); json.dump(b, open(f'{ls}/HB1.json', 'w'))
+    assert pairs() == ['https://legiscan.com/XX/bill/HB1/2021'], pairs()
+
+
+@check
 def legiscan_merge_cross_checks_a_vote_cited_on_a_legislature_page(t):
     """A vote line on a legislature's own roll-call page is cross-checked against the finding like a LegiScan one: a
     Yea finding with a Nay line stops the merge (exit 1). "was absent or not voting" agrees with an abstain finding."""
