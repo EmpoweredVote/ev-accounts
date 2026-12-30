@@ -94,3 +94,8 @@ json.dump({"dump": os.path.basename(dump), "month": month, "state": st, "jurisdi
            "extracted_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
            "rows": counts}, open(os.path.join(out, "extract.json"), "w"), indent=1)
 print("wrote", out)
+cache = os.path.dirname(os.path.realpath(sys.argv[3]))
+if os.path.basename(cache) == "legiscan-cache" and os.path.basename(os.path.realpath(sys.argv[3])) == "openstates":   # our shared folder: store it at once
+    tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "legiscan", "cache_copies.py")
+    if subprocess.run([sys.executable, "-W", "ignore", tool, "save", "--only", f"extracts-{month}-{st}", "--cache", cache]).returncode:
+        sys.exit("🔴 the rows are only on this computer: the save above failed. Run it again before you delete anything.")

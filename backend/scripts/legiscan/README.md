@@ -62,7 +62,7 @@ roster grows), `LEGISCAN_SESSIONS=current`.
 - 🟢 **To open a session, ask the door, never the folder** (2026-12-27): `npm run session --silent --prefix backend -- session <ST>-<id>`
   prints its path and brings our stored copy back if it is gone; `sessions <ST>` lists all we hold; `all <ST> --in <topic ds folder>` brings
   back what that folder names. Exit 3 = STOP: never read it as "no votes", never download instead. Code: `sessions.py`, TypeScript
-  `src/lib/legiscan/sessionDoor.ts`, list `sessions.tsv` (`relist` after a new copy). Every
+  `src/lib/legiscan/sessionDoor.ts`, list `sessions.tsv` (`fetch.py` and `convert.py` fill it: `sessions.py keep <folder>` stores a session, reads it back and lists it, also when it changed). Every
   reader uses it: Python `sessions.files(<ds>, 'XX', '*', '*', 'bill', '*.json')` (stage5: `_door.files`) in the place of a glob, TypeScript
   `sessionFolders`; `scripts/lib/billSessionOneDoor.test.ts` fails a script that looks at the folders itself. `rollcalls.gz` names the session of
   each roll call number; `LEGISCAN_CACHE=none` turns our copy off, and a folder that is not there stops. Tests: `python3 -I scripts/legiscan/test_sessions.py`.

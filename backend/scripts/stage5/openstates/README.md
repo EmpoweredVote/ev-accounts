@@ -20,8 +20,11 @@ W=<work dir>          # a LOCAL folder outside the repo; it holds id_registry.js
 python3 -I scripts/stage5/openstates/extract.py <dump> ut $W
 # 3. Convert -> $W/../datasets-openstates/<ST>-<session id>/<ST>/<session>/{bill,vote,people}
 python3 -I scripts/stage5/openstates/convert.py $W/extracts/<YYYY-MM>/ut
-# 4. Put the folders where the Stage 5 tools read LegiScan datasets (links, not copies)
-for d in $W/../datasets-openstates/UT-*; do ln -sfn $d <stage5>/legiscan/ds/$(basename $d); done
+#    In our shared folder it then stores each session, the registry and our corrections in Supabase, reads them back and lists them
+#    (sessions.py keep; extract.py stores its rows too). "NOT STORED" = the only copy is on this computer: run the command it names.
+#    Commit the changed lists in scripts/legiscan; the folders leave with: npm run session -- tidy --go
+# 4. Put links where the Stage 5 tools read LegiScan datasets; it leaves out a session LegiScan covers already
+python3 -I scripts/stage5/stage5_init.py sessions --stage5 <stage5>
 ```
 
 From there the state runs like any other: `scan_bills.py`, `sponsor_cover.py`, `link_check.py`, and step 7 with
@@ -34,7 +37,7 @@ plus one, kept per kind as the run goes (2026-11-20: finding it by scanning the 
 14 minutes a California session; the numbers handed out are the same).
 
 🔴 **Never keep an Open States folder and a LegiScan folder for the same session in one `ds/`**: the scan counts
-every bill twice.
+every bill twice. `stage5_init.py sessions` sees to it; a special session that LegiScan does not hold goes in its `OWN_BILLS`.
 
 ## What is different from a LegiScan dataset
 

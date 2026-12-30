@@ -264,6 +264,8 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
   or download a session. An empty or missing folder at such a path is normal and never means "no votes". `ls`, `grep`, `find` and `jq` do NOT see a packed
   session: use Python, or bring one folder back by hand (below). A worktree older than this rule fills the disk again: merge origin/master first.
   🔴 Never delete `packed-copies`: it is what the tools read.
+  A new session is stored, read back and listed by the tool that fetches or converts it. `NOT STORED` in its output means that the only copy is on this Mac: run the command it
+  names, then commit the changed lists in `backend/scripts/legiscan`. Then `npm run session -- tidy --go` may take the folder off the disk.
   🔴 Never delete by hand (only `session -- tidy --go` may) a `ds` folder, a link, `_lists`, `_masterlists`, anything else in `legiscan-cache/`, or `bill-history/`. A session folder
   that is not in `sessions.tsv`, or that is not equal to its stored copy, has no second copy: it stays.
 - A script in the repo that reads sessions uses the one door, never `glob(<ds>/<ST>-*)`: `_door.files(ds, 'TX', '*', '*', 'bill', '*.json')` (Python) or `sessionFolders` (TypeScript), see
