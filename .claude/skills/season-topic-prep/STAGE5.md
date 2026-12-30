@@ -1690,8 +1690,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
-   signatures alone (`process.healthcare-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
-   (`process.same-sex-marriage-sponsor-lists`): list the batch there after every signature was found on the official bill.
+   signatures alone (`process.healthcare-signatures-only`), school-vouchers for every such batch, unlisted
+   (`process.school-vouchers-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
+   (`process.same-sex-marriage-sponsor-lists`). Healthcare and same-sex-marriage list each batch there, after every signature
+   was found on the official bill.
    Same-sex-marriage batches of own words or signed papers have `process.same-sex-marriage-own-words`; they stay in review.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
    that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`
