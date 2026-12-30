@@ -524,6 +524,100 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3175f0871a0986fe44cb7595a73c20c3134faba580814c9b1a15ac4fb6b4bf2a",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=1",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1 (2021): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949,  in preliminary provisions, providing for learning pod prote",
+      "subjects": [
+        "let any parent in the state ask for a state-funded account for their child's school costs, including private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb47c65cb9fa7080acae2c4eafc114a8d45beda782eaf2836d9a48ff0cc02737",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2169",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2169-2021",
+      "act": "yea",
+      "motion": "Floor: HB 2169 PN 3059, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 2169 PN 3059, FP, 2022-04-27: yea (tally 104–98).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0274fd2fd5015094253d09fae595efa603484b3dc96b1a28933798fb59d233",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1432",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1432-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1432 (2023): Establishing the Lifeline Scholarship Program and the Lifeline Scholarship Fund.",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2356ad5387e3e8b05bcbc00895b3c83dc98fa961ad9878b6d21a0a86050162e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "nay",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: nay (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

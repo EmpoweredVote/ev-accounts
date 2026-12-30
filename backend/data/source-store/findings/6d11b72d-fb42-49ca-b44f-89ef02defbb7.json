@@ -3579,6 +3579,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b8690be5422fe2a9660ce07067adb893b5acb41add601bd67d6a5c970555a9c3",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=140",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-140-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 140 (2013): In educational improvement tax credit, further providing for limitations.",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

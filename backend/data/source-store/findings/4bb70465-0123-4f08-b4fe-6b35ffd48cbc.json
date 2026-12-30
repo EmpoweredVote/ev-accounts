@@ -670,6 +670,78 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e1a7e811c23c57ff35d469361ca423ccab92a91700fdc5263fb2148dcf61d43",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=931",
+      "date": "2021-12-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-931-2021",
+      "act": "nay",
+      "motion": "Floor: SB 931 PN 1196, Final Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: SB 931 PN 1196, Final Passage, 2021-12-14: nay (tally 41–8).",
+      "subjects": [
+        "stop counting pandemic aid as income for private school scholarships paid by donors who receive a state tax credit, which are for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9d4e74098eb3059fcea0aaef93b256914f5dd6b327912a809c9a08d32b26c45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb479",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-479-2023",
+      "act": "nay",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, FINAL PASSAGE, 2023-06-29: nay (tally 29–21).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school and whose family earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7e4f42a848f099a6a2604a5a3f6461e8e56929069f43a7d33ebb95bf0a98e630",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1230",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1230-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1230 (2022): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Nellie Bly Scholarship Program and the Nell",
+      "subjects": [
+        "create state scholarships for students at community colleges and state-owned universities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

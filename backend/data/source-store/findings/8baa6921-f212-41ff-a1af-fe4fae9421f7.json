@@ -1535,6 +1535,147 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5ec46ca0b245c2524a2fab4bac940b7cc3f298a73c09eff6dc97a7528f74b079",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=250",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-250-2017",
+      "act": "nay",
+      "motion": "Floor: HB 250 PN 211, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 250 PN 211, FP, 2017-03-13: nay (tally 147–39).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7597b07ecc2f28ca7aab4844ba3c78cf85afa1ca74677ebb046aaa32c51076ab",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2019&sind=0&body=H&type=B&BN=1039",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1039-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1039 (2019): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949,  providing for individual empowerment scholarship accounts; ",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities, students in low-rated schools and children of active-d"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "40707df03672474b6e1747e6c0025a20ac56150651a8742fd6250a94cd74d497",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2169",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2169-2021",
+      "act": "nay",
+      "motion": "Floor: HB 2169 PN 3059, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 2169 PN 3059, FP, 2022-04-27: nay (tally 104–98).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46ff6255d25eacef9cf104136d9b3a6afd121a4ac9246a7cc04ea62a3c7a2ec6",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=514",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-514-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 514 (2023): Providing for individual empowerment scholarship accounts; and establishing the Pennsylvania Empowerment Scholarship Accounts Program, the Department of Educati",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities, students in low-rated schools and children of active-d"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6924bc3cb7c3298e64e9cb3f8d70ce97e1abee38a220df98728da032d51051a1",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "yea",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: yea (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f507be479f86fc63c625b89e816c86e3d6d1d15efcc70f98023d77054d65e900",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=2497",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2497-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2497 (2022): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Nellie Bly Scholarship Program and the Nell",
+      "subjects": [
+        "create state scholarships for students at community colleges and state-owned universities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

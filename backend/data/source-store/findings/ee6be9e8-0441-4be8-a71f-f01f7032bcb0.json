@@ -1544,6 +1544,122 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4cf35d737875f6fea4bd457e9c8f211d511a07d93c37db3aced7c05f7d222d60",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1369.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1369-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1369 (2021): Relating to the establishment of an education empowerment program; and to provide an appropriation.",
+      "subjects": [
+        "give children in kindergarten through grade five state money for private school or other learning costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a54115e8af0cfea0d254a06b855fb66d9c5325e80d9f0f8f752660bc2abfffb1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1306.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1306-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1306 (2023): A BILL for an Act to create and enact a new section to chapter 15.1-32 of the North Dakota Century Code, relating to establishing a dyslexia voucher program; to",
+      "subjects": [
+        "give students with dyslexia vouchers for tutoring, audio books and other help"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c73e69e4a6289f54228656959f105af04110dc291c766408f5180b3435ed336",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1532 (2023): AN ACT to create and enact chapter 15.1-39 of the North Dakota Century Code, relating to the establishment of an educational reimbursement program; to provide f",
+      "subjects": [
+        "have the state pay part of private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63635a4b03a9b86b9389da3fa64424c2c51e27b86d331b7c03628b0874706261",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-02-21: yea (tally 54–40).",
+      "subjects": [
+        "have the state pay part of private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed08eaed8dcc200130dc3667efb2a901a6ac0cb3ef26c42d221192e665e7f3b0",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-04-13: yea (tally 51–41).",
+      "subjects": [
+        "have the state pay part of private school tuition for families earning less than five times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1365,6 +1365,304 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e5744d1fe8c15c70d25f57dae518fe2bed70114b22a7b0fc290be2de93f39630",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=H&type=B&bn=752",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-752-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 752 (2015): In educational tax credits, further providing for tax credits and for limitations.",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5cea21707dcec7f07b0061fd87d704d664e69ee1eda980a5de5c9c42e0cc350e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=H&type=B&bn=752",
+      "date": "2015-05-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-752-2015",
+      "act": "yea",
+      "motion": "Floor: HB 752 PN 1473, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 752 PN 1473, FP, 2015-05-11: yea (tally 166–26).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2706bab07c4c6ed31e23756be9d702fd8994835ccf9f9563a3652f62f49ff4c0",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=250",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-250-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 250 (2017): In educational tax credits, further providing for limitations.",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77c2972bb0375731283ba5be75ad67dbbb3bdfdd5c56444beb7a5e2b9a0f44dd",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=250",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-250-2017",
+      "act": "yea",
+      "motion": "Floor: HB 250 PN 211, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 250 PN 211, FP, 2017-03-13: yea (tally 147–39).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "437dffb7b10427121db9def750e3b8bad04a0c194ccf5c45adb050ca2b0f6036",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
+      "date": "2019-06-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-800-2019",
+      "act": "yea",
+      "motion": "Floor: HB 800 PN 1676, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: HB 800 PN 1676, FINAL PASSAGE, 2019-06-11: yea (tally 28–21).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "269703643c4f281c86de4fce25d50a5ce110ca5b608fd34118d406bb78abfe15",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=1216",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1216-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1216 (2020): In preliminary provisions, further providing for Keystone Exams and graduation requirements, for special provisions applicable to the Keystone Exams, graduation It passed the Senate 50 to 0.",
+      "subjects": [
+        "change the state's high school tests and graduation rules, along with other school laws"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "983fa97a8ec0ceb0f7dc946f11c668fc29e954d1e844a96a3fc01b358f5f50dc",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=1230",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1230-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1230 (2020): Establishing the Back on Track Education Scholarship Account Program; and imposing duties on the Department of Education and the State Treasurer.",
+      "subjects": [
+        "let any parent of a school-age child ask for a state-funded account for school costs, including private school, with low-income families fir"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5447e2dde962a4f8c34785f2ee62b919057e4d65d3db4cba760cc9c7f03b1f8a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=1015",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1015-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1015 (2022): Establishing the Pandemic Education Savings Account Grant Program and the COVID-State Fiscal Recovery Restricted Account; and imposing powers and duties on the ",
+      "subjects": [
+        "create state-funded accounts for private school costs for families earning up to 185 percent of the poverty level who find that the pandemic"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d36402eb486da299f12d26b3c6a8781121c2deebaf71c68bc54e77144560c2c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=931",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-931-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 931 (2021): In educational tax credits, further providing for definitions.",
+      "subjects": [
+        "stop counting pandemic aid as income for private school scholarships paid by donors who receive a state tax credit, which are for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a3c213ae9dfc093514864e55e254a04e3cc654adef2793af3d49eafc77285f0",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=999",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-999-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 999 (2021): Providing for military education scholarship account.",
+      "subjects": [
+        "create state-funded accounts for private school costs for children of active-duty service members"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c6d28c5e3b625ab25bd53ff28f0f0fc6ec255bc3fb63f0e1b18a462c4789e88a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=795",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-795-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 795 (2023): Establishing the Pennsylvania Award for Student Success Scholarship Program.",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c553e08f58aeb975fda8701a618722b85aedb18a03f4f1984131c20556350a2e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb304",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-304-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 304 (2025): Providing for military education scholarship account; and imposing penalties.",
+      "subjects": [
+        "create state-funded accounts for private school costs for children of active-duty service members"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c091c161e1a0663e6dad5020bfea5790ad6f0171c20dacb1332f57a1fdbf2dc",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb479",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-479-2023",
+      "act": "yea",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, FINAL PASSAGE, 2023-06-29: yea (tally 29–21).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school and whose family earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

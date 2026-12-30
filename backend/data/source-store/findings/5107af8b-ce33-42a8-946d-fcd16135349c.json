@@ -1374,6 +1374,106 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eceee978f76afeb1d8e1fb2ae92308555ed6b023db243cdf735c9988903e7b3d",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1540.html",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1540-2025",
+      "act": "nay",
+      "motion": "Motion for Final Passage on HB 1540",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on HB 1540, 2025-04-17: nay (tally 27–20).",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "694ded12d0922bcbb80afa0c37d0b7e4241fd6ed2a862a7f20c681f8c7c1c80a",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2400.html",
+      "date": "2025-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2400-2025",
+      "act": "yea",
+      "motion": "Motion for Final Passage on SB 2400",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2400, 2025-02-21: yea (tally 25–22).",
+      "subjects": [
+        "create state-funded accounts for school costs, including private school, with larger amounts for lower-income families but no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8233e46e6027732fa88d4fc6fb2965cc3d43d1f136893e828e529a25d36d053d",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-02-21: nay (tally 54–40).",
+      "subjects": [
+        "have the state pay part of private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e1dfe9221f982f34dc1fb3db02ec5d3a375fcf9e638d9f0ec32cad4358a1e35f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-04-13: nay (tally 51–41).",
+      "subjects": [
+        "have the state pay part of private school tuition for families earning less than five times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

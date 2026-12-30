@@ -255,6 +255,50 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc7ebc7c8032e91e7bdc52b8bfb775187a6577692edf32701bb3ba90a4af1acf",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H1126",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1126-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1126 (2020): Enabling Opportunity Scholarship Reporting",
+      "subjects": [
+        "require a common test for some students in public schools and in private schools that take state scholarships, to compare results"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76b0bfb9973f4323f38d11fca312a4deda184a7d8f7113f39f0df0741565a714",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H569",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-569-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 569 (2021): Enabling Opportunity Scholarship Reporting",
+      "subjects": [
+        "require a common test for some students in public schools and in private schools that take state scholarships, to compare results"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
