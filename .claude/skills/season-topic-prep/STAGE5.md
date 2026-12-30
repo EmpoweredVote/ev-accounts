@@ -946,6 +946,10 @@ Each check also records the sha256 of the exact text voters will see (`shown_tex
 edited later has no check.
 Run the check again every time you write a batch. The newest check for a finding wins, and a check made before
 the code was made never counts. Each line's `at` is an ISO timestamp with a time zone.
+🔴 A script that builds code files stamps `coded_at` with the clock, never with a typed-in time: a time later in the day made
+a passed check look older than the code, and the quote was left off the page (healthcare step 25). `checkCode` refuses a future time.
+🔴 When a saved page prints a surname only and the chamber has two members of that name, find a page of the same site that prints
+both: the one without an initial is then known (Florida, "Robinson" and "Robinson, W."). A dataset's link is not proof.
 
 **2. Dry run again; hand rows.** Run the dry run again (`research-stage5-1.csv`) so the passed checks count, and
 copy it to `research.csv`. The writer maps each blank to a V6 reason by the ruling in RULINGS.md "Mapping a blank to a
