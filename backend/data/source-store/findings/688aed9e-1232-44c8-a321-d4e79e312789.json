@@ -221,6 +221,28 @@
           "sha256": "3cb9015896db0fd41516dc2ab2c21cfdcce11fc9cd9fe644d8b1f757f6994a9f"
         }
       }
+    },
+    {
+      "id": "e1dcdbd38d9ea74b4d5b16ac965a942fdbe6bc691b3f1b85b90e3ce377235cf2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3490?body=House",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3490-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3490 (2026): Scholarship-granting organizations authorized.",
+      "subjects": [
+        "have Minnesota join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

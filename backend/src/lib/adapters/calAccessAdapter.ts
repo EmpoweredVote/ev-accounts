@@ -600,11 +600,12 @@ async function upsertContributions(normalized: NormalizeResult): Promise<UpsertR
   }
 
   // Prune only after a clean write: a failed batch means the keep-set is not all in the table.
+  let removed = 0;
   if (errors === 0) {
-    await pruneSuperseded(normalized.contributions);
+    removed = await pruneSuperseded(normalized.contributions);
   }
 
-  return { inserted, updated, skipped: 0, unresolved: 0, errors };
+  return { inserted, updated, skipped: 0, unresolved: 0, errors, removed };
 }
 
 /**
@@ -618,7 +619,7 @@ async function upsertContributions(normalized: NormalizeResult): Promise<UpsertR
  * Never called with an empty keep-set (upsertContributions returns early), so a filer the
  * export suddenly shows nothing for keeps its rows rather than being emptied.
  */
-async function pruneSuperseded(contributions: ContributionInsert[]): Promise<void> {
+async function pruneSuperseded(contributions: ContributionInsert[]): Promise<number> {
   const sourceID = contributions[0].politician_source_id;
   const keep = contributions.map(c => c.source_transaction_id);
   // Anti-join, not `NOT (id = ANY($2))`: a committee can hold ~29k rows (Newsom 2022), and
@@ -647,6 +648,7 @@ async function pruneSuperseded(contributions: ContributionInsert[]): Promise<voi
   if (res.rowCount) {
     console.log(`[calAccessAdapter] source=${sourceID}: pruned ${res.rowCount} superseded row(s)`);
   }
+  return res.rowCount ?? 0;
 }
 
 async function upsertBatch(

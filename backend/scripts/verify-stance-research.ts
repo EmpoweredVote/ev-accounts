@@ -413,11 +413,13 @@ for (const s of allStances) {
   idsByName.set(s.full_name, set);
 }
 const idsToLookUp = [...new Set([...idsByName.values()].flatMap((set) => [...set]))];
-// Compare as text so a malformed id in the CSV cannot throw a uuid cast error.
-const { rows: idRows } = idsToLookUp.length
+// Only well-formed ids are asked for, so a malformed one in the CSV cannot throw a uuid cast error. Compare as
+// uuid, not text: `id::text = ANY(...)` cannot use the primary key and read the whole index per call.
+const uuidsToLookUp = idsToLookUp.filter((id) => UUID_RE.test(id));
+const { rows: idRows } = uuidsToLookUp.length
   ? await pool.query<{ id: string; full_name: string; alternate_names: string[] | null }>(
-      `SELECT id::text AS id, full_name, alternate_names FROM essentials.politicians WHERE id::text = ANY($1::text[])`,
-      [idsToLookUp],
+      `SELECT id::text AS id, full_name, alternate_names FROM essentials.politicians WHERE id = ANY($1::uuid[])`,
+      [uuidsToLookUp],
     )
   : { rows: [] };
 const polById = new Map(idRows.map((p) => [p.id, p]));

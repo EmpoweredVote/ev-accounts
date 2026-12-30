@@ -1,5 +1,5 @@
 """Tests of the page store and its command: a folder store and a local web server, no database, no outside site."""
-import http.server, json, os, shutil, subprocess, sys, tempfile, threading, unittest, time
+import hashlib, http.server, json, os, shutil, subprocess, sys, tempfile, threading, unittest, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from unittest import mock as m
 import page_store as ps  # noqa: E402
@@ -193,6 +193,18 @@ class T(unittest.TestCase):
         import page_scan, saved_pages; n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
         self.assertEqual(n, 1); self.assertEqual(self.run_('check', '--topic', 'lampz').returncode, 2)
 
+    def test_check_goes_on_when_the_cleanup_deletes_a_file_under_it(self):
+        """2026-12-30: the runner's cleanup deleted an original between the listing and the reading, and the closing check broke off."""
+        self.file('s3-prep-lamps/stage5/pages/a.html', '<p>a</p>'); self.file('s3-prep-lamps/stage5/pages/b.html', '<p>b</p>')
+        import page_scan, saved_pages
+        def gone(path, *a, **k):
+            if str(path).endswith('a.html'): raise FileNotFoundError(path)
+            return open(path, *a, **k)
+        with m.patch.object(page_scan, 'open', gone, create=True), m.patch('builtins.print') as said:
+            n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
+        text = ' '.join(str(c.args[0]) + ' ' + str(c.args[1:]) for c in said.call_args_list)
+        self.assertEqual(n, 1); self.assertIn('b.html', text); self.assertNotIn('a.html', text)
+
     def test_html_is_stored_compressed_and_comes_back_whole(self):
         """HTML goes to the store as gzip under the same name; the sha256 stays that of the page. What was stored before is read as it is."""
         import gzip, unittest.mock as m
@@ -378,6 +390,25 @@ class T(unittest.TestCase):
             def held(self, topic=None): asked.append(topic); return super().held(topic)
         self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists'); go = lambda t: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, t, [], saved_pages.missing_lines, S(self.store), '2026-12-28')
         self.assertEqual(go('lamps'), 0); self.assertEqual(asked, ['lamps'])
+
+    def test_a_working_copy_of_another_topics_page_is_known(self):
+        import page_scan
+        d = os.path.join(self.d, 's3-prep-lamps/stage5/w'); os.makedirs(d + '/pages'); u = 'https://b.org/2'
+        json.dump({u: 1}, open(d + '/pagemap.json', 'w')); rel = 's3-prep-lamps/stage5/w/pages/' + hashlib.sha256(u.encode()).hexdigest()[:24] + '.txt'
+        self.assertEqual(page_scan.mapped_keys(self.d, [rel, 's3-prep-lamps/none/pages/x.txt']), {'b.org/2'}); self.assertEqual(page_scan.mapped_copies(self.d, [rel], {'b.org/2'}), {rel})
+
+    def test_check_never_reads_the_whole_index(self):
+        """A page stored under another topic's name is found by its address: the whole index was 160 MB a look (2026-12-30)."""
+        import page_scan, saved_pages; asked = []
+        class S(ps.FolderStore):
+            def held(self, topic=None): asked.append(topic); return super().held(topic)
+            def held_at(self, keys): asked.append(sorted(keys)); return [h for h in super().held() if h[0] in keys]
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        P = json.load(open(os.path.join(self.store, 'pages.json')))
+        for r in P.values(): r['topics'] = ['chairs']
+        json.dump(P, open(os.path.join(self.store, 'pages.json'), 'w'))
+        page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, S(self.store), '2026-12-28')
+        self.assertEqual(asked[:2], ['lamps', ['a.org/1']]); self.assertEqual(asked.count(None), 0)
 
     def test_a_lost_connection_is_asked_again_once_and_a_refusal_is_not(self):
         import unittest.mock as m; s = ps.LiveStore()

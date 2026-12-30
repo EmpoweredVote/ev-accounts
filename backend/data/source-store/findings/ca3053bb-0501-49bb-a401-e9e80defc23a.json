@@ -503,6 +503,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "96abcba13c504d7f3d09c536200cb472faf6f4141b9e0a8cfcc775c3e38bfdc3",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-727-2024",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading, 2024-03-14: yea (tally 19–10).",
+      "subjects": [
+        "raise teacher pay, change many other school laws, and let more families get private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

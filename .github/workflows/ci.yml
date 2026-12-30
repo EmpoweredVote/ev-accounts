@@ -165,6 +165,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       code: ${{ steps.filter.outputs.code }}
+      instrument: ${{ steps.filter.outputs.instrument }}
     steps:
       # Only a pull request has a diff to take. `github.sha` is then GitHub's test merge of the PR into
       # its base, so depth 2 brings that commit and both its parents. `sparse-checkout` also makes this
@@ -190,6 +191,7 @@ jobs:
           if [ "$EVENT" != "pull_request" ]; then
             echo "event=$EVENT - not a pull request, running the full set"
             echo "code=true" >> "$GITHUB_OUTPUT"
+            echo "instrument=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -198,6 +200,7 @@ jobs:
           if [ "$(git rev-parse --verify --quiet HEAD^2 || true)" != "$HEAD_SHA" ]; then
             echo "HEAD is not the merge of $HEAD_SHA - running the full set"
             echo "code=true" >> "$GITHUB_OUTPUT"
+            echo "instrument=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -218,8 +221,18 @@ jobs:
             esac
           done <<< "$files"
 
-          echo "code=$code"
+          # The instrument-topic self-test reads the whole explanation corpus, so a PR runs it only when it
+          # changes the scorer or this file. No pipe into `grep -q`: under pipefail an early exit reads as a miss.
+          instrument=false
+          while IFS= read -r f; do
+            case "$f" in
+              backend/scripts/instrument-topic-affinity.mjs|.github/workflows/ci.yml) instrument=true ;;
+            esac
+          done <<< "$files"
+
+          echo "code=$code instrument=$instrument"
           echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "instrument=$instrument" >> "$GITHUB_OUTPUT"
 
   backend:
     name: backend lint · typecheck
@@ -1018,10 +1031,14 @@ jobs:
     # data checks that can fail for unrelated reasons should not share a job, however similar their
     # setup: sharing optimises for a few seconds of `npm ci` and pays for it in diagnosis.
     #
-    # Same triggers and same prod-drift reasoning as `reachability` — NOT on pull_request, because
+    # Same triggers and same prod-drift reasoning as `child-county` — NOT on pull_request, because
     # migrations here are applied ad hoc and never replayed by a deploy, so a PR's SQL has not touched
     # prod yet. What this guards is the corpus as it actually stands.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1086,7 +1103,11 @@ jobs:
     #
     # ⚠ There is a lag by design: greying a chip in essentials turns this green only once that deploy
     # regenerates the catalog. That is correct — until the deploy, the false chip is still on screen.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1122,7 +1143,11 @@ jobs:
     # Its own job for the reason given on `stance-sources`: a failing early step masks every later one.
     # NOT on pull_request, same as the other live-DB jobs: migrations are applied by hand, so a PR's SQL
     # has not touched prod yet. The daily schedule is what catches a pair the day a load creates it.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1191,12 +1216,14 @@ jobs:
     name: instrument-topic self-test
     runs-on: ubuntu-latest
     needs: changes
-    if: needs.changes.outputs.code == 'true'
+    if: >-
+      github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'pull_request' && needs.changes.outputs.instrument == 'true')
     # Guards a DETECTOR, not production data: scripts/instrument-topic-affinity.mjs answers "is the
     # bill this row cites actually about this row's topic?", and it answers it by learning each
     # topic's vocabulary from the reasoning corpus. Two different things can break it, which is why
-    # this runs on every trigger rather than taking the `!= 'pull_request'` shape of the other
-    # live-DB jobs:
+    # this runs on a PR that changes the scorer and on the daily schedule, and on nothing else. Until
+    # 2026-12-30 it ran on every trigger and read about 5 GB a day (ev-cto decision 0038):
     #
     #   * CODE — someone edits the scorer. That lands in a PR, and a PR is exactly when you want to
     #     know. The first build of this script failed EVERY known instrument and still printed 376

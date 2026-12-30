@@ -97,8 +97,11 @@ def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
 
 
 def link(research, folder, store, people=None, write=False, report=None):
-    copies = collections.defaultdict(list)
-    for h in store.held(): copies[h[0]].append((h[6], h[2], h[4], h[9], h[3]))   # a page marked not usable too: it is proof of what is already cited, never a new source
+    copies, keys = collections.defaultdict(list), set()
+    for name in os.listdir(folder):
+        if not name.endswith('.json') or people and name[:-5] not in people: continue
+        with open(os.path.join(folder, name), encoding='utf-8') as f: keys |= {ps.address_key(x['url']) for x in json.load(f)['findings']}
+    for h in store.held_at(sorted(keys)): copies[h[0]].append((h[6], h[2], h[4], h[9], h[3]))   # a page marked not usable too: it is proof of what is already cited, never a new source
     n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []; relabel, short = set(), set()
     for name in sorted(os.listdir(folder)):
         if not name.endswith('.json') or people and name[:-5] not in people: continue

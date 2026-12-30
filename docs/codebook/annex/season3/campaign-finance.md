@@ -1,42 +1,34 @@
-# campaign-finance: Season 3 annex, revision `e3dfddcf-15d3-4220-9f8a-41fdc4f91dcd` (v3 r4, CA_0843)
+# campaign-finance: Season 3 annex, revision `0eb9a727-9c09-44c4-a2d5-c87115bb5a21` (v3 r5, CA_0860)
 
-**Status:** draft 2026-12-29. The question, the note and the five rungs are ruled (Chris Andrews, 2026-12-29), and so is comparing bills with the law in force. Lines marked _(head)_ are the topic head's readings under his standing permission. The wording missed its reader test mark (21 of 24 easy, twice; mark 22) and is reviewed again after all states' bills and a second sample of own words, before any result is written.
+**Status:** draft 2026-12-30. The question, the note and the five rungs are ruled (2026-12-30), and so is comparing bills with the law in force. The other readings are the topic head's, under the standing permission; they rest on clean readers without rules where noted. The wording missed both of its reader exams (17 and 19 of 24 easy; mark 22): rungs 1 and 2 overlap, and so do 4 and 5. It is reviewed again after the search for own words. It replaces revision 4 (CA_0843), which was never published.
 
-**Question:** "How should the government limit money in politics?"
-**Note under it:** "'Outside groups' spend money to help or oppose a candidate without giving it to the campaign."
-**Scale:** how far political money is limited. Rung 1 limits all of it; rung 5 limits no amount. Rungs 2 and 3 mix who may give with how much; that is accepted (ruled).
+**Question:** "What should the rules be for giving money to political campaigns?"
+**Note under it:** "This is about money given to a campaign. It is not about what super PACs and other outside groups spend on their own."
+**Scale:** how strict the rules on giving to campaigns are. Rungs 1 and 2 say who may give, rungs 3 to 5 how much; that is accepted (ruled).
 **Lever:** federal and state: votes, bills and own words. Local: own words.
 
-1. **"Limit all political money, including what outside groups spend."**
-   - A cap on outside spending, or a constitutional amendment (or a resolution calling for one) that lets lawmakers limit it _(head)_. Tag amendments: they allow limits, they do not set them.
-   - A federal bill whose only limit is a cap on gifts to outside groups _(head; readers without rules agree)_.
-   - Not 2: the limits reach money that is never given to a campaign, from every kind of spender.
-2. **"Ban some donors from giving to campaigns, such as companies."**
-   - A ban on giving by a kind of donor that could give before. Tag company bans apart from narrow ones (contractors, lobbyists, utilities, unions).
-   - A law that stops companies from giving and from spending on their own is 2, because it covers companies only _(head)_. 🔴 Readers split between 1 and 2 on these; tag them.
-   - Not 3: it says who may not give, not how much.
-3. **"Set or lower limits on how much donors can give to campaigns."**
-   - A first limit where none was, or a lower one, or a cap on gifts to committees.
-   - A limit on the share that may come from outside the state: it bans nobody _(head)_.
-4. **"Raise the limits on giving to campaigns, or let more donors give, such as companies."**
-   - Raises or loosens a limit, lifts a ban on a donor, or lets a new kind of donor give.
-   - Easier collecting of gifts (payroll deduction and the like) is no rung unless the bill also does one of these _(head)_.
-   - Not 5: some limit on amounts remains.
-5. **"Let anyone give any amount."**
-   - Ends every limit on amounts that body controls, or every limit on gifts to candidates _(head)_. Ending one limit is 4.
+1. "Let only individuals give to campaigns."
+2. "Ban only some donors from giving to campaigns, such as corporations."
+3. "Set or lower limits on how much donors can give to campaigns."
+4. "Raise or loosen limits on how much donors can give to campaigns."
+5. "Let anyone give any amount."
 
-**Landing rules**
-- 🔴 **Compare every bill with the law in force on its date, state and federal, and count only what it changes** (ruled). A copy of an existing ban places nobody. A "clarification" that reaches donors the old law did not does count. If the text cannot show the change, get the old section, quoted from an official site, before deciding.
-- Several acts among 1 to 3: the furthest act, the lowest number _(head)_. Between 4 and 5: 5.
-- Acts from 1 to 3 and from 4 to 5 in one record: blank, `adjacent-chairs`, and name both acts _(head)_.
-- Judge by the record's own words. A No vote alone places nobody.
-
-**No rung**
-- Foreign donors: federal law (52 U.S.C. 30121) already bars foreign nationals from giving in federal, state and local elections. A state copy is no rung. A ban that reaches further (companies with some foreign owners, ballot measures) is its own group: tag it, do not place _(head)_. Readers without this rule put it on 2.
-- `adjacent`: public money for campaigns; donor names and reports; privacy; use of campaign funds; when or where money may be raised; private money for election offices.
-- `direction-only`: a bill on many subjects; freer spending by outside groups; an amendment only about companies' rights or money; "get big money out" or "overturn Citizens United" with no plan named; keeping the limits as they are.
-- Limits raised only by inflation: own group, not decided.
+**How bills and words are read**
+- 🔴 **Compare every bill with the law in force on its date, state and federal, and count only what it changes.** Precedents: rulings `gun-policy.s5-state-copy-of-federal-ban`, `gun-policy.s5-unshown-change-prior-law`, `gun-policy.s5-named-group-clarified`, `coding.own-words-current-law` (the last covers every topic). A copy of an existing ban places nobody. A "clarification" that reaches donors the old law did not does count. If the text cannot show the change, get the old section, quoted, before deciding. Quote prior law from official sites only.
+- 🔴 **Only money given to campaigns counts** (candidates, parties, and the committees that give to them). What super PACs and other outside groups take or spend shows no answer: "They backed a limit on what outside groups may take or spend. This question is about money given to campaigns, so it does not show an answer."
+- **1:** only individuals may give; every other donor is shut out. One amendment (only natural persons may give) and Maryland HB 1130 of 2019 (only individuals and campaign committees; two of three readers) are here.
+- **2:** a ban on giving by a kind of donor that could give before, while other groups may still give: companies, companies and unions, PACs, contractors, lobbyists, utilities, people from outside the state. Tag company bans apart from narrow ones. A law that stops companies from giving AND from spending is 2. When and where money may be raised (a ban during session) is no rung.
+- **3:** a first limit where none was, or a lower one, on gifts to campaigns, or on gifts to committees beside it. A limit on the share that may come from outside the state or district is 3: it bans nobody.
+- **4:** raises or loosens a limit, or lets a barred donor give to campaigns again. Easier collecting (payroll deduction and the like) and gifts to independent committees are no rung. Raising limits only by inflation: own group, no rung.
+- **5:** ends every limit on amounts that body controls, or every limit on gifts to candidates. Ending one limit is 4.
+- **One text that bars some donors AND sets or lowers limits** counts on the answer that two of three clean readers without our rules give; no majority = the furthest act. So far 3 where limits are the body of the bill (Oregon HB 3343, four Virginia texts, nine Wisconsin bills, Colorado HB 1245 as filed) and 2 where the ban comes first (Hawaii HB 894, Virginia HB 174). A new text of this kind is read first by three clean readers.
+- **Separate acts of one person:** the furthest act counts, the lowest number among 1 to 3, and 5 before 4. Acts from 1 to 3 and from 4 to 5 in one record: no rung (`adjacent-chairs`), name both.
+- **Amendments that let lawmakers set limits, and calls on others to act** ("soft"): they count only for a person with nothing more concrete, and only if the text speaks of giving. Then they are 3; 1 if only natural persons may give; California SJR 18 (companies) is 2. A text about spending or corporate rights only shows no answer. The summary must say that it is an amendment or a call, not a law.
+- **No rung:** foreign donors (federal law, 52 U.S.C. 30121, already bars them; a wider ban is its own group, tag it); public money for campaigns; donor names or reports; use of campaign funds; bans on private money for election offices; a rule for one county only; a study; a No vote alone; a veto. A bill on many subjects shows direction only (ACE Act, Freedom to Vote Act). Florida HB 921 of 2022 mixes foreign money with freer gifts to initiative committees.
+- **Own words:** "only people should give" is 1; "ban corporate donations", with nothing on other groups, is 2; "ban corporations, unions and PACs" is a real tie between 1 and 2 (three readers each): take 2 unless the person says that only people should give. "Get big money out", "overturn Citizens United", limits on super PACs, keeping the limits, and a person's own promise to refuse PAC money show no rung.
+- Every rung must be shown by the record's own words.
 
 **Known traps**
-- Compare the version that was voted on: a clause in the filed text of MI HB 4234 and SB 172 (2023) stops counting a union's committees as one donor, which is 4; the version that became law lacks it.
-- MN HF 2793 and SF 2845 are small-donor programs, no rung _(head)_.
+- Compare the version that was voted on: Virginia SB 688 (2026) as filed and as the Senate passed it bars every donor but individuals and sets limits; the House text sets no limit and only asks others to act.
+- MI HB 4234 and SB 335: payroll deduction, and gifts to independent committees. No rung.
+- MN HF 2793 and SF 2845 are small-donor programs, no rung.
