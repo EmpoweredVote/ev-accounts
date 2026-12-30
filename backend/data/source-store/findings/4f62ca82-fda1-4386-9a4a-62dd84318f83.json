@@ -2114,6 +2114,100 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cf21e5d399bcd4e06f2855e888000262c304d6df434cf9cd7d825fc8e56873c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/105",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-105-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 105 (2023): Children Have Opportunities in Classrooms Everywhere Act",
+      "subjects": [
+        "make some federal school money follow children from low-income families, including to a private school, where state law allows it"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "503d7b4560017be2791b49c05bc6f9ba9213b963631d159b288e2b86eab460cc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3520",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "instrument_id": "US-S-3520-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3520 (2023): ACE Act",
+      "subjects": [
+        "let families use tax-free college savings accounts for more school costs, including private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae46bd660ba13fb2cdefe4f147f16d1874cf825eb244044f87984e3841a80a03",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1",
+      "date": "2017-12-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2017",
+      "act": "yea",
+      "motion": "Amendment SA 1852 S.Amdt.1852 RC# 298",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US Senate, Amendment SA 1852 S.Amdt.1852 RC# 298, 2017-12-02: yea (tally 50-50). The Senate prints December 1, 2017, 11:38 p.m.",
+      "subjects": [
+        "let families use tax-free college savings accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "545c63ae50c1511870920283ffd20de2dc440e52253bffc044eada0be337b0d8",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1141/vote_114_1_00232.htm",
+      "date": "2015-07-14",
+      "date_precision": "day",
+      "instrument_id": "US-S-1177-SAMDT-2132-2015",
+      "act": "yea",
+      "motion": "On the Amendment (Scott Amdt. No. 2132) to S. 1177",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US Senate, On the Amendment (Scott Amdt. No. 2132) to S. 1177, 2015-07-14: yea (tally 45-51).",
+      "subjects": [
+        "let states send federal school money with children from families below the poverty level, including to a private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
