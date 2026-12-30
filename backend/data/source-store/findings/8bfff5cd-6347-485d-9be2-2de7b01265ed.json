@@ -840,6 +840,31 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f72da686bc36a09a3cdddd50afbc136fea84fa1a8ac3708da60e296df9680e1a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1200-1299/HB1229SG.pdf",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1229-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-01: yea (tally 35–13).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

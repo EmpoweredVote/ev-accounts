@@ -934,6 +934,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "59439e5878e35aec0871a93db202a76460bb29892972846024223b6b590c3e50",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2300-2399/SB2372IN.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2372-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2372 (2018): \"Mississippi Educational Improvement Tax Credit Act of 2018\"; establish.",
+      "subjects": [
+        "give a tax credit for donations that pay for school scholarships, for families under an income limit that rises with family size"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71500522d0ceb27ed3dbe70b597f5bc9a63c222c8317d051c2b44841b5b7920e",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2400-2499/SB2436IN.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2436-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2436 (2018): Mississippi Education Savings Scholarship Accounts Program; establish.",
+      "subjects": [
+        "create state-funded education accounts that could pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

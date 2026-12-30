@@ -471,6 +471,56 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "579fac9716b7ffb28121b3270992ac33ce03c9c98760f5aebfb67ecf642e7437",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "nay",
+      "motion": "Pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY House, Pass, 2026-02-24: nay (tally 79–17).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de18a506a5ffcd063be4b50eb86f43b1d4094f1c32541682c07d6098ac920810",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY House, Veto Override, 2026-03-16: nay (tally 77–14).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
