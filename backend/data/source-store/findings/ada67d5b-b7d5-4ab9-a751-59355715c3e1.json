@@ -1282,28 +1282,6 @@
       }
     },
     {
-      "id": "93116c419fea501c8f56ed6b5d1cbed5fc49d0e8ccf6a02e68e0c28a95de9413",
-      "kind": "record",
-      "url": "https://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=SB98",
-      "date": "2015",
-      "date_precision": "year",
-      "instrument_id": "TX-SB-98-2015",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of SB 98 (2015): Relating to authorizing a marriage between two persons of the same sex in this state and repealing the statutory prohibition against the recognition of a civil ",
-      "subjects": [
-        "a bill to let same-sex couples marry in Texas and to end the ban on recognizing their civil unions from other states"
-      ],
-      "topic_keys": [
-        "same-sex-marriage"
-      ],
-      "provenance": {
-        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
-        "fetched_at": "2026-12-30T08:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "83d3981e80b154c8b81412efbcb541510ca3105711bf8d5fa425e3e00385b624",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB190",
@@ -1315,6 +1293,28 @@
       "note": "Sponsor of SB 190 (2025): Relating to the repeal of statutes regarding the criminality or unacceptability of homosexual conduct and to the recognition of certain same-sex relationship st",
       "subjects": [
         "a bill to repeal old Texas laws against homosexual conduct and to allow the state to recognize certain same-sex relationships"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18164e3a7dc9b816873add37d552f2d0d5c2bfcdca4c02d39a9c0a554e970fb3",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=SB98",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-98-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 98 (2015): Relating to authorizing a marriage between two persons of the same sex in this state and repealing the statutory prohibition against the recognition of a civil ",
+      "subjects": [
+        "a bill to let same-sex couples marry in Texas and to end the ban on recognizing their civil unions from other states"
       ],
       "topic_keys": [
         "same-sex-marriage"

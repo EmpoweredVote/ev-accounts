@@ -36,9 +36,9 @@
   "single_subject": [],
   "votes": [
     {
-      "date": "1996",
+      "date": "1996-07-12",
       "body": "US House",
-      "motion": "Passage",
+      "motion": "On Passage",
       "kind": "roll-call",
       "yes": 342,
       "no": 67,
@@ -55,59 +55,8 @@
           "vote": "nay"
         },
         {
-          "name": "Edward J. Markey",
-          "politician_id": "faf86b5b-5add-4afb-a8e2-96b3e8be4b78",
-          "vote": "nay"
-        },
-        {
-          "name": "Frank Pallone, Jr.",
-          "politician_id": "332de859-029c-43ff-baa7-0113ad436d0f",
-          "vote": "nay"
-        },
-        {
-          "name": "Jerrold Nadler",
-          "politician_id": "49a6832a-d736-4cfc-abd3-8ee9bf424ab0",
-          "vote": "nay"
-        },
-        {
-          "name": "Maxine Waters",
-          "politician_id": "203ab943-324d-4478-9093-d827d5d9c7da",
-          "vote": "nay"
-        },
-        {
-          "name": "Nancy Pelosi",
-          "politician_id": "fc96107c-6e43-4329-9b70-310ba05b13e9",
-          "vote": "nay"
-        },
-        {
-          "name": "Sherrod Brown",
-          "politician_id": "56603da5-e7ad-48a9-8c77-259513869ed4",
-          "vote": "nay"
-        },
-        {
-          "name": "Zoe Lofgren",
-          "politician_id": "956281d7-e27e-43cc-84e9-244879ed5ecf",
-          "vote": "nay"
-        }
-      ]
-    },
-    {
-      "date": "1996",
-      "body": "US Senate",
-      "motion": "Passage",
-      "kind": "roll-call",
-      "yes": 0,
-      "no": 0,
-      "note": "official roll call; members listed are the officials on this topic's roster",
-      "members": [
-        {
           "name": "Christopher H. Smith",
           "politician_id": "99022a78-79ea-417c-8a7c-0bc5f773e329",
-          "vote": "yea"
-        },
-        {
-          "name": "Chuck Grassley",
-          "politician_id": "dd5d3f6d-fc82-4774-b510-287ec47cbd84",
           "vote": "yea"
         },
         {
@@ -116,9 +65,19 @@
           "vote": "yea"
         },
         {
+          "name": "Edward J. Markey",
+          "politician_id": "faf86b5b-5add-4afb-a8e2-96b3e8be4b78",
+          "vote": "nay"
+        },
+        {
           "name": "Frank D. Lucas",
           "politician_id": "67976bb1-b8db-463b-a646-4e74686d6257",
           "vote": "yea"
+        },
+        {
+          "name": "Frank Pallone, Jr.",
+          "politician_id": "332de859-029c-43ff-baa7-0113ad436d0f",
+          "vote": "nay"
         },
         {
           "name": "Harold Rogers",
@@ -136,6 +95,11 @@
           "vote": "yea"
         },
         {
+          "name": "Jerrold Nadler",
+          "politician_id": "49a6832a-d736-4cfc-abd3-8ee9bf424ab0",
+          "vote": "nay"
+        },
+        {
           "name": "Ken Calvert",
           "politician_id": "97b8516d-37a6-46e5-8030-60ac927ced4f",
           "vote": "yea"
@@ -151,19 +115,19 @@
           "vote": "yea"
         },
         {
+          "name": "Maxine Waters",
+          "politician_id": "203ab943-324d-4478-9093-d827d5d9c7da",
+          "vote": "nay"
+        },
+        {
           "name": "Mike Crapo",
           "politician_id": "2971d4f9-1433-4dcd-aaa7-193241ef3c95",
           "vote": "yea"
         },
         {
-          "name": "Mitch McConnell",
-          "politician_id": "f8d6555b-faea-4746-b8d8-27c41e08f4c4",
-          "vote": "yea"
-        },
-        {
-          "name": "Patty Murray",
-          "politician_id": "0f06ced9-84c7-4020-98fd-82ac25d49027",
-          "vote": "yea"
+          "name": "Nancy Pelosi",
+          "politician_id": "fc96107c-6e43-4329-9b70-310ba05b13e9",
+          "vote": "nay"
         },
         {
           "name": "Richard Durbin",
@@ -191,21 +155,46 @@
           "vote": "yea"
         },
         {
+          "name": "Sherrod Brown",
+          "politician_id": "56603da5-e7ad-48a9-8c77-259513869ed4",
+          "vote": "nay"
+        },
+        {
           "name": "Steny Hoyer",
           "politician_id": "5d82bae9-6747-4067-b954-f07f31758f00",
           "vote": "yea"
+        },
+        {
+          "name": "Zoe Lofgren",
+          "politician_id": "956281d7-e27e-43cc-84e9-244879ed5ecf",
+          "vote": "nay"
         }
       ]
     },
     {
-      "date": "1996",
+      "date": "1996-09-10",
       "body": "US Senate",
-      "motion": "Passage",
+      "motion": "On Passage of the Bill",
       "kind": "roll-call",
       "yes": 85,
       "no": 14,
       "note": "official roll call; members listed are the officials on this topic's roster",
       "members": [
+        {
+          "name": "Chuck Grassley",
+          "politician_id": "dd5d3f6d-fc82-4774-b510-287ec47cbd84",
+          "vote": "yea"
+        },
+        {
+          "name": "Mitch McConnell",
+          "politician_id": "f8d6555b-faea-4746-b8d8-27c41e08f4c4",
+          "vote": "yea"
+        },
+        {
+          "name": "Patty Murray",
+          "politician_id": "0f06ced9-84c7-4020-98fd-82ac25d49027",
+          "vote": "yea"
+        },
         {
           "name": "Ron Wyden",
           "politician_id": "2147281e-e1b1-4416-a5d9-dae9d4f31be0",
