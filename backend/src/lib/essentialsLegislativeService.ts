@@ -275,8 +275,13 @@ export async function getCommitteesByPolitician(
  * or a cosponsor (legislative_bill_cosponsors). The is_sponsor field distinguishes
  * between the two roles.
  *
- * Large table: 19,622 bills. Default limit 50, max 100.
- * Ordered by introduced_at DESC (most recent first).
+ * Large table: about 890,000 bills. Default limit 50, max 250.
+ * Ordered by introduced_at DESC (most recent first), then id, so bills of one day keep one order.
+ *
+ * 🔴 Two steps on purpose. `newest` picks the bills from idx_leg_bills_id_introduced_status (CA_0868), which holds the
+ * date and status, and only the bills returned are then read in full. In one step, every bill of a career (thousands
+ * for a long-serving member) was read from the table to keep 200: 1 to 3 s on a first request. Any other bill column
+ * used inside `newest` brings that back.
  *
  * Returns [] when no bills exist for this politician.
  * Uses pool.query() — essentials schema is not PostgREST-exposed.
@@ -293,6 +298,14 @@ export async function getBillsByPolitician(
   const statusFilter = includeIntroduced ? '' : `AND COALESCE(b.status_label, '') != 'Introduced'`;
 
   const queryText = `
+    WITH newest AS MATERIALIZED (
+      SELECT b.id
+      FROM essentials.legislative_bills b
+      WHERE b.id IN (${BILL_IDS_FOR_POLITICIAN})
+      ${statusFilter}
+      ORDER BY b.introduced_at DESC NULLS LAST, b.id
+      LIMIT $2
+    )
     SELECT
       b.id,
       COALESCE(b.number, '') AS number,
@@ -308,12 +321,10 @@ export async function getBillsByPolitician(
       b.signed_at,
       COALESCE(b.url, '') AS url,
       (b.sponsor_id = $1) AS is_sponsor
-    FROM essentials.legislative_bills b
+    FROM newest
+    JOIN essentials.legislative_bills b ON b.id = newest.id
     LEFT JOIN essentials.legislative_sessions s ON s.id = b.session_id
-    WHERE b.id IN (${BILL_IDS_FOR_POLITICIAN})
-    ${statusFilter}
-    ORDER BY b.introduced_at DESC NULLS LAST
-    LIMIT $2
+    ORDER BY b.introduced_at DESC NULLS LAST, b.id
   `;
 
   const { rows } = await pool.query(queryText, [politicianId, clampedLimit]);
