@@ -91,6 +91,56 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "aca23691897687358bfe7859984ed0ad792096ff5564ecfbb807a7b1d53623eb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: nay (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e38987028146b91b83242cd2ee7b779c26c2358e61589964b0158e9f39e7e00",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: nay (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

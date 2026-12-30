@@ -655,10 +655,29 @@ def ohio_order(texts):
     return [dict(t, type=f'{no}_{code}') if code != 'IN' and t.get('type') == 'Introduced' else t for no, code, t in L]
 
 
+THREE = re.compile(r'(?i)legis\.ga\.gov/legislation/\d+/(\d+)\.pdf$|billstatus\.ls\.state\.ms\.us/.*/[HS][A-Z]\d+(IN|CS|PS|SG)\.(?:pdf|htm)$|legislature\.ky\.gov/recorddocuments/bill/\w+/\w+/((?:orig_)?bill)\.pdf$|legislature\.ky\.gov/law/acts/.*/(\d+)\.pdf$')
+MS_STEP = {'IN': ('Introduced', 0), 'CS': ('Committee substitute', 1), 'PS': ('Passed first chamber', 2), 'SG': ('Sent to governor', 3)}
+
+
+def ga_ms_ky_order(texts):
+    """Georgia, Mississippi and Kentucky: Open States lists the newest text first, undated, and calls nearly all Introduced. The address says the order: Georgia's document
+    numbers go up (one it calls Amended is a single amendment, so it is never the last), Mississippi's file ends in IN, CS, PS or SG, Kentucky's text as filed is orig_bill."""
+    n = [THREE.search(t['state_link']) for t in texts]
+    if not texts or not all(n) or any(t.get('date') and t['date'] != '0000-00-00' for t in texts): return texts
+    if n[0][1]:
+        L = [t for _, _, t in sorted(((t.get('type') != 'Amended', int(m[1]), t) for m, t in zip(n, texts)), key=lambda x: x[:2])]; I = [t for t in L if t.get('type') == 'Introduced']
+        return [dict(t, type='Later version') if t in I[1:] else t for t in L]
+    if n[0][2]: return [dict(t, type=MS_STEP[m[2].upper()][0]) for m, t in sorted(zip(n, texts), key=lambda x: MS_STEP[x[0][2].upper()][1])]
+    return [dict(t, type='Current version') if (m[3] or '').lower() == 'bill' and t.get('type') == 'Introduced' and any((k[3] or '').lower() == 'orig_bill' for k in n) else t for m, t in sorted(zip(n, texts), key=lambda x: 2 if x[0][4] else (x[0][3].lower() == 'bill'))]
+
+
+def file_stem(u): return re.sub(r'\.(?:pdf|html?)$', '', (u or '').rstrip('/').rsplit('/', 1)[-1].lstrip('#').lower())
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = ohio_order(colorado_names(maine_items(by_print(texts))))
+    texts = ga_ms_ky_order(ohio_order(colorado_names(maine_items(by_print(texts)))))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':
@@ -669,6 +688,7 @@ def wanted(texts, version):
         return L[-1] if L else None
     v = version.lower()
     L = [t for t in texts if v in (t.get('type') or '').lower() or f'/{v}/' in t['state_link'].lower()]   # Ohio's own code for a version is a part of its address: 02_PS
+    L = L or [t for t in texts if file_stem(t['state_link']) == v]   # the file's own name (Georgia 246950, Indiana HB1005.04.ENGH): when several texts share one name such as "Comm Sub"
     if v == 'introduced' and all(t.get('date') for t in L): L = sorted(L, key=lambda t: t['date'])
     # Kentucky and North Dakota list later versions as "Introduced" too: the introduced text is the first of them, never the last.
     return (L[0] if v == 'introduced' else L[-1]) if L else None

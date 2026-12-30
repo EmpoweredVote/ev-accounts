@@ -411,6 +411,81 @@
           "sha256": "bd0d3352589028115b9a5b909d68aec8ae0a28bb47c8087747afdacbc4ce8f9b"
         }
       }
+    },
+    {
+      "id": "a25778ca1787efa561bfc4eaa8d46388c5affbe422fd2ede2c1ef8e5ab1c5c1e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-02-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #142",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #142, 2017-02-28: yea (tally 111–62).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fcc3b80b0d0f4300505410310204c000184fd3d4e0dec0b2dbb6fffc0a3db98",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #396",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #396, 2017-03-30: yea (tally 100–65).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7b3e954ab59416397d13c901875f030e0e0599c7107c3843c3b6383cbdcef417",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #854",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #854, 2018-03-29: yea (tally 99–54).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
