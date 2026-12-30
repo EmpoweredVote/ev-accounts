@@ -8,7 +8,9 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
 
 1. From your own worktree's `backend/`: `python3 -I scripts/stage5/stage5_init.py --topic <key>`. It writes the
    missing set-up files into `<research>/s3-prep-<key>/stage5/` (its docstring lists them) and never overwrites.
-   Edit `coder-notes.md`, never the generated `coder-rulings.md`.
+   Edit `coder-notes.md`, never the generated `coder-rulings.md`. It also fills `<stage5>/legiscan/ds` with links to the bill
+   sessions we hold. They are read packed: a link that points at nothing is normal. Never unpack, copy or download a session.
+   A topic whose set-up is older, or new sessions since: `python3 -I scripts/stage5/stage5_init.py sessions --stage5 <abs stage5>`.
 2. Replace every `DRAFT` line in the profile, reading only the ladder (`coder-config.json`), the topic's Season annex
    and its entries under RULINGS.md "Topic-scoped readings":
    - `search.subjects`: one plain line per thing a searcher should look for, plus one line for related things to save
@@ -28,6 +30,12 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
    the approved search words, in a PR of its own. `desk.py start` refuses a topic whose lists are not on
    `origin/master` (desk.py `LISTS`), and `next_step.py` reports the gap as part of the set-up.
 5. Tracker step (`reference/monday-and-tracker.md`): add the topic to `notes.json` `stage5Topics`.
+6. End the step list of `.planning/todos/<topic>-NEXT.md` with these two, in this form (they are STAGE5.md "Closing a topic"):
+
+   ```
+   N. [ ] **Check that nobody is missing, and close the topic.** STAGE5.md "Closing a topic", parts 1 and 2.
+   N. [ ] **Store the finished research files.** STAGE5.md "Closing a topic", part 3. At least 24 hours after the last page was saved.
+   ```
 
 ## What comes after
 
