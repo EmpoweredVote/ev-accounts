@@ -1,6 +1,27 @@
 {
   "politician_id": "a99b2c52-7454-41c2-a48d-021f3a963730",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0706014e528f2ad125dae236d13ade99567b546e30013565e0d41202be45da46",
+      "kind": "own-words",
+      "url": "https://www.dixonformd.com/vision/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I’ll support the extension and expansion of these tax credits and the tax on health insurance companies that pays for them.",
+      "note": "Campaign site vision page on Affordable Care Act enhanced premium tax credits and the state tax funding relief.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
