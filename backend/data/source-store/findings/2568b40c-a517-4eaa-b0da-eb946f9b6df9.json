@@ -463,6 +463,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9a2132b0d179d3f8e684dd3b49fdb92a1dd53b174babbca2c87e7168b0fe0548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/4609",
+      "date": "2012-04-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4609-2012",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4609 (2012): Social Security Equality Act of 2012",
+      "subjects": [
+        "a bill to treat permanent same-sex partners like married couples for Social Security benefits"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29b22bc8f37ce1f849e332a205198e1c4ebc96950039d67bbd7b50193ea3d971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1116",
+      "date": "2011-03-16",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1116-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1116 (2011): Respect for Marriage Act",
+      "subjects": [
+        "a bill to repeal the Defense of Marriage Act and have the federal government recognize same-sex marriages that were legal where they took pl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

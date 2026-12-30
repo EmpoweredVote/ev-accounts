@@ -1836,6 +1836,53 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d4c1a25386539679478f0c82cea655d39a9565cd6ee2de6a1a2edffbaec59eb",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/23280",
+      "date": "2024-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-SCR-3-2024",
+      "act": "yea",
+      "motion": "House: CNCRNT RES",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CO House, House: CNCRNT RES, 2024-05-04: yea (tally 46–14).",
+      "subjects": [
+        "an amendment to remove the ban on same-sex marriage from the Colorado constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c01df95609db0982e58218f0c29b91128808054336bae547805bb76b1cf2a3f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/scr24-003",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "CO-SCR-3-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 3 (2024): Protecting the Freedom to Marry",
+      "subjects": [
+        "an amendment to remove the ban on same-sex marriage from the Colorado constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

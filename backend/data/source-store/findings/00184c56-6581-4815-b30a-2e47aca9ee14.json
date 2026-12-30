@@ -722,6 +722,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9e002fc378a67c8d2bad9311f856fbdcff75e4f31c52c5853d2930dc325c64bc",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB850",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-850-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 850 (2023): Relating to the prohibition of certain discrimination based on sexual orientation or gender identity or expression; providing an administrative penalty.",
+      "subjects": [
+        "a bill to ban discrimination in Texas based on sexual orientation or gender identity, for example in jobs"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

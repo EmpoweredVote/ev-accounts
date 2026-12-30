@@ -29,6 +29,7 @@ const NOT_PAGES: Record<string, string> = {
   'backend/scripts/stage5/_cited_page.py': 'statute sections (the law store, kind law)',
   'backend/scripts/stage5/_cited_proof.py': 'statute sections (the law store, kind law)',
   'backend/scripts/stage5/cited_law.py': 'statute sections (the law store, kind law)',
+  'backend/scripts/stage5/federal_cosponsors.py': 'sponsor lists from api.congress.gov (data, not a page)',
   'backend/scripts/stage5/me-record-votes.ts': 'Maine roll calls',
   'backend/scripts/stage5/official_text.py': 'bill texts, closed as a fetcher (the bill text store)',
   'backend/scripts/stage5/openstates/extract.py': 'the monthly Open States dump',

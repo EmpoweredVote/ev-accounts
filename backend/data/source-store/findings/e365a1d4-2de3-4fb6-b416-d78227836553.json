@@ -2097,6 +2097,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3a4282a3d6ecf58798a88c86493ff05594ae5baf96c703fef0b81ea76fd74e9d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8404",
+      "date": "2022-12-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8404-2022",
+      "act": "yea",
+      "motion": "Vote on House Agreeing to the Senate Action",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, Vote on House Agreeing to the Senate Action, 2022-12-08: yea (tally 258-169).",
+      "subjects": [
+        "the Respect for Marriage Act, which has the federal government and every state recognize same-sex marriages that were legal where they took "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f92fdde413cee3f9759d6c0300f14a110784496b5dc6f14a1e869ee824b497b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8404",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8404-2022",
+      "act": "yea",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, On passage, 2022-07-19: yea (tally 267-157).",
+      "subjects": [
+        "the Respect for Marriage Act, which has the federal government and every state recognize same-sex marriages that were legal where they took "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

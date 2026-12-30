@@ -1142,6 +1142,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c92d00f96a5416de1804f798bf6420c606507a86806cad1736ea183c68d9f755",
+      "kind": "record",
+      "url": "http://www.scstatehouse.gov/billsearch.php?billnumbers=3129&session=122&summary=B",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "SC-HB-3129-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3129 (2017): A BILL TO AMEND SECTION 44-63-20, CODE OF LAWS OF SOUTH CAROLINA, 1976, RELATING TO THE DUTY OF THE DEPARTMENT OF HEALTH AND ENVIRONMENTAL CONTROL TO ESTABLISH ",
+      "subjects": [
+        "a bill to let both spouses in a same-sex marriage be registered as parents of their child in South Carolina"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d55a83baddc3f1429dc7a4fe509fb6e36189b331580b898130d2168abc8b98b9",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3126&session=121&summary=B",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "SC-HB-3126-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3126 (2015): State filing status",
+      "subjects": [
+        "a bill to count legal same-sex marriages as marriages in the South Carolina income tax law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

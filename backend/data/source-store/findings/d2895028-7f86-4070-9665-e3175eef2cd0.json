@@ -903,6 +903,56 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "88697cb41b77727eb963cd472ad4e0742e525a59de8f1009192632ac2f6aab4f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4003",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4003-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 19",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 19, 2023-03-08: yea (tally 64–45).",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69326ff5be39f6eb79f283c3df24756848dbff4d3c82e812499b9081caf65b75",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0004",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-4-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 18",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 18, 2023-03-08: yea (tally 64–45).",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

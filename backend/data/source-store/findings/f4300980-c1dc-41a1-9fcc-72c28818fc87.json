@@ -1136,6 +1136,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd56482ea092b79102e26c3bf398a018c4e2ce3889f888b4dbd06988f0364dae",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2011/H/1295",
+      "date": "2011-09-12",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-514-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "NC House, Third reading, 2011-09-12: yea (tally 75–42).",
+      "subjects": [
+        "an amendment to the North Carolina constitution to make marriage between one man and one woman the only domestic legal union the state recog"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

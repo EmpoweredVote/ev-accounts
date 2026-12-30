@@ -754,6 +754,28 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3d8186a90fe7cf8843c4f22f0809e44e931be4e196f5762af185d0918f517bd1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hjr4",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HJR-4-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 4 (2025): CA:Reconcile same sex marriage law; right to interracial marriage",
+      "subjects": [
+        "a proposed amendment to change the marriage rule in the Ohio constitution from one man and one woman to two individuals"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

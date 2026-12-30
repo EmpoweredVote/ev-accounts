@@ -1430,6 +1430,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7c1550453945f22e75696acc0ac96fb7ebe9f533bf07ee26304fb6c23ca11537",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2004/html/history/HC/HC0056.htm",
+      "date": "2004-02-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HCR-56-2004",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 56 (2004): Proposed amendment to the Mississippi constitution to allow only marriage between a man and a woman and to refuse same-sex marriages from other states",
+      "subjects": [
+        "a proposed amendment to the Mississippi constitution to allow only marriage between a man and a woman and to refuse same-sex marriages from "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

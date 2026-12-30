@@ -2458,6 +2458,78 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0c5a561d8c68c78cde8cc5ca23ec4920e888d09bc864fe06f91c953c312b1885",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_125/journals/journal_h_20040203/pdf/",
+      "date": "2004-02-03",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-272-2003",
+      "act": "yea",
+      "motion": "Concurrence in Senate amendments",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "OH House, Concurrence in Senate amendments, 2004-02-03: yea (tally 72–22).",
+      "subjects": [
+        "a bill to allow only marriage between one man and one woman in Ohio, to refuse same-sex marriages from other states, and to bar the legal be"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6cac5cbe306a46059810336b710dd2df5fd39d8732b2f998790038a7e488973",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_125/journals/journal_h_20031210/pdf/",
+      "date": "2003-12-10",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-272-2003",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "OH House, Passage, 2003-12-10: yea (tally 73–23).",
+      "subjects": [
+        "a bill to allow only marriage between one man and one woman in Ohio, to refuse same-sex marriages from other states, and to bar the legal be"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c1e3627dd3dfcc58b14ef850270a1ef7d080a66f3807dc07d918bd45b95b380f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/125/hb272",
+      "date": "2003",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-272-2003",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 272 (2003): To specifically declare that same-sex marriages are against the strong public policy of the state, and to make other declarations regarding same-sex marriages.",
+      "subjects": [
+        "a bill to allow only marriage between one man and one woman in Ohio, to refuse same-sex marriages from other states, and to bar the legal be"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

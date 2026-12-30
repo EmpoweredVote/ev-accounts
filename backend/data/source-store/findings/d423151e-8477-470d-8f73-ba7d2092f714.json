@@ -3229,6 +3229,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8e83f5956cd7ff75733d40afba73d9d0e5072ce5d350eaeb1bdf84826cf84c52",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2012rs/votes/house/0114.htm",
+      "date": "2012-02-17",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-438-2012",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2012-02-17: yea (tally 72–67).",
+      "subjects": [
+        "a bill to let same-sex couples marry in Maryland"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

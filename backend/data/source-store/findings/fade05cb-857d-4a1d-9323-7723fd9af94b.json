@@ -494,6 +494,28 @@
         "fetched_at": "2026-12-30T16:27:38Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3a845e8044646fdda155c1ed55a8b5ee0264f9beb3f4b1f644db621e9c7c83f5",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=5645780",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-732-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 732 (2025): Modifies provisions relating to unlawful discriminatory practices",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -532,6 +532,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "344ace6b161c9281f4de6eb5ea2a476fb4eeebf688f1a27520e2cfdffdf66282",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB978",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-978-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 978 (2019): Relating to certain statutory changes to reflect and address same-sex marriages and parenting relationships and to the removal of provisions regarding the crimi",
+      "subjects": [
+        "a bill to rewrite Texas laws so that marriage covers same-sex couples and to remove provisions against homosexual conduct"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79e1174e5db21a8d6b1f4817407b8fd88b57f1878c7bb98a68d7a0da4f53da28",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=HB130",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-130-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 130 (2015): Relating to authorizing a marriage between two persons of the same sex in this state and repealing the statutory prohibition against the recognition of a civil ",
+      "subjects": [
+        "a bill to let same-sex couples marry in Texas and to end the ban on recognizing their civil unions from other states"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

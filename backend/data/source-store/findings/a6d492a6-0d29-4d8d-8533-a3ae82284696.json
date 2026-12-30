@@ -241,6 +241,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ae4907757f9915133e29782b51cd8419fa64dccb1315878cb2e861d295f03c74",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75461",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1425-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1425 (2021): Antidiscrimination; housing; employment; public accommodations",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "705456e8e36012366efc9d59285c8a58f865aa9072cb350f8b7b579819da66bd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71859",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2546-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2546 (2019): Antidiscrimination; employment; housing; public accommodations.",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

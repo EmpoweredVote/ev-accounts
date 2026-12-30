@@ -1411,6 +1411,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d112ca417325a88139c0e7eacc87caa30df20dc765814f457fd614b3f3f86f6",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4616",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4616-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4616 (2025): Family law: marriage and divorce; certain references in the revised statutes of 1846 of marriage and the solemnization thereof; make gender neutral. Amends secs",
+      "subjects": [
+        "a bill to change the marriage law of Michigan from a man and a woman to two parties, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "14505c32bb7d3c3812551f760005903fd96d9c79630c093413cc0eed680cd563",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2022-HR-0329",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MI-HR-329-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HR 329 (2022): A resolution to affirm that Obergefell v. Hodges was rightly decided.",
+      "subjects": [
+        "a resolution to affirm that the U.S. Supreme Court was right in 2015 to decide that same-sex couples have a right to marry"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

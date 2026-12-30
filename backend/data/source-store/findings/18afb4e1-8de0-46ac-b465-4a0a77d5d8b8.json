@@ -441,6 +441,31 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b722e3bd7059bda50e9fe08401c30521835b05c1a25f41589f4f11b1a60704e1",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/23304",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SCR-3-2024",
+      "act": "yea",
+      "motion": "CONCURRENT RESOLUTION",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CO Senate, CONCURRENT RESOLUTION, 2024-04-29: yea (tally 29–5).",
+      "subjects": [
+        "an amendment to remove the ban on same-sex marriage from the Colorado constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -101,7 +101,7 @@ def lines(b, f): return [l for l in read(b, f).splitlines() if l.strip()]
 
 def steps(c, b):
     st, key, unit, lvl, state = c['stage5'], c['topic'], c['unit'], c['level'], c.get('state', '')
-    scope = f"--level {lvl}" + (f" --state {state}" if lvl == 'state' else '')
+    scope = f"--level {lvl}" + (f" --state {state}" if lvl == 'state' and state else '')   # no state = a batch with people of several states
     host = c.get('official_host', '')
     # optional extra state_legiscan.py flags, e.g. "--session-start odd" (CA, OH: sponsor pages use the session's start year)
     la = (' ' + c['legiscan_args']) if c.get('legiscan_args') else ''
