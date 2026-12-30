@@ -410,6 +410,53 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

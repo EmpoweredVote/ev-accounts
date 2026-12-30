@@ -74,9 +74,14 @@ def dataset_bills():
         if not names: continue
         s = json.load(open(os.path.join(d, names[0])))['bill']['session']
         if int(s.get('special') or 0): continue
+        conv = os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(d))), '.openstates.json'))
         for n in names:
             m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
-            if m: idx.setdefault((m.group(1), int(m.group(2))), []).append((int(s['year_start']), int(s.get('year_end') or s['year_start']), n[:-5]))
+            if m: idx.setdefault((m.group(1), int(m.group(2))), []).append((int(s['year_start']), int(s.get('year_end') or s['year_start']), n[:-5], conv))
+    # A bill held twice, as LegiScan's own copy and as one converted from Open States, is one bill: LegiScan's copy names it.
+    # Counted as two, a bill cited by the second year of its session got an address that does not exist (review, 2026-12-30).
+    for k, es in idx.items():
+        idx[k] = [e[:3] for e in es if not (e[3] and any(not o[3] and o[0] <= e[1] and e[0] <= o[1] for o in es))]
     return idx
 
 
@@ -100,11 +105,30 @@ def openstates_bills():
     return idx
 
 
+def legiscan_bills():
+    """(letters, number, special?) -> [(session first year, last year)] for the bills on disk in LegiScan's own datasets."""
+    idx, root = {}, os.environ.get('LEGISCAN_DATASETS')
+    for top in _door.files(root, ST) if root else []:
+        if os.path.exists(os.path.join(top, '.openstates.json')): continue
+        for d in glob.glob(os.path.join(top, '*', '*', 'bill')):
+            names = sorted(os.listdir(d))
+            if not names: continue
+            ss = json.load(open(os.path.join(d, names[0])))['bill']['session']
+            for n in names:
+                m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
+                if m: idx.setdefault((m.group(1), int(m.group(2)), bool(int(ss.get('special') or 0))), []).append((int(ss['year_start']), int(ss.get('year_end') or ss['year_start'])))
+    return idx
+
+
 OSB = openstates_bills()
+REAL = legiscan_bills() if OSB else {}
 
 
 def openstates_bill(letters, num, year, sp):
-    """The bill file when the datasets hold this bill once, converted from Open States; else None."""
+    """The bill file when the datasets hold this bill once, converted from Open States, and hold no LegiScan copy of it;
+    else None. With both on disk (Texas, 2026-12-30) the LegiScan bill page is cited: a legislature's own bill page can
+    print the number far from the sponsors, so no one passage of it names both."""
+    if (letters, int(num), bool(sp)) in REAL and any(a <= year <= z for a, z in REAL[(letters, int(num), bool(sp))]): return None
     hit = [e for e in OSB.get((letters, int(num)), []) if e[0] <= year <= e[1] and bool(e[2]) == bool(sp)]
     return hit[0][3] if len(hit) == 1 else None
 
@@ -429,6 +453,17 @@ def key(f):
     return {'bill': bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))[0], 'year': int(m.group(4)) + YS, 'sp': special_no(m.group(3), f.get('url')), 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
 
 
+def amendment_vote(f):
+    """The reason line of a vote on a floor amendment (TX-SB-1-AMDT-95-2013), with its day and tally; None for any other
+    finding. A LegiScan roll-call page names the bill and not the amendment, so it is no proof of what was voted on: the
+    vote waits for the chamber's saved journal (official-lines.ts, takeUnmapped). Texas, school vouchers, 2026-12-30:
+    50 people rest on a House vote on a budget amendment, and each was held as "lacks a bill id"."""
+    i = store_id(f.get('instrument_id'))
+    if not re.match(ST + r'-[A-Z]+-\d+-AMDT-[A-Z]?\d+-\d{4}$', i): return None
+    k = key({**f, 'instrument_id': re.sub(r'-AMDT-[A-Z]?\d+', '', i)})
+    return k and f"{f['act'].lower()}: an amendment's roll call in the {'Senate' if k['chamber'] == 'S' else 'House'} on {k['date']} with {k['yea']}-{k['nay']}"
+
+
 def acts():
     """(research row, finding, url) for every record finding cited on a seated row from one of the hosts."""
     for r in csv.DictReader(open(f'{B}/research.csv')):
@@ -456,6 +491,7 @@ else:
         if act in VOTE:
             k = key(f)
             if committee(f.get('motion')): unmapped.append([n, u, ins, f"{act}: a committee vote ({(f.get('motion') or '')[:60]})"]); continue
+            if (why := amendment_vote(f)): unmapped.append([n, u, ins, why]); continue
             if not k: unmapped.append([n, u, ins, f'{act}: the finding lacks a bill id, chamber, tally or date']); continue
             hs = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == k['date']]
             if not hs and 'open states' in ((f.get('provenance') or {}).get('fetched_by') or '').lower():
@@ -492,7 +528,7 @@ else:
                 # Texas's Senate takes "Rules suspended" and "Read 3rd time" on one day with one tally (HB 1280, 2021-05-25);
                 # the finding says "third reading, final passage". Only the third-reading roll call can be that vote.
                 elif re.search(r'\b(?:third|3rd) reading\b', mo): hs = [h for h in hs if re.search(r'\bread (?:3rd|third) time\b|\b(?:third|3rd) reading\b', (h.get('desc') or '').lower()) and 'to 3rd reading' not in (h.get('desc') or '').lower()] or hs
-                rc = re.search(r'(?:Roll Call|RSN|RCS) ?#?\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01)
+                rc = re.search(r'(?:(?:Roll Call|RSN|RCS) ?#?|Vote #)\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01); Georgia "Senate Vote #973": two votes of one day with one tally (school vouchers, 2026-12-30)
                 if len(hs) > 1 and rc: hs = [h for h in hs if re.search(r'#\s*' + rc.group(1) + r'\b', h.get('desc') or '')] or hs
                 if len({(h.get('desc') or '').lower() for h in hs}) == 1: hs = sorted(hs, key=lambda h: int(h['roll_call_id']))[:1]
                 # Maine: LegiScan's copy ("Enactment RC #535") and the legislature's own copy (.../RollCalls/041.535.131R2.pdf)
@@ -504,6 +540,11 @@ else:
                 # a dataset is a snapshot: say so when the vote is later than its last roll call
                 last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
+                # Texas SB 1 (2023): the final vote stood under "Amendment withdrawn", and "Read 3rd time" held another vote's names.
+                # The label cannot be trusted there, so the saved journal answers (official-lines.ts), never a guess between the two.
+                # Only a motion that opens with the reading is that vote: "suspend the rules to allow third reading" is another one.
+                third = r'\b(?:third|3rd) reading\b|\bread (?:a )?(?:3rd|third) time\b'
+                if len(hs) > 1 and re.match(r'(?:(?:house|senate|assembly),? )?(?:' + third + ')', (f.get('motion') or '').lower()) and not any(re.search(third, (h.get('desc') or '').lower()) for h in hs): why += f", none on third reading in the {'Senate' if k['chamber'] == 'S' else 'House'}"
                 unmapped.append([n, u, ins, why]); continue
             if hs[0].get('openstates') or hs[0].get('record'):
                 # No legiscan.com page exists for a roll call converted from Open States data, or for a Maine vote before

@@ -1347,6 +1347,247 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81adaae96220cfb8f4f8135ea35368c268fa146cbf360d2a970023d78b7ca99c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4894&session=119&summary=B",
+      "date": "2012",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4894-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 4894 (2012): Income tax credits",
+      "subjects": [
+        "let parents deduct part of the cost of private school tuition from their state taxable income, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "696d4c64eeddd7269b33e69b885899edcebd38640e9ca5aefc15436d3a01ca4b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3681&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3681-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3681 (2019): Equal Opportunity Education Scholarship Account Act",
+      "subjects": [
+        "create education accounts that children with disabilities and low-income students, among others, could use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acd35de76f42d3934cef3d452c51ceb4426684d991628585be0191d0477683f4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5041&session=123&summary=B",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "SC-H-5041-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 5041 (2020): National School Choice Week",
+      "subjects": [
+        "recognize National School Choice Week"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbcccfba784db0cc7f42c901fb927ee11fa9ebc42cdff3312afcf20f5929dd4b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=935&session=124&summary=B",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-S-935-2021",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2022-05-10: nay (tally 66–38).",
+      "subjects": [
+        "create education accounts that students from families under the income limit for the state's children's health insurance program could use f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be25b3ba9a200c7ad80496043ec4e820612078b9d26defd509453f504bc3e8a2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5164&session=125&summary=B",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5164-2023",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2024-03-20: nay (tally 69–32).",
+      "subjects": [
+        "end the income limit, from the 2026-27 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b55e0f20877899efd72e1c2aaf9238a29b9e1298b685b8dd0c3f5d058b0eaa67",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5164&session=125&summary=B",
+      "date": "2024-03-21",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5164-2023",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2024-03-21: nay (tally 69–27).",
+      "subjects": [
+        "end the income limit, from the 2026-27 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7aa11cc30327dd4ad9e9856651e2ec65a3dcc4f5edff6fba1bd7b5005fed1390",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "yea",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2023-04-26: yea (tally 79–35).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35c963e4a28244649ab5d843225366bad217149c39d62d1f3be7b2d75c487e29",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "yea",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2023-04-27: yea (tally 74–36).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "958de47a6175a43ee503eb58f70ca53151611cd2f5621d252d2945ec40267052",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2025-02-26: nay (tally 79–38).",
+      "subjects": [
+        "end the income limit, from the 2027-28 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2dd0b9f68300e018be0988676bf1339e55f13635fd5e780c4db8d29e3e8db4c5",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2025-02-27: nay (tally 80–32).",
+      "subjects": [
+        "end the income limit, from the 2027-28 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

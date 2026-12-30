@@ -863,6 +863,131 @@
           "sha256": "561321fc6ccb89e09f7c9ae2a55ea7645e3e13fe0c4b0a461eeb49869b30d8ce"
         }
       }
+    },
+    {
+      "id": "3b9a8c693dbf4c41109351b59dd3bc16f97c32449b6e85c0a5d6a97a39abfff6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb2.html",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-2-2024",
+      "act": "nay",
+      "motion": "Third Reading RSN# 3008",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading RSN# 3008, 2024-03-15: nay (tally 27–8).",
+      "subjects": [
+        "let voters decide on a change to the state constitution that would allow state money for education outside the public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a48236c753a8cbcd018e2e3e7c3a3ecc80bfbd16985195fc8f1c2e1a0c6ab8cd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "PASS HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, PASS HB 1, 2026-02-27: yea (tally 33–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a05000dc6fca39b5aae79b12a696756f6431b6c84b362bee19ae1ba77e994e0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "OVERRIDE VETO FINAL PASSAGE HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, OVERRIDE VETO FINAL PASSAGE HB 1, 2026-03-17: yea (tally 31–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6fff87d68efc885acd5093e9ccc6d3f3c46ad334b82e55f1340bfd200e029215",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb563.html",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-563-2021",
+      "act": "nay",
+      "motion": "Third Reading W/scs1 RSN# 1782",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading W/scs1 RSN# 1782, 2021-03-16: nay (tally 21–15).",
+      "subjects": [
+        "give a tax credit for donations to education accounts, which could pay for private school, for families earning up to 1.75 times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fd8aced5f2bb20a0a8b17893c7b0940f83548262644f0e07fcb0c17a28a8e10c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb563.html",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-563-2021",
+      "act": "nay",
+      "motion": "Third Reading RSN# 1823",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading RSN# 1823, 2021-03-29: nay (tally 23–14).",
+      "subjects": [
+        "give a tax credit for donations to education accounts, which could pay for private school, for families earning up to 1.75 times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

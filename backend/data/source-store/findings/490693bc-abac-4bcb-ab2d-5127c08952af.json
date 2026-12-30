@@ -70,6 +70,28 @@
           "sha256": "0642940c0c6d03fa47f29b903c434c0088551da19667f123ba690b95545718ec"
         }
       }
+    },
+    {
+      "id": "4d4e0c1f5ef43b4e4c64958e1c31db7bb50a8bb0852e95aa9be01d225bf83666",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB294",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-294-2027",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 294 (2026): Relating to the repeal of the education savings account program.",
+      "subjects": [
+        "end the state's education savings account program, which pays for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

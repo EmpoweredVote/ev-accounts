@@ -759,6 +759,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "35be98bd00882e586919c828cbb27c3f269d2a0441da4ab35e2b3d9843e6551f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/369",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-369-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 369 (2025): States’ Education Reclamation Act of 2025",
+      "subjects": [
+        "end the federal Department of Education and give states grants in place of most of its programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

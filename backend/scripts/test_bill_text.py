@@ -212,6 +212,18 @@ class T(unittest.TestCase):
         self.assertEqual(end(L[4:], None), '_ren.pdf')   # not passed: the last text of the first chamber, not the older one listed after it
         self.assertIsNone(bt.wanted(L[:4], 'introduced'))   # the text as filed is not listed: never another one in its place
 
+    def test_georgia_mississippi_and_kentucky_list_the_newest_first(self):   # GA HB 328 (2025), MS HB 2 (2026), KY HB 1 (2026): a later version was given for the bill as filed
+        t = lambda base, *n: [{'type': k, 'date': '', 'state_link': base + x} for k, x in n]; I = 'Introduced'
+        end = lambda L, v: (bt.wanted(L, v) or {'state_link': 'none'})['state_link'].split('/')[-1]
+        ga = t('https://www.legis.ga.gov/Legislation/20252026/', (I, '249076.pdf'), (I, '246950.pdf'), (I, '231674.pdf'), ('Amended', '249999.pdf'))
+        self.assertEqual([end(ga, v) for v in ('introduced', None, '246950')], ['231674.pdf', '249076.pdf', '246950.pdf'])
+        self.assertEqual(bt.wanted(ga, None)['type'], 'Later version')   # never saved as "Introduced"
+        ms = t('https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/', (I, 'HB0002PS.pdf'), (I, 'HB0002IN.pdf'), ('Comm Sub', 'HB0002CS.pdf')) + t('https://billstatus.ls.state.ms.us/documents/2026/pdf/ham/', ('Amended', 'HB0002_H_Amend_01.pdf'))
+        self.assertEqual([end(ms, v) for v in ('introduced', None, 'committee')], ['HB0002IN.pdf', 'HB0002PS.pdf', 'HB0002CS.pdf'])
+        ky = t('https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb1/', (I, 'bill.pdf'), (I, 'orig_bill.pdf')) + t('https://apps.legislature.ky.gov/law/acts/26RS/documents/', ('Chaptered', '0004.pdf'))
+        self.assertEqual([end(ky, v) for v in ('introduced', None, 'current')], ['orig_bill.pdf', '0004.pdf', 'bill.pdf'])
+        one = t('https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb9/', (I, 'bill.pdf')); self.assertEqual(end(one, 'introduced'), 'bill.pdf')   # the only text there is
+
     def test_introduced_is_the_first_text_when_a_state_calls_every_version_introduced(self):   # Ohio SB 219 (2025): the House version was given for the introduced one
         L = [{'type': 'Introduced', 'date': '', 'state_link': f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb219/{c}/pdf/'} for c in ('00_IN', '01_RS', '02_PS', '04_PH')]
         self.assertIn('00_IN', bt.wanted(L, 'introduced')['state_link'])
@@ -504,7 +516,7 @@ class=UP>new <span style='font-size:10pt'>inner</span> rule</span> and gifts of 
         self.assertEqual(bt.wanted(L, 'introduced')['state_link'], u % 'IN')
         self.assertEqual(bt.wanted(L, None)['state_link'], u % 'PS')
         self.assertNotIn('introduced', bt.wanted(L, None)['type'].lower())
-        self.assertEqual(bt.wanted(L + [dict(type='Introduced', date='', state_link=u % 'SG')], 'enrolled')['state_link'], u % 'SG')
+        self.assertEqual(bt.wanted(L + [dict(type='Introduced', date='', state_link=u % 'SG')], None)['state_link'], u % 'SG')
         self.assertIsNone(bt.wanted([L[0]], 'introduced'))   # the text as filed is not listed: never a later one in its place
 
     def test_a_south_dakota_amendment_is_not_taken_for_the_bill(self):   # SB 201 (2025) and six more: amendments are listed undated, as "Introduced"

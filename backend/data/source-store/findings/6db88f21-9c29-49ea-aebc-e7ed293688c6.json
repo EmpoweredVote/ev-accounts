@@ -1387,6 +1387,56 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fec00cd2ab0dccf2dd8daa376d997b552fd6d23856eb5e637a862dc7a0bc4f32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/HB0002PS.pdf",
+      "date": "2026-01-15",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-2-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS House, Passage as Amended, 2026-01-15: yea (tally 61–59).",
+      "subjects": [
+        "create state-funded accounts that students could use for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7772f8c569069987542407ae49ef86ab9228302960cb5a1c39d6b006694b932e",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/SB/2500-2599/SB2594SG.pdf",
+      "date": "2020-06-12",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2594-2020",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS House, Passage, 2020-06-12: yea (tally 72–37).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
