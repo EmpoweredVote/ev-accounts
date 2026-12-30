@@ -993,6 +993,72 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "88ffd656676ac33d8429801b0dbe2eb40caf24cd2bee051f2b17e09abbc44f3a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 96 (2025): Make state operating appropriations for FY 2026-27",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1a38d56684abbd810a604adbf6c09a186d0f502d8ad32fc815ae0d44846815f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb110",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-110-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 110 (2021): Creates appropriations for FY 2022-2023.",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45cc9f6c8960d703d1c6d66b03847feb8992e9e4685e97256bb051bfc27c9738",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb290",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-290-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 290 (2021): Express intent for school funding formula",
+      "subjects": [
+        "state the aim of a school funding formula in which the state money for each student follows the student, also to a private school, with no i"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

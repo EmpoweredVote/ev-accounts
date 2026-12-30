@@ -641,6 +641,56 @@
           "sha256": "bf0f96e0d91db34837885574de00c418e48d20bc0bf93ef3b8edb391162a757a"
         }
       }
+    },
+    {
+      "id": "06497370c283db5674dcd27e07ddfd86bfcac75412b5f217dd2fbfdde1743f65",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0332.html",
+      "date": "2020-03-11",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-332-2020",
+      "act": "yea",
+      "motion": "passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT Senate, passed 2nd & 3rd readings/suspension, 2020-03-11: yea (tally 17–12).",
+      "subjects": [
+        "create private school scholarships for students with disabilities, paid by donors who receive a state tax credit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a25159de5281461af34cd7f461f18afcd255731dbe9f021921ab7f5f75848bd2",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020S4/bills/static/HB4003.html",
+      "date": "2020-04-23",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-4003-2020",
+      "act": "yea",
+      "motion": "passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT Senate, passed 2nd & 3rd readings/suspension, 2020-04-23: yea (tally 15–14).",
+      "subjects": [
+        "create private school scholarships for students with disabilities, paid by donors who receive a state tax credit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

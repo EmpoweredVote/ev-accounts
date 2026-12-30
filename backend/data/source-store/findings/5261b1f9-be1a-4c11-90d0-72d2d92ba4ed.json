@@ -1605,6 +1605,75 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2e56c06f88e1d4f0f4618b83aa3c6c805ce1429917efa1003b6b74a1cca1298",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/132/sb85",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-85-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 85 (2017): Create the Opportunity Scholarship Program",
+      "subjects": [
+        "replace Ohio's private school scholarships with one scholarship for families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e69eaa75a62f4be23bb887e79062e6caf99907b30a72f1dbd4ce198b7f84aaa",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/sb89",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-89-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 89 (2019): Regards career-technical ed and JVSD in enterprise zones",
+      "subjects": [
+        "change many school laws, on career schools, colleges, school taxes and Ohio's private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "09dc74fcfb9150c0652ee05a67a2e908fb25ad04902e5f1d303eba3886ee7f94",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/sb89",
+      "date": "2020-11-18",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-89-2019",
+      "act": "yea",
+      "motion": "Conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH Senate, Conference report agreed to, 2020-11-18: yea (tally 24–8).",
+      "subjects": [
+        "change many school laws, on career schools, colleges, school taxes and Ohio's private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

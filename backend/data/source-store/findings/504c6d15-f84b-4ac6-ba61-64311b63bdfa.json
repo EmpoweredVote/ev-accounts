@@ -1598,6 +1598,97 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "750e76332551187b04ebef722b25feccde1e27d938926aa00fec670daf2bff6a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb11",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-11-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 11 (2023): Establish the Backpack Scholarship Program",
+      "subjects": [
+        "let every student get a state scholarship for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88ffd656676ac33d8429801b0dbe2eb40caf24cd2bee051f2b17e09abbc44f3a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 96 (2025): Make state operating appropriations for FY 2026-27",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4862e61d07d02fbb6a18c2a8de084df5b3fb94fb88292c5ac170ba214a5ec9fd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/sb89",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-89-2019",
+      "act": "yea",
+      "motion": "Conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH House, Conference report agreed to, 2020-11-19: yea (tally 53–36).",
+      "subjects": [
+        "change many school laws, on career schools, colleges, school taxes and Ohio's private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "745e9c85cd7ec73f7eec1764fac01bc1d40fad0010c237b2e05b4150e0dbd1a7",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb290",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-290-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 290 (2021): Express intent for school funding formula",
+      "subjects": [
+        "state the aim of a school funding formula in which the state money for each student follows the student, also to a private school, with no i"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

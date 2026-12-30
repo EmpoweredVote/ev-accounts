@@ -595,7 +595,7 @@ if (duplicatePairs.length) {
 // A cited web.archive.org copy waits out the archive's request limit instead of reading as a broken link. When the
 // archive refuses us outright, ARCHIVE_CLOSED=1 asks it for nothing: those rows come out unread (RE-RESEARCH).
 const fetchSession = createVerificationFetchSession({
-  archiveRetryWaitsMs: [30_000, 60_000, 120_000], archiveClosed: process.env.ARCHIVE_CLOSED === '1',
+  liveRetryWaitsMs: [15_000, 30_000, 60_000], archiveRetryWaitsMs: [30_000, 60_000, 120_000], archiveClosed: process.env.ARCHIVE_CLOSED === '1',
 });
 const pages = pageRequests(NO_PAGE_REQUESTS);
 // On the Record meeting pages are a JS SPA with no transcript in the HTML: resolve them through
